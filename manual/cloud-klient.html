@@ -1,0 +1,703 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Manuál – OneDrive a pCloud Klient · Marek Chromý – aplikace</title>
+<link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../assets/style.css">
+<script>try{var t=localStorage.getItem('theme');if(t)document.documentElement.dataset.theme=t;else if(matchMedia('(prefers-color-scheme: light)').matches)document.documentElement.dataset.theme='light'}catch(e){}</script>
+<style>
+.m-wrap{display:grid;grid-template-columns:260px 1fr;gap:36px;max-width:1200px;margin:0 auto;padding:0 clamp(16px,4vw,40px)}
+.m-toc{position:sticky;top:80px;align-self:start;max-height:calc(100vh - 100px);overflow:auto;padding:18px 0}
+.m-toc a{display:block;padding:6px 12px;border-radius:8px;color:var(--muted);font-size:14px;border-left:2px solid transparent}
+.m-toc a:hover{color:var(--text);background:var(--card)}
+.m-toc a.toc-main{color:var(--text);font-weight:600;margin-top:10px}
+.m-toc a.toc-sub{padding-left:22px}
+.m-toc a.on{border-left-color:var(--c);color:var(--text)}
+.m-head{--c:#3b82f6;display:flex;gap:18px;align-items:center;padding:28px;border-radius:22px;border:1px solid var(--line);background:radial-gradient(700px circle at 0 0,color-mix(in srgb,var(--c) 22%,transparent),transparent 60%),var(--card);margin:26px 0}
+.m-head img{width:64px;height:64px;border-radius:16px;padding:6px;background:color-mix(in srgb,var(--c) 14%,transparent)}
+.m-head h1{margin:0;font-size:clamp(24px,4vw,34px);letter-spacing:-.02em}
+.m-head p{margin:2px 0 0;color:var(--muted)}
+.m-head .btn{margin-left:auto}
+.doc{padding:30px clamp(18px,3vw,36px);border-radius:var(--radius);border:1px solid var(--line);background:var(--card);margin-bottom:22px;font-size:16px;overflow-wrap:anywhere}
+.doc-head{display:flex;justify-content:space-between;align-items:baseline;gap:12px;flex-wrap:wrap;border-bottom:1px solid var(--line);padding-bottom:14px;margin-bottom:10px}
+.doc-head h1{margin:0;font-size:26px;letter-spacing:-.02em}
+.src-link{font-family:var(--mono);font-size:12px;color:var(--dim)}
+.src-link:hover{color:var(--text)}
+.doc h1:not(.doc-head h1){font-size:24px;margin:26px 0 10px}
+.doc h2{font-size:21px;margin:30px 0 10px;letter-spacing:-.015em;scroll-margin-top:80px}
+.doc h3{font-size:17px;margin:22px 0 8px;scroll-margin-top:80px}
+.doc p,.doc li{color:color-mix(in srgb,var(--text) 86%,var(--muted))}
+.doc a{color:var(--c);text-decoration:underline;text-underline-offset:2px}
+.doc code{font-family:var(--mono);font-size:.88em;padding:2px 6px;border-radius:6px;background:var(--bg2);border:1px solid var(--line)}
+.doc pre{position:relative;padding:16px 18px;border-radius:12px;background:var(--bg2);border:1px solid var(--line);overflow:auto;font-size:13.5px;line-height:1.6}
+.doc pre code{padding:0;border:0;background:none;font-size:inherit}
+.doc pre.plain{white-space:pre-wrap;font-family:var(--mono)}
+.doc pre .cp{position:absolute;top:8px;right:8px;border:1px solid var(--line2);background:var(--card);border-radius:7px;padding:3px 8px;font-size:12px;opacity:0;transition:.15s}
+.doc pre:hover .cp{opacity:1}
+.doc table{width:100%;border-collapse:collapse;margin:14px 0;font-size:14.5px;display:block;overflow-x:auto}
+.doc th,.doc td{padding:9px 12px;border:1px solid var(--line);text-align:left;vertical-align:top}
+.doc th{background:var(--bg2);font-weight:600}
+.doc img{max-width:100%;border-radius:10px;display:inline-block}
+.doc blockquote{margin:14px 0;padding:10px 16px;border-left:3px solid var(--c);background:var(--bg2);border-radius:0 10px 10px 0}
+.doc hr{border:0;border-top:1px solid var(--line);margin:24px 0}
+body{--c:#3b82f6}
+/* návod krok za krokem */
+.guide{font-size:16.5px;line-height:1.65}
+.guide h2{font-size:24px;margin:42px 0 12px;padding-top:18px;border-top:1px solid var(--line)}
+.guide h2:first-of-type{border-top:0;padding-top:0;margin-top:22px}
+.guide h3{font-size:18.5px;margin:28px 0 10px}
+.guide hr{margin:40px 0;border-top:2px dashed var(--line2)}
+.guide ol{list-style:none;counter-reset:krok;padding-left:0;margin:14px 0}
+.guide ol>li{counter-increment:krok;position:relative;padding:12px 14px 12px 56px;margin:8px 0;border-radius:14px;background:var(--bg2);border:1px solid var(--line)}
+.guide ol>li::before{content:counter(krok);position:absolute;left:12px;top:10px;width:30px;height:30px;border-radius:50%;display:grid;place-items:center;
+  background:var(--c);color:#fff;font-weight:800;font-size:15px;box-shadow:0 4px 12px -4px var(--c)}
+.guide ol>li>ul,.guide ol>li>table,.guide ol>li>p{margin-top:8px}
+.guide ul{padding-left:22px}
+.guide ul>li{margin:4px 0}
+.guide ul>li::marker{color:var(--c)}
+.guide strong{color:var(--text)}
+.doc kbd{display:inline-block;min-width:24px;padding:1px 7px;border-radius:6px;border:1px solid var(--line2);border-bottom-width:3px;background:var(--bg2);
+  font-family:var(--mono);font-size:.82em;line-height:1.5;text-align:center;color:var(--text);white-space:nowrap}
+.admonition{margin:18px 0;padding:14px 18px 14px 52px;border-radius:14px;position:relative;border:1px solid;background:var(--bg2)}
+.admonition::before{position:absolute;left:16px;top:13px;font-size:20px;line-height:1}
+.admonition>p{margin:6px 0}
+.admonition>ul{margin:6px 0}
+.admonition-title{font-weight:700;margin:0 0 4px!important;color:var(--text)!important}
+.admonition.tip{border-color:color-mix(in srgb,#22c55e 45%,transparent);background:color-mix(in srgb,#22c55e 9%,var(--bg2))}
+.admonition.tip::before{content:"💡"}
+.doc .admonition.note{font-size:inherit;margin-top:18px;color:inherit}
+.admonition.note{border-color:color-mix(in srgb,#3b82f6 45%,transparent);background:color-mix(in srgb,#3b82f6 9%,var(--bg2))}
+.admonition.note::before{content:"ℹ️"}
+.admonition.warning{border-color:color-mix(in srgb,#f59e0b 55%,transparent);background:color-mix(in srgb,#f59e0b 10%,var(--bg2))}
+.admonition.warning::before{content:"⚠️"}
+.doc details{margin:12px 0;border:1px solid var(--line);border-radius:14px;background:var(--bg2);padding:4px 16px}
+.doc details[open]{padding-bottom:12px}
+.doc summary{cursor:pointer;padding:10px 0;font-size:16px}
+.doc summary::marker{color:var(--c)}
+.adv-sep{display:flex;align-items:center;gap:14px;margin:46px 0 22px;color:var(--dim);font-size:13px;text-transform:uppercase;letter-spacing:.08em;font-weight:600}
+.adv-sep::before,.adv-sep::after{content:"";flex:1;height:1px;background:var(--line2)}
+.toc-adv{display:block;margin:18px 12px 4px;font-size:11.5px;text-transform:uppercase;letter-spacing:.08em;color:var(--dim);font-weight:600}
+@media (max-width:900px){.m-wrap{grid-template-columns:1fr}.m-toc{position:static;max-height:none;display:flex;gap:6px;overflow-x:auto;padding:0}.m-toc a.toc-sub{display:none}.m-toc a{white-space:nowrap;border:1px solid var(--line);margin-top:0!important}.m-head .btn{display:none}}
+@media print{.topbar,.m-toc,.footer,.bg,.m-head .btn{display:none!important}.m-wrap{display:block}.doc{border:0;padding:0;background:none}body{background:#fff;color:#000}}
+</style>
+</head>
+<body>
+<div class="bg" aria-hidden="true"><span class="blob b1"></span><span class="blob b2"></span><span class="grid"></span></div>
+<header class="topbar">
+  <a class="brand" href="../index.html#/"><span class="logo">MC</span><span class="brand-text">Marek Chromý <em>apps</em></span></a>
+  <nav class="nav">
+    <a href="../index.html#/app/cloud-klient">← OneDrive a pCloud Klient</a>
+    <a href="../index.html#/app/cloud-klient/stahnout">Stáhnout</a>
+    <button class="icon-btn" onclick="print()" title="Vytisknout / uložit jako PDF" aria-label="Tisk"><svg viewBox="0 0 24 24" width="18" height="18"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" d="M6 9V3h12v6M6 18H4v-7h16v7h-2M7 14h10v7H7z"/></svg></button>
+  </nav>
+</header>
+<div class="m-wrap">
+  <nav class="m-toc" id="toc"><a class="toc-main" href="#g">Návod krok za krokem</a><a class="toc-sub" href="#g-instalace">Instalace</a><a class="toc-sub" href="#g-prvni-spusteni-a-prihlaseni">První spuštění a přihlášení</a><a class="toc-sub" href="#g-jak-vypada-okno">Jak vypadá okno</a><a class="toc-sub" href="#g-kazdodenni-pouzivani">Každodenní používání</a><a class="toc-sub" href="#g-vyber-slozek-nechci-stahovat-vsechno">Výběr složek (nechci stahovat všechno)</a><a class="toc-sub" href="#g-konflikty-soubor-zmeneny-na-dvou-mistech">Konflikty – soubor změněný na dvou místech</a><a class="toc-sub" href="#g-ochrana-proti-hromadnemu-mazani">Ochrana proti hromadnému mazání</a><a class="toc-sub" href="#g-nastaveni">Nastavení</a><a class="toc-sub" href="#g-caste-otazky-a-potize">Časté otázky a potíže</a><a class="toc-sub" href="#g-odinstalace">Odinstalace</a><span class="toc-adv">Pro pokročilé</span><a class="toc-sub" href="#s0">README</a><a class="toc-sub" href="#s1">Historie změn</a></nav>
+  <main style="padding:0;max-width:none;min-width:0">
+    <div class="m-head"><img src="../assets/icons/cloud-klient.png" alt="" onerror="this.remove()"><div><h1>Manuál – OneDrive a pCloud Klient</h1><p>Dvě samostatné sync aplikace s moderním GUI, ikonou v liště a pluginem pro Dolphin.</p></div><a class="btn primary" href="../index.html#/app/cloud-klient/stahnout">Stáhnout</a></div>
+    <section class="doc guide" id="g"><div class="doc-head"><h1>Návod krok za krokem</h1><span class="src-link">aktualizováno 06. 12. 2026</span></div><p>Dvě samostatné aplikace, které udržují <strong>složku v počítači stejnou jako tvůj cloud</strong>. Co dáš do složky, nahraje se do cloudu. Co přibude v cloudu (třeba z telefonu), stáhne se do počítače. Ovládají se úplně stejně:</p>
+<ul>
+<li><strong>OneDrive Klient</strong> (modrá ikona) – pro Microsoft OneDrive,</li>
+<li><strong>pCloud Klient</strong> (oranžová ikona) – pro pCloud.</li>
+</ul>
+<p>Můžeš mít nainstalovanou jen jednu, nebo obě – navzájem si nepřekáží.</p>
+<h2 id="g-instalace">Instalace</h2>
+<h3 id="g-kde-aplikaci-stahnout">Kde aplikaci stáhnout</h3>
+<ol>
+<li>Na webu otevři stránku aplikace <strong>OneDrive a pCloud Klient</strong> a klikni na zelené tlačítko <strong>Stáhnout</strong>.</li>
+<li>Web sám pozná tvůj systém a soubor, který se pro tebe hodí, zvýrazní zeleně s nápisem <strong>pro váš systém</strong>.</li>
+<li>Klikni na něj – soubor se uloží do složky <strong>Stažené soubory</strong> (Windows) nebo <strong>Stažené</strong> (Linux, Android).</li>
+</ol>
+<div class="admonition tip">
+<p class="admonition-title">Který soubor vybrat?</p>
+<ul>
+<li><strong>Windows:</strong> <em>Instalátor</em> (soubor <code>…setup.exe</code>). Kdo nechce nic instalovat, vezme <em>Portable</em> (spustí se rovnou).</li>
+<li><strong>Fedora, openSUSE:</strong> soubor končící na <code>.rpm</code>.</li>
+<li><strong>Ubuntu, Mint, Debian, Kubuntu:</strong> soubor končící na <code>.deb</code>.</li>
+<li><strong>Android:</strong> soubor končící na <code>.apk</code>.</li>
+</ul>
+</div>
+<div class="admonition tip">
+<p class="admonition-title">Dva samostatné balíčky</p>
+<p>V seznamu ke stažení jsou soubory pro <strong>onedrive-klient</strong> a pro <strong>pcloud-klient</strong>. Stáhni ten, který potřebuješ (nebo oba). Balíčky se slovem <strong>dolphin</strong> jsou jen volitelný doplněk pro správce souborů Dolphin (KDE) – viz níže.</p>
+</div>
+<h3 id="g-instalace-ve-windows">Instalace ve Windows</h3>
+<ol>
+<li>Otevři složku <strong>Stažené soubory</strong> a dvakrát klikni na stažený instalátor (<code>…setup.exe</code>).</li>
+<li>Pokud se objeví modré okno <strong>„Systém Windows ochránil váš počítač“</strong>, klikni na odkaz <strong>Další informace</strong> a pak na tlačítko <strong>Přesto spustit</strong>. Hláška se objevuje u všech programů, které nemají drahý podpisový certifikát – neznamená, že je v programu něco špatně.</li>
+<li>Projdi průvodce instalací: vyber jazyk, nech výchozí složku a klikni na <strong>Další</strong> až do konce. Na závěr klikni na <strong>Dokončit</strong>.</li>
+<li>Aplikaci <strong>OneDrive a pCloud Klient</strong> pak najdeš v nabídce <strong>Start</strong> (stačí začít psát její název) a obvykle i jako ikonu na ploše.</li>
+</ol>
+<div class="admonition note">
+<p class="admonition-title">Portable verze (bez instalace)</p>
+<p>Stáhl jsi <em>Portable</em> soubor? Pokud je to <code>.zip</code>, klikni na něj pravým tlačítkem → <strong>Extrahovat vše…</strong> → <strong>Extrahovat</strong>. Pak v rozbalené složce dvakrát klikni na soubor <code>.exe</code>. Pokud je to rovnou <code>.exe</code>, stačí na něj dvakrát kliknout. Nic se neinstaluje – program můžeš mít třeba na flashce.</p>
+</div>
+<div class="admonition note">
+<p class="admonition-title">Windows: dvě volitelné části</p>
+<p>Instalátor nabízí <strong>Menu pravého tlačítka</strong> (sdílený odkaz) a <strong>Overlay ikony stavu</strong> (zelená fajfka u synchronizovaných souborů). Nech obě zaškrtnuté. Overlay ikony se ukážou po restartu Průzkumníka (nebo počítače).</p>
+</div>
+<h3 id="g-instalace-v-linuxu">Instalace v Linuxu</h3>
+<p><strong>Nejjednodušší cesta – dvojklikem:</strong></p>
+<ol>
+<li>Otevři správce souborů (Dolphin, Soubory, Nemo…) a jdi do složky <strong>Stažené</strong>.</li>
+<li>Dvakrát klikni na stažený balíček (<code>.rpm</code> nebo <code>.deb</code>). Otevře se Discover, Software nebo <a href="linuxstore.html">Linux Store</a> a nabídne tlačítko <strong>Instalovat</strong>.</li>
+<li>Zadej heslo, kterým se přihlašuješ do počítače, a počkej na dokončení.</li>
+<li>Aplikaci <strong>OneDrive a pCloud Klient</strong> najdeš v nabídce aplikací (stačí začít psát její název).</li>
+</ol>
+<p><strong>Spolehlivější cesta – přes terminál</strong> (doinstaluje i vše, co aplikace potřebuje):</p>
+<ol>
+<li>Ve složce <strong>Stažené</strong> klikni pravým tlačítkem do prázdného místa a vyber <strong>Otevřít terminál</strong> (nebo terminál otevři a napiš <code>cd ~/Stažené</code>).</li>
+<li>Na webu u staženého souboru klikni na <strong>Kopírovat</strong> u příkazu – například <code>sudo dnf install ./nazev.rpm</code> (Fedora) nebo <code>sudo apt install ./nazev.deb</code> (Ubuntu, Mint).</li>
+<li>Do terminálu příkaz vlož (<kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>V</kbd>) a stiskni <kbd>Enter</kbd>.</li>
+<li>Zadej heslo (při psaní se nic nezobrazuje, to je v pořádku), stiskni <kbd>Enter</kbd> a na dotaz odpověz <strong>y</strong> (yes / ano).</li>
+</ol>
+<div class="admonition tip">
+<p class="admonition-title">Aktualizace</p>
+<p>Novou verzi nainstaluješ úplně stejně – stáhneš nový balíček a nainstaluješ ho přes starý. Nastavení zůstane.</p>
+</div>
+<hr />
+<h2 id="g-prvni-spusteni-a-prihlaseni">První spuštění a přihlášení</h2>
+<h3 id="g-onedrive">OneDrive</h3>
+<ol>
+<li>Spusť <strong>OneDrive Klient</strong> a klikni na <strong>Přihlásit se</strong>.</li>
+<li>Přímo v okně aplikace se otevře přihlašovací stránka Microsoftu. Napiš svůj e-mail a heslo k účtu Microsoft (stejné jako do Outlooku nebo Windows).</li>
+<li>Pokud máš zapnuté dvoufázové ověření, potvrď přihlášení v telefonu.</li>
+<li>Microsoft se zeptá, jestli aplikaci povolit přístup k souborům – klikni na <strong>Přijmout</strong>.</li>
+<li>Hotovo. Soubory se začnou stahovat do složky <strong>OneDrive-Klient</strong> v tvé domovské složce (Windows: <code>C:\Users\Jméno\OneDrive-Klient</code>).</li>
+</ol>
+<div class="admonition note">
+<p class="admonition-title">Heslo aplikace nevidí</p>
+<p>Heslo píšeš přímo na stránku Microsoftu. Aplikace si uloží jen přístupový „klíč“. Znovu se přihlašuješ až po změně hesla nebo když aplikaci 90 dní nepoužiješ.</p>
+</div>
+<h3 id="g-pcloud">pCloud</h3>
+<ol>
+<li>Spusť <strong>pCloud Klient</strong>.</li>
+<li>Napiš <strong>e-mail a heslo</strong> k pCloudu a klikni na <strong>Přihlásit se</strong>.</li>
+<li>Používáš dvoufázové ověření? Vyplň i <strong>Kód z ověřovací aplikace</strong>. Případně klikni na <strong>Přihlásit přes web pCloudu</strong> – přihlásíš se v prohlížeči a okno se samo zavře.</li>
+<li>Soubory se stahují do složky <strong>pCloud</strong> v domovské složce (Windows: <code>pCloud-Klient</code>).</li>
+</ol>
+<div class="admonition tip">
+<p class="admonition-title">Jiná složka?</p>
+<p>Chceš mít cloud jinde (třeba na disku D:)? Hned po přihlášení otevři <strong>Nastavení → Účet → Složka</strong> a klikni na <strong>Změnit…</strong>. Ideálně dřív, než se všechno stáhne.</p>
+</div>
+<h2 id="g-jak-vypada-okno">Jak vypadá okno</h2>
+<p>Vlevo je nabídka stránek:</p>
+<table>
+<thead>
+<tr>
+<th>Stránka</th>
+<th>Co ukazuje</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Přehled</strong></td>
+<td>velký kroužek se stavem (✔ <em>Vše je aktuální</em>), kolik se dnes stáhlo a nahrálo, graf za 7 dní, obsazené místo, poslední změny</td>
+</tr>
+<tr>
+<td><strong>Průběh</strong></td>
+<td>co se právě přenáší, rychlost, odhad zbývajícího času</td>
+</tr>
+<tr>
+<td><strong>Konflikty</strong></td>
+<td>soubory změněné na dvou místech najednou – tady rozhodneš, kterou verzi nechat</td>
+</tr>
+<tr>
+<td><strong>Historie</strong></td>
+<td>všechno, co se kdy stáhlo, nahrálo, smazalo nebo přesunulo (s hledáním)</td>
+</tr>
+<tr>
+<td><strong>Logy</strong></td>
+<td>podrobný technický výpis – pro řešení potíží</td>
+</tr>
+<tr>
+<td><strong>Nastavení</strong></td>
+<td>účet, složka, rychlost, vzhled, spouštění</td>
+</tr>
+</tbody>
+</table>
+<h2 id="g-kazdodenni-pouzivani">Každodenní používání</h2>
+<p>Vlastně nic nedělej. Pracuj se soubory ve složce <strong>OneDrive-Klient</strong> / <strong>pCloud</strong> jako s jakoukoli jinou složkou:</p>
+<ul>
+<li><strong>Nový soubor</strong> do složky nakopíruješ → za pár vteřin je v cloudu.</li>
+<li><strong>Upravíš dokument</strong> → změna se nahraje.</li>
+<li><strong>Smažeš soubor</strong> → smaže se i v cloudu (v cloudu ho ještě najdeš v koši na webu).</li>
+<li><strong>Přejmenuješ nebo přesuneš</strong> → aplikace to pozná a soubor znovu nenahrává.</li>
+</ul>
+<p>Aplikace běží na pozadí jako <strong>ikona v liště</strong> vedle hodin. Kliknutím na ni otevřeš okno, pravým tlačítkem máš rychlou nabídku: <strong>Synchronizovat teď</strong>, <strong>Pozastavit synchronizaci</strong>, <strong>Otevřít složku</strong>, <strong>Ukončit</strong>.</p>
+<h3 id="g-rucni-synchronizace-a-pozastaveni">Ruční synchronizace a pozastavení</h3>
+<ul>
+<li>Na stránce <strong>Přehled</strong> klikni na <strong>Synchronizovat teď</strong> – aplikace hned zkontroluje změny v cloudu.</li>
+<li><strong>Pozastavit</strong> zastaví přenosy (třeba když jsi na mobilních datech). Tlačítko se změní na <strong>Pokračovat</strong>.</li>
+</ul>
+<h3 id="g-sdileny-odkaz-na-soubor">Sdílený odkaz na soubor</h3>
+<p>Chceš někomu poslat odkaz ke stažení?</p>
+<ul>
+<li><strong>Windows:</strong> pravým tlačítkem na soubor ve složce → <strong>OneDrive Klient</strong> / <strong>pCloud Klient</strong> → <strong>Zkopírovat odkaz ke sdílení</strong>. (Ve Windows 11 nejdřív <strong>Zobrazit další možnosti</strong>.)</li>
+<li><strong>Linux (Dolphin):</strong> pravým tlačítkem na soubor → <strong>Sdílený odkaz</strong>.</li>
+</ul>
+<p>Odkaz je ve schránce – vlož ho do e-mailu nebo zprávy (<kbd>Ctrl</kbd>+<kbd>V</kbd>).</p>
+<h2 id="g-vyber-slozek-nechci-stahovat-vsechno">Výběr složek (nechci stahovat všechno)</h2>
+<p>Máš v cloudu 500 GB, ale v notebooku chceš jen Dokumenty?</p>
+<ol>
+<li>Otevři <strong>Nastavení</strong> a u <strong>Vybrané složky</strong> klikni na <strong>Vybrat složky…</strong></li>
+<li>Odškrtni složky, které v počítači mít nechceš. Podsložky uvidíš po rozbalení šipkou.</li>
+<li>Klikni na <strong>Uložit</strong>. Odškrtnuté složky se v počítači přestanou aktualizovat. <strong>V cloudu zůstanou</strong> – nic se nemaže.</li>
+</ol>
+<h2 id="g-konflikty-soubor-zmeneny-na-dvou-mistech">Konflikty – soubor změněný na dvou místech</h2>
+<p>Stane se, když stejný soubor upravíš v počítači i jinde (telefon, jiný počítač) dřív, než se stihl synchronizovat. <strong>Nikdy se nic neztratí</strong> – zůstanou obě verze.</p>
+<ol>
+<li>Na <strong>Přehledu</strong> se objeví upozornění a v nabídce stránka <strong>Konflikty</strong> s číslem.</li>
+<li>Otevři <strong>Konflikty</strong>. U každého souboru vidíš obě verze vedle sebe: <strong>Na OneDrive (serverová)</strong> a <strong>V tomto počítači (vaše)</strong> – s velikostí a časem změny. Tlačítkem <strong>Otevřít</strong> si je můžeš prohlédnout.</li>
+<li>Vyber, co s tím:<ul>
+<li><strong>ponechat jednu verzi</strong> (serverovou nebo tvou),</li>
+<li><strong>Ponechat obě</strong> – vedle sebe vzniknou dva soubory,</li>
+<li><strong>Sloučit…</strong> (jen u textových souborů) – u každého rozdílu vybereš, která část se má použít.</li>
+</ul>
+</li>
+</ol>
+<h2 id="g-ochrana-proti-hromadnemu-mazani">Ochrana proti hromadnému mazání</h2>
+<p>Když by se mělo najednou smazat hodně souborů (víc než 25 a zároveň víc než 30 %), aplikace synchronizaci <strong>zastaví</strong> a zeptá se. Chrání tě to třeba před omylem smazanou složkou.</p>
+<ol>
+<li>Na <strong>Přehledu</strong> uvidíš upozornění <em>Vyžaduje pozornost</em>.</li>
+<li>Pokud mazání bylo úmyslné, klikni na <strong>Povolit mazání</strong>. Pokud ne, vrať soubory zpět (z koše) a synchronizace se srovná sama.</li>
+</ol>
+<h2 id="g-nastaveni">Nastavení</h2>
+<p>Změny se použijí okamžitě.</p>
+<table>
+<thead>
+<tr>
+<th>Nastavení</th>
+<th>K čemu je</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Účet</strong></td>
+<td>kdo je přihlášený, <strong>Odhlásit</strong> (soubory v počítači zůstanou)</td>
+</tr>
+<tr>
+<td><strong>Složka</strong></td>
+<td>kam se cloud ukládá – <strong>Změnit…</strong></td>
+</tr>
+<tr>
+<td><strong>Vybrané složky</strong></td>
+<td>co se má stahovat – <strong>Vybrat složky…</strong></td>
+</tr>
+<tr>
+<td><strong>Kontrola serveru</strong></td>
+<td>jak často se zjišťují změny v cloudu</td>
+</tr>
+<tr>
+<td><strong>Okamžitá synchronizace</strong></td>
+<td>změny v počítači se odešlou do pár vteřin</td>
+</tr>
+<tr>
+<td><strong>Souběžné přenosy</strong></td>
+<td>kolik souborů se přenáší najednou</td>
+</tr>
+<tr>
+<td><strong>Omezení stahování / nahrávání</strong></td>
+<td>aby synchronizace nezahltila internet</td>
+</tr>
+<tr>
+<td><strong>Znovu zkontrolovat všechny soubory</strong></td>
+<td>projde vše znovu – když se něco zdá nesrovnané (nic se nemaže)</td>
+</tr>
+<tr>
+<td><strong>Vzhled</strong></td>
+<td>tmavý / světlý motiv</td>
+</tr>
+<tr>
+<td><strong>Spouštět po přihlášení do systému</strong></td>
+<td>aplikace naběhne sama po zapnutí počítače (do lišty)</td>
+</tr>
+<tr>
+<td><strong>Upozornění</strong></td>
+<td>oznámení o konfliktech a chybách</td>
+</tr>
+</tbody>
+</table>
+<h3 id="g-ikony-stavu-v-dolphinu-linux-kde">Ikony stavu v Dolphinu (Linux, KDE)</h3>
+<p>Volitelné – zelené fajfky u synchronizovaných souborů.</p>
+<ol>
+<li><strong>Nastavení → Systém → Integrace s Dolphinem</strong> → <strong>Instalovat plugin</strong>.</li>
+<li>Potvrď a zadej heslo správce. Instalace trvá pár minut (stahují se vývojové balíčky a plugin se sestaví).</li>
+<li>Restartuj Dolphin (zavři ho a znovu otevři).</li>
+</ol>
+<h2 id="g-caste-otazky-a-potize">Časté otázky a potíže</h2>
+<p><strong>Kroužek ukazuje „Žádné připojení“.</strong>
+Nejde internet. Aplikace to sama zkusí znovu, jakmile se připojíš.</p>
+<p><strong>Ukazuje „Nepřihlášeno“.</strong>
+Změnil jsi heslo nebo vypršelo přihlášení. Klikni na <strong>Přihlásit se</strong> a přihlas se znovu – nic se nestahuje znovu.</p>
+<p><strong>Některé soubory se nenahrály.</strong>
+Otevři <strong>Historie</strong> a vyber filtr <strong>Chyby</strong> – uvidíš který soubor a proč (název s nepovolenými znaky, soubor otevřený v jiném programu…).</p>
+<p><strong>Funguje to i s oficiální aplikací OneDrive?</strong>
+Ano, ale nepoužívej pro obě stejnou složku. Proto má OneDrive Klient vlastní složku <code>OneDrive-Klient</code>.</p>
+<p><strong>Soubory „na vyžádání“ (jen v cloudu)?</strong>
+Tahle aplikace má soubory vždy celé v počítači. Pokud chceš cloud jako disk bez stahování, použij <a href="rclone-klient.html">RClone Klient</a> v režimu <strong>Připojit jako disk</strong>.</p>
+<h2 id="g-odinstalace">Odinstalace</h2>
+<ol>
+<li>V aplikaci můžeš nejdřív <strong>Nastavení → Účet → Odhlásit</strong>.</li>
+<li><strong>Windows:</strong> Start → Nastavení → Aplikace → OneDrive Klient / pCloud Klient → <strong>Odinstalovat</strong>.</li>
+<li><strong>Linux:</strong> <code>sudo dnf remove onedrive-klient</code> (nebo <code>pcloud-klient</code>), případně <code>sudo apt remove …</code>.</li>
+</ol>
+<p>Tvoje soubory ve složce zůstanou v počítači i v cloudu.</p></section>
+<div class="adv-sep"><span>Pro pokročilé – technické informace z GitHubu</span></div>
+<section class="doc" id="s0"><div class="doc-head"><h1>README</h1><a class="src-link" href="https://github.com/krovak1/onedrive-pcloud-klient/blob/HEAD/README.md" target="_blank" rel="noopener">onedrive-pcloud-klient/README.md ↗</a></div><h1 id="s0-onedrive-klient-a-pcloud-klient">OneDrive Klient a pCloud Klient</h1>
+<p>https://github.com/krovak1/onedrive-klient</p>
+<p>Dvě samostatné aplikace pro Linux (a Windows) se stejným moderním GUI a společným kódem. Každá má vlastní
+program, ikonu (OneDrive modrá, pCloud oranžová), nastavení, historii, logy, balíčky a plugin pro Dolphin;
+můžeš nainstalovat jen jednu nebo obě a běží nezávisle.</p>
+<ul>
+<li><strong>OneDrive Klient</strong> – vlastní OAuth2 přihlášení (PKCE, přímo v okně aplikace) a obousměrná synchronizace přes Microsoft Graph.</li>
+<li><strong>pCloud Klient</strong> – přihlášení e-mailem a heslem nebo přes web pCloudu a obousměrná synchronizace přes API pCloudu.</li>
+</ul>
+<p>Nepotřebují žádný externí engine.</p>
+<p>Verze: viz soubor <code>VERSION</code>. Licence: MIT (<code>LICENSE</code>).</p>
+<h2 id="s0-co-umi">Co umí</h2>
+<ul>
+<li>přihlášení jménem a heslem na stránce Microsoftu přímo v okně aplikace (bez registrace aplikace)</li>
+<li>obousměrná synchronizace: stahování, nahrávání, mazání, přesuny, velké soubory po částech</li>
+<li>konflikty: obě verze zůstanou (lokální se uloží jako „… (konflikt datum)“)</li>
+<li>paralelní přenosy a omezení rychlosti stahování a nahrávání</li>
+<li>rozpoznání přejmenování a přesunu v počítači (soubor se znovu nenahrává)</li>
+<li>okno pro řešení konfliktů: ponechat verzi, porovnat vedle sebe a sloučit textové verze</li>
+<li>ochrana proti hromadnému mazání (víc než 25 položek a 30 %) – synchronizace se zastaví a ptá se</li>
+<li>výběr složek (selektivní sync), okamžitá reakce na lokální změny, ikona v liště</li>
+<li>GUI: Přehled, Průběh přenosů, Historie (trvalá, export CSV), Logy, Nastavení, tmavý i světlý motiv</li>
+<li>Linux/KDE: volitelně overlay ikony stavu (plugin) a menu „Sdílený odkaz“ v Dolphinu – aplikace funguje i bez pluginu</li>
+</ul>
+<h2 id="s0-pcloud-klient">pCloud Klient</h2>
+<p>Přihlášení: e-mail a heslo, nebo tlačítko <strong>Přihlásit přes web pCloudu</strong> (nutné, pokud pCloud po heslu žádá ověřovací kód).
+Složka se synchronizuje do <code>~/pCloud</code> (Windows <code>pCloud-Klient</code>). Heslo jde pouze na servery pCloudu, ukládá se jen
+přístupový token (<code>pcloud-token.json</code>, práva 600). Evropská a americká oblast se pozná sama.
+Pokud jsi pCloud používal ve verzi 3.4 (jako druhý účet OneDrive Klienta), pCloud Klient při prvním spuštění
+převezme přihlášení i stav a nic se nestahuje znovu.</p>
+<h2 id="s0-struktura-slozky">Struktura složky</h2>
+<pre><code>VERSION                      číslo verze (z něj vycházejí všechny balíčky)
+CHANGELOG.md                 seznam změn
+src/                         zdrojové kódy aplikace (Python 3 + PyQt6)
+  odbrand.py                   profil aplikace (OneDrive Klient / pCloud Klient): názvy, složky, plugin
+  odcore.py                    jádro: OAuth2, Graph API, synchronizační engine (jen standardní knihovna)
+  odpcloud.py                  pCloud: přihlášení a klient API
+  odwidgets.py                 motiv, ikony kreslené kódem, vlastní widgety
+  odpages.py                   stránky a dialogy GUI
+  install-dolphin-plugin.sh    pomocný skript pro tlačítko „Instalovat plugin“ (běží s právy správce)
+  odapp.py                     společný program (okno, ikona v liště, vlákno synchronizace, CLI)
+  onedrive-native.py           spouštěč OneDrive Klienta
+  pcloud-klient.py             spouštěč pCloud Klienta
+  requirements*.txt            závislosti pro pip
+tests/                       testy proti simulovanému Microsoft Graph a pCloud serveru + zkouška GUI
+dolphin/                     plugin pro Dolphin (C++, KDE Frameworks 6) + menu – OneDrive
+dolphin-pcloud/              totéž pro pCloud
+explorer/                    doplněk pro Průzkumníka Windows (overlay ikony – C++ COM knihovna, hotové DLL v bin/, překlad build.sh)
+assets/                      ikony (svg, png, ico) a skript make_icons.py, který je vygeneruje
+packaging/
+  brands/                      profily obou aplikací (názvy balíčků, spouštěče, pluginy)
+  linux/                       šablony spouštěče a .desktop souboru
+  deb/                         build-deb.sh, build-dolphin-deb.sh
+  rpm/                         spec soubory, build-rpm.sh
+  arch/                        PKGBUILD (Arch/Manjaro), build-arch.sh
+  windows/                     PyInstaller spec, NSIS instalátor (installer.nsi), run-from-source.bat
+build-linux.sh               sestaví DEB + RPM + SRPM pluginu obou aplikací do dist/
+build-windows.bat            sestaví Windows aplikace a instalátory (obě, nebo jen `onedrive` / `pcloud`)
+run-tests.sh                 spustí testy
+run-from-source.sh           spustí aplikaci ze zdrojů bez instalace (`onedrive` nebo `pcloud`)
+dist/                        hotové balíčky (DEB, RPM, SRPM a zdrojový balíček pluginu, zdrojový tarball celého projektu)
+legacy/                      starší verze 1.x (nadstavba nad abraunegg/onedrive) – už se nepoužívá
+.github/workflows/build.yml  automatické sestavení na GitHubu (Linux + Windows)
+</code></pre>
+<h2 id="s0-rychly-start-linux">Rychlý start (Linux)</h2>
+<p>Z hotových balíčků ve složce <code>dist/</code>:</p>
+<pre><code class="language-bash">sudo dnf install ./dist/onedrive-klient-*.noarch.rpm        # Fedora – OneDrive Klient
+sudo dnf install ./dist/pcloud-klient-*.noarch.rpm          # Fedora – pCloud Klient
+sudo apt install ./dist/onedrive-klient_*_all.deb           # Kubuntu / KDE neon / Debian – OneDrive Klient
+sudo apt install ./dist/pcloud-klient_*_all.deb             # Kubuntu / KDE neon / Debian – pCloud Klient
+onedrive-klient        # nebo pcloud-klient
+</code></pre>
+<p>Bez instalace ze zdrojů (potřebuje <code>python3-pyqt6</code> a <code>python3-pyqt6-webengine</code>):</p>
+<pre><code class="language-bash">bash run-from-source.sh
+</code></pre>
+<p>Při prvním spuštění klikni na <strong>Přihlásit se</strong>, v okně napiš jméno a heslo k Microsoft účtu a hotovo.
+Přihlášení se ukládá, znovu se přihlašuješ jen při změně hesla, odvolání přístupu nebo po 90 dnech nečinnosti.</p>
+<h2 id="s0-sestaveni-balicku">Sestavení balíčků</h2>
+<p>Skripty lze spouštět přes <code>bash</code> (nemusí mít nastavený příznak spustitelnosti).</p>
+<table>
+<thead>
+<tr>
+<th>Cíl</th>
+<th>Příkaz</th>
+<th>Potřebuje</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>DEB + RPM + SRPM pluginu obou aplikací + zdrojový balíček</td>
+<td><code>bash build-linux.sh</code></td>
+<td><code>dpkg-deb</code>, <code>rpmbuild</code></td>
+</tr>
+<tr>
+<td>jen DEB</td>
+<td><code>bash packaging/deb/build-deb.sh onedrive</code> (nebo <code>pcloud</code>)</td>
+<td><code>dpkg-deb</code></td>
+</tr>
+<tr>
+<td>jen RPM</td>
+<td><code>bash packaging/rpm/build-rpm.sh onedrive</code> (nebo <code>pcloud</code>)</td>
+<td><code>rpmbuild</code></td>
+</tr>
+<tr>
+<td>Arch / Manjaro</td>
+<td><code>bash packaging/arch/build-arch.sh onedrive</code> (nebo <code>pcloud</code>)</td>
+<td><code>makepkg</code></td>
+</tr>
+<tr>
+<td>Windows</td>
+<td><code>build-windows.bat</code></td>
+<td>Python 3.10+, volitelně NSIS</td>
+</tr>
+</tbody>
+</table>
+<h3 id="s0-plugin-pro-dolphin-volitelny">Plugin pro Dolphin (volitelný)</h3>
+<p>Aplikace funguje beze změny i bez něj (menu „Sdílený odkaz“ také). Plugin jen přidává overlay ikony stavu
+u souborů. Nejjednodušší instalace: <strong>Nastavení → Systém → Integrace s Dolphinem → Instalovat plugin</strong>
+(přeloží se ze zdrojů přibalených v balíčku, vyžaduje heslo správce a <code>pkexec</code>). Ručně, protože je to binární knihovna:</p>
+<pre><code class="language-bash">rpmbuild --rebuild dist/onedrive-klient-dolphin-*.src.rpm   # Fedora; hotové RPM pak v ~/rpmbuild/RPMS/ (pCloud: pcloud-klient-dolphin-*.src.rpm)
+bash packaging/deb/build-dolphin-deb.sh onedrive            # Kubuntu / KDE neon (nebo pcloud)
+bash packaging/arch/build-arch.sh onedrive --dolphin        # Arch / Manjaro (nebo pcloud)
+</code></pre>
+<p>Na Fedoře před tím: <code>sudo dnf install cmake extra-cmake-modules gcc-c++ kf6-rpm-macros qt6-qtbase-devel kf6-kio-devel rpm-build</code>.
+Po instalaci restartuj Dolphin (<code>kquitapp6 dolphin; dolphin &amp;</code>).</p>
+<h2 id="s0-windows">Windows</h2>
+<h3 id="s0-integrace-s-pruzkumnikem">Integrace s Průzkumníkem</h3>
+<p>Instalátor (NSIS) nabízí dvě volitelné části, pro každou aplikaci zvlášť:</p>
+<ul>
+<li><strong>Menu pravého tlačítka</strong> – podmenu „OneDrive Klient“ / „pCloud Klient“ u souborů a složek: <em>Zkopírovat odkaz ke sdílení</em>
+  a <em>Otevřít na webu</em>. Zapisuje se jen do registru aktuálního uživatele, nepotřebuje práva správce.
+  (Ve Windows 11 je v klasickém menu, tedy po kliknutí na „Zobrazit další možnosti“.)</li>
+<li><strong>Overlay ikony stavu</strong> (zelená = synchronizováno, modrá = probíhá, červená = chyba) – malá COM knihovna
+  (<code>onedriveoverlay.dll</code> / <code>pcloudoverlay.dll</code>), kterou instalátor zaregistruje pomocí <code>regsvr32</code> s výzvou UAC.
+  Ikony se objeví po restartu Průzkumníka. Windows načítá jen prvních 15 overlay ikon systému, takže při
+  více nainstalovaných klientech (OneDrive, Dropbox…) se nemusí zobrazit; názvy začínají mezerami kvůli vyšší prioritě.</li>
+</ul>
+<p>Knihovny se překládají cross-překladačem na Linuxu: <code>bash explorer/build.sh</code> (vyžaduje <code>g++</code> a <code>mingw-w64</code>);
+hotová DLL jsou v repozitáři v <code>explorer/bin/</code>. Logika ikon se zkouší testem <code>explorer/test_logic.cpp</code>.</p>
+<p>Kód je pro Windows upravený (cesty v <code>%APPDATA%</code>, autostart přes registr, Koš přes <code>send2trash</code>,
+sdílení instance přes lokální socket). <strong>Windows verzi jsem ale nemohl sestavit ani vyzkoušet přímo na Windows</strong>,
+ověřeno je jen sestavení PyInstalleru na Linuxu a spuštění takto zabalené aplikace. První pokus na Windows může
+vyžadovat drobné opravy.</p>
+<p>Tři cesty:</p>
+<ol>
+<li><strong>Ze zdrojů:</strong> nainstaluj Python 3.10+ a spusť <code>packaging\windows\run-from-source.bat</code>.</li>
+<li><strong>Vlastní .exe:</strong> spusť <code>build-windows.bat</code> → <code>dist-win\onedrive-klient\onedrive-klient.exe</code> a <code>dist-win\pcloud-klient\pcloud-klient.exe</code>;
+   vzniknou i přenosné zipy <code>dist\&lt;program&gt;-&lt;verze&gt;-windows-portable.zip</code> a, pokud je nainstalovaný
+   <a target="_blank" rel="noopener" href="https://nsis.sourceforge.io/Download">NSIS</a>, instalátory <code>dist\&lt;program&gt;-&lt;verze&gt;-setup.exe</code>
+   (česky a anglicky, instalace bez práv správce, zástupci v nabídce Start, odinstalace).</li>
+<li><strong>Automaticky na GitHubu:</strong> nahraj složku do repozitáře a spusť workflow <code>build</code>
+   (nebo vytvoř tag <code>v3.0.0</code>); artefakty budou ke stažení.</li>
+</ol>
+<p>Výchozí složka pro soubory na Windows je <code>%USERPROFILE%\OneDrive-Klient</code>, aby se nepletla s oficiálním klientem.</p>
+<h2 id="s0-kde-jsou-data">Kde jsou data</h2>
+<table>
+<thead>
+<tr>
+<th></th>
+<th>Linux</th>
+<th>Windows</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>nastavení, tokeny, databáze, historie, logy</td>
+<td><code>~/.config/onedrive-native/</code> (OneDrive), <code>~/.config/pcloud-klient/</code> (pCloud)</td>
+<td><code>%APPDATA%\onedrive-native\</code>, <code>%APPDATA%\pcloud-klient\</code></td>
+</tr>
+<tr>
+<td>log</td>
+<td><code>onedrive-klient.log</code> / <code>pcloud-klient.log</code> (rotace 3 × 1 MB)</td>
+<td>stejně</td>
+</tr>
+<tr>
+<td>koš pro smazané soubory</td>
+<td>koš desktopu (<code>gio trash</code>)</td>
+<td>Koš (<code>send2trash</code>)</td>
+</tr>
+</tbody>
+</table>
+<p>Přihlašovací tokeny jsou v souboru <code>tokens.json</code> (na Linuxu s právy 600), ne v klíčence.</p>
+<h2 id="s0-testy">Testy</h2>
+<pre><code class="language-bash">bash run-tests.sh
+</code></pre>
+<p>28 testů jádra: PKCE přihlášení a obnova tokenu, první stažení, obousměrné změny, přesuny, konflikty, velké soubory
+po částech, výběr složek, ochrana proti hromadnému mazání, historie a průběh přenosů. Bez internetu a bez účtu.</p>
+<h2 id="s0-znama-omezeni">Známá omezení</h2>
+<ul>
+<li>Žádné Files On-Demand (soubory jsou vždy celé na disku).</li>
+<li>Přejmenování se rozpoznává podle velikosti a času změny; po úpravě souboru současně s přejmenováním (nebo při dvou
+  shodných souborech) se použije smazání a nové nahrání.</li>
+<li>Porovnání a slučování konfliktů funguje u textových souborů v UTF-8 do 2 MB; ostatní lze jen otevřít a vybrat verzi.</li>
+<li>Ověřeno proti simulovanému serveru; proti skutečnému Microsoftu se mohou projevit rozdíly
+  (zejména u firemních účtů a SharePointu).</li>
+<li>Aplikace používá veřejné ID aplikace open-source klienta abraunegg/onedrive. Pokud by ho Microsoft zablokoval,
+  použij v Nastavení → Pokročilé vlastní Client ID (registrace zdarma v Microsoft Entra, typ
+  „Mobilní a desktopové aplikace“, přesměrování <code>http://localhost</code>).</li>
+</ul></section>
+<section class="doc" id="s1"><div class="doc-head"><h1>Historie změn</h1><a class="src-link" href="https://github.com/krovak1/onedrive-pcloud-klient/blob/HEAD/CHANGELOG.md" target="_blank" rel="noopener">onedrive-pcloud-klient/CHANGELOG.md ↗</a></div><h1 id="s1-zmeny">Změny</h1>
+<h2 id="s1-4-1-6-2026-12-03">4.1.6 (2026-12-03)</h2>
+<ul>
+<li>OneDrive: scope <code>Sites.ReadWrite.All</code> odebrán (vyžaduje souhlas správce a aplikace ho nepoužívá); odpovídá oprávněním vlastní registrace v Microsoft Entra.</li>
+</ul>
+<h2 id="s1-4-1-5-2026-12-03">4.1.5 (2026-12-03)</h2>
+<ul>
+<li>OneDrive: vlastní registrace aplikace OneDrive Klient v Microsoft Entra místo cizího ID. Přihlášení běží v systémovém prohlížeči (OAuth + PKCE, přesměrování na <code>http://localhost</code>), bez vestavěného okna. Už přihlášení uživatelé zůstanou přihlášení: token si pamatuje ID, se kterým vznikl.</li>
+</ul>
+<h2 id="s1-4-1-4-2026-12-02">4.1.4 (2026-12-02)</h2>
+<ul>
+<li>pCloud: OAuth token se posílá v parametru <code>access_token</code> (ne <code>auth</code>); dřív ho pCloud odmítl hláškou „Log in failed.“ i po úspěšném povolení v prohlížeči.</li>
+</ul>
+<h2 id="s1-4-1-3-2026-12-02">4.1.3 (2026-12-02)</h2>
+<ul>
+<li>pCloud: přihlášení přes web běží v systémovém prohlížeči (OAuth, lokální přijímač na localhost:53682) – ve vestavěném okně nešlo kliknout na Povolit a token se nezachytil. Při chybě se do logu zapíšou názvy vrácených parametrů.</li>
+</ul>
+<h2 id="s1-4-1-2-2026-12-02">4.1.2 (2026-12-02)</h2>
+<ul>
+<li>pCloud: vestavěné ID aplikace (OAuth) – tlačítko „Přihlásit přes web pCloudu“ otevře oficiální autorizaci pCloudu, vlastní ID už není potřeba (zůstává v Pokročilém). OAuth token nevyprší jako webová relace.</li>
+</ul>
+<h2 id="s1-4-1-1-2026-11-28">4.1.1 (2026-11-28)</h2>
+<ul>
+<li>Windows: přihlašovací okno pCloudu už nezůstane bílé (softwarové vykreslování WebEngine, hlášení chyby načtení do okna a logu).</li>
+<li>pCloud: webové přihlášení má trvalý profil, takže po vypršení tokenu se okno samo zavře; do logu se zapisuje cesta k tokenu.</li>
+<li><code>build-windows.bat</code> si umí nainstalovat Python a NSIS přes winget a kontroluje výstup PyInstalleru.</li>
+<li><code>installer.nsi</code>: cesty se zpětnými lomítky, srozumitelná chyba při spuštění bez sestavené aplikace.</li>
+</ul>
+<h2 id="s1-4-1-0-2026-11-28">4.1.0 (2026-11-28)</h2>
+<ul>
+<li><strong>Průzkumník Windows (pro obě aplikace):</strong> v instalátoru jsou nové volitelné části – menu pravého tlačítka
+  (<em>Zkopírovat odkaz ke sdílení</em>, <em>Otevřít na webu</em>) a overlay ikony stavu synchronizace (COM knihovna
+  <code>onedriveoverlay.dll</code> / <code>pcloudoverlay.dll</code>, registrace přes UAC). Aplikace na Windows zapisuje stav do
+  <code>%LOCALAPPDATA%\&lt;onedrive-gui|pcloud-gui&gt;\state.json</code> a Průzkumníku posílá oznámení o změně.</li>
+<li>Windows: akce z menu (<code>--share</code>, <code>--link</code>) fungují i ve Windows (schránka, oznámení); Nastavení ukazuje stav integrace s Průzkumníkem.</li>
+<li>Instalátory NSIS pro obě aplikace jsou ověřené kompilací; na skutečném Windows nezkoušené.</li>
+</ul>
+<h2 id="s1-4-0-0-2026-11-28">4.0.0 (2026-11-28)</h2>
+<ul>
+<li><strong>Dvě samostatné aplikace:</strong> OneDrive Klient a pCloud Klient. Společný kód, ale každá má vlastní program
+  (<code>onedrive-klient</code>, <code>pcloud-klient</code>), ikonu (modrá / oranžová), nastavení, historii, logy, balíčky (DEB, RPM, Arch,
+  Windows instalátor) a <strong>vlastní plugin pro Dolphin</strong> (<code>onedriveoverlay</code>, <code>pcloudoverlay</code> + samostatné menu sdílení).
+  Lze nainstalovat jednu nebo obě, běží nezávisle.</li>
+<li>pCloud Klient při prvním spuštění převezme přihlášení a stav z verze 3.4 (druhý účet OneDrive Klienta); původní soubory zůstanou.</li>
+<li>Odstraněna správa více účtů uvnitř jedné aplikace (Nastavení → Služby a účty, přepínač <code>--account</code>).</li>
+<li>Sestavení balíčků je řízené profily (<code>packaging/brands/*.env</code>); <code>build-linux.sh</code> a <code>build-windows.bat</code> sestaví obě aplikace.</li>
+<li>Zdrojový kód: nový <code>odbrand.py</code> (profil), <code>odapp.py</code> (společný program), spouštěče <code>onedrive-native.py</code> a <code>pcloud-klient.py</code>.</li>
+</ul>
+<h2 id="s1-3-4-6-2026-11-28">3.4.6 (2026-11-28)</h2>
+<ul>
+<li><strong>pCloud je oranžový:</strong> okno, tlačítka, grafy i ikona v liště mají u účtu pCloud oranžovou barvu (OneDrive zůstává modrý),
+  takže je na první pohled vidět, ve kterém účtu právě jsi.</li>
+</ul>
+<h2 id="s1-3-4-5-2026-11-28">3.4.5 (2026-11-28)</h2>
+<ul>
+<li><strong>pCloud:</strong> když server odmítne rekurzivní výpis kořene (chyba 1101), strom se načte složku po složce.</li>
+</ul>
+<h2 id="s1-3-4-4-2026-11-28">3.4.4 (2026-11-28)</h2>
+<ul>
+<li><strong>pCloud:</strong> chybové hlášky teď uvádějí, který požadavek selhal (a log i jeho parametry bez tokenu); počáteční diffid se zjišťuje podle dokumentace (<code>diff last=0</code>).</li>
+</ul>
+<h2 id="s1-3-4-3-2026-11-28">3.4.3 (2026-11-28)</h2>
+<ul>
+<li><strong>pCloud:</strong> tlačítko „Přihlásit přes web pCloudu“ – přihlášení na stránce my.pcloud.com ve vestavěném okně
+  (funguje i s ověřovacím kódem), bez registrace vlastní aplikace. Přístupový token se převezme z přihlášené relace.
+  Ověřeno jen na simulaci; na skutečném pCloudu je to nezkoušené.</li>
+<li>Přihlášení e-mailem a heslem u účtu s ověřovacím kódem pCloud odmítne („Please provide code“) – použij přihlášení přes web.</li>
+</ul>
+<h2 id="s1-3-4-2-2026-11-28">3.4.2 (2026-11-28)</h2>
+<ul>
+<li><strong>pCloud:</strong> přihlášení přes web (OAuth2 ve vestavěném okně). Vyžaduje ID vlastní aplikace z pCloud My Apps
+  (Redirect URI <code>http://localhost:53682/</code>); heslo aplikace nevidí. Ověřeno jen na simulaci.</li>
+</ul>
+<h2 id="s1-3-4-1-2026-11-28">3.4.1 (2026-11-28)</h2>
+<ul>
+<li><strong>pCloud:</strong> podpora dvoufázového ověření – po zadání e-mailu a hesla se zobrazí políčko pro kód z ověřovací aplikace.
+  Název parametru pCloud nedokumentuje, proto je to ověřeno jen na simulaci.</li>
+</ul>
+<h2 id="s1-3-4-0-2026-11-28">3.4.0 (2026-11-28)</h2>
+<ul>
+<li><strong>Podpora pCloudu:</strong> přihlášení jen e-mailem a heslem (bez prohlížeče a portálů), obousměrná synchronizace
+  složky ~/pCloud (diff API: změny, mazání, přejmenování, přesuny), paralelní přenosy, omezení rychlosti,
+  konflikty (ponechat obě / porovnat / sloučit), kontrola SHA-1 při převzetí existujících souborů,
+  odkazy ke sdílení z Dolphinu. Heslo se pošle jen serveru pCloudu; ukládá se pouze přístupový token (chmod 600).
+  Evropská i americká oblast se pozná automaticky.</li>
+<li><strong>Více účtů:</strong> v Nastavení → Služby a účty lze přidat pCloud; každý účet běží jako samostatná instance
+  aplikace (vlastní ikona v liště, nastavení, historie a logy). OneDrive zůstává beze změny.</li>
+<li>Texty v aplikaci se řídí aktivní službou (OneDrive / pCloud).</li>
+<li>Omezení: účty pCloudu s dvoufázovým ověřením se nepodporují; pCloud ověřen jen proti simulovanému API.</li>
+<li>Testy: 28 + 15 (pCloud) + zkouška GUI.</li>
+</ul>
+<h2 id="s1-3-3-0-2026-11-20">3.3.0 (2026-11-20)</h2>
+<ul>
+<li><strong>Paralelní přenosy:</strong> soubory se stahují a nahrávají souběžně (výchozí 4, nastavitelné 1–8 v Nastavení → Synchronizace).
+  Síťová část běží ve vláknech, všechny změny stavu a databáze zůstávají v jednom vlákně, takže je to bezpečné.</li>
+<li><strong>Omezení rychlosti:</strong> zvlášť pro stahování a nahrávání (kB/s, 0 = bez omezení), sdílené mezi všemi souběžnými přenosy
+  a platí hned i uprostřed synchronizace.</li>
+<li><strong>Rozpoznání lokálního přejmenování a přesunu:</strong> soubor nebo složka, která se v počítači přejmenuje nebo přesune,
+  se na OneDrive přejmenuje/přesune jediným požadavkem a už se znovu nenahrává. Rozpoznává se podle velikosti a času změny;
+  u nejednoznačných případů (třeba dva stejné soubory) se použije dřívější postup smazání a nahrání.</li>
+<li><strong>Okno pro řešení konfliktů:</strong> nová stránka Konflikty (štítek s počtem v postranním panelu a upozornění v Přehledu).
+  Ke každému konfliktu lze ponechat svou verzi, verzi z OneDrive nebo obě, <strong>porovnat</strong> textové verze vedle sebe
+  se zvýrazněnými rozdíly a <strong>sloučit</strong> je (u každého rozdílu vybrat serverovou, místní nebo obě části).
+  Smazaná verze jde do koše. Řešení se zapisuje do historie.</li>
+<li><strong>Oprava:</strong> soubor smazaný v počítači dřív, než přišlo jeho vlastní nahrání v odpovědi serveru, se už nestahuje zpět.</li>
+<li><strong>Oprava:</strong> když se lokální soubor během stahování změní, nepřepíše se, ale uloží se jako konfliktní kopie.</li>
+<li>Testy: 28 (nově paralelní přenosy, omezení rychlosti, přejmenování a přesuny, řešení konfliktů, souběh při stahování).</li>
+</ul>
+<h2 id="s1-3-2-0-2026-11-09">3.2.0 (2026-11-09)</h2>
+<ul>
+<li>
+<p><strong>Sestavení:</strong> instalátor pro Windows je nově v NSIS (<code>packaging/windows/installer.nsi</code>, česky a anglicky, bez práv správce,
+  odinstalace s volbou smazání nastavení), <code>build-windows.bat</code> vyrábí i přenosný zip. <code>build-linux.sh</code> vyrábí navíc zdrojový
+  tarball celého projektu. Ikona <code>.ico</code> je nově v BMP formátu (NSIS neumí PNG uvnitř ICO).</p>
+</li>
+<li>
+<p><strong>Oprava:</strong> seznam „Poslední změny“ na Přehledu se po spuštění aplikace zobrazil stlačený (text nebyl vidět, dokud se
+  nezvětšilo okno). Řádky mají nyní pevnou výšku, karta pevné minimum a rozvržení se po zobrazení znovu přepočítá.</p>
+</li>
+<li><strong>Nové:</strong> v Nastavení → Systém → Integrace s Dolphinem je tlačítko <strong>Instalovat plugin</strong>. Plugin se přeloží ze zdrojů
+  přibalených v balíčku, doinstalují se potřebné vývojové balíčky (dnf, apt, pacman, zypper) a nainstaluje se s právy
+  správce přes pkexec. Průběh je vidět v okně, po úspěchu lze Dolphin rovnou restartovat.</li>
+</ul>
+<h2 id="s1-3-1-0-2026-11-07">3.1.0 (2026-11-07)</h2>
+<ul>
+<li><strong>Oprava:</strong> ukazatel průběhu se u velkých souborů (nahrávání po částech) zastavil na ~98 %, i když byl soubor celý odeslán.
+  Příčina: po poslední části se nikdy neposlalo hlášení o dokončení a předchozí hlášení se mohla potlačit omezením četnosti.
+  Nyní každý přenos vždy skončí hlášením 100 %, řádek v Průběhu se zavře i podle události o dokončení souboru
+  a hlášení se neduplikují. Přidán regresní test.</li>
+<li><strong>Plugin pro Dolphin je opravdu volitelný:</strong> aplikace funguje stejně bez něj. Stav pro overlay ikony se zapisuje jen
+  tehdy, když je plugin nainstalovaný. V Nastavení → Systém je vidět, jestli ho aplikace našla. Menu „Sdílený odkaz“
+  v Dolphinu funguje i bez pluginu.</li>
+</ul>
+<h2 id="s1-3-0-0-2026-11-07">3.0.0 (2026-11-07)</h2>
+<ul>
+<li>Nové GUI: Přehled, Průběh, Historie, Logy, Nastavení, tmavý a světlý motiv.</li>
+<li>Jádro: historie změn v databázi, hlášení průběhu přenosů, logování do souboru.</li>
+<li>Příprava pro Windows, balíčky pro DEB, RPM a Arch.</li>
+</ul>
+<h2 id="s1-2-x">2.x</h2>
+<ul>
+<li>Samostatný klient s vlastním OAuth2 (PKCE) a vlastní synchronizací; přihlášení ve vestavěném okně.</li>
+</ul></section>
+  </main>
+</div>
+<footer class="footer"><div class="footer-inner"><div>Marek Chromý · 2026</div><a href="../index.html">Všechny aplikace</a></div></footer>
+<script src="../data/apps.js"></script>
+<script src="../assets/donate.js"></script>
+<script>
+document.querySelectorAll('.doc pre').forEach(function(p){var b=document.createElement('button');b.className='cp';b.textContent='Kopírovat';b.onclick=function(){var t=p.innerText.replace(/Kopírovat$/,'').trim();(navigator.clipboard?navigator.clipboard.writeText(t):Promise.reject()).then(function(){b.textContent='Zkopírováno';setTimeout(function(){b.textContent='Kopírovat'},1500)},function(){})};p.appendChild(b)});
+var links=[].slice.call(document.querySelectorAll('#toc a'));
+var obs=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){links.forEach(function(l){l.classList.toggle('on',l.getAttribute('href')==='#'+e.target.id)})}})},{rootMargin:'-80px 0px -70% 0px'});
+links.forEach(function(l){var t=document.getElementById(l.getAttribute('href').slice(1));if(t)obs.observe(t)});
+</script>
+</body>
+</html>

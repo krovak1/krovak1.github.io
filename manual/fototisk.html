@@ -1,0 +1,463 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Manuál – FotoTisk · Marek Chromý – aplikace</title>
+<link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../assets/style.css">
+<script>try{var t=localStorage.getItem('theme');if(t)document.documentElement.dataset.theme=t;else if(matchMedia('(prefers-color-scheme: light)').matches)document.documentElement.dataset.theme='light'}catch(e){}</script>
+<style>
+.m-wrap{display:grid;grid-template-columns:260px 1fr;gap:36px;max-width:1200px;margin:0 auto;padding:0 clamp(16px,4vw,40px)}
+.m-toc{position:sticky;top:80px;align-self:start;max-height:calc(100vh - 100px);overflow:auto;padding:18px 0}
+.m-toc a{display:block;padding:6px 12px;border-radius:8px;color:var(--muted);font-size:14px;border-left:2px solid transparent}
+.m-toc a:hover{color:var(--text);background:var(--card)}
+.m-toc a.toc-main{color:var(--text);font-weight:600;margin-top:10px}
+.m-toc a.toc-sub{padding-left:22px}
+.m-toc a.on{border-left-color:var(--c);color:var(--text)}
+.m-head{--c:#4f8ef0;display:flex;gap:18px;align-items:center;padding:28px;border-radius:22px;border:1px solid var(--line);background:radial-gradient(700px circle at 0 0,color-mix(in srgb,var(--c) 22%,transparent),transparent 60%),var(--card);margin:26px 0}
+.m-head img{width:64px;height:64px;border-radius:16px;padding:6px;background:color-mix(in srgb,var(--c) 14%,transparent)}
+.m-head h1{margin:0;font-size:clamp(24px,4vw,34px);letter-spacing:-.02em}
+.m-head p{margin:2px 0 0;color:var(--muted)}
+.m-head .btn{margin-left:auto}
+.doc{padding:30px clamp(18px,3vw,36px);border-radius:var(--radius);border:1px solid var(--line);background:var(--card);margin-bottom:22px;font-size:16px;overflow-wrap:anywhere}
+.doc-head{display:flex;justify-content:space-between;align-items:baseline;gap:12px;flex-wrap:wrap;border-bottom:1px solid var(--line);padding-bottom:14px;margin-bottom:10px}
+.doc-head h1{margin:0;font-size:26px;letter-spacing:-.02em}
+.src-link{font-family:var(--mono);font-size:12px;color:var(--dim)}
+.src-link:hover{color:var(--text)}
+.doc h1:not(.doc-head h1){font-size:24px;margin:26px 0 10px}
+.doc h2{font-size:21px;margin:30px 0 10px;letter-spacing:-.015em;scroll-margin-top:80px}
+.doc h3{font-size:17px;margin:22px 0 8px;scroll-margin-top:80px}
+.doc p,.doc li{color:color-mix(in srgb,var(--text) 86%,var(--muted))}
+.doc a{color:var(--c);text-decoration:underline;text-underline-offset:2px}
+.doc code{font-family:var(--mono);font-size:.88em;padding:2px 6px;border-radius:6px;background:var(--bg2);border:1px solid var(--line)}
+.doc pre{position:relative;padding:16px 18px;border-radius:12px;background:var(--bg2);border:1px solid var(--line);overflow:auto;font-size:13.5px;line-height:1.6}
+.doc pre code{padding:0;border:0;background:none;font-size:inherit}
+.doc pre.plain{white-space:pre-wrap;font-family:var(--mono)}
+.doc pre .cp{position:absolute;top:8px;right:8px;border:1px solid var(--line2);background:var(--card);border-radius:7px;padding:3px 8px;font-size:12px;opacity:0;transition:.15s}
+.doc pre:hover .cp{opacity:1}
+.doc table{width:100%;border-collapse:collapse;margin:14px 0;font-size:14.5px;display:block;overflow-x:auto}
+.doc th,.doc td{padding:9px 12px;border:1px solid var(--line);text-align:left;vertical-align:top}
+.doc th{background:var(--bg2);font-weight:600}
+.doc img{max-width:100%;border-radius:10px;display:inline-block}
+.doc blockquote{margin:14px 0;padding:10px 16px;border-left:3px solid var(--c);background:var(--bg2);border-radius:0 10px 10px 0}
+.doc hr{border:0;border-top:1px solid var(--line);margin:24px 0}
+body{--c:#4f8ef0}
+/* návod krok za krokem */
+.guide{font-size:16.5px;line-height:1.65}
+.guide h2{font-size:24px;margin:42px 0 12px;padding-top:18px;border-top:1px solid var(--line)}
+.guide h2:first-of-type{border-top:0;padding-top:0;margin-top:22px}
+.guide h3{font-size:18.5px;margin:28px 0 10px}
+.guide hr{margin:40px 0;border-top:2px dashed var(--line2)}
+.guide ol{list-style:none;counter-reset:krok;padding-left:0;margin:14px 0}
+.guide ol>li{counter-increment:krok;position:relative;padding:12px 14px 12px 56px;margin:8px 0;border-radius:14px;background:var(--bg2);border:1px solid var(--line)}
+.guide ol>li::before{content:counter(krok);position:absolute;left:12px;top:10px;width:30px;height:30px;border-radius:50%;display:grid;place-items:center;
+  background:var(--c);color:#fff;font-weight:800;font-size:15px;box-shadow:0 4px 12px -4px var(--c)}
+.guide ol>li>ul,.guide ol>li>table,.guide ol>li>p{margin-top:8px}
+.guide ul{padding-left:22px}
+.guide ul>li{margin:4px 0}
+.guide ul>li::marker{color:var(--c)}
+.guide strong{color:var(--text)}
+.doc kbd{display:inline-block;min-width:24px;padding:1px 7px;border-radius:6px;border:1px solid var(--line2);border-bottom-width:3px;background:var(--bg2);
+  font-family:var(--mono);font-size:.82em;line-height:1.5;text-align:center;color:var(--text);white-space:nowrap}
+.admonition{margin:18px 0;padding:14px 18px 14px 52px;border-radius:14px;position:relative;border:1px solid;background:var(--bg2)}
+.admonition::before{position:absolute;left:16px;top:13px;font-size:20px;line-height:1}
+.admonition>p{margin:6px 0}
+.admonition>ul{margin:6px 0}
+.admonition-title{font-weight:700;margin:0 0 4px!important;color:var(--text)!important}
+.admonition.tip{border-color:color-mix(in srgb,#22c55e 45%,transparent);background:color-mix(in srgb,#22c55e 9%,var(--bg2))}
+.admonition.tip::before{content:"💡"}
+.doc .admonition.note{font-size:inherit;margin-top:18px;color:inherit}
+.admonition.note{border-color:color-mix(in srgb,#3b82f6 45%,transparent);background:color-mix(in srgb,#3b82f6 9%,var(--bg2))}
+.admonition.note::before{content:"ℹ️"}
+.admonition.warning{border-color:color-mix(in srgb,#f59e0b 55%,transparent);background:color-mix(in srgb,#f59e0b 10%,var(--bg2))}
+.admonition.warning::before{content:"⚠️"}
+.doc details{margin:12px 0;border:1px solid var(--line);border-radius:14px;background:var(--bg2);padding:4px 16px}
+.doc details[open]{padding-bottom:12px}
+.doc summary{cursor:pointer;padding:10px 0;font-size:16px}
+.doc summary::marker{color:var(--c)}
+.adv-sep{display:flex;align-items:center;gap:14px;margin:46px 0 22px;color:var(--dim);font-size:13px;text-transform:uppercase;letter-spacing:.08em;font-weight:600}
+.adv-sep::before,.adv-sep::after{content:"";flex:1;height:1px;background:var(--line2)}
+.toc-adv{display:block;margin:18px 12px 4px;font-size:11.5px;text-transform:uppercase;letter-spacing:.08em;color:var(--dim);font-weight:600}
+@media (max-width:900px){.m-wrap{grid-template-columns:1fr}.m-toc{position:static;max-height:none;display:flex;gap:6px;overflow-x:auto;padding:0}.m-toc a.toc-sub{display:none}.m-toc a{white-space:nowrap;border:1px solid var(--line);margin-top:0!important}.m-head .btn{display:none}}
+@media print{.topbar,.m-toc,.footer,.bg,.m-head .btn{display:none!important}.m-wrap{display:block}.doc{border:0;padding:0;background:none}body{background:#fff;color:#000}}
+</style>
+</head>
+<body>
+<div class="bg" aria-hidden="true"><span class="blob b1"></span><span class="blob b2"></span><span class="grid"></span></div>
+<header class="topbar">
+  <a class="brand" href="../index.html#/"><span class="logo">MC</span><span class="brand-text">Marek Chromý <em>apps</em></span></a>
+  <nav class="nav">
+    <a href="../index.html#/app/fototisk">← FotoTisk</a>
+    <a href="../index.html#/app/fototisk/stahnout">Stáhnout</a>
+    <button class="icon-btn" onclick="print()" title="Vytisknout / uložit jako PDF" aria-label="Tisk"><svg viewBox="0 0 24 24" width="18" height="18"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" d="M6 9V3h12v6M6 18H4v-7h16v7h-2M7 14h10v7H7z"/></svg></button>
+  </nav>
+</header>
+<div class="m-wrap">
+  <nav class="m-toc" id="toc"><a class="toc-main" href="#g">Návod krok za krokem</a><a class="toc-sub" href="#g-instalace">Instalace</a><a class="toc-sub" href="#g-rychly-tisk-z-praveho-tlacitka-nejpohodlnejsi">Rychlý tisk z pravého tlačítka (nejpohodlnější)</a><a class="toc-sub" href="#g-jak-vypada-okno">Jak vypadá okno</a><a class="toc-sub" href="#g-tisk-krok-za-krokem">Tisk krok za krokem</a><a class="toc-sub" href="#g-priklady">Příklady</a><a class="toc-sub" href="#g-vzhled">Vzhled</a><a class="toc-sub" href="#g-caste-otazky-a-potize">Časté otázky a potíže</a><a class="toc-sub" href="#g-odinstalace">Odinstalace</a><span class="toc-adv">Pro pokročilé</span><a class="toc-sub" href="#s0">README</a></nav>
+  <main style="padding:0;max-width:none;min-width:0">
+    <div class="m-head"><img src="../assets/icons/fototisk.svg" alt="" onerror="this.remove()"><div><h1>Manuál – FotoTisk</h1><p>Tisk fotek jako ve Windows – označ fotky, pravé tlačítko, Vytisknout fotky. 10×15, pasové fotky i PDF.</p></div><a class="btn primary" href="../index.html#/app/fototisk/stahnout">Stáhnout</a></div>
+    <section class="doc guide" id="g"><div class="doc-head"><h1>Návod krok za krokem</h1><span class="src-link">aktualizováno 06. 12. 2026</span></div><p>FotoTisk je jednoduchý program na <strong>tisk fotografií</strong> – obdoba okna „Tisk obrázků“, které znáš z Windows. Označíš fotky, klikneš pravým tlačítkem na <strong>Vytisknout fotky…</strong>, vybereš velikost (třeba 10×15 nebo pasové fotky) a tiskneš. Program sám rozmístí fotky na papír tak, aby se jich vešlo co nejvíc. Místo tisku můžeš fotky uložit i jako <strong>PDF</strong> – třeba pro fotolab nebo k odeslání e-mailem.</p>
+<h2 id="g-instalace">Instalace</h2>
+<h3 id="g-kde-aplikaci-stahnout">Kde aplikaci stáhnout</h3>
+<ol>
+<li>Na webu otevři stránku aplikace <strong>FotoTisk</strong> a klikni na zelené tlačítko <strong>Stáhnout</strong>.</li>
+<li>Web sám pozná tvůj systém a soubor, který se pro tebe hodí, zvýrazní zeleně s nápisem <strong>pro váš systém</strong>.</li>
+<li>Klikni na něj – soubor se uloží do složky <strong>Stažené soubory</strong> (Windows) nebo <strong>Stažené</strong> (Linux, Android).</li>
+</ol>
+<div class="admonition tip">
+<p class="admonition-title">Který soubor vybrat?</p>
+<ul>
+<li><strong>Windows:</strong> <em>Instalátor</em> (soubor <code>…setup.exe</code>). Kdo nechce nic instalovat, vezme <em>Portable</em> (spustí se rovnou).</li>
+<li><strong>Fedora, openSUSE:</strong> soubor končící na <code>.rpm</code>.</li>
+<li><strong>Ubuntu, Mint, Debian, Kubuntu:</strong> soubor končící na <code>.deb</code>.</li>
+<li><strong>Android:</strong> soubor končící na <code>.apk</code>.</li>
+</ul>
+</div>
+<h3 id="g-instalace-ve-windows">Instalace ve Windows</h3>
+<ol>
+<li>Otevři složku <strong>Stažené soubory</strong> a dvakrát klikni na stažený instalátor (<code>…setup.exe</code>).</li>
+<li>Pokud se objeví modré okno <strong>„Systém Windows ochránil váš počítač“</strong>, klikni na odkaz <strong>Další informace</strong> a pak na tlačítko <strong>Přesto spustit</strong>. Hláška se objevuje u všech programů, které nemají drahý podpisový certifikát – neznamená, že je v programu něco špatně.</li>
+<li>Projdi průvodce instalací: vyber jazyk, nech výchozí složku a klikni na <strong>Další</strong> až do konce. Na závěr klikni na <strong>Dokončit</strong>.</li>
+<li>Aplikaci <strong>FotoTisk</strong> pak najdeš v nabídce <strong>Start</strong> (stačí začít psát její název) a obvykle i jako ikonu na ploše.</li>
+</ol>
+<div class="admonition note">
+<p class="admonition-title">Portable verze (bez instalace)</p>
+<p>Stáhl jsi <em>Portable</em> soubor? Pokud je to <code>.zip</code>, klikni na něj pravým tlačítkem → <strong>Extrahovat vše…</strong> → <strong>Extrahovat</strong>. Pak v rozbalené složce dvakrát klikni na soubor <code>.exe</code>. Pokud je to rovnou <code>.exe</code>, stačí na něj dvakrát kliknout. Nic se neinstaluje – program můžeš mít třeba na flashce.</p>
+</div>
+<div class="admonition note">
+<p class="admonition-title">Windows: Python se doinstaluje sám</p>
+<p>Instalátor (<code>FotoTisk-…-Setup.exe</code>) si sám stáhne a nainstaluje, co potřebuje (Python a PyQt6) – nech ho chvíli pracovat. Kdo nechce nic instalovat, vezme <code>FotoTisk-…-portable.exe</code> a spustí ho dvojklikem.</p>
+</div>
+<h3 id="g-instalace-v-linuxu">Instalace v Linuxu</h3>
+<p><strong>Nejjednodušší cesta – dvojklikem:</strong></p>
+<ol>
+<li>Otevři správce souborů (Dolphin, Soubory, Nemo…) a jdi do složky <strong>Stažené</strong>.</li>
+<li>Dvakrát klikni na stažený balíček (<code>.rpm</code> nebo <code>.deb</code>). Otevře se Discover, Software nebo <a href="linuxstore.html">Linux Store</a> a nabídne tlačítko <strong>Instalovat</strong>.</li>
+<li>Zadej heslo, kterým se přihlašuješ do počítače, a počkej na dokončení.</li>
+<li>Aplikaci <strong>FotoTisk</strong> najdeš v nabídce aplikací (stačí začít psát její název).</li>
+</ol>
+<p><strong>Spolehlivější cesta – přes terminál</strong> (doinstaluje i vše, co aplikace potřebuje):</p>
+<ol>
+<li>Ve složce <strong>Stažené</strong> klikni pravým tlačítkem do prázdného místa a vyber <strong>Otevřít terminál</strong> (nebo terminál otevři a napiš <code>cd ~/Stažené</code>).</li>
+<li>Na webu u staženého souboru klikni na <strong>Kopírovat</strong> u příkazu – například <code>sudo dnf install ./nazev.rpm</code> (Fedora) nebo <code>sudo apt install ./nazev.deb</code> (Ubuntu, Mint).</li>
+<li>Do terminálu příkaz vlož (<kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>V</kbd>) a stiskni <kbd>Enter</kbd>.</li>
+<li>Zadej heslo (při psaní se nic nezobrazuje, to je v pořádku), stiskni <kbd>Enter</kbd> a na dotaz odpověz <strong>y</strong> (yes / ano).</li>
+</ol>
+<div class="admonition tip">
+<p class="admonition-title">Aktualizace</p>
+<p>Novou verzi nainstaluješ úplně stejně – stáhneš nový balíček a nainstaluješ ho přes starý. Nastavení zůstane.</p>
+</div>
+<div class="admonition tip">
+<p class="admonition-title">Arch / Manjaro</p>
+<p><code>sudo pacman -U ./fototisk-…-any.pkg.tar.zst</code>, nebo z AUR: <code>yay -S fototisk</code>.</p>
+</div>
+<hr />
+<h2 id="g-rychly-tisk-z-praveho-tlacitka-nejpohodlnejsi">Rychlý tisk z pravého tlačítka (nejpohodlnější)</h2>
+<ol>
+<li>Otevři složku s fotkami (Dolphin, Soubory, Nemo, Caja nebo Průzkumník Windows).</li>
+<li><strong>Označ fotky</strong>, které chceš vytisknout (<kbd>Ctrl</kbd> + klik pro výběr více fotek, <kbd>Ctrl</kbd>+<kbd>A</kbd> pro všechny).</li>
+<li>Klikni na kteroukoli z nich <strong>pravým tlačítkem</strong> a vyber <strong>Vytisknout fotky…</strong><ul>
+<li><strong>Windows 11:</strong> položka je pod <strong>Zobrazit další možnosti</strong> (nebo stiskni <kbd>Shift</kbd>+<kbd>F10</kbd>).</li>
+<li>Funguje i na <strong>celou složku</strong> – klikni pravým tlačítkem na složku a vytisknou se všechny fotky v ní.</li>
+</ul>
+</li>
+<li>Otevře se FotoTisk se všemi označenými fotkami v jednom okně.</li>
+</ol>
+<div class="admonition tip">
+<p class="admonition-title">Windows: Odeslat do</p>
+<p>Fotky můžeš poslat i přes pravé tlačítko → <strong>Odeslat do</strong> → <strong>FotoTisk</strong>.</p>
+</div>
+<p>Program můžeš spustit i normálně z nabídky Start / nabídky aplikací a fotky přidat až v něm.</p>
+<h2 id="g-jak-vypada-okno">Jak vypadá okno</h2>
+<table>
+<thead>
+<tr>
+<th>Část</th>
+<th>Co tam je</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Vlevo – Fotky</strong></td>
+<td>seznam fotek se zaškrtávátky a tlačítka <strong>Přidat…</strong>, <strong>Odebrat</strong>, <strong>Vybrat vše</strong>, <strong>Zrušit výběr</strong></td>
+</tr>
+<tr>
+<td><strong>Uprostřed – náhled</strong></td>
+<td>jak bude vypadat vytištěná stránka; šipkami <strong>◀ ▶</strong> listuješ stránkami</td>
+</tr>
+<tr>
+<td><strong>Vpravo – nastavení</strong></td>
+<td><strong>Tiskárna a papír</strong>, <strong>Rozvržení</strong>, <strong>Možnosti</strong></td>
+</tr>
+<tr>
+<td><strong>Dole</strong></td>
+<td>souhrn (kolik fotek, kolik na stránku, kolik stránek), <strong>Vzhled:</strong>, <strong>Tisk</strong> a <strong>Zavřít</strong></td>
+</tr>
+</tbody>
+</table>
+<h2 id="g-tisk-krok-za-krokem">Tisk krok za krokem</h2>
+<h3 id="g-1-vyber-fotky">1. Vyber fotky</h3>
+<ol>
+<li>Fotky, které chceš tisknout, mají v seznamu vlevo <strong>zaškrtnuté políčko</strong>. Odškrtni ty, které tisknout nechceš – zůstanou v seznamu, jen se nevytisknou.</li>
+<li>Další fotky přidáš tlačítkem <strong>Přidat…</strong> nebo je <strong>přetáhni myší</strong> ze složky do okna.</li>
+<li>Pořadí změníš <strong>přetažením</strong> fotky v seznamu nahoru nebo dolů.</li>
+<li>Fotku úplně odstraníš: klikni na ni a pak na <strong>Odebrat</strong>.</li>
+</ol>
+<h3 id="g-2-tiskarna-a-papir">2. Tiskárna a papír</h3>
+<ol>
+<li><strong>Tiskárna:</strong> vyber svou tiskárnu. Nebo zvol <strong>📄 Uložit jako PDF</strong>, pokud chceš soubor.</li>
+<li><strong>Papír:</strong> vyber velikost papíru, který máš v tiskárně – <strong>A4</strong>, <strong>A5</strong>, <strong>A3</strong>, <strong>Letter</strong> nebo fotopapír (<strong>10 × 15 cm</strong>, <strong>13 × 18 cm</strong>, <strong>9 × 13 cm</strong>, <strong>15 × 20 cm</strong>, <strong>20 × 30 cm</strong>).</li>
+<li><strong>Orientace:</strong> <strong>Na výšku</strong> nebo <strong>Na šířku</strong>. Program u každé velikosti napíše, která je <strong>(doporučeno)</strong> – tak se vejde nejvíc fotek.</li>
+<li><strong>Kvalita:</strong> pro běžný tisk 300 DPI. U PDF určuje kvalitu souboru (150 = malý soubor, 600 = nejvyšší kvalita).</li>
+<li>Speciální nastavení tiskárny (fotopapír, kvalita tisku, zásobník) najdeš pod tlačítkem <strong>Vlastnosti…</strong></li>
+</ol>
+<h3 id="g-3-rozvrzeni-velikost-fotek">3. Rozvržení – velikost fotek</h3>
+<p>V seznamu <strong>Rozvržení</strong> klikni na velikost. Číslo <strong>×4</strong> u položky říká, kolik fotek se vejde na jeden papír.</p>
+<table>
+<thead>
+<tr>
+<th>Rozvržení</th>
+<th>K čemu</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Celá stránka</strong></td>
+<td>jedna fotka přes celý papír</td>
+</tr>
+<tr>
+<td><strong>10 × 15 cm</strong></td>
+<td>klasická fotka do alba (na A4 se vejdou 4)</td>
+</tr>
+<tr>
+<td><strong>13 × 18 cm</strong>, <strong>15 × 21 cm</strong>, <strong>20 × 25 cm</strong></td>
+<td>větší fotky, do rámečku</td>
+</tr>
+<tr>
+<td><strong>9 × 13 cm</strong></td>
+<td>menší fotky</td>
+</tr>
+<tr>
+<td><strong>Peněženka 6 × 9 cm</strong></td>
+<td>malé fotky do peněženky</td>
+</tr>
+<tr>
+<td><strong>Pasová 3,5 × 4,5 cm</strong></td>
+<td>fotky na doklady (na A4 se jich vejde hodně)</td>
+</tr>
+<tr>
+<td><strong>2 / 4 / 6 / 9 / 12 / 20 na stránku</strong></td>
+<td>papír rozdělený na stejné díly</td>
+</tr>
+<tr>
+<td><strong>Kontaktní list (35)</strong></td>
+<td>náhledy 35 fotek s názvy souborů – přehled celé složky</td>
+</tr>
+<tr>
+<td><strong>Vlastní velikost</strong></td>
+<td>do políček <strong>Vlastní:</strong> zadej šířku × výšku v mm</td>
+</tr>
+</tbody>
+</table>
+<p>Náhled uprostřed se hned překreslí.</p>
+<h3 id="g-4-moznosti">4. Možnosti</h3>
+<table>
+<thead>
+<tr>
+<th>Volba</th>
+<th>Co dělá</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Kopií každé fotky</strong></td>
+<td>např. 4 = každá fotka se vytiskne čtyřikrát (pasové fotky!)</td>
+</tr>
+<tr>
+<td><strong>Okraje</strong></td>
+<td>volné místo na kraji papíru</td>
+</tr>
+<tr>
+<td><strong>Mezera mezi fotkami</strong></td>
+<td>místo pro stříhání</td>
+</tr>
+<tr>
+<td><strong>Přizpůsobit obrázek rámečku (oříznout)</strong></td>
+<td>zaškrtnuto = fotka vyplní celý rámeček (okraje fotky se oříznou); odškrtnuto = celá fotka, ale s bílými pruhy</td>
+</tr>
+<tr>
+<td><strong>Automaticky otáčet fotky</strong></td>
+<td>fotky na výšku se otočí, aby lépe vyplnily rámeček</td>
+</tr>
+<tr>
+<td><strong>Popisky (název souboru)</strong></td>
+<td>pod fotku se napíše její název</td>
+</tr>
+<tr>
+<td><strong>Vodítka pro stříhání</strong></td>
+<td>tenké čáry, podle kterých se fotky snáz rozstříhají</td>
+</tr>
+<tr>
+<td><strong>Vyplnit stránku jednou fotkou</strong></td>
+<td>každá stránka bude plná stejné fotky</td>
+</tr>
+<tr>
+<td><strong>Otevřít PDF po uložení</strong></td>
+<td>po uložení PDF se soubor rovnou otevře</td>
+</tr>
+</tbody>
+</table>
+<h3 id="g-5-tisk">5. Tisk</h3>
+<ol>
+<li>V náhledu zkontroluj stránky (<strong>◀ ▶</strong> nebo <kbd>PgUp</kbd> / <kbd>PgDown</kbd>). Dole vidíš, kolik stránek se vytiskne.</li>
+<li>Klikni na <strong>Tisk</strong> (nebo <kbd>Ctrl</kbd>+<kbd>P</kbd>).</li>
+<li>Tiskne se. Dole se ukáže <strong>Odesláno na tiskárnu …</strong></li>
+<li>U PDF se zeptá, kam soubor uložit. Po uložení se ukáže <strong>PDF uloženo</strong> (a soubor se otevře, pokud je zapnuté <strong>Otevřít PDF po uložení</strong>).</li>
+</ol>
+<p>Program si pamatuje poslední nastavení – příště stačí vybrat fotky a kliknout na Tisk.</p>
+<h2 id="g-priklady">Příklady</h2>
+<p><strong>Pasové fotky na A4:</strong></p>
+<ol>
+<li>Vyfoť obličej na světlém pozadí a otevři fotku ve FotoTisku.</li>
+<li><strong>Papír:</strong> A4 (nebo fotopapír 10 × 15 cm).</li>
+<li><strong>Rozvržení:</strong> <strong>Pasová 3,5 × 4,5 cm</strong>.</li>
+<li>Zaškrtni <strong>Přizpůsobit obrázek rámečku (oříznout)</strong>, <strong>Vodítka pro stříhání</strong> a <strong>Vyplnit stránku jednou fotkou</strong>.</li>
+<li><strong>Tisk</strong>, pak rozstříhej podle vodítek.</li>
+</ol>
+<p><strong>Fotky z dovolené 10×15 do fotolabu:</strong></p>
+<ol>
+<li>Označ fotky ve složce → pravé tlačítko → <strong>Vytisknout fotky…</strong></li>
+<li><strong>Tiskárna:</strong> <strong>📄 Uložit jako PDF</strong>, <strong>Papír:</strong> Fotopapír 10 × 15 cm, <strong>Rozvržení:</strong> Celá stránka, <strong>Kvalita:</strong> 300 nebo 600 DPI.</li>
+<li><strong>Tisk</strong> → ulož PDF a pošli ho do fotolabu.</li>
+</ol>
+<p><strong>Přehled fotek ze složky:</strong> pravé tlačítko na složku → <strong>Vytisknout fotky…</strong> → <strong>Rozvržení:</strong> <strong>Kontaktní list (35)</strong>.</p>
+<h2 id="g-vzhled">Vzhled</h2>
+<p>Dole v <strong>Vzhled:</strong> vyber <strong>Tmavý</strong>, <strong>Světlý (mušle)</strong> nebo <strong>Podle systému</strong>.</p>
+<h2 id="g-caste-otazky-a-potize">Časté otázky a potíže</h2>
+<p><strong>V pravém tlačítku chybí „Vytisknout fotky…“.</strong>
+Ve Windows 11 hledej pod <strong>Zobrazit další možnosti</strong>. V Linuxu zavři a znovu otevři správce souborů (případně se odhlas a přihlas).</p>
+<p><strong>„Fotka se na zvolený papír nevejde.“</strong>
+Zvolená velikost je větší než papír. Zmenši <strong>Okraje</strong> nebo zvol větší papír.</p>
+<p><strong>Fotky se tisknou oříznuté.</strong>
+Odškrtni <strong>Přizpůsobit obrázek rámečku (oříznout)</strong> – vytiskne se celá fotka.</p>
+<p><strong>Tiskárna není v seznamu.</strong>
+Tiskárnu nejdřív přidej do systému (Linux: Nastavení systému → Tiskárny; Windows: Nastavení → Bluetooth a zařízení → Tiskárny a skenery). Pak FotoTisk zavři a znovu otevři.</p>
+<p><strong>„Tyto soubory nelze otevřít jako obrázek“.</strong>
+Soubor není fotka (nebo je to formát, který program nezná, např. RAW). Ulož ho jako JPG nebo PNG.</p>
+<h2 id="g-odinstalace">Odinstalace</h2>
+<ul>
+<li><strong>Windows:</strong> Start → Nastavení → Aplikace → FotoTisk → <strong>Odinstalovat</strong>. Portable verzi stačí smazat.</li>
+<li><strong>Linux:</strong> <code>sudo dnf remove fototisk</code> (Fedora), <code>sudo apt remove fototisk</code> (Ubuntu), <code>sudo pacman -R fototisk</code> (Arch).</li>
+</ul></section>
+<div class="adv-sep"><span>Pro pokročilé – technické informace z GitHubu</span></div>
+<section class="doc" id="s0"><div class="doc-head"><h1>README</h1><a class="src-link" href="https://github.com/krovak1/fototisk/blob/HEAD/README.md" target="_blank" rel="noopener">fototisk/README.md ↗</a></div><h1 id="s0-fototisk-tisk-fotografii-pro-linux">FotoTisk – tisk fotografií pro Linux</h1>
+<p>Obdoba „Tisk obrázků“ z Windows 10/11: označíte fotky → pravé tlačítko → <strong>Vytisknout fotky…</strong></p>
+<h2 id="s0-funkce">Funkce</h2>
+<ul>
+<li>Rozvržení: celá stránka, 13×18, 15×21, 20×25, 10×15, 9×13, peněženka 6×9, pasová 3,5×4,5,
+  2/4/6/9/12/20 na stránku, kontaktní list (35 s názvy), vlastní velikost v mm</li>
+<li>U pevných velikostí se automaticky spočítá, kolik se jich na papír vejde (vidět v seznamu „×4“)</li>
+<li>Tisk na libovolnou tiskárnu (CUPS) nebo <strong>Uložit jako PDF</strong> (150/300/600 DPI)</li>
+<li>Papír A4, A5, A3, Letter a fotopapíry 10×15, 13×18, 9×13, 15×20, 20×30; na výšku/na šířku</li>
+<li>Oříznutí do rámečku / celá fotka, automatické otáčení, kopie, okraje, mezery,
+  popisky, vodítka pro stříhání, „vyplnit stránku jednou fotkou“</li>
+<li>Vzhled: tmavý, světlý (barva mušle) nebo podle systému</li>
+<li>Živý náhled se stránkováním, přetahování fotek, otáčení podle EXIF, pamatuje si nastavení</li>
+<li>Kontextové menu: Dolphin (KDE 5/6), Nautilus, Caja, Nemo; funguje i na složku</li>
+</ul>
+<h2 id="s0-linux">Linux</h2>
+<table>
+<thead>
+<tr>
+<th>Skript</th>
+<th>Co dělá</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>./install.sh</code></td>
+<td>nainstaluje PyQt6 + aplikaci + kontextové menu</td>
+</tr>
+<tr>
+<td><code>./uninstall.sh</code></td>
+<td>odinstaluje</td>
+</tr>
+<tr>
+<td><code>./spustit.sh [fotky]</code></td>
+<td>spuštění bez instalace</td>
+</tr>
+<tr>
+<td><code>./build-rpm.sh</code></td>
+<td>RPM balíček do <code>dist/</code> (Fedora)</td>
+</tr>
+<tr>
+<td><code>./build-deb.sh</code></td>
+<td>DEB balíček do <code>dist/</code> (Kubuntu, Neon)</td>
+</tr>
+<tr>
+<td><code>makepkg -si</code></td>
+<td>Manjaro/Arch (PKGBUILD); AUR balíček je ve složce <code>aur/</code></td>
+</tr>
+</tbody>
+</table>
+<h2 id="s0-windows">Windows</h2>
+<table>
+<thead>
+<tr>
+<th>Skript</th>
+<th>Co dělá</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>installer-python.nsi</code></td>
+<td>NSIS instalátor sestavitelný i na Linuxu (<code>makensis</code>), Python doinstaluje sám</td>
+</tr>
+<tr>
+<td><code>build-windows.bat</code></td>
+<td>sestaví <code>FotoTisk.exe</code> (PyInstaller) a instalátor <code>FotoTisk-X.Y.Z-Setup.exe</code> (NSIS, <code>installer.nsi</code>)</td>
+</tr>
+<tr>
+<td><code>instalovat-windows.bat</code></td>
+<td>instalace bez exe (Python + PyQt6), kontextové menu + <em>Odeslat do</em></td>
+</tr>
+<tr>
+<td><code>spustit.bat</code></td>
+<td>spuštění bez instalace</td>
+</tr>
+<tr>
+<td><code>odinstalovat-windows.bat</code></td>
+<td>odinstaluje verzi z <code>instalovat-windows.bat</code></td>
+</tr>
+</tbody>
+</table>
+<p>Instalátor (Setup.exe) přidá položku <strong>Vytisknout fotky (FotoTisk)</strong> do kontextového menu fotek
+i složek, <em>Odeslat do</em>, nabídku Start a odinstalaci v Nastavení → Aplikace.</p>
+<h2 id="s0-nahrani-na-github-release">Nahrání na GitHub + release</h2>
+<p><code>./nahraj na git.sh</code> nahraje kód, vytvoří/aktualizuje release se všemi balíčky z <code>dist/</code>
+(Setup.exe, RPM, DEB, Arch, zip) a pošle balíček do AUR. <code>./nahraj na git.sh --build</code> je předtím sestaví znovu.</p>
+<p>Stačí spustit <strong>jeden</strong> skript – nahraje kód i workflow <code>.github/workflows/release.yml</code>.
+Od té chvíle GitHub Actions při každém releasu/tagu <code>vX.Y.Z</code> sám sestaví RPM, DEB,
+Windows <code>Setup.exe</code> (NSIS) a <code>portable.exe</code> a přidá je do releasu
+(ručně: Actions → Release → Run workflow).</p>
+<ul>
+<li>Linux: <code>./nahraj na git.sh</code> – sestaví RPM + DEB + zip, nahraje kód a vytvoří release <code>vX.Y.Z</code></li>
+<li>Windows: <code>nahraj na git.bat</code> – sestaví Setup.exe + portable.exe, nahraje kód a přidá je do releasu</li>
+</ul>
+<p>Ve Windows 11 je položka pod <em>Zobrazit další možnosti</em> (Shift+F10) – stejně jako u jiných klasických programů.
+Víc označených fotek se vždy otevře v jednom okně.</p>
+<p>Zkratky: <code>Ctrl+P</code> tisk, <code>PgUp/PgDown</code> stránky.</p></section>
+  </main>
+</div>
+<footer class="footer"><div class="footer-inner"><div>Marek Chromý · 2026</div><a href="../index.html">Všechny aplikace</a></div></footer>
+<script src="../data/apps.js"></script>
+<script src="../assets/donate.js"></script>
+<script>
+document.querySelectorAll('.doc pre').forEach(function(p){var b=document.createElement('button');b.className='cp';b.textContent='Kopírovat';b.onclick=function(){var t=p.innerText.replace(/Kopírovat$/,'').trim();(navigator.clipboard?navigator.clipboard.writeText(t):Promise.reject()).then(function(){b.textContent='Zkopírováno';setTimeout(function(){b.textContent='Kopírovat'},1500)},function(){})};p.appendChild(b)});
+var links=[].slice.call(document.querySelectorAll('#toc a'));
+var obs=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){links.forEach(function(l){l.classList.toggle('on',l.getAttribute('href')==='#'+e.target.id)})}})},{rootMargin:'-80px 0px -70% 0px'});
+links.forEach(function(l){var t=document.getElementById(l.getAttribute('href').slice(1));if(t)obs.observe(t)});
+</script>
+</body>
+</html>

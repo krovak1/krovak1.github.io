@@ -1,0 +1,340 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Manuál – Docházka · Marek Chromý – aplikace</title>
+<link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../assets/style.css">
+<script>try{var t=localStorage.getItem('theme');if(t)document.documentElement.dataset.theme=t;else if(matchMedia('(prefers-color-scheme: light)').matches)document.documentElement.dataset.theme='light'}catch(e){}</script>
+<style>
+.m-wrap{display:grid;grid-template-columns:260px 1fr;gap:36px;max-width:1200px;margin:0 auto;padding:0 clamp(16px,4vw,40px)}
+.m-toc{position:sticky;top:80px;align-self:start;max-height:calc(100vh - 100px);overflow:auto;padding:18px 0}
+.m-toc a{display:block;padding:6px 12px;border-radius:8px;color:var(--muted);font-size:14px;border-left:2px solid transparent}
+.m-toc a:hover{color:var(--text);background:var(--card)}
+.m-toc a.toc-main{color:var(--text);font-weight:600;margin-top:10px}
+.m-toc a.toc-sub{padding-left:22px}
+.m-toc a.on{border-left-color:var(--c);color:var(--text)}
+.m-head{--c:#22c55e;display:flex;gap:18px;align-items:center;padding:28px;border-radius:22px;border:1px solid var(--line);background:radial-gradient(700px circle at 0 0,color-mix(in srgb,var(--c) 22%,transparent),transparent 60%),var(--card);margin:26px 0}
+.m-head img{width:64px;height:64px;border-radius:16px;padding:6px;background:color-mix(in srgb,var(--c) 14%,transparent)}
+.m-head h1{margin:0;font-size:clamp(24px,4vw,34px);letter-spacing:-.02em}
+.m-head p{margin:2px 0 0;color:var(--muted)}
+.m-head .btn{margin-left:auto}
+.doc{padding:30px clamp(18px,3vw,36px);border-radius:var(--radius);border:1px solid var(--line);background:var(--card);margin-bottom:22px;font-size:16px;overflow-wrap:anywhere}
+.doc-head{display:flex;justify-content:space-between;align-items:baseline;gap:12px;flex-wrap:wrap;border-bottom:1px solid var(--line);padding-bottom:14px;margin-bottom:10px}
+.doc-head h1{margin:0;font-size:26px;letter-spacing:-.02em}
+.src-link{font-family:var(--mono);font-size:12px;color:var(--dim)}
+.src-link:hover{color:var(--text)}
+.doc h1:not(.doc-head h1){font-size:24px;margin:26px 0 10px}
+.doc h2{font-size:21px;margin:30px 0 10px;letter-spacing:-.015em;scroll-margin-top:80px}
+.doc h3{font-size:17px;margin:22px 0 8px;scroll-margin-top:80px}
+.doc p,.doc li{color:color-mix(in srgb,var(--text) 86%,var(--muted))}
+.doc a{color:var(--c);text-decoration:underline;text-underline-offset:2px}
+.doc code{font-family:var(--mono);font-size:.88em;padding:2px 6px;border-radius:6px;background:var(--bg2);border:1px solid var(--line)}
+.doc pre{position:relative;padding:16px 18px;border-radius:12px;background:var(--bg2);border:1px solid var(--line);overflow:auto;font-size:13.5px;line-height:1.6}
+.doc pre code{padding:0;border:0;background:none;font-size:inherit}
+.doc pre.plain{white-space:pre-wrap;font-family:var(--mono)}
+.doc pre .cp{position:absolute;top:8px;right:8px;border:1px solid var(--line2);background:var(--card);border-radius:7px;padding:3px 8px;font-size:12px;opacity:0;transition:.15s}
+.doc pre:hover .cp{opacity:1}
+.doc table{width:100%;border-collapse:collapse;margin:14px 0;font-size:14.5px;display:block;overflow-x:auto}
+.doc th,.doc td{padding:9px 12px;border:1px solid var(--line);text-align:left;vertical-align:top}
+.doc th{background:var(--bg2);font-weight:600}
+.doc img{max-width:100%;border-radius:10px;display:inline-block}
+.doc blockquote{margin:14px 0;padding:10px 16px;border-left:3px solid var(--c);background:var(--bg2);border-radius:0 10px 10px 0}
+.doc hr{border:0;border-top:1px solid var(--line);margin:24px 0}
+body{--c:#22c55e}
+/* návod krok za krokem */
+.guide{font-size:16.5px;line-height:1.65}
+.guide h2{font-size:24px;margin:42px 0 12px;padding-top:18px;border-top:1px solid var(--line)}
+.guide h2:first-of-type{border-top:0;padding-top:0;margin-top:22px}
+.guide h3{font-size:18.5px;margin:28px 0 10px}
+.guide hr{margin:40px 0;border-top:2px dashed var(--line2)}
+.guide ol{list-style:none;counter-reset:krok;padding-left:0;margin:14px 0}
+.guide ol>li{counter-increment:krok;position:relative;padding:12px 14px 12px 56px;margin:8px 0;border-radius:14px;background:var(--bg2);border:1px solid var(--line)}
+.guide ol>li::before{content:counter(krok);position:absolute;left:12px;top:10px;width:30px;height:30px;border-radius:50%;display:grid;place-items:center;
+  background:var(--c);color:#fff;font-weight:800;font-size:15px;box-shadow:0 4px 12px -4px var(--c)}
+.guide ol>li>ul,.guide ol>li>table,.guide ol>li>p{margin-top:8px}
+.guide ul{padding-left:22px}
+.guide ul>li{margin:4px 0}
+.guide ul>li::marker{color:var(--c)}
+.guide strong{color:var(--text)}
+.doc kbd{display:inline-block;min-width:24px;padding:1px 7px;border-radius:6px;border:1px solid var(--line2);border-bottom-width:3px;background:var(--bg2);
+  font-family:var(--mono);font-size:.82em;line-height:1.5;text-align:center;color:var(--text);white-space:nowrap}
+.admonition{margin:18px 0;padding:14px 18px 14px 52px;border-radius:14px;position:relative;border:1px solid;background:var(--bg2)}
+.admonition::before{position:absolute;left:16px;top:13px;font-size:20px;line-height:1}
+.admonition>p{margin:6px 0}
+.admonition>ul{margin:6px 0}
+.admonition-title{font-weight:700;margin:0 0 4px!important;color:var(--text)!important}
+.admonition.tip{border-color:color-mix(in srgb,#22c55e 45%,transparent);background:color-mix(in srgb,#22c55e 9%,var(--bg2))}
+.admonition.tip::before{content:"💡"}
+.doc .admonition.note{font-size:inherit;margin-top:18px;color:inherit}
+.admonition.note{border-color:color-mix(in srgb,#3b82f6 45%,transparent);background:color-mix(in srgb,#3b82f6 9%,var(--bg2))}
+.admonition.note::before{content:"ℹ️"}
+.admonition.warning{border-color:color-mix(in srgb,#f59e0b 55%,transparent);background:color-mix(in srgb,#f59e0b 10%,var(--bg2))}
+.admonition.warning::before{content:"⚠️"}
+.doc details{margin:12px 0;border:1px solid var(--line);border-radius:14px;background:var(--bg2);padding:4px 16px}
+.doc details[open]{padding-bottom:12px}
+.doc summary{cursor:pointer;padding:10px 0;font-size:16px}
+.doc summary::marker{color:var(--c)}
+.adv-sep{display:flex;align-items:center;gap:14px;margin:46px 0 22px;color:var(--dim);font-size:13px;text-transform:uppercase;letter-spacing:.08em;font-weight:600}
+.adv-sep::before,.adv-sep::after{content:"";flex:1;height:1px;background:var(--line2)}
+.toc-adv{display:block;margin:18px 12px 4px;font-size:11.5px;text-transform:uppercase;letter-spacing:.08em;color:var(--dim);font-weight:600}
+@media (max-width:900px){.m-wrap{grid-template-columns:1fr}.m-toc{position:static;max-height:none;display:flex;gap:6px;overflow-x:auto;padding:0}.m-toc a.toc-sub{display:none}.m-toc a{white-space:nowrap;border:1px solid var(--line);margin-top:0!important}.m-head .btn{display:none}}
+@media print{.topbar,.m-toc,.footer,.bg,.m-head .btn{display:none!important}.m-wrap{display:block}.doc{border:0;padding:0;background:none}body{background:#fff;color:#000}}
+</style>
+</head>
+<body>
+<div class="bg" aria-hidden="true"><span class="blob b1"></span><span class="blob b2"></span><span class="grid"></span></div>
+<header class="topbar">
+  <a class="brand" href="../index.html#/"><span class="logo">MC</span><span class="brand-text">Marek Chromý <em>apps</em></span></a>
+  <nav class="nav">
+    <a href="../index.html#/app/dochazka">← Docházka</a>
+    <a href="../index.html#/app/dochazka/stahnout">Stáhnout</a>
+    <button class="icon-btn" onclick="print()" title="Vytisknout / uložit jako PDF" aria-label="Tisk"><svg viewBox="0 0 24 24" width="18" height="18"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" d="M6 9V3h12v6M6 18H4v-7h16v7h-2M7 14h10v7H7z"/></svg></button>
+  </nav>
+</header>
+<div class="m-wrap">
+  <nav class="m-toc" id="toc"><a class="toc-main" href="#g">Návod krok za krokem</a><a class="toc-sub" href="#g-instalace">Instalace</a><a class="toc-sub" href="#g-prvni-spusteni">První spuštění</a><a class="toc-sub" href="#g-jak-vypada-okno">Jak vypadá okno</a><a class="toc-sub" href="#g-krok-1-prihlaseni-spravce">Krok 1: Přihlášení správce</a><a class="toc-sub" href="#g-krok-2-oddeleni-a-zamestnanci">Krok 2: Oddělení a zaměstnanci</a><a class="toc-sub" href="#g-krok-3-druhy-smen-volitelne">Krok 3: Druhy směn (volitelné)</a><a class="toc-sub" href="#g-krok-4-vyplneni-rozpisu">Krok 4: Vyplnění rozpisu</a><a class="toc-sub" href="#g-krok-5-tisk-a-pdf">Krok 5: Tisk a PDF</a><a class="toc-sub" href="#g-zalohy">Zálohy</a><a class="toc-sub" href="#g-dochazka-pro-vic-pocitacu-sitovy-disk">Docházka pro víc počítačů (síťový disk)</a><a class="toc-sub" href="#g-barva-aplikace">Barva aplikace</a><a class="toc-sub" href="#g-caste-otazky-a-potize">Časté otázky a potíže</a><a class="toc-sub" href="#g-odinstalace">Odinstalace</a><span class="toc-adv">Pro pokročilé</span><a class="toc-sub" href="#s0">README</a></nav>
+  <main style="padding:0;max-width:none;min-width:0">
+    <div class="m-head"><img src="../assets/icons/dochazka.png" alt="" onerror="this.remove()"><div><h1>Manuál – Docházka</h1><p>Univerzální evidence docházky pro firmy – data klidně na síťovém disku.</p></div><a class="btn primary" href="../index.html#/app/dochazka/stahnout">Stáhnout</a></div>
+    <section class="doc guide" id="g"><div class="doc-head"><h1>Návod krok za krokem</h1><span class="src-link">aktualizováno 06. 12. 2026</span></div><p>Docházka je jednoduchý program na <strong>rozpis směn a evidenci docházky</strong> pro firmu, prodejnu nebo provoz. Vypadá jako kalendářová tabulka: řádky jsou zaměstnanci, sloupce dny v měsíci a do políček se zapisuje směna (ranní, odpolední, noční, dovolená, nemoc…). Hotový měsíc vytiskneš nebo uložíš jako PDF.</p>
+<ul>
+<li>Kdokoli si rozpis může <strong>prohlížet</strong>, upravovat ho může jen <strong>správce s heslem</strong>.</li>
+<li>Data jsou v jednom souboru – klidně na <strong>sdíleném síťovém disku</strong>, aby se na rozpis mohli dívat všichni.</li>
+</ul>
+<h2 id="g-instalace">Instalace</h2>
+<h3 id="g-kde-aplikaci-stahnout">Kde aplikaci stáhnout</h3>
+<ol>
+<li>Na webu otevři stránku aplikace <strong>Docházka</strong> a klikni na zelené tlačítko <strong>Stáhnout</strong>.</li>
+<li>Web sám pozná tvůj systém a soubor, který se pro tebe hodí, zvýrazní zeleně s nápisem <strong>pro váš systém</strong>.</li>
+<li>Klikni na něj – soubor se uloží do složky <strong>Stažené soubory</strong> (Windows) nebo <strong>Stažené</strong> (Linux, Android).</li>
+</ol>
+<div class="admonition tip">
+<p class="admonition-title">Který soubor vybrat?</p>
+<ul>
+<li><strong>Windows:</strong> <em>Instalátor</em> (soubor <code>…setup.exe</code>). Kdo nechce nic instalovat, vezme <em>Portable</em> (spustí se rovnou).</li>
+<li><strong>Fedora, openSUSE:</strong> soubor končící na <code>.rpm</code>.</li>
+<li><strong>Ubuntu, Mint, Debian, Kubuntu:</strong> soubor končící na <code>.deb</code>.</li>
+<li><strong>Android:</strong> soubor končící na <code>.apk</code>.</li>
+</ul>
+</div>
+<h3 id="g-instalace-ve-windows">Instalace ve Windows</h3>
+<ol>
+<li>Otevři složku <strong>Stažené soubory</strong> a dvakrát klikni na stažený instalátor (<code>…setup.exe</code>).</li>
+<li>Pokud se objeví modré okno <strong>„Systém Windows ochránil váš počítač“</strong>, klikni na odkaz <strong>Další informace</strong> a pak na tlačítko <strong>Přesto spustit</strong>. Hláška se objevuje u všech programů, které nemají drahý podpisový certifikát – neznamená, že je v programu něco špatně.</li>
+<li>Projdi průvodce instalací: vyber jazyk, nech výchozí složku a klikni na <strong>Další</strong> až do konce. Na závěr klikni na <strong>Dokončit</strong>.</li>
+<li>Aplikaci <strong>Docházka</strong> pak najdeš v nabídce <strong>Start</strong> (stačí začít psát její název) a obvykle i jako ikonu na ploše.</li>
+</ol>
+<div class="admonition note">
+<p class="admonition-title">Portable verze (bez instalace)</p>
+<p>Stáhl jsi <em>Portable</em> soubor? Pokud je to <code>.zip</code>, klikni na něj pravým tlačítkem → <strong>Extrahovat vše…</strong> → <strong>Extrahovat</strong>. Pak v rozbalené složce dvakrát klikni na soubor <code>.exe</code>. Pokud je to rovnou <code>.exe</code>, stačí na něj dvakrát kliknout. Nic se neinstaluje – program můžeš mít třeba na flashce.</p>
+</div>
+<div class="admonition tip">
+<p class="admonition-title">Instalace bez práv správce</p>
+<p>Instalátor nevyžaduje administrátora – zvládne ho i běžný uživatel ve firmě. Portable verze (<code>Dochazka-Portable…exe</code>) se jen spustí a data si ukládá vedle sebe – ideální na síťový disk.</p>
+</div>
+<h3 id="g-instalace-v-linuxu">Instalace v Linuxu</h3>
+<p><strong>Nejjednodušší cesta – dvojklikem:</strong></p>
+<ol>
+<li>Otevři správce souborů (Dolphin, Soubory, Nemo…) a jdi do složky <strong>Stažené</strong>.</li>
+<li>Dvakrát klikni na stažený balíček (<code>.rpm</code> nebo <code>.deb</code>). Otevře se Discover, Software nebo <a href="linuxstore.html">Linux Store</a> a nabídne tlačítko <strong>Instalovat</strong>.</li>
+<li>Zadej heslo, kterým se přihlašuješ do počítače, a počkej na dokončení.</li>
+<li>Aplikaci <strong>Docházka</strong> najdeš v nabídce aplikací (stačí začít psát její název).</li>
+</ol>
+<p><strong>Spolehlivější cesta – přes terminál</strong> (doinstaluje i vše, co aplikace potřebuje):</p>
+<ol>
+<li>Ve složce <strong>Stažené</strong> klikni pravým tlačítkem do prázdného místa a vyber <strong>Otevřít terminál</strong> (nebo terminál otevři a napiš <code>cd ~/Stažené</code>).</li>
+<li>Na webu u staženého souboru klikni na <strong>Kopírovat</strong> u příkazu – například <code>sudo dnf install ./nazev.rpm</code> (Fedora) nebo <code>sudo apt install ./nazev.deb</code> (Ubuntu, Mint).</li>
+<li>Do terminálu příkaz vlož (<kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>V</kbd>) a stiskni <kbd>Enter</kbd>.</li>
+<li>Zadej heslo (při psaní se nic nezobrazuje, to je v pořádku), stiskni <kbd>Enter</kbd> a na dotaz odpověz <strong>y</strong> (yes / ano).</li>
+</ol>
+<div class="admonition tip">
+<p class="admonition-title">Aktualizace</p>
+<p>Novou verzi nainstaluješ úplně stejně – stáhneš nový balíček a nainstaluješ ho přes starý. Nastavení zůstane.</p>
+</div>
+<hr />
+<h2 id="g-prvni-spusteni">První spuštění</h2>
+<ol>
+<li>Spusť Docházku.</li>
+<li>Zadej <strong>Název firmy</strong> (zobrazí se v záhlaví a v PDF). Později ho změníš tlačítkem <strong>Název firmy</strong>.</li>
+<li><strong>Zvol admin heslo</strong> a napiš ho ještě jednou pro kontrolu. Výchozí heslo neexistuje – bez něj nikdo nic neupraví, tak si ho dobře zapamatuj.</li>
+<li><strong>Linux (a Windows mimo portable):</strong> vyber <strong>složku pro data</strong>. Pokud má rozpis sdílet víc počítačů, vyber složku na síťovém disku. Změnit ji jde kdykoli tlačítkem <strong>Složka dat</strong>.</li>
+</ol>
+<h2 id="g-jak-vypada-okno">Jak vypadá okno</h2>
+<ul>
+<li><strong>Horní lišta:</strong> <strong>Složka dat</strong>, <strong>Název firmy</strong>, <strong>Barva</strong>, výběr <strong>Období</strong> (měsíc a rok), <strong>Legenda</strong>, <strong>Odemknout</strong>, <strong>Export PDF</strong>, <strong>Zaloha</strong>.</li>
+<li><strong>Záložky:</strong><ul>
+<li><strong>Docházka</strong> – samotný rozpis; každé oddělení má svou kartu,</li>
+<li><strong>Správa</strong> – oddělení a zaměstnanci,</li>
+<li><strong>Směny</strong> – druhy směn (zkratky, barvy, časy).</li>
+</ul>
+</li>
+<li><strong>Dole</strong> je stavový řádek – ukazuje, jestli jsi v režimu <strong>Pouze čtení</strong>, nebo přihlášený admin.</li>
+</ul>
+<h2 id="g-krok-1-prihlaseni-spravce">Krok 1: Přihlášení správce</h2>
+<ol>
+<li>Klikni na <strong>Odemknout</strong> v horní liště.</li>
+<li>Zadej admin heslo a klikni na <strong>Prihlasit</strong>.</li>
+<li>Dole se ukáže <em>Admin přihlášení</em> a tlačítko se změní na zámek pro odhlášení. Po skončení práce klikni znovu a potvrď odhlášení – program se vrátí do režimu <strong>Pouze čtení</strong>.</li>
+</ol>
+<h2 id="g-krok-2-oddeleni-a-zamestnanci">Krok 2: Oddělení a zaměstnanci</h2>
+<ol>
+<li>Přepni na záložku <strong>Správa</strong>.</li>
+<li>Klikni na <strong>+ Přidat oddělení</strong>, napiš název (např. <em>Pokladny</em>, <em>Sklad</em>) a ulož.</li>
+<li>Vyber kartu oddělení a klikni na <strong>+ Přidat zamestnance</strong>. Napiš jméno a příjmení a ulož. Opakuj pro všechny.</li>
+<li>Pořadí zaměstnanců změníš šipkami <strong>▲ / ▼</strong>, jméno opravíš tlačítkem <strong>Upravit</strong>, odebereš tlačítkem <strong>X Odebrat</strong>.</li>
+<li>Oddělení přejmenuješ tlačítkem <strong>Přejménovat</strong>, smažeš tlačítkem <strong>X Smazat oddělení</strong>.</li>
+</ol>
+<div class="admonition warning">
+<p class="admonition-title">Pozor při mazání</p>
+<p>Odebráním zaměstnance nebo smazáním oddělení se smaže i <strong>celá jeho docházka</strong>. Program se vždy zeptá – a před velkými změnami je dobré udělat zálohu (viz níže).</p>
+</div>
+<h2 id="g-krok-3-druhy-smen-volitelne">Krok 3: Druhy směn (volitelné)</h2>
+<p>Program má připravené směny:</p>
+<table>
+<thead>
+<tr>
+<th>Zkratka</th>
+<th>Směna</th>
+<th></th>
+<th>Zkratka</th>
+<th>Směna</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>R</strong></td>
+<td>Ranní (6:00–14:30)</td>
+<td></td>
+<td><strong>N/</strong></td>
+<td>Nemoc</td>
+</tr>
+<tr>
+<td><strong>O</strong></td>
+<td>Odpolední (14:00–22:30)</td>
+<td></td>
+<td><strong>SV</strong></td>
+<td>Svátek</td>
+</tr>
+<tr>
+<td><strong>N</strong></td>
+<td>Noční (22:00–6:30)</td>
+<td></td>
+<td><strong>SC</strong></td>
+<td>Sick day</td>
+</tr>
+<tr>
+<td><strong>V</strong></td>
+<td>Volno</td>
+<td></td>
+<td><strong>PP</strong></td>
+<td>Péče o člena rodiny</td>
+</tr>
+<tr>
+<td><strong>D</strong></td>
+<td>Dovolená</td>
+<td></td>
+<td><strong>HO</strong></td>
+<td>Home office</td>
+</tr>
+</tbody>
+</table>
+<p>Vlastní směnu (např. <em>12 h</em>, <em>Školení</em>) přidáš na záložce <strong>Směny</strong>:</p>
+<ol>
+<li>Klikni na <strong>+ Přidat směnu</strong>.</li>
+<li>Zadej <strong>Kód směny</strong> (krátký, max. 12 znaků – zobrazuje se v tabulce i v PDF), název, barvu a časy.</li>
+<li>Klikni na <strong>Uložit směnu</strong>. Existující směnu upravíš dvojklikem na řádek.</li>
+<li><strong>Obnovit výchozí</strong> vrátí chybějící výchozí směny (tvoje vlastní zůstanou).</li>
+</ol>
+<h2 id="g-krok-4-vyplneni-rozpisu">Krok 4: Vyplnění rozpisu</h2>
+<ol>
+<li>Přepni na záložku <strong>Docházka</strong> a vyber kartu oddělení.</li>
+<li>Nahoře v <strong>Období</strong> vyber měsíc a rok (šipkami <strong>◄ ►</strong> nebo kolečkem myši).</li>
+<li><strong>Klikni jednou na políčko</strong> (zaměstnanec × den). Otevře se rychlá nabídka směn – vyber směnu. Políčko se obarví.</li>
+<li>Chceš do políčka napsat cokoli jiného (např. <em>8–12</em>, <em>Inventura</em>)? <strong>Dvojklik</strong> na políčko → <strong>✏️ Vlastní text</strong>.</li>
+<li>Smazání: klikni na políčko → <strong>❌ Smazat</strong>.</li>
+</ol>
+<p>Víkendy a státní svátky jsou v tabulce barevně odlišené. Co znamenají barvy a zkratky, ukáže tlačítko <strong>Legenda</strong>.</p>
+<h3 id="g-hromadne-zadavani-cely-mesic-za-minutu">Hromadné zadávání – celý měsíc za minutu</h3>
+<p>Typicky: <em>„Jana má celý měsíc ranní ve všední dny“</em> nebo <em>„sudé týdny ranní, liché odpolední“</em>.</p>
+<ol>
+<li>Klikni na <strong>Hromadné zadávání</strong> (musíš být přihlášený admin).</li>
+<li>Vlevo zaškrtni <strong>zaměstnance</strong> (nebo <strong>Vybrat vse</strong>).</li>
+<li>Vyber <strong>Druh směny</strong>.</li>
+<li>Nastav rozsah <strong>Od:</strong> – <strong>Do:</strong>.</li>
+<li><strong>Dny v týdnu:</strong> zaškrtni dny, nebo použij rychlé volby <strong>Po-Pa</strong>, <strong>So-Ne</strong>, <strong>Vse</strong>.</li>
+<li><strong>Typ týdne:</strong> <strong>Všechny týdny</strong>, <strong>Jen SUDÉ týdny</strong>, nebo <strong>Jen LICHÉ týdny</strong> (pro střídání směn).</li>
+<li>Program ukáže, kolik dní se vyplní. Klikni na <strong>Pouzit hromadné</strong>.</li>
+</ol>
+<div class="admonition tip">
+<p class="admonition-title">Střídání směn</p>
+<p>Udělej hromadné zadání dvakrát: jednou <em>ranní – jen sudé týdny</em>, podruhé <em>odpolední – jen liché týdny</em>. Pak ručně dopiš dovolené.</p>
+</div>
+<h2 id="g-krok-5-tisk-a-pdf">Krok 5: Tisk a PDF</h2>
+<ol>
+<li>Vyber oddělení a období.</li>
+<li>Klikni na zelené tlačítko <strong>Export PDF</strong>.</li>
+<li>PDF se uloží do složky <strong>Stažené soubory</strong> a samo se otevře – můžeš ho vytisknout nebo poslat e-mailem.</li>
+</ol>
+<h2 id="g-zalohy">Zálohy</h2>
+<p>Klikni na <strong>Zaloha</strong>:</p>
+<ul>
+<li><strong>Exportovat zalohu (JSON)…</strong> – uloží všechna data do jednoho souboru. Dělej to aspoň jednou za měsíc a soubor si ulož jinam (flashka, cloud).</li>
+<li><strong>Importovat zalohu (JSON)…</strong> – obnoví data ze zálohy. <strong>Pozor: přepíše všechna aktuální data.</strong> Program se dvakrát zeptá.</li>
+<li><strong>Zmenit heslo admina…</strong> – změna hesla.</li>
+</ul>
+<h2 id="g-dochazka-pro-vic-pocitacu-sitovy-disk">Docházka pro víc počítačů (síťový disk)</h2>
+<ol>
+<li>Na jednom počítači nastav přes <strong>Složka dat</strong> složku na síťovém disku (např. <code>S:\Dochazka</code>).</li>
+<li>Na ostatních počítačích vyber stejnou složku.</li>
+<li>Všichni vidí stejný rozpis. Upravovat může kdokoli, kdo zná admin heslo.</li>
+</ol>
+<div class="admonition warning">
+<p class="admonition-title">Neupravujte stejný měsíc ve dvou oknech najednou</p>
+<p>Soubor se nezamyká. Když dva lidé současně upravují stejný měsíc, uloží se změny toho, kdo uložil později.</p>
+</div>
+<h2 id="g-barva-aplikace">Barva aplikace</h2>
+<p>Tlačítko <strong>Barva</strong> v horní liště – vyber barvu, která se ti líbí (třeba firemní). Použije se po restartu.</p>
+<h2 id="g-caste-otazky-a-potize">Časté otázky a potíže</h2>
+<p><strong>Zapomněl jsem admin heslo.</strong>
+Heslo nejde obejít. Pokud máš zálohu a znáš heslo, které platilo v době zálohy, obnov ji. Jinak se obrať na autora (kontakt dole na webu).</p>
+<p><strong>Nejde nic upravit.</strong>
+Jsi v režimu <strong>Pouze čtení</strong> – klikni na <strong>Odemknout</strong> a zadej heslo.</p>
+<p><strong>„Nelze zapsat do složky“ při exportu PDF.</strong>
+Program nemá práva do složky Stažené soubory. Vyber jinou složku v dialogu, který se objeví.</p>
+<p><strong>Rozpis se na druhém počítači neaktualizuje.</strong>
+Zkontroluj, že oba počítače mají přes <strong>Složka dat</strong> vybranou stejnou síťovou složku. Přepni období tam a zpět – načte se aktuální stav.</p>
+<h2 id="g-odinstalace">Odinstalace</h2>
+<ul>
+<li><strong>Windows:</strong> Start → Nastavení → Aplikace → Docházka → <strong>Odinstalovat</strong>. Soubor s daty <code>dochazka_data.json</code> zůstane – ulož si ho.</li>
+<li><strong>Linux:</strong> <code>sudo dnf remove dochazka</code> nebo <code>sudo apt remove dochazka</code>.</li>
+</ul></section>
+<div class="adv-sep"><span>Pro pokročilé – technické informace z GitHubu</span></div>
+<section class="doc" id="s0"><div class="doc-head"><h1>README</h1><a class="src-link" href="https://github.com/krovak1/dochazka-app/blob/HEAD/README.txt" target="_blank" rel="noopener">dochazka-app/README.txt ↗</a></div><pre class="plain">DOCHAZKA 2.2.3 - univerzalni dochazka (PyQt6 + PyInstaller)
+
+PRVNI SPUSTENI: zadate nazev firmy a admin heslo. Zadne vychozi heslo neexistuje.
+DATA (dochazka_data.json):
+  Windows: vedle Dochazka.exe (portable) / v instalacni slozce; jinak se zvoli slozka (config v %APPDATA%\dochazka).
+  Linux:   pri prvnim spusteni se vybere slozka (napr. sitovy disk), ulozi se do ~/.config/dochazka/config.json.
+  Zmena slozky: tlacitko &quot;Slozka dat&quot; v horni liste. Barva aplikace: tlacitko &quot;Barva&quot;.
+GITHUB:
+  ./upload_github.sh [nazev-repa]   -&gt; verejne repo + tag v2.2.3 -&gt; GitHub Actions (.github/workflows/build.yml) sestavi:
+    * Windows: Dochazka-Setup-X.exe (NSIS, instalace bez prav spravce) + Dochazka-Portable-X.exe
+    * Linux: deb, rpm, samostatna binarka
+    * Arch/Manjaro: .pkg.tar.zst (pacman -U); pro AUR je pripraven aur/PKGBUILD (dochazka-bin)
+LOKALNI BUILD: build_windows.bat / build_linux.sh. Spusteni ze zdroje: run.sh / run.bat.
+Souboj editace: soubor se nezamyka - neupravujte stejny mesic ve vice oknech soucasne.
+</pre></section>
+  </main>
+</div>
+<footer class="footer"><div class="footer-inner"><div>Marek Chromý · 2026</div><a href="../index.html">Všechny aplikace</a></div></footer>
+<script src="../data/apps.js"></script>
+<script src="../assets/donate.js"></script>
+<script>
+document.querySelectorAll('.doc pre').forEach(function(p){var b=document.createElement('button');b.className='cp';b.textContent='Kopírovat';b.onclick=function(){var t=p.innerText.replace(/Kopírovat$/,'').trim();(navigator.clipboard?navigator.clipboard.writeText(t):Promise.reject()).then(function(){b.textContent='Zkopírováno';setTimeout(function(){b.textContent='Kopírovat'},1500)},function(){})};p.appendChild(b)});
+var links=[].slice.call(document.querySelectorAll('#toc a'));
+var obs=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){links.forEach(function(l){l.classList.toggle('on',l.getAttribute('href')==='#'+e.target.id)})}})},{rootMargin:'-80px 0px -70% 0px'});
+links.forEach(function(l){var t=document.getElementById(l.getAttribute('href').slice(1));if(t)obs.observe(t)});
+</script>
+</body>
+</html>
