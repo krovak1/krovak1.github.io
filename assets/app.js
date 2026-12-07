@@ -162,7 +162,7 @@
       '<section class="hero fade-in">' +
       '<span class="pill"><span class="dot"></span>Open source · zdarma · česky</span>' +
       '<h1>Aplikace pro <span class="grad">Linux, Windows a Android</span></h1>' +
-      '<p class="lead">Přehrávač IPTV, převodník médií, tisk fotek, synchronizace cloudů, vlastní obchod s aplikacemi, nástroje pro síť i hry. Všechno od jednoho autora, bez reklam a sledování.</p>' +
+      '<p class="lead">Přehrávač IPTV, domácí kino z NASu, převodník médií, tisk fotek, synchronizace cloudů, vlastní obchod s aplikacemi, nástroje pro síť i hry. Všechno od jednoho autora, bez reklam a sledování.</p>' +
       '<div class="hero-cta"><a class="btn primary" href="#aplikace">' + ICONS.box + 'Prohlédnout aplikace</a><a class="btn" href="https://github.com/' + OWNER + '" target="_blank" rel="noopener">' + ICONS.gh + 'GitHub</a></div>' +
       '<div class="stats">' +
       '<div class="stat"><b>' + APPS.length + '</b><span>aplikací</span></div>' +

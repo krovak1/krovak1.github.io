@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Manuál – NetPanel · Marek Chromý – aplikace</title>
 <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
-<link rel="stylesheet" href="../assets/style.css">
+<link rel="stylesheet" href="../assets/style.css?v=20261207094648">
 <script>try{var t=localStorage.getItem('theme');if(t)document.documentElement.dataset.theme=t;else if(matchMedia('(prefers-color-scheme: light)').matches)document.documentElement.dataset.theme='light'}catch(e){}</script>
 <style>
 .m-wrap{display:grid;grid-template-columns:260px 1fr;gap:36px;max-width:1200px;margin:0 auto;padding:0 clamp(16px,4vw,40px)}
@@ -97,7 +97,7 @@ body{--c:#8b5cf6}
   <nav class="m-toc" id="toc"><a class="toc-main" href="#g">Návod krok za krokem</a><a class="toc-sub" href="#g-instalace">Instalace</a><a class="toc-sub" href="#g-jak-vypada-okno">Jak vypadá okno</a><a class="toc-sub" href="#g-hned-po-instalaci-linuxu-software-a-ovladace">Hned po instalaci Linuxu: Software a ovladače</a><a class="toc-sub" href="#g-pruvodce-pripojit-slozky-z-nasu-nebo-jineho-pocitace">Průvodce: připojit složky z NASu (nebo jiného počítače)</a><a class="toc-sub" href="#g-pruvodce-pripojit-dalsi-disk">Průvodce: připojit další disk</a><a class="toc-sub" href="#g-pruvodce-sdilet-slozku-do-site">Průvodce: sdílet složku do sítě</a><a class="toc-sub" href="#g-filmy-do-televize-dlna">Filmy do televize (DLNA)</a><a class="toc-sub" href="#g-sit-a-internet">Síť a internet</a><a class="toc-sub" href="#g-zarizeni-v-siti">Zařízení v síti</a><a class="toc-sub" href="#g-pro-pokrocile">Pro pokročilé</a><a class="toc-sub" href="#g-caste-otazky-a-potize">Časté otázky a potíže</a><a class="toc-sub" href="#g-odinstalace">Odinstalace</a><span class="toc-adv">Pro pokročilé</span><a class="toc-sub" href="#s0">README</a></nav>
   <main style="padding:0;max-width:none;min-width:0">
     <div class="m-head"><img src="../assets/icons/netpanel.png" alt="" onerror="this.remove()"><div><h1>Manuál – NetPanel</h1><p>Ovládací panel sítě pro Linux – NAS, Samba, DLNA, Wi‑Fi a doplňkový software srozumitelně.</p></div><a class="btn primary" href="../index.html#/app/netpanel/stahnout">Stáhnout</a></div>
-    <section class="doc guide" id="g"><div class="doc-head"><h1>Návod krok za krokem</h1><span class="src-link">aktualizováno 06. 12. 2026</span></div><p>NetPanel je <strong>ovládací panel pro Linux</strong>, který srozumitelně řeší věci, na které by jinak byl potřeba terminál:</p>
+    <section class="doc guide" id="g"><div class="doc-head"><h1>Návod krok za krokem</h1><span class="src-link">aktualizováno 07. 12. 2026</span></div><p>NetPanel je <strong>ovládací panel pro Linux</strong>, který srozumitelně řeší věci, na které by jinak byl potřeba terminál:</p>
 <ul>
 <li>připojit složky z <strong>NASu</strong> nebo jiného počítače, aby tam byly po každém zapnutí,</li>
 <li>připojit <strong>druhý disk</strong> (třeba z Windows),</li>
@@ -355,8 +355,8 @@ python3 src/netpanel.py --install-launcher   # zástupce v nabídce
   </main>
 </div>
 <footer class="footer"><div class="footer-inner"><div>Marek Chromý · 2026</div><a href="../index.html">Všechny aplikace</a></div></footer>
-<script src="../data/apps.js"></script>
-<script src="../assets/donate.js"></script>
+<script src="../data/apps.js?v=20261207094648"></script>
+<script src="../assets/donate.js?v=20261207094648"></script>
 <script>
 document.querySelectorAll('.doc pre').forEach(function(p){var b=document.createElement('button');b.className='cp';b.textContent='Kopírovat';b.onclick=function(){var t=p.innerText.replace(/Kopírovat$/,'').trim();(navigator.clipboard?navigator.clipboard.writeText(t):Promise.reject()).then(function(){b.textContent='Zkopírováno';setTimeout(function(){b.textContent='Kopírovat'},1500)},function(){})};p.appendChild(b)});
 var links=[].slice.call(document.querySelectorAll('#toc a'));

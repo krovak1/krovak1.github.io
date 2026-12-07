@@ -1,4 +1,4 @@
-window.SITE = {"owner": "krovak1", "author": "Marek Chromý", "site_title": "Marek Chromý – aplikace", "contact_email": "marekchromy@seznam.cz", "categories": {"media": "Multimédia", "cloud": "Cloud a synchronizace", "system": "Linux a systém", "work": "Práce a firma", "games": "Hry"}, "donate": {"account": "1945649073/0800", "bank": "Česká spořitelna", "iban": "CZ2408000000001945649073", "bic": "GIBACZPX", "message": "Podpora aplikací", "qr": "assets/qr-platba.svg"}, "generated": "2026-12-06T09:33"};
+window.SITE = {"owner": "krovak1", "author": "Marek Chromý", "site_title": "Marek Chromý – aplikace", "contact_email": "marekchromy@seznam.cz", "categories": {"media": "Multimédia", "cloud": "Cloud a synchronizace", "system": "Linux a systém", "work": "Práce a firma", "games": "Hry"}, "donate": {"account": "1945649073/0800", "bank": "Česká spořitelna", "iban": "CZ2408000000001945649073", "bic": "GIBACZPX", "message": "Podpora aplikací", "qr": "assets/qr-platba.svg"}, "generated": "2026-12-07T09:46"};
 window.APPS = [
  {
   "id": "tvwatch",
@@ -46,6 +46,54 @@ window.APPS = [
   "shots": [],
   "updated": "2026-12-05T09:23:28+01:00",
   "manual": "manual/tvwatch.html"
+ },
+ {
+  "id": "kinosal",
+  "name": "Kinosál",
+  "tagline": "Domácí kino ve stylu Infuse – filmy a seriály z NASu s plakáty, popisy a herci. PC i Android.",
+  "category": "media",
+  "platforms": [
+   "linux",
+   "windows",
+   "android"
+  ],
+  "color": "#ff8a1f",
+  "repos": [
+   {
+    "repo": "kinosal",
+    "label": "Desktop (Linux, Windows)",
+    "tag": "v1.6.0",
+    "updated": "2026-12-07T07:24:40+01:00"
+   },
+   {
+    "repo": "kinosal-android",
+    "label": "Android, Android TV",
+    "tag": "v1.6.0",
+    "updated": "2026-12-07T07:47:25+01:00"
+   }
+  ],
+  "features": [
+   "Filmy a seriály ze Samba serveru (NAS, sdílená složka ve Windows)",
+   "Sám rozpozná tituly a stáhne plakáty, popisy, herce a názvy dílů z TMDB",
+   "Domů: Pokračovat ve sledování, Další díly, Nově přidané",
+   "Přehrávač přímo v okně – MKV, HEVC, 4K, HDR, DTS, titulky, mini přehrávač",
+   "Řazení, filtry (nezhlédnuté, rozkoukané), stránka herce, oprava a úprava metadat",
+   "Android: hledání serverů v síti, Chromecast, obraz v obraze, stahování do telefonu, sdílený průběh s PC"
+  ],
+  "tech": [
+   "Python",
+   "PyQt6",
+   "libmpv",
+   "Kotlin",
+   "Jetpack Compose",
+   "LibVLC",
+   "TMDB"
+  ],
+  "iconPath": "assets/icons/kinosal.svg",
+  "icon2Path": "",
+  "shots": [],
+  "updated": "2026-12-07T07:47:25+01:00",
+  "manual": "manual/kinosal.html"
  },
  {
   "id": "mediaforge",
