@@ -207,6 +207,11 @@
       '<section class="panel fade-in" style="--c:' + a.color + '"><h2>Co umí</h2><ul class="feat">' + a.features.map(function (f) { return '<li>' + esc(f) + '</li>'; }).join('') + '</ul></section>' +
       (a.shots && a.shots.length ? '<section class="panel fade-in"><h2>Snímky obrazovky</h2><div class="shots">' + a.shots.map(function (s) { return '<figure data-full="' + esc(s.src) + '"><img src="' + esc(s.src) + '" alt="' + esc(s.caption) + '" loading="lazy"><figcaption>' + esc(s.caption) + '</figcaption></figure>'; }).join('') + '</div></section>' : '') +
       '<section class="panel fade-in" id="stahnout" style="--c:' + a.color + '"><h2>' + ICONS.down + 'Stažení</h2>' +
+      (a.platforms.indexOf('windows') >= 0 ? '<div class="av-note"><b>⚠ Windows: antivirus může hlásit falešný poplach</b>' +
+        '<span>Aplikace nemá placený podpisový certifikát a je nová, proto ji Windows Defender nebo jiný antivirus může zablokovat či označit jako hrozbu. ' +
+        'Je bezpečná: celý kód je veřejný na GitHubu a instalátor sestavuje automaticky GitHub přímo z tohoto kódu. ' +
+        'Stačí kliknout na <b>Další informace → Přesto spustit</b>, případně soubor obnovit z karantény.</span>' +
+        (a.manual ? '<a href="' + a.manual + '#g-antivirus">Proč se to děje a jak to vyřešit →</a>' : '') + '</div>' : '') +
       a.repos.map(function (r) { return '<div class="dl-repo" data-repo="' + r.repo + '"><div class="dl-head"><b>' + esc(r.label) + '</b><span class="ver" data-v>' + esc(r.tag || '') + '</span></div><div class="dl-body"><div class="loading"><span class="spin"></span>Načítám soubory z GitHubu…</div></div></div>'; }).join('') +
       '</section></div>' +
       '<aside>' +

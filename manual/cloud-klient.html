@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Manuál – OneDrive a pCloud Klient · Marek Chromý – aplikace</title>
 <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
-<link rel="stylesheet" href="../assets/style.css?v=20261208232153">
+<link rel="stylesheet" href="../assets/style.css?v=20261208232506">
 <script>try{var t=localStorage.getItem('theme');if(t)document.documentElement.dataset.theme=t;else if(matchMedia('(prefers-color-scheme: light)').matches)document.documentElement.dataset.theme='light'}catch(e){}</script>
 <style>
 .m-wrap{display:grid;grid-template-columns:260px 1fr;gap:36px;max-width:1200px;margin:0 auto;padding:0 clamp(16px,4vw,40px)}
@@ -138,6 +138,37 @@ body{--c:#3b82f6}
 <p class="admonition-title">Windows: dvě volitelné části</p>
 <p>Instalátor nabízí <strong>Menu pravého tlačítka</strong> (sdílený odkaz) a <strong>Overlay ikony stavu</strong> (zelená fajfka u synchronizovaných souborů). Nech obě zaškrtnuté. Overlay ikony se ukážou po restartu Průzkumníka (nebo počítače).</p>
 </div>
+<h3 id="g-antivirus">Antivirus hlásí hrozbu? Jde o falešný poplach</h3>
+<div class="admonition warning">
+<p class="admonition-title">Antivirus může aplikaci OneDrive a pCloud Klient označit jako nebezpečnou</p>
+<p>Windows Defender, SmartScreen, Avast, AVG, ESET, Norton a další antiviry občas soubor <code>.exe</code> zablokují, přesunou do karantény nebo napíšou, že jde o virus nebo <em>„neznámou hrozbu“</em> (např. <code>Trojan:Win32/Wacatac</code>, <code>Win32:Malware-gen</code>, <code>Gen:Variant…</code>). Jde o <strong>falešný poplach</strong> – antivirus soubor nezná, a tak ho preventivně označí za podezřelý.</p>
+</div>
+<p><strong>Proč to antivirus dělá:</strong></p>
+<ul>
+<li><strong>Program není podepsaný drahým certifikátem.</strong> Firmy platí za podpisový certifikát stovky eur ročně. U aplikací od nezávislých autorů zdarma podpis chybí, a Windows proto ukáže varování <em>„Neznámý vydavatel“</em>.</li>
+<li><strong>Program je nový a málo stahovaný.</strong> Antiviry hodnotí soubory i podle toho, kolik lidí je už použilo. Novou verzi zatím nikdo „neschválil“.</li>
+<li><strong>Program je zabalený do jednoho souboru nebo instalátoru.</strong> Aplikace jsou zabalené nástroji PyInstaller, NSIS, Electron nebo Godot a rozbalí se až při spuštění. Stejné nástroje občas používají i škodlivé programy, a antiviry proto někdy podezírají vše, co je takto zabalené.</li>
+</ul>
+<p><strong>Proč je aplikace bezpečná:</strong></p>
+<ul>
+<li><strong>Celý zdrojový kód je veřejný na GitHubu</strong> – kdokoli si může přečíst, co program dělá. Nic se neskrývá.</li>
+<li><strong>Instalátor sestavuje automaticky GitHub</strong> (GitHub Actions) přímo z veřejného kódu. Do souboru nemůže nic „přimíchat“ ani autor – co je ke stažení, odpovídá kódu, který vidíš.</li>
+<li><strong>Bez reklam, sledování a sběru dat.</strong> Aplikace nic neposílá autorovi. Připojuje se jen tam, kam má (např. k tvému cloudu nebo filmové databázi).</li>
+<li><strong>Stahuj jen z tohoto webu nebo ze stránky Releases na GitHubu</strong> (<code>github.com/krovak1</code>). Kopie z jiných webů mohou být upravené.</li>
+</ul>
+<p><strong>Chceš si to ověřit sám?</strong> Otevři <strong>virustotal.com</strong>, přetáhni tam stažený soubor a uvidíš výsledek desítek antivirů najednou. U falešného poplachu soubor označí jen pár méně známých antivirů s obecným názvem typu <em>Generic</em>, <em>ML</em> nebo <em>Heur</em> (= „podezřelé podle odhadu“), velká většina žádnou hrozbu nenajde.</p>
+<p><strong>Co dělat, když antivirus soubor zablokuje:</strong></p>
+<ol>
+<li><strong>Modré okno „Systém Windows ochránil váš počítač“</strong> (SmartScreen): klikni na <strong>Další informace</strong> → <strong>Přesto spustit</strong>.</li>
+<li><strong>Windows Defender soubor smazal / dal do karantény:</strong> otevři <strong>Start → Zabezpečení Windows → Ochrana před viry a hrozbami → Historie ochrany</strong>, klikni na záznam se souborem a vyber <strong>Akce → Obnovit</strong> (nebo <strong>Povolit na zařízení</strong>).</li>
+<li><strong>Jiný antivirus</strong> (Avast, AVG, ESET…): otevři antivirus → <strong>Karanténa</strong> (Virová truhla) → vyber soubor → <strong>Obnovit a přidat výjimku</strong>.</li>
+<li>Pokud se to opakuje u každé aktualizace, přidej výjimku pro složku programu: <strong>Zabezpečení Windows → Ochrana před viry a hrozbami → Spravovat nastavení → Vyloučení → Přidat vyloučení → Složka</strong> (složka, kam se aplikace nainstalovala, obvykle v <code>C:\Program Files</code> nebo <code>C:\Users\Jméno\AppData\Local\Programs</code>).</li>
+</ol>
+<div class="admonition tip">
+<p class="admonition-title">Pomoz ostatním</p>
+<p>Falešný poplach můžeš nahlásit Microsoftu na stránce <strong>microsoft.com/wdsi/filesubmission</strong> (<em>Submit a file → Incorrectly detected</em>). Po kontrole soubor do pár dní odblokují pro všechny. Stejný formulář mají i Avast, AVG a ESET.</p>
+</div>
+<p>Pokud si nejsi jistý, nic nespouštěj a napiš autorovi (kontakt je dole na webu) – rád to vysvětlí.</p>
 <h3 id="g-instalace-v-linuxu">Instalace v Linuxu</h3>
 <p><strong>Nejjednodušší cesta – dvojklikem:</strong></p>
 <ol>
@@ -691,8 +722,8 @@ po částech, výběr složek, ochrana proti hromadnému mazání, historie a pr
   </main>
 </div>
 <footer class="footer"><div class="footer-inner"><div>Marek Chromý · 2026</div><a href="../index.html">Všechny aplikace</a></div></footer>
-<script src="../data/apps.js?v=20261208232153"></script>
-<script src="../assets/donate.js?v=20261208232153"></script>
+<script src="../data/apps.js?v=20261208232506"></script>
+<script src="../assets/donate.js?v=20261208232506"></script>
 <script>
 document.querySelectorAll('.doc pre').forEach(function(p){var b=document.createElement('button');b.className='cp';b.textContent='Kopírovat';b.onclick=function(){var t=p.innerText.replace(/Kopírovat$/,'').trim();(navigator.clipboard?navigator.clipboard.writeText(t):Promise.reject()).then(function(){b.textContent='Zkopírováno';setTimeout(function(){b.textContent='Kopírovat'},1500)},function(){})};p.appendChild(b)});
 var links=[].slice.call(document.querySelectorAll('#toc a'));
