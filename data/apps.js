@@ -1,4 +1,4 @@
-window.SITE = {"owner": "krovak1", "author": "Marek Chromý", "site_title": "Marek Chromý – aplikace", "contact_email": "marekchromy@seznam.cz", "categories": {"media": "Multimédia", "cloud": "Cloud a synchronizace", "system": "Linux a systém", "work": "Práce a firma", "games": "Hry"}, "donate": {"account": "1945649073/0800", "bank": "Česká spořitelna", "iban": "CZ2408000000001945649073", "bic": "GIBACZPX", "message": "Podpora aplikací", "qr": "assets/qr-platba.svg"}, "generated": "2026-12-07T09:46"};
+window.SITE = {"owner": "krovak1", "author": "Marek Chromý", "site_title": "Marek Chromý – aplikace", "contact_email": "marekchromy@seznam.cz", "categories": {"media": "Multimédia", "cloud": "Cloud a synchronizace", "system": "Linux a systém", "work": "Práce a firma", "games": "Hry"}, "donate": {"account": "1945649073/0800", "bank": "Česká spořitelna", "iban": "CZ2408000000001945649073", "bic": "GIBACZPX", "message": "Podpora aplikací", "qr": "assets/qr-platba.svg"}, "generated": "2026-12-08T23:21"};
 window.APPS = [
  {
   "id": "tvwatch",
@@ -62,14 +62,14 @@ window.APPS = [
    {
     "repo": "kinosal",
     "label": "Desktop (Linux, Windows)",
-    "tag": "v1.6.0",
-    "updated": "2026-12-07T07:24:40+01:00"
+    "tag": "v1.6.1",
+    "updated": "2026-12-08T21:25:15+01:00"
    },
    {
     "repo": "kinosal-android",
     "label": "Android, Android TV",
-    "tag": "v1.6.0",
-    "updated": "2026-12-07T07:47:25+01:00"
+    "tag": "v1.6.2",
+    "updated": "2026-12-07T22:04:54+01:00"
    }
   ],
   "features": [
@@ -92,7 +92,7 @@ window.APPS = [
   "iconPath": "assets/icons/kinosal.svg",
   "icon2Path": "",
   "shots": [],
-  "updated": "2026-12-07T07:47:25+01:00",
+  "updated": "2026-12-08T21:25:15+01:00",
   "manual": "manual/kinosal.html"
  },
  {
@@ -267,8 +267,8 @@ window.APPS = [
    {
     "repo": "linuxstore",
     "label": "Linux Store + WinStore",
-    "tag": "v1.3.0",
-    "updated": "2026-12-04T17:06:52+01:00"
+    "tag": "v1.3.1",
+    "updated": "2026-12-08T21:12:13+01:00"
    }
   ],
   "features": [
@@ -289,7 +289,7 @@ window.APPS = [
   "iconPath": "assets/icons/linuxstore.svg",
   "icon2Path": "",
   "shots": [],
-  "updated": "2026-12-04T17:06:52+01:00",
+  "updated": "2026-12-08T21:12:13+01:00",
   "manual": "manual/linuxstore.html"
  },
  {
@@ -416,14 +416,14 @@ window.APPS = [
    {
     "repo": "pruvodka-generic",
     "label": "Desktop (Linux, Windows)",
-    "tag": "v3.1",
-    "updated": "2026-12-06T05:58:59+01:00"
+    "tag": "v3.2",
+    "updated": "2026-12-08T20:07:18+01:00"
    },
    {
     "repo": "pruvodka-android",
     "label": "Android",
-    "tag": "v1.0.6",
-    "updated": "2026-12-05T20:49:41+01:00"
+    "tag": "1.0.8",
+    "updated": "2026-12-08T22:18:40+01:00"
    }
   ],
   "features": [
@@ -442,8 +442,46 @@ window.APPS = [
   "iconPath": "assets/icons/pruvodka.png",
   "icon2Path": "",
   "shots": [],
-  "updated": "2026-12-06T05:58:59+01:00",
+  "updated": "2026-12-08T22:18:40+01:00",
   "manual": "manual/pruvodka.html"
+ },
+ {
+  "id": "herna",
+  "name": "Herna",
+  "tagline": "Windows hry na Linuxu přes Proton-GE – přetáhni instalátor nebo ISO a hraj. Lutris bez složitostí.",
+  "category": "games",
+  "platforms": [
+   "linux"
+  ],
+  "color": "#5a6cf3",
+  "repos": [
+   {
+    "repo": "herna",
+    "label": "Linux (Fedora, Kubuntu, Arch)",
+    "tag": "v1.1.0",
+    "updated": "2026-12-08T23:03:56+01:00"
+   }
+  ],
+  "features": [
+   "Přetáhni instalátor (.exe/.msi), ISO nebo složku – nebo vlož disk do mechaniky",
+   "Obal, popis a žánr ze Steamu + hodnocení ProtonDB",
+   "Doporučí verzi Protonu, Proton-GE stáhne sám",
+   "ISO připojí bez hesla jako mechaniku D:, výměna disků u vícediskových her",
+   "Po instalaci sám najde spouštěcí soubor a vytvoří ikonu v nabídce Start",
+   "Knihovna s herním časem, DXVK/esync/fsync/NVAPI, MangoHud, GameMode, winetricks"
+  ],
+  "tech": [
+   "Python",
+   "PyQt6",
+   "Proton-GE",
+   "umu-launcher",
+   "udisks2"
+  ],
+  "iconPath": "assets/icons/herna.svg",
+  "icon2Path": "",
+  "shots": [],
+  "updated": "2026-12-08T23:03:56+01:00",
+  "manual": "manual/herna.html"
  },
  {
   "id": "alchymie",
