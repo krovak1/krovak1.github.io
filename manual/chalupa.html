@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Manuál – Léto na chalupě · Marek Chromý – aplikace</title>
 <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
-<link rel="stylesheet" href="../assets/style.css?v=20261209090737">
+<link rel="stylesheet" href="../assets/style.css?v=20261209195351">
 <script>try{var t=localStorage.getItem('theme');if(t)document.documentElement.dataset.theme=t;else if(matchMedia('(prefers-color-scheme: light)').matches)document.documentElement.dataset.theme='light'}catch(e){}</script>
 <style>
 .m-wrap{display:grid;grid-template-columns:260px 1fr;gap:36px;max-width:1200px;margin:0 auto;padding:0 clamp(16px,4vw,40px)}
@@ -94,11 +94,11 @@ body{--c:#d97706}
   </nav>
 </header>
 <div class="m-wrap">
-  <nav class="m-toc" id="toc"><a class="toc-main" href="#g">Návod krok za krokem</a><a class="toc-sub" href="#g-instalace">Instalace</a><a class="toc-sub" href="#g-ovladani">Ovládání</a><a class="toc-sub" href="#g-jak-hrat-tipy-pro-zacatecniky">Jak hrát – tipy pro začátečníky</a><a class="toc-sub" href="#g-navod-spoiler">Návod (spoiler)</a><a class="toc-sub" href="#g-caste-otazky-a-potize">Časté otázky a potíže</a><a class="toc-sub" href="#g-odinstalace">Odinstalace</a><span class="toc-adv">Pro pokročilé</span><a class="toc-sub" href="#s0">README</a></nav>
+  <nav class="m-toc" id="toc"><a class="toc-main" href="#g">Návod krok za krokem</a><a class="toc-sub" href="#g-instalace">Instalace</a><a class="toc-sub" href="#g-uvodni-menu">Úvodní menu</a><a class="toc-sub" href="#g-ovladani">Ovládání</a><a class="toc-sub" href="#g-jak-hrat-tipy-pro-zacatecniky">Jak hrát – tipy pro začátečníky</a><a class="toc-sub" href="#g-navod-spoiler">Návod (spoiler)</a><a class="toc-sub" href="#g-caste-otazky-a-potize">Časté otázky a potíže</a><a class="toc-sub" href="#g-odinstalace">Odinstalace</a><span class="toc-adv">Pro pokročilé</span><a class="toc-sub" href="#s0">README</a></nav>
   <main style="padding:0;max-width:none;min-width:0">
-    <div class="m-head"><img src="../assets/icons/chalupa.png" alt="" onerror="this.remove()"><div><h1>Manuál – Léto na chalupě</h1><p>Detektivní point-and-click adventura s černým humorem z jižní Moravy. Tři akty, tři konce.</p></div><a class="btn primary" href="../index.html#/app/chalupa/stahnout">Stáhnout</a></div>
+    <div class="m-head"><img src="../assets/icons/chalupa.png" alt="" onerror="this.remove()"><div><h1>Manuál – Léto na chalupě</h1><p>Detektivní point-and-click adventura s černým humorem z jižní Moravy. Čtyři akty, tři konce + jeden skrytý.</p></div><a class="btn primary" href="../index.html#/app/chalupa/stahnout">Stáhnout</a></div>
     <section class="doc guide" id="g"><div class="doc-head"><h1>Návod krok za krokem</h1><span class="src-link">aktualizováno 09. 12. 2026</span></div><p>Detektivní <strong>point-and-click adventura</strong> s černým humorem z jižní Moravy, ve stylu starých českých adventur. Jako <strong>inspektor Venda</strong> přijíždíš na podezřele dokonalou farmu <strong>Zlatý Klas</strong>, kde se dějí divné věci. Prohledáváš místa, sbíráš a kombinuješ předměty, mluvíš s postavami a skládáš dohromady, co se tu doopravdy děje.</p>
-<p>Hra má <strong>tři akty</strong>, <strong>tři různé konce</strong> a <strong>český dabing</strong>.</p>
+<p>Hra má <strong>čtyři akty</strong>, <strong>třináct místností</strong> (od dvora a stodoly přes hospodu až po kapličku a větrný mlýn), <strong>tři konce + jeden skrytý</strong> a <strong>český dabing</strong>. Od verze 2.0 je v ní i úvodní menu, animované intro a závěrečné titulky a tlačítko <strong>Nápověda</strong>, když se zasekneš.</p>
 <h2 id="g-instalace">Instalace</h2>
 <h3 id="g-kde-aplikaci-stahnout">Kde aplikaci stáhnout</h3>
 <ol>
@@ -195,6 +195,15 @@ body{--c:#d97706}
 <p>Novější verzi nainstaluješ stejným postupem přes tu starou. Tvoje data a nastavení zůstanou.</p>
 </div>
 <hr />
+<h2 id="g-uvodni-menu">Úvodní menu</h2>
+<p>Po spuštění hry se objeví menu:</p>
+<ul>
+<li><strong>Nová hra</strong> – začne příběh od začátku (s úvodním intrem, které přeskočíš kliknutím).</li>
+<li><strong>Načíst uloženou hru</strong> – pokračuje tam, kde jsi skončil.</li>
+<li><strong>Nastavení</strong> – <strong>Mluvené hlasy (dabing)</strong> zapnout/vypnout a <strong>Celá obrazovka</strong>.</li>
+<li><strong>O hře</strong>.</li>
+</ul>
+<p>Během hraní se do menu dostaneš klávesou <kbd>Esc</kbd>; tlačítkem <strong>Zpět do hry</strong> se vrátíš.</p>
 <h2 id="g-ovladani">Ovládání</h2>
 <h3 id="g-na-pocitaci-mys">Na počítači (myš)</h3>
 <table>
@@ -240,9 +249,10 @@ body{--c:#d97706}
 <li><strong>Klepnutí</strong> = jít / použít.</li>
 <li>Vpravo dole je tlačítko <strong>Prohlédnout</strong> – zapni ho (<strong>Prohlédnout: ANO</strong>) a další klepnutí bude prohlížet místo použití. Nahrazuje pravé tlačítko myši.</li>
 </ul>
-<h3 id="g-tlacitka-vpravo-dole">Tlačítka vpravo dole</h3>
+<h3 id="g-tlacitka-na-obrazovce">Tlačítka na obrazovce</h3>
 <ul>
-<li><strong>Uložit</strong> – uloží rozehranou hru.</li>
+<li><strong>Nápověda</strong> – když nevíš kudy kam, dostaneš radu k tomu, co máš zrovna udělat (nic neprozradí víc, než je potřeba).</li>
+<li><strong>Uložit</strong> – uloží rozehranou hru (<em>Hra uložena.</em>).</li>
 <li><strong>Načíst</strong> – nahraje uloženou hru.</li>
 <li><strong>Hlas</strong> – zapíná a vypíná dabing (<strong>Hlas: ano / ne</strong>).</li>
 </ul>
@@ -256,7 +266,11 @@ body{--c:#d97706}
 </ol>
 <div class="admonition tip">
 <p class="admonition-title">Postavy ti radí</p>
-<p>Ve druhém aktu je pořadí úkolů volné. Když nevíš, co dál, zeptej se postav – hlavně <strong>Vrány</strong>.</p>
+<p>Ve druhém aktu je pořadí úkolů volné. Když nevíš, co dál, zeptej se postav – hlavně <strong>Vrány</strong> – nebo klikni na <strong>Nápověda</strong>.</p>
+</div>
+<div class="admonition note">
+<p class="admonition-title">Čtvrtý akt – Za humny</p>
+<p>Za dvorem vede <strong>polní cesta Za humna</strong>. Otevře se, jakmile ve stodole odhalíš skutečná hesla. Čeká tam rozcestí se strašákem, kaplička se zvířecím hřbitůvkem, Ludvův sklípek a <strong>větrný mlýn</strong> – a odpověď na otázku, komu farma doopravdy slouží.</p>
 </div>
 <h2 id="g-navod-spoiler">Návod (spoiler)</h2>
 <p>Zkus to nejdřív sám! Pokud jsi úplně zaseklý, rozklikni:</p>
@@ -280,12 +294,27 @@ body{--c:#d97706}
 </ul>
 </details>
 <details>
-<summary><b>Akt III – valná hromada</b></summary>
-<p>Když splníš všechno z druhého aktu, na dvoře se objeví <strong>Bonifác</strong>. Pak následuje <strong>valná hromada</strong>. Podle toho, co v ní řekneš, uvidíš jeden ze tří konců: <strong>pravda</strong>, <strong>dohoda</strong>, nebo <strong>kariéra</strong>. Ulož si hru před ní a vyzkoušej všechny.</p>
+<summary><b>Akt IV – Za humny (polní cesta ze dvora)</b></summary>
+<ol>
+<li><strong>Rozcestí:</strong> strašák má v kapse <strong>olejničku</strong> – vezmi si ji.</li>
+<li><strong>Kaplička a hřbitůvek:</strong> vrzající <strong>kůlnu</strong> namaž olejničkou a otevři ji, vezmi <strong>rýč</strong>. Promluv si s hrobníkem <strong>Cyrilem</strong>.</li>
+<li><strong>Ludvův hrob</strong> je jen shora čerstvý – vykopej ho rýčem a najdeš <strong>rezavý klíč</strong>.</li>
+<li>V kapličce pod <strong>věčným světlem</strong> leží <strong>Cyrilův lístek</strong>.</li>
+<li><strong>Sklípek</strong> (z rozcestí) odemkni klíčem. <strong>Ludvův sud</strong> má falešné dno – postupuj podle lístku („třikrát na bílé, jednou na červené“) a získáš <strong>Sedm přikázání</strong>.</li>
+<li><strong>Větrný mlýn:</strong> uvnitř nejdřív olejničkou namaž <strong>páku brzdy</strong>, pak rýčem odsuň <strong>těžký kámen</strong> na podlaze – pod ním je <strong>Kniha jízd</strong>.</li>
+</ol>
+</details>
+<details>
+<summary><b>Finále – valná hromada a konce</b></summary>
+<p>Když máš všechno ze druhého aktu a k tomu <strong>Sedm přikázání</strong> a <strong>Knihu jízd</strong>, na dvoře čeká <strong>Bonifác</strong>. Pak následuje <strong>valná hromada</strong>. Podle toho, co v ní řekneš, uvidíš jeden ze tří konců – <strong>Pravda</strong>, <strong>Dohoda</strong>, nebo <strong>Kariéra</strong> – každý s vlastním outrem a titulky. Po získání Knihy jízd je k dispozici i <strong>skrytý čtvrtý konec „Mlýn stojí“</strong>. Ulož si hru před valnou hromadou a vyzkoušej všechny.</p>
 </details>
 <h2 id="g-caste-otazky-a-potize">Časté otázky a potíže</h2>
 <p><strong>Nejde zvuk / dabing.</strong>
 Zkontroluj tlačítko <strong>Hlas</strong> vpravo dole (musí být <em>Hlas: ano</em>) a hlasitost systému.</p>
+<p><strong>Některé repliky ve 4. aktu nemluví.</strong>
+Nové texty ve verzi 2.0 zatím nemají nahraný dabing. Zobrazí se jako text, případně je přečte český hlas systému.</p>
+<p><strong>Zasekl jsem se.</strong>
+Klikni na <strong>Nápověda</strong>. Pořád nic? Rozklikni návod výše.</p>
 <p><strong>Na telefonu nejde nic prohlédnout.</strong>
 Zapni tlačítko <strong>Prohlédnout</strong> vpravo dole.</p>
 <p><strong>Kde jsou uložené hry?</strong>
@@ -293,7 +322,7 @@ Ve složce s daty hry ve tvém profilu. Při odinstalaci se mohou smazat.</p>
 <h2 id="g-odinstalace">Odinstalace</h2>
 <ul>
 <li><strong>Windows:</strong> Start → Nastavení → Aplikace → Léto na chalupě → <strong>Odinstalovat</strong>. ZIP verzi stačí smazat.</li>
-<li><strong>Linux:</strong> <code>sudo dnf remove chalupa</code> nebo <code>sudo apt remove chalupa</code>.</li>
+<li><strong>Linux:</strong> <code>sudo dnf remove chalupa</code> (Fedora, openSUSE) nebo <code>sudo apt remove chalupa</code> (Debian, Ubuntu).</li>
 <li><strong>Android:</strong> podrž prst na ikoně → <strong>Odinstalovat</strong>.</li>
 </ul></section>
 <div class="adv-sep"><span>Pro pokročilé – technické informace z GitHubu</span></div>
@@ -306,8 +335,8 @@ Ve složce s daty hry ve tvém profilu. Při odinstalaci se mohou smazat.</p>
 - <strong>Debian / Ubuntu:</strong> <code>sudo apt install ./chalupa_&lt;verze&gt;_amd64.deb</code>
 - <strong>Fedora / openSUSE:</strong> <code>sudo dnf install ./chalupa-&lt;verze&gt;-1.x86_64.rpm</code></p>
 <h2 id="s0-vydani-nove-verze">Vydání nové verze</h2>
-<p><code>git tag v1.0.0 &amp;&amp; git push origin v1.0.0</code> – GitHub Actions (<code>.github/workflows/release.yml</code>) hru exportuje a na Releases nahraje EXE, instalátor, DEB a RPM.
-Lokálně: <code>VERSION=1.0.0 GODOT=/cesta/k/godot ./packaging/build_all.sh</code> (Godot 4.3 + export šablony).</p>
+<p><code>git tag v2.0.0 &amp;&amp; git push origin v2.0.0</code> – GitHub Actions (<code>.github/workflows/release.yml</code>) hru exportuje a na Releases nahraje EXE, instalátor, DEB a RPM.
+Lokálně: <code>VERSION=2.0.0 GODOT=/cesta/k/godot ./packaging/build_all.sh</code> (Godot 4.3 + export šablony).</p>
 <p>Open-source detektivní point-and-click adventura v Godot 4.3+ (GDScript), volně inspirovaná
 knihou Farma zvířat. Příběh, postavy, grafika i texty jsou původní. Osnova: <code>docs/PRIBEH.md</code>. Grafika se generuje skripty v <code>tools/artgen/</code> (Python + Pillow + numpy: <code>python3 dvorek.py</code>, <code>python3 sprites.py</code>)
 do složky <code>art/</code>. Všechny tři místnosti jsou malované.</p>
@@ -351,19 +380,29 @@ ho vypíná. <code>&lt;id&gt;</code> = prvních 10 znaků md5 z „postava|text�
 <ol>
 <li>Nainstaluj Godot 4.3+ (standardní verze) a export šablony (Editor &gt; Manage Export Templates &gt; Download), otevři projekt jednou v editoru (naimportuje obrázky a zvuky).</li>
 <li>Export hry do jednoho souboru: <code>GODOT=/cesta/k/godot ./packaging/export.sh</code> (nebo v editoru Projekt &gt; Exportovat &gt; Linux, cíl <code>build/chalupa.x86_64</code>).</li>
-<li><code>VERSION=1.0.0 ./packaging/build_deb.sh</code> (potřebuje <code>dpkg-deb</code>; na Fedoře <code>sudo dnf install dpkg</code>) -&gt; <code>build/chalupa_1.0.0_amd64.deb</code></li>
-<li><code>VERSION=1.0.0 ./packaging/build_rpm.sh</code> (potřebuje <code>sudo dnf install rpm-build</code>) -&gt; <code>build/chalupa-1.0.0-1.x86_64.rpm</code>
-Instalace: <code>sudo dnf install ./build/chalupa-1.0.0-1.x86_64.rpm</code> nebo <code>sudo apt install ./build/chalupa_1.0.0_amd64.deb</code>. Spuštění: <code>chalupa</code> nebo ikona v menu.</li>
+<li><code>VERSION=2.0.0 ./packaging/build_deb.sh</code> (potřebuje <code>dpkg-deb</code>; na Fedoře <code>sudo dnf install dpkg</code>) -&gt; <code>build/chalupa_2.0.0_amd64.deb</code></li>
+<li><code>VERSION=2.0.0 ./packaging/build_rpm.sh</code> (potřebuje <code>sudo dnf install rpm-build</code>) -&gt; <code>build/chalupa-2.0.0-1.x86_64.rpm</code>
+Instalace: <code>sudo dnf install ./build/chalupa-2.0.0-1.x86_64.rpm</code> nebo <code>sudo apt install ./build/chalupa_2.0.0_amd64.deb</code>. Spuštění: <code>chalupa</code> nebo ikona v menu.</li>
 </ol>
 <h2 id="s0-licence">Licence</h2>
 <p>Kód MIT. Vlastní assety dle volby autora.</p>
 <h2 id="s0-android-poznamky">Android – poznámky</h2>
-<p>APK je podepsané veřejným klíčem <code>packaging/android/chalupa.keystore</code> (heslo <code>android</code>), aby šly aktualizace přes sebe. Pro Google Play si vytvoř vlastní klíč a podepiš release build.</p></section>
+<p>APK je podepsané veřejným klíčem <code>packaging/android/chalupa.keystore</code> (heslo <code>android</code>), aby šly aktualizace přes sebe. Pro Google Play si vytvoř vlastní klíč a podepiš release build.</p>
+<h2 id="s0-verze-2-0">Verze 2.0</h2>
+<ul>
+<li>Úvodní menu (Nová hra / Pokračovat / Nastavení / Konec), intro a tři outra (Pravda, Dohoda, Kariéra) + titulky.</li>
+<li>Akt IV „Za humny“: rozcestí, kaple s hřbitůvkem, sklípek, větrný mlýn (venku i uvnitř), 6 nových předmětů, nový dialog (Cyril).</li>
+<li>Motivy z Orwellovy Farmy zvířat: větrný mlýn, Sedm přikázání, „rovnější“ zvířata. Finále vyžaduje i Sedm přikázání a Knihu jízd.</li>
+<li>Moravský nádech a černý humor v textech (nutná korektura rodilým mluvčím).</li>
+<li>Nové repliky nemají hlas: spusťte <code>tools/dabing/edge.sh</code> pro dohrání dabingu.</li>
+<li>Tlačítko Nápověda (data/hints.json) a skryté čtvrté zakončení „Mlýn stojí“ (po získání Knihy jízd).</li>
+<li>Polní cesta „Za humna“ je vidět na dvoře a odemyká se po odhalení hesel ve stodole. <code>tools/simulate.py</code> ověří, že jdou dosáhnout všechny místnosti a konce.</li>
+</ul></section>
   </main>
 </div>
 <footer class="footer"><div class="footer-inner"><div>Marek Chromý · 2026</div><a href="../index.html">Všechny aplikace</a></div></footer>
-<script src="../data/apps.js?v=20261209090737"></script>
-<script src="../assets/donate.js?v=20261209090737"></script>
+<script src="../data/apps.js?v=20261209195351"></script>
+<script src="../assets/donate.js?v=20261209195351"></script>
 <script>
 document.querySelectorAll('.doc pre').forEach(function(p){var b=document.createElement('button');b.className='cp';b.textContent='Kopírovat';b.onclick=function(){var t=p.innerText.replace(/Kopírovat$/,'').trim();(navigator.clipboard?navigator.clipboard.writeText(t):Promise.reject()).then(function(){b.textContent='Zkopírováno';setTimeout(function(){b.textContent='Kopírovat'},1500)},function(){})};p.appendChild(b)});
 var links=[].slice.call(document.querySelectorAll('#toc a'));

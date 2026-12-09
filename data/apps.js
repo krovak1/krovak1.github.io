@@ -1,4 +1,4 @@
-window.SITE = {"owner": "krovak1", "author": "Marek Chromý", "site_title": "Marek Chromý – aplikace", "contact_email": "marekchromy@seznam.cz", "categories": {"media": "Multimédia", "cloud": "Cloud a synchronizace", "system": "Linux a systém", "work": "Práce a firma", "games": "Hry"}, "donate": {"account": "1945649073/0800", "bank": "Česká spořitelna", "iban": "CZ2408000000001945649073", "bic": "GIBACZPX", "message": "Podpora aplikací", "qr": "assets/qr-platba.svg"}, "generated": "2026-12-09T09:07"};
+window.SITE = {"owner": "krovak1", "author": "Marek Chromý", "site_title": "Marek Chromý – aplikace", "contact_email": "marekchromy@seznam.cz", "categories": {"media": "Multimédia", "cloud": "Cloud a synchronizace", "system": "Linux a systém", "work": "Práce a firma", "games": "Hry"}, "donate": {"account": "1945649073/0800", "bank": "Česká spořitelna", "iban": "CZ2408000000001945649073", "bic": "GIBACZPX", "message": "Podpora aplikací", "qr": "assets/qr-platba.svg"}, "generated": "2026-12-09T19:53"};
 window.APPS = [
  {
   "id": "tvwatch",
@@ -520,7 +520,7 @@ window.APPS = [
  {
   "id": "chalupa",
   "name": "Léto na chalupě",
-  "tagline": "Detektivní point-and-click adventura s černým humorem z jižní Moravy. Tři akty, tři konce.",
+  "tagline": "Detektivní point-and-click adventura s černým humorem z jižní Moravy. Čtyři akty, tři konce + jeden skrytý.",
   "category": "games",
   "platforms": [
    "linux",
@@ -532,15 +532,16 @@ window.APPS = [
    {
     "repo": "farma-zvirat",
     "label": "Windows, Linux, Android",
-    "tag": "v1.0.0",
-    "updated": "2026-12-04T17:40:51+01:00"
+    "tag": "v2.0.0",
+    "updated": "2026-12-09T17:56:23+01:00"
    }
   ],
   "features": [
    "Inspektor Venda vyšetřuje podezřele dokonalou farmu Zlatý Klas",
-   "Malované místnosti, inventář, dialogy, hádanky",
-   "Tři akty a tři různé konce",
-   "Český dabing",
+   "13 malovaných místností – i kaplička a větrný mlýn",
+   "Inventář, dialogy, hádanky a tlačítko Nápověda",
+   "Tři konce, skrytý čtvrtý a závěrečná outra",
+   "Český dabing, úvodní menu a nastavení",
    "Open source, postavené v Godot 4"
   ],
   "tech": [
@@ -550,7 +551,7 @@ window.APPS = [
   "iconPath": "assets/icons/chalupa.png",
   "icon2Path": "",
   "shots": [],
-  "updated": "2026-12-04T17:40:51+01:00",
+  "updated": "2026-12-09T17:56:23+01:00",
   "manual": "manual/chalupa.html"
  }
 ];
