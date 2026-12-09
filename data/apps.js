@@ -1,4 +1,4 @@
-window.SITE = {"owner": "krovak1", "author": "Marek Chromý", "site_title": "Marek Chromý – aplikace", "contact_email": "marekchromy@seznam.cz", "categories": {"media": "Multimédia", "cloud": "Cloud a synchronizace", "system": "Linux a systém", "work": "Práce a firma", "games": "Hry"}, "donate": {"account": "1945649073/0800", "bank": "Česká spořitelna", "iban": "CZ2408000000001945649073", "bic": "GIBACZPX", "message": "Podpora aplikací", "qr": "assets/qr-platba.svg"}, "generated": "2026-12-08T23:25"};
+window.SITE = {"owner": "krovak1", "author": "Marek Chromý", "site_title": "Marek Chromý – aplikace", "contact_email": "marekchromy@seznam.cz", "categories": {"media": "Multimédia", "cloud": "Cloud a synchronizace", "system": "Linux a systém", "work": "Práce a firma", "games": "Hry"}, "donate": {"account": "1945649073/0800", "bank": "Česká spořitelna", "iban": "CZ2408000000001945649073", "bic": "GIBACZPX", "message": "Podpora aplikací", "qr": "assets/qr-platba.svg"}, "generated": "2026-12-09T09:04"};
 window.APPS = [
  {
   "id": "tvwatch",
@@ -458,14 +458,14 @@ window.APPS = [
    {
     "repo": "herna",
     "label": "Linux (Fedora, Kubuntu, Arch)",
-    "tag": "v1.1.0",
-    "updated": "2026-12-08T23:03:56+01:00"
+    "tag": "v1.2.3",
+    "updated": "2026-12-09T08:55:11+01:00"
    }
   ],
   "features": [
    "Přetáhni instalátor (.exe/.msi), ISO nebo složku – nebo vlož disk do mechaniky",
-   "Obal, popis a žánr ze Steamu + hodnocení ProtonDB",
-   "Doporučí verzi Protonu, Proton-GE stáhne sám",
+   "Obal, popis a žánr ze Steamu, GOGu, Wikipedie, IGDB a SteamGridDB + hodnocení ProtonDB, vlastní obal",
+   "Doporučí verzi Protonu, Proton-GE i umu-launcher stáhne sám",
    "ISO připojí bez hesla jako mechaniku D:, výměna disků u vícediskových her",
    "Po instalaci sám najde spouštěcí soubor a vytvoří ikonu v nabídce Start",
    "Knihovna s herním časem, DXVK/esync/fsync/NVAPI, MangoHud, GameMode, winetricks"
@@ -480,7 +480,7 @@ window.APPS = [
   "iconPath": "assets/icons/herna.svg",
   "icon2Path": "",
   "shots": [],
-  "updated": "2026-12-08T23:03:56+01:00",
+  "updated": "2026-12-09T08:55:11+01:00",
   "manual": "manual/herna.html"
  },
  {
