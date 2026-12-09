@@ -55,8 +55,9 @@
   var relCache = {};
   function getRelease(repo) {
     if (relCache[repo]) return relCache[repo];
-    var key = 'rel:' + OWNER + '/' + repo, c = store(key);
-    if (c && Date.now() - c.t < 3600e3) return (relCache[repo] = Promise.resolve(c.d));
+    // mezipaměť platí 10 min a jen pro aktuální sestavení webu (po každém nahrání webu se zahodí)
+    var key = 'rel2:' + (SITE.generated || '') + ':' + OWNER + '/' + repo, c = store(key);
+    if (c && Date.now() - c.t < 600e3) return (relCache[repo] = Promise.resolve(c.d));
     relCache[repo] = fetch('https://api.github.com/repos/' + OWNER + '/' + repo + '/releases/latest', { headers: { Accept: 'application/vnd.github+json' } })
       .then(function (r) { if (r.status === 404) return null; if (!r.ok) throw new Error(r.status); return r.json(); })
       .then(function (j) {
@@ -66,6 +67,9 @@
       .catch(function () { return c ? c.d : undefined; });
     return relCache[repo];
   }
+
+  function vnum(t) { return String(t || '').replace(/^[^\d]*/, '').split(/[^\d]+/).map(Number); }
+  function newer(a, b) { var x = vnum(a), y = vnum(b); for (var i = 0; i < Math.max(x.length, y.length); i++) { var d = (x[i] || 0) - (y[i] || 0); if (d) return d > 0; } return false; }
 
   function classify(name) {
     var n = name.toLowerCase();
@@ -147,7 +151,7 @@
     $$('.chip[data-plat]').forEach(function (c) { c.classList.toggle('on', c.dataset.plat === state.plat); });
     // živé verze
     $$('[data-ver]').forEach(function (el) {
-      getRelease(el.dataset.ver).then(function (r) { if (r && r.tag) { el.textContent = r.tag; el.classList.add('live'); el.title = 'Poslední vydání: ' + fmtDate(r.date); } });
+      getRelease(el.dataset.ver).then(function (r) { if (r && r.tag && !newer(el.textContent, r.tag)) { el.textContent = r.tag; el.classList.add('live'); el.title = 'Poslední vydání: ' + fmtDate(r.date); } });
     });
     $$('.card').forEach(function (c) {
       c.addEventListener('pointermove', function (e) { var r = c.getBoundingClientRect(); c.style.setProperty('--mx', (e.clientX - r.left) + 'px'); c.style.setProperty('--my', (e.clientY - r.top) + 'px'); });
@@ -234,7 +238,7 @@
         var box = $('.dl-repo[data-repo="' + r.repo + '"]');
         if (!box) return;
         $('.dl-body', box).innerHTML = renderAssets(rel, r, a.color);
-        if (rel && rel.tag) { var v = $('[data-v]', box); v.textContent = rel.tag; v.classList.add('live'); if (i === 0) $('#kv-ver').textContent = rel.tag; }
+        if (rel && rel.tag && !newer(r.tag, rel.tag)) { var v = $('[data-v]', box); v.textContent = rel.tag; v.classList.add('live'); if (i === 0) $('#kv-ver').textContent = rel.tag; }
       });
     });
     $$('.shots figure').forEach(function (f) {
