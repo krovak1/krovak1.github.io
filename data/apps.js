@@ -1,4 +1,4 @@
-window.SITE = {"owner": "krovak1", "author": "Marek Chromý", "site_title": "Marek Chromý – aplikace", "contact_email": "marekchromy@seznam.cz", "categories": {"media": "Multimédia", "cloud": "Cloud a synchronizace", "system": "Linux a systém", "work": "Práce a firma", "games": "Hry"}, "donate": {"account": "1945649073/0800", "bank": "Česká spořitelna", "iban": "CZ2408000000001945649073", "bic": "GIBACZPX", "message": "Podpora aplikací", "qr": "assets/qr-platba.svg"}, "generated": "2026-12-12T07:05"};
+window.SITE = {"owner": "krovak1", "author": "Marek Chromý", "site_title": "Marek Chromý – aplikace", "contact_email": "marekchromy@seznam.cz", "categories": {"media": "Multimédia", "cloud": "Cloud a synchronizace", "system": "Linux a systém", "work": "Práce a firma", "games": "Hry"}, "donate": {"account": "1945649073/0800", "bank": "Česká spořitelna", "iban": "CZ2408000000001945649073", "bic": "GIBACZPX", "message": "Podpora aplikací", "qr": "assets/qr-platba.svg"}, "generated": "2026-12-12T14:38"};
 window.APPS = [
  {
   "id": "tvwatch",
@@ -182,18 +182,19 @@ window.APPS = [
   "color": "#4f8cff",
   "repos": [
    {
-    "repo": "tv-downloader",
+    "repo": "stahovac",
     "label": "Linux, Windows",
-    "tag": "v3.0",
-    "updated": "2026-12-12T06:51:30+01:00"
+    "tag": "v3.3",
+    "updated": "2026-12-12T12:06:52+01:00"
    }
   ],
   "features": [
    "Videa z České televize, iPrimy, STVR a 1800+ dalších webů – kvalita, CZ/SK dabing, titulky, celé seriály",
    "Rychlé stahování souborů s navazováním (aria2c) a torrenty",
+   "Veřejné i privátní torrenty se seedováním do poměru",
    "Hostingy: Webshare, Google Drive, Dropbox, OneDrive, pCloud, MediaFire, Mega",
    "Moje úložiště: soubory i celé složky z cloudů a ze síťového disku",
-   "Fronta se souběžným stahováním, sledování schránky, odkazy ze stránky",
+   "Fronta jako karty s filtry a grafem rychlosti, sledování schránky i na pozadí",
    "Rozbalení archivů po stažení, tmavý i světlý motiv"
   ],
   "tech": [
@@ -207,7 +208,7 @@ window.APPS = [
   "iconPath": "assets/icons/stahovac.png",
   "icon2Path": "",
   "shots": [],
-  "updated": "2026-12-12T06:51:30+01:00",
+  "updated": "2026-12-12T12:06:52+01:00",
   "manual": "manual/stahovac.html"
  },
  {
@@ -308,12 +309,13 @@ window.APPS = [
    {
     "repo": "linuxstore",
     "label": "Linux Store + WinStore",
-    "tag": "v1.4.0",
-    "updated": "2026-12-11T22:19:34+01:00"
+    "tag": "v1.5.0",
+    "updated": "2026-12-12T12:30:30+01:00"
    }
   ],
   "features": [
    "Flatpak, systémové balíčky, Snap, AppImage (~1500) a webové aplikace v jednom katalogu",
+   "Doporučené must-have aplikace a řazení podle oblíbenosti napříč zdroji",
    "GitHub jako zdroj aplikací – všechny aplikace krovak1 i další repozitáře s instalací a aktualizacemi",
    "Fedora, Atomic, openSUSE, Debian/Ubuntu/Mint, Arch + AUR",
    "Hromadná instalace a aktualizace jedním zadáním hesla",
@@ -332,7 +334,7 @@ window.APPS = [
   "iconPath": "assets/icons/linuxstore.svg",
   "icon2Path": "",
   "shots": [],
-  "updated": "2026-12-11T22:19:34+01:00",
+  "updated": "2026-12-12T12:30:30+01:00",
   "manual": "manual/linuxstore.html"
  },
  {
@@ -562,9 +564,9 @@ window.APPS = [
   "manual": "manual/alchymie.html"
  },
  {
-  "id": "chalupa",
-  "name": "Léto na chalupě",
-  "tagline": "Detektivní point-and-click adventura s černým humorem z jižní Moravy. Čtyři akty, tři konce + jeden skrytý.",
+  "id": "farma-zvirat",
+  "name": "Farma zvířat",
+  "tagline": "Detektivní point-and-click adventura s černým humorem z jižní Moravy, volně podle Orwella. Čtyři akty, pět konců.",
   "category": "games",
   "platforms": [
    "linux",
@@ -577,25 +579,26 @@ window.APPS = [
     "repo": "farma-zvirat",
     "label": "Windows, Linux, Android",
     "tag": "v2.0.0",
-    "updated": "2026-12-12T06:16:52+01:00"
+    "updated": "2026-12-12T14:04:32+01:00"
    }
   ],
   "features": [
    "Inspektor Venda vyšetřuje podezřele dokonalou farmu Zlatý Klas",
    "13 malovaných místností – i kaplička a větrný mlýn",
+   "Motivy z Orwellovy Farmy zvířat: mlýn, Sedm přikázání, „rovnější“ zvířata",
    "Inventář, dialogy, hádanky a tlačítko Nápověda",
-   "Tři konce, skrytý čtvrtý a závěrečná outra",
-   "Český dabing, úvodní menu a nastavení",
+   "Pět konců včetně skrytého a minihra Zastav traktor!",
+   "Český dabing, hudba, úvodní menu a nastavení",
    "Open source, postavené v Godot 4"
   ],
   "tech": [
    "Godot 4",
    "GDScript"
   ],
-  "iconPath": "assets/icons/chalupa.png",
+  "iconPath": "assets/icons/farma-zvirat.png",
   "icon2Path": "",
   "shots": [],
-  "updated": "2026-12-12T06:16:52+01:00",
-  "manual": "manual/chalupa.html"
+  "updated": "2026-12-12T14:04:32+01:00",
+  "manual": "manual/farma-zvirat.html"
  }
 ];
