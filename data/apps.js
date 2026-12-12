@@ -1,4 +1,4 @@
-window.SITE = {"owner": "krovak1", "author": "Marek Chromý", "site_title": "Marek Chromý – aplikace", "contact_email": "marekchromy@seznam.cz", "categories": {"media": "Multimédia", "cloud": "Cloud a synchronizace", "system": "Linux a systém", "work": "Práce a firma", "games": "Hry"}, "donate": {"account": "1945649073/0800", "bank": "Česká spořitelna", "iban": "CZ2408000000001945649073", "bic": "GIBACZPX", "message": "Podpora aplikací", "qr": "assets/qr-platba.svg"}, "generated": "2026-12-12T14:38"};
+window.SITE = {"owner": "krovak1", "author": "Marek Chromý", "site_title": "Marek Chromý – aplikace", "contact_email": "marekchromy@seznam.cz", "categories": {"media": "Multimédia", "cloud": "Cloud a synchronizace", "system": "Linux a systém", "work": "Práce a firma", "games": "Hry"}, "donate": {"account": "1945649073/0800", "bank": "Česká spořitelna", "iban": "CZ2408000000001945649073", "bic": "GIBACZPX", "message": "Podpora aplikací", "qr": "assets/qr-platba.svg"}, "generated": "2026-12-12T17:34"};
 window.APPS = [
  {
   "id": "tvwatch",
@@ -408,6 +408,44 @@ window.APPS = [
   "shots": [],
   "updated": "2026-12-03T13:21:03+01:00",
   "manual": "manual/virtualdrive.html"
+ },
+ {
+  "id": "strazce",
+  "name": "Strážce",
+  "tagline": "Antivirus pro Linux s rozhraním jako ESET. Jádro ClamAV, ochrana v reálném čase a jedno tlačítko „Opravit vše“.",
+  "category": "system",
+  "platforms": [
+   "linux"
+  ],
+  "color": "#0284c7",
+  "repos": [
+   {
+    "repo": "strazce",
+    "label": "Linux",
+    "tag": "v1.0.4",
+    "updated": "2026-12-12T17:27:57+01:00"
+   }
+  ],
+  "features": [
+   "Průvodce prvním spuštěním nastaví vše sám – stačí zadat heslo",
+   "Chytrá, úplná a vlastní kontrola, flashky, přetažení souborů",
+   "Ochrana v reálném čase a systémová ochrana při přístupu",
+   "Automatické aktualizace databáze 12× denně",
+   "Šifrovaná karanténa, výjimky, vlastní detekce a pravidla YARA",
+   "Plánované kontroly, kontrola USB po připojení",
+   "Kontextová nabídka v Dolphinu, ikona v liště, oznámení"
+  ],
+  "tech": [
+   "Python",
+   "PyQt6",
+   "ClamAV",
+   "systemd"
+  ],
+  "iconPath": "assets/icons/strazce.svg",
+  "icon2Path": "",
+  "shots": [],
+  "updated": "2026-12-12T17:27:57+01:00",
+  "manual": "manual/strazce.html"
  },
  {
   "id": "dochazka",
