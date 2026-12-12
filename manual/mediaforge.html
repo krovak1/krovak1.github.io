@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Manuál – MediaForge · Marek Chromý – aplikace</title>
 <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
-<link rel="stylesheet" href="../assets/style.css?v=20261209195351">
+<link rel="stylesheet" href="../assets/style.css?v=20261212070513">
 <script>try{var t=localStorage.getItem('theme');if(t)document.documentElement.dataset.theme=t;else if(matchMedia('(prefers-color-scheme: light)').matches)document.documentElement.dataset.theme='light'}catch(e){}</script>
 <style>
 .m-wrap{display:grid;grid-template-columns:260px 1fr;gap:36px;max-width:1200px;margin:0 auto;padding:0 clamp(16px,4vw,40px)}
@@ -97,7 +97,7 @@ body{--c:#f59e0b}
   <nav class="m-toc" id="toc"><a class="toc-main" href="#g">Návod krok za krokem</a><a class="toc-sub" href="#g-instalace">Instalace</a><a class="toc-sub" href="#g-jak-vypada-okno">Jak vypadá okno</a><a class="toc-sub" href="#g-video-prevod-a-zmenseni-videa">Video – převod a zmenšení videa</a><a class="toc-sub" href="#g-titulky-vypaleni-titulku-do-obrazu">Titulky – vypálení titulků do obrazu</a><a class="toc-sub" href="#g-audio-prevod-hudby">Audio – převod hudby</a><a class="toc-sub" href="#g-mp3-batch-zmenseni-cele-hudebni-sbirky">MP3 Batch – zmenšení celé hudební sbírky</a><a class="toc-sub" href="#g-mkv-titulky-vytazeni-titulku-z-filmu">MKV Titulky – vytažení titulků z filmu</a><a class="toc-sub" href="#g-preklad-titulku">Překlad titulků</a><a class="toc-sub" href="#g-caste-otazky-a-potize">Časté otázky a potíže</a><a class="toc-sub" href="#g-odinstalace">Odinstalace</a><span class="toc-adv">Pro pokročilé</span><a class="toc-sub" href="#s0">README</a></nav>
   <main style="padding:0;max-width:none;min-width:0">
     <div class="m-head"><img src="../assets/icons/mediaforge.png" alt="" onerror="this.remove()"><div><h1>Manuál – MediaForge</h1><p>Převod videa a zvuku s GPU akcelerací, titulky a ID3 tagy v jednom.</p></div><a class="btn primary" href="../index.html#/app/mediaforge/stahnout">Stáhnout</a></div>
-    <section class="doc guide" id="g"><div class="doc-head"><h1>Návod krok za krokem</h1><span class="src-link">aktualizováno 09. 12. 2026</span></div><p>MediaForge je „švýcarský nožík“ na video, hudbu a titulky. Umí:</p>
+    <section class="doc guide" id="g"><div class="doc-head"><h1>Návod krok za krokem</h1><span class="src-link">aktualizováno 12. 12. 2026</span></div><p>MediaForge je „švýcarský nožík“ na video, hudbu a titulky. Umí:</p>
 <ul>
 <li><strong>zmenšit nebo převést video</strong> (třeba z MKV do MP4 pro televizi nebo mobil),</li>
 <li><strong>vypálit titulky natrvalo do obrazu</strong> (pro přehrávače, které titulky neumí),</li>
@@ -198,7 +198,12 @@ body{--c:#f59e0b}
 <li><strong>Vpravo</strong> je vždy seznam souborů, nastavení a tlačítko pro spuštění.</li>
 <li><strong>Dole</strong> je výpis (log) – ukazuje průběh a případné chyby.</li>
 <li>Vlevo dole přepneš <strong>Motiv</strong> (tmavý / šedý / světlý).</li>
+<li>Soubory můžeš do okna <strong>přetáhnout myší</strong> odkudkoli (třeba ze správce souborů) – přidají se do nástroje, který máš zrovna otevřený.</li>
 </ul>
+<div class="admonition note">
+<p class="admonition-title">MediaForge 2.0</p>
+<p>Verze 2.0 má nový, přehlednější vzhled. Dialogy pro výběr souborů jsou vždy světlé a v Linuxu ukazují stejná místa jako Dolphin.</p>
+</div>
 <h2 id="g-video-prevod-a-zmenseni-videa">Video – převod a zmenšení videa</h2>
 <p>Typický úkol: <em>„Mám film 8 GB, chci ho menší, aby šel do mobilu / na flashku.“</em></p>
 <ol>
@@ -341,7 +346,7 @@ Ve Windows nenastává. V Linuxu: <code>sudo dnf install ffmpeg</code> (s RPM Fu
 <li><strong>Linux:</strong> <code>sudo dnf remove mediaforge</code> nebo <code>sudo apt remove mediaforge</code>.</li>
 </ul></section>
 <div class="adv-sep"><span>Pro pokročilé – technické informace z GitHubu</span></div>
-<section class="doc" id="s0"><div class="doc-head"><h1>README</h1><a class="src-link" href="https://github.com/krovak1/mediaforge/blob/HEAD/README.md" target="_blank" rel="noopener">mediaforge/README.md ↗</a></div><h1 id="s0-mediaforge-1-3">MediaForge 1.3</h1>
+<section class="doc" id="s0"><div class="doc-head"><h1>README</h1><a class="src-link" href="https://github.com/krovak1/mediaforge/blob/HEAD/README.md" target="_blank" rel="noopener">mediaforge/README.md ↗</a></div><h1 id="s0-mediaforge-2-0">MediaForge 2.0</h1>
 <p>Mediální nástroj v PyQt6 pro Linux a Windows: video converter s GPU akcelerací
 (VAAPI / NVENC / AMF), audio converter s doplněním ID3 tagů, vypalování titulků,
 extrakce titulků z MKV a překlad titulků.</p>
@@ -357,7 +362,7 @@ extrakce titulků z MKV a překlad titulků.</p>
 <tbody>
 <tr>
 <td>Windows (instalátor)</td>
-<td><code>MediaForge-Setup-1.3.exe</code></td>
+<td><code>MediaForge-Setup-2.0.exe</code></td>
 <td>spustit</td>
 </tr>
 <tr>
@@ -367,13 +372,13 @@ extrakce titulků z MKV a překlad titulků.</p>
 </tr>
 <tr>
 <td>Fedora / openSUSE</td>
-<td><code>mediaforge-1.3-1.noarch.rpm</code></td>
-<td><code>sudo dnf install ./mediaforge-1.3-1.noarch.rpm</code></td>
+<td><code>mediaforge-2.0-1.noarch.rpm</code></td>
+<td><code>sudo dnf install ./mediaforge-2.0-1.noarch.rpm</code></td>
 </tr>
 <tr>
 <td>Debian / Ubuntu</td>
-<td><code>mediaforge_1.3_all.deb</code></td>
-<td><code>sudo apt install ./mediaforge_1.3_all.deb</code></td>
+<td><code>mediaforge_2.0_all.deb</code></td>
+<td><code>sudo apt install ./mediaforge_2.0_all.deb</code></td>
 </tr>
 </tbody>
 </table>
@@ -393,7 +398,7 @@ linux/                   build_deb.sh, build_rpm.sh, mediaforge.desktop, rpm_bui
 release/                 hotové balíčky (jen v ZIPu, v gitu ignorováno)
 </code></pre>
 <h2 id="s0-build">Build</h2>
-<p><strong>Nejjednodušeji přes GitHub Actions:</strong> pushni tag <code>v1.3</code>, workflow <code>Build MediaForge</code>
+<p><strong>Nejjednodušeji přes GitHub Actions:</strong> pushni tag <code>v2.0</code>, workflow <code>Build MediaForge</code>
 postaví <code>.exe</code>, instalátor, <code>.deb</code> i <code>.rpm</code> a přiloží je k novému GitHub Release.
 Windows počítač nepotřebuješ.</p>
 <p><strong>Lokálně na Windows</strong> (Python 3.11+, volitelně <a target="_blank" rel="noopener" href="https://nsis.sourceforge.io">NSIS</a>):</p>
@@ -401,7 +406,7 @@ Windows počítač nepotřebuješ.</p>
 build_windows.bat
 </code></pre>
 <p>Skript stáhne ffmpeg, postaví <code>windows\dist\MediaForge.exe</code> (onefile) a pokud je
-v PATH <code>makensis</code>, i <code>windows\MediaForge-Setup-1.3.exe</code>.</p>
+v PATH <code>makensis</code>, i <code>windows\MediaForge-Setup-2.0.exe</code>.</p>
 <p><strong>Lokálně na Linuxu:</strong></p>
 <pre><code>bash linux/build_deb.sh     # potřebuje dpkg-deb
 bash linux/build_rpm.sh     # potřebuje rpmbuild
@@ -420,8 +425,8 @@ bash linux/build_rpm.sh     # potřebuje rpmbuild
   </main>
 </div>
 <footer class="footer"><div class="footer-inner"><div>Marek Chromý · 2026</div><a href="../index.html">Všechny aplikace</a></div></footer>
-<script src="../data/apps.js?v=20261209195351"></script>
-<script src="../assets/donate.js?v=20261209195351"></script>
+<script src="../data/apps.js?v=20261212070513"></script>
+<script src="../assets/donate.js?v=20261212070513"></script>
 <script>
 document.querySelectorAll('.doc pre').forEach(function(p){var b=document.createElement('button');b.className='cp';b.textContent='Kopírovat';b.onclick=function(){var t=p.innerText.replace(/Kopírovat$/,'').trim();(navigator.clipboard?navigator.clipboard.writeText(t):Promise.reject()).then(function(){b.textContent='Zkopírováno';setTimeout(function(){b.textContent='Kopírovat'},1500)},function(){})};p.appendChild(b)});
 var links=[].slice.call(document.querySelectorAll('#toc a'));

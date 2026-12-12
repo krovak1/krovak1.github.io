@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Manuál – Linux Store / WinStore · Marek Chromý – aplikace</title>
 <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
-<link rel="stylesheet" href="../assets/style.css?v=20261209195351">
+<link rel="stylesheet" href="../assets/style.css?v=20261212070513">
 <script>try{var t=localStorage.getItem('theme');if(t)document.documentElement.dataset.theme=t;else if(matchMedia('(prefers-color-scheme: light)').matches)document.documentElement.dataset.theme='light'}catch(e){}</script>
 <style>
 .m-wrap{display:grid;grid-template-columns:260px 1fr;gap:36px;max-width:1200px;margin:0 auto;padding:0 clamp(16px,4vw,40px)}
@@ -94,10 +94,10 @@ body{--c:#5aa2ff}
   </nav>
 </header>
 <div class="m-wrap">
-  <nav class="m-toc" id="toc"><a class="toc-main" href="#g">Návod krok za krokem</a><a class="toc-sub" href="#g-instalace">Instalace</a><a class="toc-sub" href="#g-jak-vypada-okno">Jak vypadá okno</a><a class="toc-sub" href="#g-najit-a-nainstalovat-aplikaci">Najít a nainstalovat aplikaci</a><a class="toc-sub" href="#g-aktualizace">Aktualizace</a><a class="toc-sub" href="#g-odinstalace-aplikace">Odinstalace aplikace</a><a class="toc-sub" href="#g-instalace-ze-souboru-rpm-deb-flatpak-appimage">Instalace ze souboru (.rpm, .deb, .flatpak, .AppImage…)</a><a class="toc-sub" href="#g-webove-aplikace">Webové aplikace</a><a class="toc-sub" href="#g-zdroje-a-nastaveni">Zdroje a nastavení</a><a class="toc-sub" href="#g-caste-otazky-a-potize">Časté otázky a potíže</a><a class="toc-sub" href="#g-odinstalace-linux-store">Odinstalace Linux Store</a><span class="toc-adv">Pro pokročilé</span><a class="toc-sub" href="#s0">README</a><a class="toc-sub" href="#s1">Jak na to (pro vývojáře)</a></nav>
+  <nav class="m-toc" id="toc"><a class="toc-main" href="#g">Návod krok za krokem</a><a class="toc-sub" href="#g-instalace">Instalace</a><a class="toc-sub" href="#g-jak-vypada-okno">Jak vypadá okno</a><a class="toc-sub" href="#g-najit-a-nainstalovat-aplikaci">Najít a nainstalovat aplikaci</a><a class="toc-sub" href="#g-aktualizace">Aktualizace</a><a class="toc-sub" href="#g-odinstalace-aplikace">Odinstalace aplikace</a><a class="toc-sub" href="#g-instalace-ze-souboru-rpm-deb-flatpak-appimage">Instalace ze souboru (.rpm, .deb, .flatpak, .AppImage…)</a><a class="toc-sub" href="#g-webove-aplikace">Webové aplikace</a><a class="toc-sub" href="#g-aplikace-z-githubu">Aplikace z GitHubu</a><a class="toc-sub" href="#g-zdroje-a-nastaveni">Zdroje a nastavení</a><a class="toc-sub" href="#g-caste-otazky-a-potize">Časté otázky a potíže</a><a class="toc-sub" href="#g-odinstalace-linux-store">Odinstalace Linux Store</a><span class="toc-adv">Pro pokročilé</span><a class="toc-sub" href="#s0">README</a><a class="toc-sub" href="#s1">Jak na to (pro vývojáře)</a></nav>
   <main style="padding:0;max-width:none;min-width:0">
     <div class="m-head"><img src="../assets/icons/linuxstore.svg" alt="" onerror="this.remove()"><div><h1>Manuál – Linux Store / WinStore</h1><p>Jeden obchod pro Flatpak, Snap, AppImage, RPM/DEB i webové aplikace. Pro Windows přes winget a Chocolatey.</p></div><a class="btn primary" href="../index.html#/app/linuxstore/stahnout">Stáhnout</a></div>
-    <section class="doc guide" id="g"><div class="doc-head"><h1>Návod krok za krokem</h1><span class="src-link">aktualizováno 09. 12. 2026</span></div><p>Linux Store je <strong>obchod s aplikacemi</strong> – jedno místo, kde najdeš, nainstaluješ, aktualizuješ a odinstaluješ programy. Nemusíš vědět, jestli je program jako Flatpak, Snap, AppImage nebo balíček distribuce – Linux Store prohledá všechno najednou.</p>
+    <section class="doc guide" id="g"><div class="doc-head"><h1>Návod krok za krokem</h1><span class="src-link">aktualizováno 12. 12. 2026</span></div><p>Linux Store je <strong>obchod s aplikacemi</strong> – jedno místo, kde najdeš, nainstaluješ, aktualizuješ a odinstaluješ programy. Nemusíš vědět, jestli je program jako Flatpak, Snap, AppImage nebo balíček distribuce – Linux Store prohledá všechno najednou.</p>
 <p><strong>WinStore</strong> je totéž pro Windows 10/11 – místo linuxových zdrojů používá <strong>winget</strong> (oficiální katalog Microsoftu) a <strong>Chocolatey</strong>.</p>
 <h2 id="g-instalace">Instalace</h2>
 <h3 id="g-kde-aplikaci-stahnout">Kde aplikaci stáhnout</h3>
@@ -233,6 +233,7 @@ body{--c:#5aa2ff}
 <li>Otevři aplikaci a klikni na <strong>Odebrat</strong> (nebo zaškrtni víc aplikací → <strong>Odebrat vybrané</strong>).</li>
 <li>Potvrď a případně zadej heslo.</li>
 </ol>
+<p>V <strong>✔ Nainstalované</strong> jsou všechny aplikace, které mají ikonu v nabídce – i ty, co nejsou v katalogu (např. vlastní RPM). Před odebráním systémového balíčku Linux Store ukáže, <strong>co všechno se odebere s ním</strong>, a varuje u důležitých systémových balíčků. Když je v seznamu něco, co neznáš, raději nic nepotvrzuj.</p>
 <h2 id="g-instalace-ze-souboru-rpm-deb-flatpak-appimage">Instalace ze souboru (.rpm, .deb, .flatpak, .AppImage…)</h2>
 <p>Stáhl jsi z internetu balíček?</p>
 <ul>
@@ -252,6 +253,18 @@ body{--c:#5aa2ff}
 <li><strong>Vlastní web:</strong> <strong>Zdroje a nastavení → Webové aplikace → Přidat vlastní web…</strong> → zadej název a adresu.</li>
 <li>Prohlížeč, ve kterém se mají otevírat (Chromium, Chrome, Brave, Edge), vybereš tamtéž.</li>
 </ol>
+<h2 id="g-aplikace-z-githubu">Aplikace z GitHubu</h2>
+<p>Linux Store umí instalovat aplikace přímo z <strong>GitHub Releases</strong> – výchozí jsou <strong>všechny aplikace z tohoto webu</strong> (účet krovak1): TV Watch, Kinosál, MediaForge, Stahovač, Herna a další.</p>
+<ol>
+<li>Vlevo dole ve <strong>FILTR ZDROJŮ</strong> nech zapnutý zdroj <strong>GitHub</strong>. Aplikace z GitHubu se zobrazují v katalogu jako ostatní.</li>
+<li>Otevři aplikaci – v detailu je její <strong>README</strong> a <strong>novinky vydání</strong>. Linux Store sám vybere balíček pro tvůj systém (RPM, DEB, Arch nebo AppImage; ve WinStore instalátor).</li>
+<li>Klikni na <strong>Instalovat</strong>. Nové verze se pak ukážou v <strong>⟳ Aktualizace</strong>, odebrat je jde jako každou jinou aplikaci.</li>
+</ol>
+<p><strong>Přidání dalšího repozitáře nebo účtu:</strong> klikni na <strong>＋ GitHub</strong> (nebo <strong>Zdroje a nastavení → GitHub → + Přidat…</strong>) a zadej <code>vlastnik/repo</code>, adresu repozitáře, nebo jen <code>vlastnik</code> (všechny jeho repozitáře).</p>
+<div class="admonition tip">
+<p class="admonition-title">Hláška „vyčerpán limit API“</p>
+<p>GitHub bez přihlášení dovolí 60 dotazů za hodinu. V <strong>Zdroje a nastavení → GitHub</strong> můžeš zadat <strong>GitHub token</strong> (stačí token bez oprávnění, vytvoříš ho na github.com → Settings → Developer settings) – limit stoupne na 5000.</p>
+</div>
 <h2 id="g-zdroje-a-nastaveni">Zdroje a nastavení</h2>
 <table>
 <thead>
@@ -280,6 +293,10 @@ body{--c:#5aa2ff}
 <tr>
 <td><strong>Vlastní balíčky a instalace ze souboru</strong></td>
 <td>složky s vlastními balíčky, přiřazení dvojkliku na .rpm/.deb</td>
+</tr>
+<tr>
+<td><strong>GitHub</strong></td>
+<td>repozitáře a účty jako zdroj aplikací, GitHub token</td>
 </tr>
 <tr>
 <td><strong>Webové aplikace</strong></td>
@@ -312,7 +329,7 @@ Je v různých zdrojích. Zapni <strong>Sloučit stejné aplikace z více zdroj�
 </ul>
 <p>Aplikace nainstalované přes Linux Store zůstanou.</p></section>
 <div class="adv-sep"><span>Pro pokročilé – technické informace z GitHubu</span></div>
-<section class="doc" id="s0"><div class="doc-head"><h1>README</h1><a class="src-link" href="https://github.com/krovak1/linuxstore/blob/HEAD/README.md" target="_blank" rel="noopener">linuxstore/README.md ↗</a></div><h1 id="s0-linux-store-winstore-1-3-1">Linux Store / WinStore 1.3.1</h1>
+<section class="doc" id="s0"><div class="doc-head"><h1>README</h1><a class="src-link" href="https://github.com/krovak1/linuxstore/blob/HEAD/README.md" target="_blank" rel="noopener">linuxstore/README.md ↗</a></div><h1 id="s0-linux-store-winstore-1-4-0">Linux Store / WinStore 1.4.0</h1>
 <p>Vlastní obchod s aplikacemi pro Linux (PyQt6, tmavé GUI). Jedno místo pro:</p>
 <table>
 <thead>
@@ -437,6 +454,10 @@ apt (Debian, Ubuntu, Kubuntu, KDE Neon, Mint) · pacman (Arch, Manjaro, Endeavou
 (živé hledání v AUR, aktualizace AUR balíčků).</p>
 <h2 id="s0-funkce">Funkce</h2>
 <ul>
+<li><strong>GitHub jako zdroj aplikací</strong> – výchozí jsou všechny repozitáře účtu <strong>krovak1</strong>; přes <strong>＋ GitHub</strong> (nebo Nastavení)
+  lze přidat další repozitář (<code>vlastnik/repo</code>, URL) nebo celý účet. Z posledního Release se vybere balíček pro tento
+  systém (RPM / DEB / Arch / AppImage, na Windows instalátor), funguje instalace, aktualizace i odebrání,
+  v detailu je README a novinky vydání. Volitelný GitHub token zvýší limit API z 60 na 5000 dotazů/h.</li>
 <li><strong>Odinstalace všech aplikací z RPM / DEB / pacman</strong> – v <em>Nainstalovaných</em> je každá aplikace, která má položku
   v nabídce (i vlastní RPM jako NetPanel, aplikace mimo katalog). Před odebráním se ukáže, co dalšího správce
   balíčků smaže (závislosti), a varování u důležitých systémových balíčků.</li>
@@ -464,8 +485,8 @@ apt (Debian, Ubuntu, Kubuntu, KDE Neon, Mint) · pacman (Arch, Manjaro, Endeavou
 <p>Instalace do systému: <code>./install.sh</code> (do /opt/linuxstore, příkaz <code>linuxstore</code>), odinstalace <code>./uninstall.sh</code>.</p>
 <h2 id="s0-balicky">Balíčky</h2>
 <ul>
-<li><code>./build-rpm.sh</code> → <code>dist/linuxstore-1.3.1-1.noarch.rpm</code> (potřebuje <code>rpm-build</code>)</li>
-<li><code>./build-deb.sh</code> → <code>dist/linuxstore_1.3.1_all.deb</code></li>
+<li><code>./build-rpm.sh</code> → <code>dist/linuxstore-1.4.0-1.noarch.rpm</code> (potřebuje <code>rpm-build</code>)</li>
+<li><code>./build-deb.sh</code> → <code>dist/linuxstore_1.4.0_all.deb</code></li>
 <li><code>./build-arch.sh</code> → balíček pro Arch/Manjaro (<code>packaging/PKGBUILD</code>)</li>
 <li><code>./nahraj\ na\ git.sh</code> – nahraje na GitHub (krovak1/linuxstore)</li>
 </ul>
@@ -478,12 +499,12 @@ apt (Debian, Ubuntu, Kubuntu, KDE Neon, Mint) · pacman (Arch, Manjaro, Endeavou
 <p>Tip: GitHub API má limit 60 dotazů/h; pro hodně AppImage aktualizací nastavte <code>GITHUB_TOKEN</code>.</p>
 <h2 id="s0-reseni-potizi">Řešení potíží</h2>
 <p>Log: <code>~/.cache/linuxstore/linuxstore.log</code> (spuštění, předané soubory, instalační příkazy, chyby).</p></section>
-<section class="doc" id="s1"><div class="doc-head"><h1>Jak na to (pro vývojáře)</h1><a class="src-link" href="https://github.com/krovak1/linuxstore/blob/HEAD/JAK-NA-TO.txt" target="_blank" rel="noopener">linuxstore/JAK-NA-TO.txt ↗</a></div><pre class="plain">LINUX STORE / WINSTORE 1.3.1
+<section class="doc" id="s1"><div class="doc-head"><h1>Jak na to (pro vývojáře)</h1><a class="src-link" href="https://github.com/krovak1/linuxstore/blob/HEAD/JAK-NA-TO.txt" target="_blank" rel="noopener">linuxstore/JAK-NA-TO.txt ↗</a></div><pre class="plain">LINUX STORE / WINSTORE 1.4.0
 =================
 
 Hotové balíčky (složka dist/):
-  Fedora / openSUSE ............ sudo dnf install ./dist/linuxstore-1.3.1-1.noarch.rpm
-  Debian / Ubuntu / Neon / Mint  sudo apt install ./dist/linuxstore_1.3.1_all.deb
+  Fedora / openSUSE ............ sudo dnf install ./dist/linuxstore-1.4.0-1.noarch.rpm
+  Debian / Ubuntu / Neon / Mint  sudo apt install ./dist/linuxstore_1.4.0_all.deb
   Arch / Manjaro ............... ./build-arch.sh  →  sudo pacman -U dist/linuxstore-*.pkg.tar.zst
 
 Spuštění bez instalace:          ./spustit.sh
@@ -494,12 +515,12 @@ Sestavení balíčků znovu:         ./build-rpm.sh  ./build-deb.sh  ./build-arc
 Nahrání na GitHub + Release:     ./nahraj\ na\ git.sh
   - připojí se k existujícímu repozitáři krovak1/linuxstore (nebo ho založí)
   - nahraje zdrojáky i workflow .github/workflows/build.yml
-  - přes gh hned vytvoří Release v1.3.1 s RPM a DEB z dist/
+  - přes gh hned vytvoří Release v1.4.0 s RPM a DEB z dist/
   - GitHub Actions pak automaticky sestaví RPM, DEB i Arch balíček a doplní je do Release
   Nová verze = zvednout VERSION v linuxstore/core.py, ./build-all.sh, ./nahraj\ na\ git.sh
 
 WINDOWS (WinStore – winget + Chocolatey)
-  Instalátor / portable verzi sestaví GitHub Actions (Release: WinStore-Setup-1.3.1.exe, WinStore-portable-1.3.1.zip)
+  Instalátor / portable verzi sestaví GitHub Actions (Release: WinStore-Setup-1.4.0.exe, WinStore-portable-1.4.0.zip)
   Ručně na Windows:  build-windows.bat      (PyInstaller + NSIS)
   Bez sestavení:     spustit.bat            (potřebuje Python 3.10+)
   Chocolatey se při prvním spuštění nainstaluje samo (potvrdit UAC).
@@ -507,8 +528,8 @@ WINDOWS (WinStore – winget + Chocolatey)
   </main>
 </div>
 <footer class="footer"><div class="footer-inner"><div>Marek Chromý · 2026</div><a href="../index.html">Všechny aplikace</a></div></footer>
-<script src="../data/apps.js?v=20261209195351"></script>
-<script src="../assets/donate.js?v=20261209195351"></script>
+<script src="../data/apps.js?v=20261212070513"></script>
+<script src="../assets/donate.js?v=20261212070513"></script>
 <script>
 document.querySelectorAll('.doc pre').forEach(function(p){var b=document.createElement('button');b.className='cp';b.textContent='Kopírovat';b.onclick=function(){var t=p.innerText.replace(/Kopírovat$/,'').trim();(navigator.clipboard?navigator.clipboard.writeText(t):Promise.reject()).then(function(){b.textContent='Zkopírováno';setTimeout(function(){b.textContent='Kopírovat'},1500)},function(){})};p.appendChild(b)});
 var links=[].slice.call(document.querySelectorAll('#toc a'));

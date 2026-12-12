@@ -1,4 +1,4 @@
-window.SITE = {"owner": "krovak1", "author": "Marek Chromý", "site_title": "Marek Chromý – aplikace", "contact_email": "marekchromy@seznam.cz", "categories": {"media": "Multimédia", "cloud": "Cloud a synchronizace", "system": "Linux a systém", "work": "Práce a firma", "games": "Hry"}, "donate": {"account": "1945649073/0800", "bank": "Česká spořitelna", "iban": "CZ2408000000001945649073", "bic": "GIBACZPX", "message": "Podpora aplikací", "qr": "assets/qr-platba.svg"}, "generated": "2026-12-09T19:53"};
+window.SITE = {"owner": "krovak1", "author": "Marek Chromý", "site_title": "Marek Chromý – aplikace", "contact_email": "marekchromy@seznam.cz", "categories": {"media": "Multimédia", "cloud": "Cloud a synchronizace", "system": "Linux a systém", "work": "Práce a firma", "games": "Hry"}, "donate": {"account": "1945649073/0800", "bank": "Česká spořitelna", "iban": "CZ2408000000001945649073", "bic": "GIBACZPX", "message": "Podpora aplikací", "qr": "assets/qr-platba.svg"}, "generated": "2026-12-12T07:05"};
 window.APPS = [
  {
   "id": "tvwatch",
@@ -109,11 +109,12 @@ window.APPS = [
    {
     "repo": "mediaforge",
     "label": "Linux, Windows",
-    "tag": "v1.3",
-    "updated": "2026-12-02T17:31:15+01:00"
+    "tag": "v2.0",
+    "updated": "2026-12-10T11:33:12+01:00"
    }
   ],
   "features": [
+   "Nový vzhled 2.0, přetažení souborů kamkoli do okna",
    "Video converter s GPU akcelerací (VAAPI, NVENC, AMF)",
    "Audio converter s doplněním ID3 tagů",
    "Vypalování titulků do videa",
@@ -128,7 +129,7 @@ window.APPS = [
   "iconPath": "assets/icons/mediaforge.png",
   "icon2Path": "",
   "shots": [],
-  "updated": "2026-12-02T17:31:15+01:00",
+  "updated": "2026-12-10T11:33:12+01:00",
   "manual": "manual/mediaforge.html"
  },
  {
@@ -168,6 +169,46 @@ window.APPS = [
   "shots": [],
   "updated": "2026-12-06T09:29:38+01:00",
   "manual": "manual/fototisk.html"
+ },
+ {
+  "id": "stahovac",
+  "name": "Stahovač",
+  "tagline": "Univerzální stahovač ve stylu JDownloaderu – videa z iVysílání, iPrimy a 1800+ webů, soubory, hostingy i torrenty.",
+  "category": "media",
+  "platforms": [
+   "linux",
+   "windows"
+  ],
+  "color": "#4f8cff",
+  "repos": [
+   {
+    "repo": "tv-downloader",
+    "label": "Linux, Windows",
+    "tag": "v3.0",
+    "updated": "2026-12-12T06:51:30+01:00"
+   }
+  ],
+  "features": [
+   "Videa z České televize, iPrimy, STVR a 1800+ dalších webů – kvalita, CZ/SK dabing, titulky, celé seriály",
+   "Rychlé stahování souborů s navazováním (aria2c) a torrenty",
+   "Hostingy: Webshare, Google Drive, Dropbox, OneDrive, pCloud, MediaFire, Mega",
+   "Moje úložiště: soubory i celé složky z cloudů a ze síťového disku",
+   "Fronta se souběžným stahováním, sledování schránky, odkazy ze stránky",
+   "Rozbalení archivů po stažení, tmavý i světlý motiv"
+  ],
+  "tech": [
+   "Python",
+   "PyQt6",
+   "yt-dlp",
+   "aria2",
+   "rclone",
+   "ffmpeg"
+  ],
+  "iconPath": "assets/icons/stahovac.png",
+  "icon2Path": "",
+  "shots": [],
+  "updated": "2026-12-12T06:51:30+01:00",
+  "manual": "manual/stahovac.html"
  },
  {
   "id": "cloud-klient",
@@ -267,15 +308,17 @@ window.APPS = [
    {
     "repo": "linuxstore",
     "label": "Linux Store + WinStore",
-    "tag": "v1.3.1",
-    "updated": "2026-12-08T21:12:13+01:00"
+    "tag": "v1.4.0",
+    "updated": "2026-12-11T22:19:34+01:00"
    }
   ],
   "features": [
    "Flatpak, systémové balíčky, Snap, AppImage (~1500) a webové aplikace v jednom katalogu",
+   "GitHub jako zdroj aplikací – všechny aplikace krovak1 i další repozitáře s instalací a aktualizacemi",
    "Fedora, Atomic, openSUSE, Debian/Ubuntu/Mint, Arch + AUR",
    "Hromadná instalace a aktualizace jedním zadáním hesla",
    "Slučování duplicit – jedna karta, volba zdroje v detailu",
+   "Odinstalace všech aplikací z nabídky s náhledem závislostí",
    "Instalace ze souboru dvojklikem (.rpm, .deb, .flatpak, .snap…)",
    "WinStore pro Windows 10/11: winget + Chocolatey, .msi/.exe/.msix"
   ],
@@ -289,7 +332,7 @@ window.APPS = [
   "iconPath": "assets/icons/linuxstore.svg",
   "icon2Path": "",
   "shots": [],
-  "updated": "2026-12-08T21:12:13+01:00",
+  "updated": "2026-12-11T22:19:34+01:00",
   "manual": "manual/linuxstore.html"
  },
  {
@@ -448,7 +491,7 @@ window.APPS = [
  {
   "id": "herna",
   "name": "Herna",
-  "tagline": "Windows hry na Linuxu přes Proton-GE – přetáhni instalátor nebo ISO a hraj. Lutris bez složitostí.",
+  "tagline": "Windows hry na Linuxu přes Proton nebo Wine – přetáhni instalátor nebo ISO a hraj. Lutris bez složitostí.",
   "category": "games",
   "platforms": [
    "linux"
@@ -458,16 +501,17 @@ window.APPS = [
    {
     "repo": "herna",
     "label": "Linux (Fedora, Kubuntu, Arch)",
-    "tag": "v1.2.3",
-    "updated": "2026-12-09T08:55:11+01:00"
+    "tag": "v1.4.1",
+    "updated": "2026-12-12T06:18:18+01:00"
    }
   ],
   "features": [
    "Přetáhni instalátor (.exe/.msi), ISO nebo složku – nebo vlož disk do mechaniky",
    "Obal, popis a žánr ze Steamu, GOGu, Wikipedie, IGDB a SteamGridDB + hodnocení ProtonDB, vlastní obal",
-   "Doporučí verzi Protonu, Proton-GE i umu-launcher stáhne sám",
+   "Proton i Wine: GE-Proton, CachyOS, EM, Sarek, Wine-GE, Kron4ek stáhne sám, najde i verze ze Steamu a Lutrisu",
    "ISO připojí bez hesla jako mechaniku D:, výměna disků u vícediskových her",
    "Po instalaci sám najde spouštěcí soubor a vytvoří ikonu v nabídce Start",
+   "Tlačítko Hrát / Spouštím / Zastavit ukazuje stav hry",
    "Knihovna s herním časem, DXVK/esync/fsync/NVAPI, MangoHud, GameMode, winetricks"
   ],
   "tech": [
@@ -480,7 +524,7 @@ window.APPS = [
   "iconPath": "assets/icons/herna.svg",
   "icon2Path": "",
   "shots": [],
-  "updated": "2026-12-09T08:55:11+01:00",
+  "updated": "2026-12-12T06:18:18+01:00",
   "manual": "manual/herna.html"
  },
  {
@@ -533,7 +577,7 @@ window.APPS = [
     "repo": "farma-zvirat",
     "label": "Windows, Linux, Android",
     "tag": "v2.0.0",
-    "updated": "2026-12-09T17:56:23+01:00"
+    "updated": "2026-12-12T06:16:52+01:00"
    }
   ],
   "features": [
@@ -551,7 +595,7 @@ window.APPS = [
   "iconPath": "assets/icons/chalupa.png",
   "icon2Path": "",
   "shots": [],
-  "updated": "2026-12-09T17:56:23+01:00",
+  "updated": "2026-12-12T06:16:52+01:00",
   "manual": "manual/chalupa.html"
  }
 ];

@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Manuál – Herna · Marek Chromý – aplikace</title>
 <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
-<link rel="stylesheet" href="../assets/style.css?v=20261209195351">
+<link rel="stylesheet" href="../assets/style.css?v=20261212070513">
 <script>try{var t=localStorage.getItem('theme');if(t)document.documentElement.dataset.theme=t;else if(matchMedia('(prefers-color-scheme: light)').matches)document.documentElement.dataset.theme='light'}catch(e){}</script>
 <style>
 .m-wrap{display:grid;grid-template-columns:260px 1fr;gap:36px;max-width:1200px;margin:0 auto;padding:0 clamp(16px,4vw,40px)}
@@ -96,8 +96,8 @@ body{--c:#5a6cf3}
 <div class="m-wrap">
   <nav class="m-toc" id="toc"><a class="toc-main" href="#g">Návod krok za krokem</a><a class="toc-sub" href="#g-instalace">Instalace</a><a class="toc-sub" href="#g-prvni-spusteni-stazeni-protonu">První spuštění – stažení Protonu</a><a class="toc-sub" href="#g-jak-vypada-okno">Jak vypadá okno</a><a class="toc-sub" href="#g-instalace-hry-krok-za-krokem">Instalace hry – krok za krokem</a><a class="toc-sub" href="#g-hrani">Hraní</a><a class="toc-sub" href="#g-nastaveni-hry">Nastavení hry</a><a class="toc-sub" href="#g-nastaveni-herny">Nastavení Herny</a><a class="toc-sub" href="#g-caste-otazky-a-potize">Časté otázky a potíže</a><a class="toc-sub" href="#g-odinstalace">Odinstalace</a><span class="toc-adv">Pro pokročilé</span><a class="toc-sub" href="#s0">README</a></nav>
   <main style="padding:0;max-width:none;min-width:0">
-    <div class="m-head"><img src="../assets/icons/herna.svg" alt="" onerror="this.remove()"><div><h1>Manuál – Herna</h1><p>Windows hry na Linuxu přes Proton-GE – přetáhni instalátor nebo ISO a hraj. Lutris bez složitostí.</p></div><a class="btn primary" href="../index.html#/app/herna/stahnout">Stáhnout</a></div>
-    <section class="doc guide" id="g"><div class="doc-head"><h1>Návod krok za krokem</h1><span class="src-link">aktualizováno 09. 12. 2026</span></div><p>Herna ti na Linuxu spustí <strong>hry pro Windows</strong> – ze staré krabice s CD, ze staženého obrazu ISO i z instalátoru od GOGu. Funguje přes <strong>Proton</strong> (tutéž technologii, kterou používá Steam), ale bez Steamu a bez složitého nastavování jako v Lutrisu:</p>
+    <div class="m-head"><img src="../assets/icons/herna.svg" alt="" onerror="this.remove()"><div><h1>Manuál – Herna</h1><p>Windows hry na Linuxu přes Proton nebo Wine – přetáhni instalátor nebo ISO a hraj. Lutris bez složitostí.</p></div><a class="btn primary" href="../index.html#/app/herna/stahnout">Stáhnout</a></div>
+    <section class="doc guide" id="g"><div class="doc-head"><h1>Návod krok za krokem</h1><span class="src-link">aktualizováno 12. 12. 2026</span></div><p>Herna ti na Linuxu spustí <strong>hry pro Windows</strong> – ze staré krabice s CD, ze staženého obrazu ISO i z instalátoru od GOGu. Funguje přes <strong>Proton</strong> (tutéž technologii, kterou používá Steam), ale bez Steamu a bez složitého nastavování jako v Lutrisu:</p>
 <ol>
 <li><strong>přetáhneš</strong> instalátor, ISO nebo složku do okna (nebo vložíš disk),</li>
 <li>Herna najde hru, stáhne <strong>obal a popis</strong> (ze Steamu, GOGu, Wikipedie a dalších databází) a podle hodnocení <strong>ProtonDB</strong> vybere vhodný Proton,</li>
@@ -224,6 +224,8 @@ body{--c:#5a6cf3}
 <h2 id="g-hrani">Hraní</h2>
 <ul>
 <li>V knihovně klikni na hru a pak na <strong>▶ Hrát</strong> – nebo dvakrát klikni na obal.</li>
+<li>Tlačítko ukazuje stav hry: <strong>▶ Hrát</strong> → <strong>⏳ Spouštím</strong> (kliknutím spuštění zrušíš) → <strong>⏹ Zastavit</strong> (hra běží; kliknutím ji ukončíš). Funguje to i u hry spuštěné z menu.</li>
+<li>Když hra nenaběhne, Herna ukáže hlášku s logem, kde je vidět proč.</li>
 <li>Nebo spusť hru z <strong>nabídky Start</strong> jako jakýkoli jiný program.</li>
 <li>Herna počítá <strong>herní čas</strong> (<em>Odehráno</em>).</li>
 </ul>
@@ -246,8 +248,8 @@ body{--c:#5a6cf3}
 <td>vlastní obrázek obalu – <strong>Vybrat obrázek…</strong> (nejlépe na výšku, poměr 2:3)</td>
 </tr>
 <tr>
-<td><strong>Proton</strong></td>
-<td>jiná verze Protonu (<strong>Stáhnout GE…</strong> stáhne další)</td>
+<td><strong>Spouštěč:</strong></td>
+<td><strong>Proton</strong> (doporučeno) nebo klasické <strong>Wine</strong> a jeho verze – <strong>Stáhnout…</strong> přidá další</td>
 </tr>
 <tr>
 <td><strong>Parametry</strong></td>
@@ -295,7 +297,7 @@ body{--c:#5a6cf3}
 <ul>
 <li><strong>Obecné:</strong> <strong>Výchozí složka prefixů</strong>, <strong>Spouštět přes umu-launcher (doporučeno)</strong> s tlačítkem <strong>Stáhnout / aktualizovat umu</strong>, <strong>Vytvářet ikony i na ploše</strong>.</li>
 <li>
-<p><strong>Proton:</strong> <strong>Nalezené verze Protonu</strong>, <strong>Nastavit jako výchozí</strong>, <strong>Stáhnout Proton-GE…</strong> (vybereš verzi → <strong>Stáhnout a nainstalovat</strong>), <strong>Přidat složku…</strong> s vlastními Protony, <strong>Smazat</strong> staré verze.</p>
+<p><strong>Proton a Wine:</strong> <strong>Nalezené verze Protonu a Wine</strong> (i Protony ze Steamu, Wine z Lutrisu, Heroicu, Bottles a systémové Wine), <strong>Nastavit jako výchozí</strong>, <strong>Stáhnout Proton / Wine…</strong> – vybereš druh (<strong>GE-Proton</strong>, <strong>Proton-CachyOS</strong>, <strong>Proton-EM</strong>, <strong>Proton-Sarek</strong>, <strong>Wine-GE</strong>, <strong>Wine (Kron4ek)</strong>) a verzi → <strong>Stáhnout a nainstalovat</strong>; <strong>Přidat složku…</strong> s vlastními verzemi, <strong>Smazat</strong> staré verze. Herna stahuje vždy verzi pro tvůj počítač a nekompatibilní verze sama nabídne smazat.</p>
 </li>
 <li>
 <p><strong>Databáze her:</strong> kde hledat informace o hrách – zaškrtni <strong>Steam</strong>, <strong>GOG</strong>, <strong>Wikipedie / Wikidata</strong>, <strong>IGDB</strong>, <strong>SteamGridDB</strong>. IGDB (největší herní databáze) potřebuje <strong>IGDB Client ID</strong> a <strong>IGDB Client Secret</strong> (zdarma přes účet Twitch na <em>dev.twitch.tv</em>), SteamGridDB zase <strong>SteamGridDB API klíč</strong> (zdarma na <em>steamgriddb.com</em> → Preferences → API). Bez klíčů fungují Steam, GOG a Wikipedie.</p>
@@ -303,7 +305,7 @@ body{--c:#5a6cf3}
 </ul>
 <div class="admonition tip">
 <p class="admonition-title">Sdílení Protonu se Steamem</p>
-<p>Když jako složku pro Proton-GE nastavíš <code>~/.local/share/Steam/compatibilitytools.d</code>, uvidí stažené verze i Steam.</p>
+<p>Když jako <strong>Kam stahovat Proton:</strong> nastavíš <code>~/.local/share/Steam/compatibilitytools.d</code>, uvidí stažené verze i Steam.</p>
 </div>
 <h2 id="g-caste-otazky-a-potize">Časté otázky a potíže</h2>
 <p><strong>Instalace skončila chybou / „Instalátor se ukončil hned po spuštění“.</strong>
@@ -321,9 +323,11 @@ Při spuštění musí být připojený disk nebo ISO. Mnoho starých her má na
 <p><strong>Chybí ikona v nabídce Start.</strong>
 Nainstaluj <code>icoutils</code> a klikni na <strong>🔗 Znovu vytvořit ikonu v menu</strong>.</p>
 <p><strong>„Nenašel jsem žádný Proton“.</strong>
-⚙ Nastavení → <strong>Stáhnout Proton-GE…</strong></p>
+⚙ Nastavení → <strong>Stáhnout Proton / Wine…</strong></p>
 <p><strong>Kde jsou uložené pozice?</strong>
 V prefixu hry (<strong>📁 Složka prefixu</strong> → <code>drive_c/users/…/Documents</code> nebo <code>AppData</code>). Prefixy jsou v <code>~/Games/Herna/</code>.</p>
+<p><strong>Kdy použít Wine místo Protonu?</strong>
+Proton je pro většinu her lepší. Wine zkus u starších her a programů, které pod Protonem nejdou. V <strong>⚙ Nastavení</strong> hry přepni <strong>Spouštěč:</strong> na Wine. Pozor: prefix vytvořený Protonem nemusí s obyčejným Wine fungovat – Herna na to upozorní. U Wine her Herna sama řeší chybu <em>version mismatch</em> a hlídá 32bitové knihovny (u starších her je doinstaluj podle hlášky).</p>
 <h2 id="g-odinstalace">Odinstalace</h2>
 <ul>
 <li><strong>Fedora:</strong> <code>sudo dnf remove herna</code></li>
@@ -345,12 +349,15 @@ V prefixu hry (<strong>📁 Složka prefixu</strong> → <code>drive_c/users/…
 <li><strong>SteamGridDB</strong> – hezké obaly skoro ke všemu (volitelně, klíč zdarma)</li>
 <li>Pokud hra na Steamu existuje (Wikidata/IGDB znají Steam ID, nebo sedí přesný název), načte se i hodnocení ProtonDB.</li>
 <li>Informace jdou kdykoliv změnit tlačítkem „Info o hře…“ a obal lze nastavit vlastní.</li>
-<li>Podle hodnocení <strong>doporučí verzi Protonu</strong> (dá se změnit). Proton-GE stáhne přímo z GitHubu.</li>
+<li>Podle hodnocení <strong>doporučí verzi Protonu</strong> (dá se změnit).</li>
+<li>Spouštění přes <strong>Proton</strong> (přes umu-launcher) nebo klasické <strong>Wine</strong> – volí se u každé hry.</li>
+<li>Stáhne přímo z GitHubu: <strong>GE-Proton, Proton-CachyOS, Proton-EM, Proton-Sarek, Wine-GE, Wine (Kron4ek)</strong> – vždy pro architekturu počítače.</li>
+<li>Najde i Protony ze Steamu a Wine z Lutrisu, Heroicu, Bottles a systémové Wine (WineHQ staging v /opt).</li>
 <li>Vytvoří prefix, připojí ISO bez hesla (udisks) jako <strong>mechaniku D:</strong>, umí <strong>výměnu disků</strong> u vícediskových her.</li>
 <li>Po instalaci <strong>sám najde spouštěcí soubor</strong> v instalační složce hry – podle zástupců (.lnk), které vytvořil instalátor, GOG metadat (<code>goggame-*.info</code>) a hodnocení .exe (odinstalátory, redisty a launchery bokem). Převezme i parametry ze zástupce. V Nastavení hry je tlačítko „Najít automaticky“.</li>
 <li>Vytáhne ikonu z .exe a vytvoří <strong>ikonu v nabídce Start</strong> (volitelně i na ploše).</li>
 <li>Tři vzhledy: <strong>tmavý, světlý, světle šedý</strong> (tlačítko ◐ nahoře) – přizpůsobí se i systémové dialogy.</li>
-<li>Knihovna her s herním časem; hry jdou spouštět z Herny i z menu.</li>
+<li>Knihovna her s herním časem; hry jdou spouštět z Herny i z menu. Tlačítko <strong>▶ Hrát → ⏳ Spouštím → ⏹ Zastavit</strong> ukazuje stav hry (i spuštěné z menu).</li>
 <li>Na hru: verze Protonu, parametry, DXVK/esync/fsync/NVAPI, MangoHud, GameMode, vlastní proměnné, winecfg, winetricks, spuštění patche/traineru v prefixu.</li>
 </ul>
 <h2 id="s0-instalace-balicku">Instalace balíčku</h2>
@@ -431,8 +438,8 @@ herna --list          výpis knihovny
   </main>
 </div>
 <footer class="footer"><div class="footer-inner"><div>Marek Chromý · 2026</div><a href="../index.html">Všechny aplikace</a></div></footer>
-<script src="../data/apps.js?v=20261209195351"></script>
-<script src="../assets/donate.js?v=20261209195351"></script>
+<script src="../data/apps.js?v=20261212070513"></script>
+<script src="../assets/donate.js?v=20261212070513"></script>
 <script>
 document.querySelectorAll('.doc pre').forEach(function(p){var b=document.createElement('button');b.className='cp';b.textContent='Kopírovat';b.onclick=function(){var t=p.innerText.replace(/Kopírovat$/,'').trim();(navigator.clipboard?navigator.clipboard.writeText(t):Promise.reject()).then(function(){b.textContent='Zkopírováno';setTimeout(function(){b.textContent='Kopírovat'},1500)},function(){})};p.appendChild(b)});
 var links=[].slice.call(document.querySelectorAll('#toc a'));

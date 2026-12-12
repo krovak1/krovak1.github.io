@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Manuál – VirtualDrive · Marek Chromý – aplikace</title>
 <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
-<link rel="stylesheet" href="../assets/style.css?v=20261209195351">
+<link rel="stylesheet" href="../assets/style.css?v=20261212070513">
 <script>try{var t=localStorage.getItem('theme');if(t)document.documentElement.dataset.theme=t;else if(matchMedia('(prefers-color-scheme: light)').matches)document.documentElement.dataset.theme='light'}catch(e){}</script>
 <style>
 .m-wrap{display:grid;grid-template-columns:260px 1fr;gap:36px;max-width:1200px;margin:0 auto;padding:0 clamp(16px,4vw,40px)}
@@ -97,7 +97,7 @@ body{--c:#06b6d4}
   <nav class="m-toc" id="toc"><a class="toc-main" href="#g">Návod krok za krokem</a><a class="toc-sub" href="#g-instalace">Instalace</a><a class="toc-sub" href="#g-pripojeni-obrazu-disku">Připojení obrazu disku</a><a class="toc-sub" href="#g-seznam-pripojenych-obrazu">Seznam připojených obrazů</a><a class="toc-sub" href="#g-ikona-v-liste">Ikona v liště</a><a class="toc-sub" href="#g-instalace-hry-nebo-programu-z-iso-pres-wine">Instalace hry nebo programu z ISO (přes Wine)</a><a class="toc-sub" href="#g-caste-otazky-a-potize">Časté otázky a potíže</a><a class="toc-sub" href="#g-odinstalace">Odinstalace</a><span class="toc-adv">Pro pokročilé</span><a class="toc-sub" href="#s0">README</a></nav>
   <main style="padding:0;max-width:none;min-width:0">
     <div class="m-head"><img src="../assets/icons/virtualdrive.svg" alt="" onerror="this.remove()"><div><h1>Manuál – VirtualDrive</h1><p>Virtuální mechanika pro Linux – připoj ISO jedním kliknutím, bez hesla správce.</p></div><a class="btn primary" href="../index.html#/app/virtualdrive/stahnout">Stáhnout</a></div>
-    <section class="doc guide" id="g"><div class="doc-head"><h1>Návod krok za krokem</h1><span class="src-link">aktualizováno 09. 12. 2026</span></div><p>VirtualDrive je <strong>virtuální mechanika</strong> pro Linux – obdoba známého VirtualCloneDrive z Windows. Obraz disku (soubor <code>.iso</code>, <code>.img</code>, <code>.bin/.cue</code>, <code>.mdf</code>, <code>.nrg</code>) „vloží do mechaniky“, takže se k jeho obsahu dostaneš jako k normálnímu CD nebo DVD – bez vypalování a bez hesla správce.</p>
+    <section class="doc guide" id="g"><div class="doc-head"><h1>Návod krok za krokem</h1><span class="src-link">aktualizováno 12. 12. 2026</span></div><p>VirtualDrive je <strong>virtuální mechanika</strong> pro Linux – obdoba známého VirtualCloneDrive z Windows. Obraz disku (soubor <code>.iso</code>, <code>.img</code>, <code>.bin/.cue</code>, <code>.mdf</code>, <code>.nrg</code>) „vloží do mechaniky“, takže se k jeho obsahu dostaneš jako k normálnímu CD nebo DVD – bez vypalování a bez hesla správce.</p>
 <p>Hodí se třeba na instalační DVD her a programů, staré kolekce na CD nebo k nahlédnutí do ISO Linuxu.</p>
 <h2 id="g-instalace">Instalace</h2>
 <h3 id="g-kde-aplikaci-stahnout">Kde aplikaci stáhnout</h3>
@@ -280,8 +280,8 @@ Programy, které vyžadují „CD v mechanice“ (např. některé kopírovací 
   </main>
 </div>
 <footer class="footer"><div class="footer-inner"><div>Marek Chromý · 2026</div><a href="../index.html">Všechny aplikace</a></div></footer>
-<script src="../data/apps.js?v=20261209195351"></script>
-<script src="../assets/donate.js?v=20261209195351"></script>
+<script src="../data/apps.js?v=20261212070513"></script>
+<script src="../assets/donate.js?v=20261212070513"></script>
 <script>
 document.querySelectorAll('.doc pre').forEach(function(p){var b=document.createElement('button');b.className='cp';b.textContent='Kopírovat';b.onclick=function(){var t=p.innerText.replace(/Kopírovat$/,'').trim();(navigator.clipboard?navigator.clipboard.writeText(t):Promise.reject()).then(function(){b.textContent='Zkopírováno';setTimeout(function(){b.textContent='Kopírovat'},1500)},function(){})};p.appendChild(b)});
 var links=[].slice.call(document.querySelectorAll('#toc a'));

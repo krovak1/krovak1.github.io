@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Manuál – RClone Klient · Marek Chromý – aplikace</title>
 <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
-<link rel="stylesheet" href="../assets/style.css?v=20261209195351">
+<link rel="stylesheet" href="../assets/style.css?v=20261212070513">
 <script>try{var t=localStorage.getItem('theme');if(t)document.documentElement.dataset.theme=t;else if(matchMedia('(prefers-color-scheme: light)').matches)document.documentElement.dataset.theme='light'}catch(e){}</script>
 <style>
 .m-wrap{display:grid;grid-template-columns:260px 1fr;gap:36px;max-width:1200px;margin:0 auto;padding:0 clamp(16px,4vw,40px)}
@@ -97,7 +97,7 @@ body{--c:#10b981}
   <nav class="m-toc" id="toc"><a class="toc-main" href="#g">Návod krok za krokem</a><a class="toc-sub" href="#g-instalace">Instalace</a><a class="toc-sub" href="#g-prvni-spusteni-pridani-cloudu">První spuštění – přidání cloudu</a><a class="toc-sub" href="#g-jak-vypada-okno">Jak vypadá okno</a><a class="toc-sub" href="#g-dalsi-slozky-zaloha-jen-cast-cloudu">Další složky (záloha, jen část cloudu…)</a><a class="toc-sub" href="#g-kazdodenni-pouzivani">Každodenní používání</a><a class="toc-sub" href="#g-konflikty">Konflikty</a><a class="toc-sub" href="#g-ochrana-proti-hromadnemu-mazani">Ochrana proti hromadnému mazání</a><a class="toc-sub" href="#g-nastaveni">Nastavení</a><a class="toc-sub" href="#g-caste-otazky-a-potize">Časté otázky a potíže</a><a class="toc-sub" href="#g-odinstalace">Odinstalace</a><span class="toc-adv">Pro pokročilé</span><a class="toc-sub" href="#s0">README</a><a class="toc-sub" href="#s1">Historie změn</a></nav>
   <main style="padding:0;max-width:none;min-width:0">
     <div class="m-head"><img src="../assets/icons/rclone-klient.png" alt="" onerror="this.remove()"><div><h1>Manuál – RClone Klient</h1><p>Grafická nadstavba nad rclone – pCloud, Google Drive, Dropbox, MEGA a desítky dalších.</p></div><a class="btn primary" href="../index.html#/app/rclone-klient/stahnout">Stáhnout</a></div>
-    <section class="doc guide" id="g"><div class="doc-head"><h1>Návod krok za krokem</h1><span class="src-link">aktualizováno 09. 12. 2026</span></div><p>RClone Klient propojí počítač s <strong>téměř jakýmkoli cloudem</strong> – pCloud, OneDrive, Google Drive, Dropbox, MEGA, Box, Nextcloud, vlastní NAS přes SFTP nebo SMB a desítky dalších. Pro každý cloud si vybereš, jestli má být:</p>
+    <section class="doc guide" id="g"><div class="doc-head"><h1>Návod krok za krokem</h1><span class="src-link">aktualizováno 12. 12. 2026</span></div><p>RClone Klient propojí počítač s <strong>téměř jakýmkoli cloudem</strong> – pCloud, OneDrive, Google Drive, Dropbox, MEGA, Box, Nextcloud, vlastní NAS přes SFTP nebo SMB a desítky dalších. Pro každý cloud si vybereš, jestli má být:</p>
 <ul>
 <li><strong>celý v počítači</strong> (funguje i bez internetu, změny se přenášejí oběma směry),</li>
 <li>jen <strong>zálohou</strong> (co dáš do složky, nahraje se, v cloudu se nikdy nic nemaže),</li>
@@ -550,8 +550,8 @@ build-windows.bat         aplikace + přenosný zip + instalátor do dist\
   </main>
 </div>
 <footer class="footer"><div class="footer-inner"><div>Marek Chromý · 2026</div><a href="../index.html">Všechny aplikace</a></div></footer>
-<script src="../data/apps.js?v=20261209195351"></script>
-<script src="../assets/donate.js?v=20261209195351"></script>
+<script src="../data/apps.js?v=20261212070513"></script>
+<script src="../assets/donate.js?v=20261212070513"></script>
 <script>
 document.querySelectorAll('.doc pre').forEach(function(p){var b=document.createElement('button');b.className='cp';b.textContent='Kopírovat';b.onclick=function(){var t=p.innerText.replace(/Kopírovat$/,'').trim();(navigator.clipboard?navigator.clipboard.writeText(t):Promise.reject()).then(function(){b.textContent='Zkopírováno';setTimeout(function(){b.textContent='Kopírovat'},1500)},function(){})};p.appendChild(b)});
 var links=[].slice.call(document.querySelectorAll('#toc a'));
