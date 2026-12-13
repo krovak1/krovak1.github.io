@@ -211,6 +211,7 @@
       '<section class="panel fade-in" style="--c:' + a.color + '"><h2>Co umí</h2><ul class="feat">' + a.features.map(function (f) { return '<li>' + esc(f) + '</li>'; }).join('') + '</ul></section>' +
       (a.shots && a.shots.length ? '<section class="panel fade-in"><h2>Snímky obrazovky</h2><div class="shots">' + a.shots.map(function (s) { return '<figure data-full="' + esc(s.src) + '"><img src="' + esc(s.src) + '" alt="' + esc(s.caption) + '" loading="lazy"><figcaption>' + esc(s.caption) + '</figcaption></figure>'; }).join('') + '</div></section>' : '') +
       '<section class="panel fade-in" id="stahnout" style="--c:' + a.color + '"><h2>' + ICONS.down + 'Stažení</h2>' +
+      '<div id="fp-box"></div>' +
       (a.platforms.indexOf('windows') >= 0 ? '<div class="av-note"><b>⚠ Windows: antivirus může hlásit falešný poplach</b>' +
         '<span>Aplikace nemá placený podpisový certifikát a je nová, proto ji Windows Defender nebo jiný antivirus může zablokovat či označit jako hrozbu. ' +
         'Je bezpečná: celý kód je veřejný na GitHubu a instalátor sestavuje automaticky GitHub přímo z tohoto kódu. ' +
@@ -263,13 +264,44 @@
     window.scrollTo(0, 0);
   }
 
+  /* ---------- Flatpak repozitář ---------- */
+  var FP = null;
+  function loadFlatpak(cb) {
+    if (FP !== null) return cb(FP);
+    fetch('flatpak/state.json?v=' + Date.now()).then(function (r) { return r.ok ? r.json() : {}; })
+      .then(function (j) { FP = (j && j.apps) || {}; cb(FP); }).catch(function () { FP = {}; cb(FP); });
+  }
+  function flatpakBox(a) {
+    if (!a.flatpak) return;
+    loadFlatpak(function (fp) {
+      var box = document.getElementById('fp-box');
+      var s = fp[a.flatpak];
+      if (!box || !s) return;
+      var cmd1 = 'flatpak remote-add --if-not-exists krovak1 https://krovak1.github.io/flatpak/krovak1.flatpakrepo';
+      var cmd2 = 'flatpak install krovak1 ' + a.flatpak;
+      box.innerHTML = '<div class="fp-box"><div class="fp-head"><b>Linux – Flatpak</b><span class="fp-badge">doporučeno · aktualizuje se samo</span></div>' +
+        '<p>Funguje na každém Linuxu. Klikni na <b>Instalovat</b> a otevři soubor v Discoveru nebo Softwaru. Verze ' + esc(s.version) + '.</p>' +
+        '<div class="row"><a class="btn primary" href="flatpak/' + a.flatpak + '.flatpakref">' + ICONS.down + 'Instalovat přes Flatpak</a>' +
+        '<a class="btn" href="flatpak/">Flatpak repozitář</a>' + (a.manual ? '<a class="btn" href="' + a.manual + '#g-instalace-v-linuxu-pres-flatpak-doporuceno">Jak na to</a>' : '') + '</div>' +
+        '<details><summary>Instalace z terminálu</summary><pre class="cmd">' + esc(cmd1) + '\n' + esc(cmd2) + '</pre></details></div>';
+    });
+  }
+  function flatpakNav() {
+    loadFlatpak(function (fp) {
+      if (!Object.keys(fp).length || document.getElementById('fp-nav')) return;
+      var nav = document.querySelector('.nav'), gh = document.getElementById('gh-link');
+      var l = document.createElement('a'); l.id = 'fp-nav'; l.href = 'flatpak/'; l.textContent = 'Flatpak';
+      nav.insertBefore(l, gh);
+    });
+  }
+
   /* ---------- router ---------- */
   function route() {
     var h = location.hash.replace(/^#\/?/, '');
     if (h === 'aplikace' || h === 'stahnout') return;
     var parts = h.split('/');
     $$('.nav a[data-nav]').forEach(function (a) { a.classList.toggle('active', (parts[0] === 'o-projektu') === (a.dataset.nav === 'about')); });
-    if (parts[0] === 'app' && parts[1]) pageApp(parts[1], parts[2]);
+    if (parts[0] === 'app' && parts[1]) { pageApp(parts[1], parts[2]); var fa = APPS.filter(function (x) { return x.id === parts[1]; })[0]; if (fa) flatpakBox(fa); }
     else if (parts[0] === 'o-projektu') pageAbout();
     else { document.title = (SITE.site_title || 'Aplikace') + ' – Linux, Windows, Android'; pageHome(); }
   }
@@ -289,5 +321,6 @@
   if (SITE.contact_email) $('#ft-mail').href = 'mailto:' + SITE.contact_email; else $('#ft-mail').remove();
   if (SITE.generated) $('#ft-gen').textContent = 'Sestaveno ' + fmtDate(SITE.generated);
   window.addEventListener('hashchange', route);
+  flatpakNav();
   route();
 })();

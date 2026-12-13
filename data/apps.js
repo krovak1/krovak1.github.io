@@ -1,4 +1,4 @@
-window.SITE = {"owner": "krovak1", "author": "Marek Chromý", "site_title": "Marek Chromý – aplikace", "contact_email": "marekchromy@seznam.cz", "categories": {"media": "Multimédia", "cloud": "Cloud a synchronizace", "system": "Linux a systém", "work": "Práce a firma", "games": "Hry"}, "donate": {"account": "1945649073/0800", "bank": "Česká spořitelna", "iban": "CZ2408000000001945649073", "bic": "GIBACZPX", "message": "Podpora aplikací", "qr": "assets/qr-platba.svg"}, "generated": "2026-12-13T13:44"};
+window.SITE = {"owner": "krovak1", "author": "Marek Chromý", "site_title": "Marek Chromý – aplikace", "contact_email": "marekchromy@seznam.cz", "categories": {"media": "Multimédia", "cloud": "Cloud a synchronizace", "system": "Linux a systém", "work": "Práce a firma", "games": "Hry"}, "donate": {"account": "1945649073/0800", "bank": "Česká spořitelna", "iban": "CZ2408000000001945649073", "bic": "GIBACZPX", "message": "Podpora aplikací", "qr": "assets/qr-platba.svg"}, "generated": "2026-12-13T14:29"};
 window.APPS = [
  {
   "id": "tvwatch",
@@ -41,6 +41,7 @@ window.APPS = [
    "ExoPlayer",
    "ffmpeg"
   ],
+  "flatpak": "io.github.krovak1.tvwatch-desktop",
   "iconPath": "assets/icons/tvwatch.png",
   "icon2Path": "",
   "shots": [],
@@ -89,6 +90,7 @@ window.APPS = [
    "LibVLC",
    "TMDB"
   ],
+  "flatpak": "io.github.krovak1.kinosal",
   "iconPath": "assets/icons/kinosal.svg",
   "icon2Path": "",
   "shots": [],
@@ -126,6 +128,7 @@ window.APPS = [
    "PyQt6",
    "ffmpeg"
   ],
+  "flatpak": "io.github.krovak1.mediaforge",
   "iconPath": "assets/icons/mediaforge.png",
   "icon2Path": "",
   "shots": [],
@@ -164,6 +167,7 @@ window.APPS = [
    "CUPS",
    "NSIS"
   ],
+  "flatpak": "io.github.krovak1.fototisk",
   "iconPath": "assets/icons/fototisk.svg",
   "icon2Path": "",
   "shots": [],
@@ -205,6 +209,7 @@ window.APPS = [
    "rclone",
    "ffmpeg"
   ],
+  "flatpak": "io.github.krovak1.stahovac",
   "iconPath": "assets/icons/stahovac.png",
   "icon2Path": "",
   "shots": [],
@@ -484,6 +489,7 @@ window.APPS = [
    "PyInstaller",
    "NSIS"
   ],
+  "flatpak": "io.github.krovak1.dochazka-app",
   "iconPath": "assets/icons/dochazka.png",
   "icon2Path": "",
   "shots": [],
@@ -639,6 +645,7 @@ window.APPS = [
    "Godot 4",
    "GDScript"
   ],
+  "flatpak": "io.github.krovak1.farma-zvirat",
   "iconPath": "assets/icons/farma-zvirat.png",
   "icon2Path": "",
   "shots": [],
@@ -660,7 +667,7 @@ window.APPS = [
    {
     "repo": "mujdoom",
     "label": "Linux, Windows, Android, prohlížeč",
-    "tag": "v1.6.0",
+    "tag": "v1.6.1",
     "updated": "2026-12-13T13:31:27+01:00"
    }
   ],
@@ -679,6 +686,7 @@ window.APPS = [
    "Electron",
    "Capacitor"
   ],
+  "flatpak": "io.github.krovak1.mujdoom",
   "iconPath": "assets/icons/mujdoom.png",
   "icon2Path": "",
   "shots": [
