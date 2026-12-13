@@ -1,0 +1,20 @@
+name: Flatpak ověření
+on:
+  workflow_dispatch:
+  workflow_run:
+    workflows: ["Flatpak repozitář"]
+    types: [completed]
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - run: sleep 90
+      - run: |
+          sudo apt-get update -qq || true
+          sudo apt-get install -y -qq flatpak >/dev/null
+          flatpak remote-add --user --if-not-exists krovak1 https://krovak1.github.io/flatpak/krovak1.flatpakrepo
+          flatpak remote-ls --user krovak1 --columns=application,version
+          flatpak install --user -y --noninteractive https://krovak1.github.io/flatpak/io.github.krovak1.fototisk.flatpakref
+          flatpak info --user io.github.krovak1.fototisk | head -6
+          flatpak remote-info --user krovak1 io.github.krovak1.mediaforge | head -6
+          echo "OVĚŘENO: podepsaný repozitář funguje"
