@@ -1,0 +1,46 @@
+app-id: io.github.krovak1.mediaforge
+x-site-id: mediaforge
+x-common: pyqt
+x-version-repo: krovak1/mediaforge
+command: mediaforge
+finish-args:
+  - --share=ipc
+  - --share=network
+  - --socket=wayland
+  - --socket=fallback-x11
+  - --socket=pulseaudio
+  - --device=dri
+  - --filesystem=xdg-videos
+  - --filesystem=xdg-music
+  - --filesystem=xdg-download
+  - --filesystem=xdg-pictures
+  - --filesystem=/run/media
+x-test:
+  - python3 -c "import mutagen, PyQt6.QtWidgets; print('deps ok')"
+  - ffmpeg -hide_banner -encoders | grep -E 'libx264|libx265|h264_vaapi|hevc_vaapi|av1_vaapi|h264_nvenc|libsvtav1'
+  - rc=0; QT_QPA_PLATFORM=offscreen timeout 12 mediaforge >/tmp/out 2>&1 || rc=$?; tail -5 /tmp/out; test $rc -eq 124 && echo 'start ok'
+modules:
+  - name: python-deps
+    buildsystem: simple
+    build-options:
+      build-args: [--share=network]
+    build-commands:
+      - pip3 install --prefix=/app --no-cache-dir mutagen
+  - name: mediaforge
+    buildsystem: simple
+    build-commands:
+      - mkdir -p /app/share/mediaforge && cp -r src/* /app/share/mediaforge/ && cp -r assets /app/share/mediaforge/
+      - install -Dm644 pyboot.py /app/share/mediaforge/pyboot.py
+      - printf '#!/bin/sh\nexec python3 /app/share/mediaforge/pyboot.py /app/share/mediaforge/mediaforge.py "$@"\n' > m.sh && install -Dm755 m.sh /app/bin/mediaforge
+      - for s in 16 22 24 32 48 128 256; do install -Dm644 assets/icon_$s.png /app/share/icons/hicolor/${s}x${s}/apps/${FLATPAK_ID}.png; done
+      - desktop-file-edit --set-icon=${FLATPAK_ID} --remove-key=StartupWMClass linux/mediaforge.desktop
+      - install -Dm644 linux/mediaforge.desktop /app/share/applications/${FLATPAK_ID}.desktop
+      - install -Dm644 ${FLATPAK_ID}.metainfo.xml -t /app/share/metainfo
+    sources:
+      - type: git
+        url: https://github.com/krovak1/mediaforge.git
+        x-gh-tag: krovak1/mediaforge
+      - type: file
+        path: pyboot.py
+      - type: file
+        path: io.github.krovak1.mediaforge.metainfo.xml

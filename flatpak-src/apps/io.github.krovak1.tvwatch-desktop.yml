@@ -1,0 +1,39 @@
+app-id: io.github.krovak1.tvwatch-desktop
+x-site-id: tvwatch
+x-common: pyqt
+x-version-repo: krovak1/tvwatch-desktop
+command: tvwatch
+finish-args:
+  - --share=ipc
+  - --share=network
+  - --socket=wayland
+  - --socket=fallback-x11
+  - --socket=pulseaudio
+  - --device=dri
+  - --filesystem=xdg-videos
+  - --filesystem=xdg-download
+  - --talk-name=org.freedesktop.Notifications
+  - --talk-name=org.kde.StatusNotifierWatcher
+x-test:
+  - python3 -c "import PyQt6.QtMultimedia, PyQt6.QtWidgets; print('pyqt ok')"
+  - ffmpeg -hide_banner -encoders | grep -cE 'libx264|hevc_vaapi|h264_vaapi'
+  - rc=0; QT_QPA_PLATFORM=offscreen timeout 12 tvwatch >/tmp/out 2>&1 || rc=$?; tail -5 /tmp/out; test $rc -eq 124 && echo 'start ok'
+modules:
+  - name: tvwatch
+    buildsystem: simple
+    build-commands:
+      - mkdir -p /app/share/tvwatch && cp -r tvwatch run.py /app/share/tvwatch/
+      - install -Dm644 pyboot.py /app/share/tvwatch/pyboot.py
+      - printf '#!/bin/sh\nexec python3 /app/share/tvwatch/pyboot.py /app/share/tvwatch/run.py "$@"\n' > tvwatch.sh && install -Dm755 tvwatch.sh /app/bin/tvwatch
+      - for s in 16 32 48 64 128 256 512; do install -Dm644 icons/$s.png /app/share/icons/hicolor/${s}x${s}/apps/${FLATPAK_ID}.png; done
+      - desktop-file-edit --set-icon=${FLATPAK_ID} --set-key=Exec --set-value='tvwatch' --remove-key=StartupWMClass tvwatch.desktop
+      - install -Dm644 tvwatch.desktop /app/share/applications/${FLATPAK_ID}.desktop
+      - install -Dm644 ${FLATPAK_ID}.metainfo.xml -t /app/share/metainfo
+    sources:
+      - type: git
+        url: https://github.com/krovak1/tvwatch-desktop.git
+        x-gh-tag: krovak1/tvwatch-desktop
+      - type: file
+        path: pyboot.py
+      - type: file
+        path: io.github.krovak1.tvwatch-desktop.metainfo.xml

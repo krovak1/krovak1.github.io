@@ -1,0 +1,705 @@
+window.SITE = {"owner": "krovak1", "author": "Marek Chromý", "site_title": "Marek Chromý – aplikace", "contact_email": "marekchromy@seznam.cz", "categories": {"media": "Multimédia", "cloud": "Cloud a synchronizace", "system": "Linux a systém", "work": "Práce a firma", "games": "Hry"}, "donate": {"account": "1945649073/0800", "bank": "Česká spořitelna", "iban": "CZ2408000000001945649073", "bic": "GIBACZPX", "message": "Podpora aplikací", "qr": "assets/qr-platba.svg"}, "generated": "2026-12-13T13:44"};
+window.APPS = [
+ {
+  "id": "tvwatch",
+  "name": "TV Watch",
+  "tagline": "IPTV přehrávač s programem, nahráváním a ovládáním z mobilu.",
+  "category": "media",
+  "platforms": [
+   "linux",
+   "windows",
+   "android"
+  ],
+  "color": "#ff5a5f",
+  "repos": [
+   {
+    "repo": "tvwatch-desktop",
+    "label": "Desktop (Linux, Windows)",
+    "tag": "v3.4",
+    "updated": "2026-12-05T09:23:28+01:00"
+   },
+   {
+    "repo": "tvwatch-android",
+    "label": "Android, Android TV",
+    "tag": "v3.4",
+    "updated": "2026-12-05T09:14:02+01:00"
+   }
+  ],
+  "features": [
+   "Tisíce volných kanálů (Free-TV, iptv-org) i vlastní M3U playlisty",
+   "Program (EPG) jako časová osa, hledání pořadů, nahrání celé série",
+   "Nahrávání s GPU (VAAPI, NVENC, AMF, QSV), H.265/H.264, plánovač",
+   "Automatická kontrola funkčnosti kanálů, filtry, oblíbené, vlastní seznamy",
+   "Mobil jako dálkový ovladač PC a přehrávání na TV přes DLNA",
+   "Android TV – ovládání dálkovým ovladačem"
+  ],
+  "tech": [
+   "Python",
+   "PyQt6",
+   "Kotlin",
+   "Jetpack Compose",
+   "ExoPlayer",
+   "ffmpeg"
+  ],
+  "iconPath": "assets/icons/tvwatch.png",
+  "icon2Path": "",
+  "shots": [],
+  "updated": "2026-12-05T09:23:28+01:00",
+  "manual": "manual/tvwatch.html"
+ },
+ {
+  "id": "kinosal",
+  "name": "Kinosál",
+  "tagline": "Domácí kino ve stylu Infuse – filmy a seriály z NASu s plakáty, popisy a herci. PC i Android.",
+  "category": "media",
+  "platforms": [
+   "linux",
+   "windows",
+   "android"
+  ],
+  "color": "#ff8a1f",
+  "repos": [
+   {
+    "repo": "kinosal",
+    "label": "Desktop (Linux, Windows)",
+    "tag": "v1.6.1",
+    "updated": "2026-12-08T21:25:15+01:00"
+   },
+   {
+    "repo": "kinosal-android",
+    "label": "Android, Android TV",
+    "tag": "v1.6.2",
+    "updated": "2026-12-07T22:04:54+01:00"
+   }
+  ],
+  "features": [
+   "Filmy a seriály ze Samba serveru (NAS, sdílená složka ve Windows)",
+   "Sám rozpozná tituly a stáhne plakáty, popisy, herce a názvy dílů z TMDB",
+   "Domů: Pokračovat ve sledování, Další díly, Nově přidané",
+   "Přehrávač přímo v okně – MKV, HEVC, 4K, HDR, DTS, titulky, mini přehrávač",
+   "Řazení, filtry (nezhlédnuté, rozkoukané), stránka herce, oprava a úprava metadat",
+   "Android: hledání serverů v síti, Chromecast, obraz v obraze, stahování do telefonu, sdílený průběh s PC"
+  ],
+  "tech": [
+   "Python",
+   "PyQt6",
+   "libmpv",
+   "Kotlin",
+   "Jetpack Compose",
+   "LibVLC",
+   "TMDB"
+  ],
+  "iconPath": "assets/icons/kinosal.svg",
+  "icon2Path": "",
+  "shots": [],
+  "updated": "2026-12-08T21:25:15+01:00",
+  "manual": "manual/kinosal.html"
+ },
+ {
+  "id": "mediaforge",
+  "name": "MediaForge",
+  "tagline": "Převod videa a zvuku s GPU akcelerací, titulky a ID3 tagy v jednom.",
+  "category": "media",
+  "platforms": [
+   "linux",
+   "windows"
+  ],
+  "color": "#f59e0b",
+  "repos": [
+   {
+    "repo": "mediaforge",
+    "label": "Linux, Windows",
+    "tag": "v2.0",
+    "updated": "2026-12-10T11:33:12+01:00"
+   }
+  ],
+  "features": [
+   "Nový vzhled 2.0, přetažení souborů kamkoli do okna",
+   "Video converter s GPU akcelerací (VAAPI, NVENC, AMF)",
+   "Audio converter s doplněním ID3 tagů",
+   "Vypalování titulků do videa",
+   "Extrakce titulků z MKV a jejich překlad",
+   "Windows verze má ffmpeg přibalený – nic se nestahuje"
+  ],
+  "tech": [
+   "Python",
+   "PyQt6",
+   "ffmpeg"
+  ],
+  "iconPath": "assets/icons/mediaforge.png",
+  "icon2Path": "",
+  "shots": [],
+  "updated": "2026-12-10T11:33:12+01:00",
+  "manual": "manual/mediaforge.html"
+ },
+ {
+  "id": "fototisk",
+  "name": "FotoTisk",
+  "tagline": "Tisk fotek jako ve Windows – označ fotky, pravé tlačítko, Vytisknout fotky. 10×15, pasové fotky i PDF.",
+  "category": "media",
+  "platforms": [
+   "linux",
+   "windows"
+  ],
+  "color": "#4f8ef0",
+  "repos": [
+   {
+    "repo": "fototisk",
+    "label": "Linux, Windows",
+    "tag": "v1.2.0",
+    "updated": "2026-12-06T09:29:38+01:00"
+   }
+  ],
+  "features": [
+   "Rozvržení 10×15, 13×18, 15×21, 9×13, peněženka, pasové fotky 3,5×4,5, 2–20 na stránku, kontaktní list",
+   "Automaticky spočítá, kolik fotek se vejde na papír",
+   "Tisk na jakoukoli tiskárnu nebo uložení do PDF (150/300/600 DPI)",
+   "Papír A4, A5, A3, Letter i fotopapíry; ořez, otáčení, okraje, popisky, vodítka pro stříhání",
+   "Živý náhled se stránkováním, pořadí fotek přetažením",
+   "Položka „Vytisknout fotky…“ v pravém tlačítku (Dolphin, Nautilus, Nemo, Caja, Průzkumník)"
+  ],
+  "tech": [
+   "Python",
+   "PyQt6",
+   "CUPS",
+   "NSIS"
+  ],
+  "iconPath": "assets/icons/fototisk.svg",
+  "icon2Path": "",
+  "shots": [],
+  "updated": "2026-12-06T09:29:38+01:00",
+  "manual": "manual/fototisk.html"
+ },
+ {
+  "id": "stahovac",
+  "name": "Stahovač",
+  "tagline": "Univerzální stahovač ve stylu JDownloaderu – videa z iVysílání, iPrimy a 1800+ webů, soubory, hostingy i torrenty.",
+  "category": "media",
+  "platforms": [
+   "linux",
+   "windows"
+  ],
+  "color": "#4f8cff",
+  "repos": [
+   {
+    "repo": "stahovac",
+    "label": "Linux, Windows",
+    "tag": "v3.3",
+    "updated": "2026-12-12T12:06:52+01:00"
+   }
+  ],
+  "features": [
+   "Videa z České televize, iPrimy, STVR a 1800+ dalších webů – kvalita, CZ/SK dabing, titulky, celé seriály",
+   "Rychlé stahování souborů s navazováním (aria2c) a torrenty",
+   "Veřejné i privátní torrenty se seedováním do poměru",
+   "Hostingy: Webshare, Google Drive, Dropbox, OneDrive, pCloud, MediaFire, Mega",
+   "Moje úložiště: soubory i celé složky z cloudů a ze síťového disku",
+   "Fronta jako karty s filtry a grafem rychlosti, sledování schránky i na pozadí",
+   "Rozbalení archivů po stažení, tmavý i světlý motiv"
+  ],
+  "tech": [
+   "Python",
+   "PyQt6",
+   "yt-dlp",
+   "aria2",
+   "rclone",
+   "ffmpeg"
+  ],
+  "iconPath": "assets/icons/stahovac.png",
+  "icon2Path": "",
+  "shots": [],
+  "updated": "2026-12-12T12:06:52+01:00",
+  "manual": "manual/stahovac.html"
+ },
+ {
+  "id": "cloud-klient",
+  "name": "OneDrive a pCloud Klient",
+  "tagline": "Dvě samostatné sync aplikace s moderním GUI, ikonou v liště a pluginem pro Dolphin.",
+  "category": "cloud",
+  "platforms": [
+   "linux",
+   "windows"
+  ],
+  "color": "#3b82f6",
+  "repos": [
+   {
+    "repo": "onedrive-pcloud-klient",
+    "label": "OneDrive Klient + pCloud Klient",
+    "tag": "v4.1.6",
+    "updated": "2026-12-03T22:55:05+01:00"
+   }
+  ],
+  "features": [
+   "Obousměrná synchronizace bez externího enginu (Microsoft Graph, pCloud API)",
+   "Řešení konfliktů – porovnání vedle sebe, sloučení textových verzí",
+   "Ochrana proti hromadnému mazání, selektivní synchronizace složek",
+   "Paralelní přenosy, omezení rychlosti, rozpoznání přesunů",
+   "Overlay ikony stavu a „Sdílený odkaz“ v Dolphinu i Průzkumníku Windows",
+   "Historie s exportem do CSV, logy, tmavý i světlý motiv"
+  ],
+  "tech": [
+   "Python",
+   "PyQt6",
+   "C++ (KDE Frameworks 6)",
+   "OAuth2 PKCE"
+  ],
+  "iconPath": "assets/icons/cloud-klient.png",
+  "icon2Path": "assets/icons/cloud-klient-2.png",
+  "shots": [],
+  "updated": "2026-12-03T22:55:05+01:00",
+  "manual": "manual/cloud-klient.html"
+ },
+ {
+  "id": "rclone-klient",
+  "name": "RClone Klient",
+  "tagline": "Grafická nadstavba nad rclone – pCloud, Google Drive, Dropbox, MEGA a desítky dalších.",
+  "category": "cloud",
+  "platforms": [
+   "linux",
+   "windows"
+  ],
+  "color": "#10b981",
+  "repos": [
+   {
+    "repo": "rclone-klient",
+    "label": "Linux, Windows",
+    "tag": "v1.2.2",
+    "updated": "2026-12-02T17:39:24+01:00"
+   }
+  ],
+  "features": [
+   "Průvodce účty – dlaždice oblíbených služeb + všechny služby rclone",
+   "Režimy: obousměrná sync, jen stahovat, jen nahrávat, záloha, připojit jako disk",
+   "Volba vítěze konfliktu, poražená verze se nikdy nesmaže",
+   "Výběr složek, vyloučené vzory, pozastavení na 2/8/24 h",
+   "Integrace do Dolphinu a Průzkumníka Windows",
+   "rclone si umí stáhnout a aktualizovat sám (ověření SHA256)"
+  ],
+  "tech": [
+   "Python",
+   "PyQt6",
+   "rclone"
+  ],
+  "iconPath": "assets/icons/rclone-klient.png",
+  "icon2Path": "",
+  "shots": [
+   {
+    "src": "assets/shots/rclone-klient-0.png",
+    "caption": "Přehled"
+   },
+   {
+    "src": "assets/shots/rclone-klient-1.png",
+    "caption": "Nastavení složky"
+   }
+  ],
+  "updated": "2026-12-02T17:39:24+01:00",
+  "manual": "manual/rclone-klient.html"
+ },
+ {
+  "id": "linuxstore",
+  "name": "Linux Store / WinStore",
+  "tagline": "Jeden obchod pro Flatpak, Snap, AppImage, RPM/DEB i webové aplikace. Pro Windows přes winget a Chocolatey.",
+  "category": "system",
+  "platforms": [
+   "linux",
+   "windows"
+  ],
+  "color": "#5aa2ff",
+  "repos": [
+   {
+    "repo": "linuxstore",
+    "label": "Linux Store + WinStore",
+    "tag": "v1.5.0",
+    "updated": "2026-12-12T12:30:30+01:00"
+   }
+  ],
+  "features": [
+   "Flatpak, systémové balíčky, Snap, AppImage (~1500) a webové aplikace v jednom katalogu",
+   "Doporučené must-have aplikace a řazení podle oblíbenosti napříč zdroji",
+   "GitHub jako zdroj aplikací – všechny aplikace krovak1 i další repozitáře s instalací a aktualizacemi",
+   "Fedora, Atomic, openSUSE, Debian/Ubuntu/Mint, Arch + AUR",
+   "Hromadná instalace a aktualizace jedním zadáním hesla",
+   "Slučování duplicit – jedna karta, volba zdroje v detailu",
+   "Odinstalace všech aplikací z nabídky s náhledem závislostí",
+   "Instalace ze souboru dvojklikem (.rpm, .deb, .flatpak, .snap…)",
+   "WinStore pro Windows 10/11: winget + Chocolatey, .msi/.exe/.msix"
+  ],
+  "tech": [
+   "Python",
+   "PyQt6",
+   "AppStream",
+   "winget",
+   "Chocolatey"
+  ],
+  "iconPath": "assets/icons/linuxstore.svg",
+  "icon2Path": "",
+  "shots": [],
+  "updated": "2026-12-12T12:30:30+01:00",
+  "manual": "manual/linuxstore.html"
+ },
+ {
+  "id": "netpanel",
+  "name": "NetPanel",
+  "tagline": "Ovládací panel sítě pro Linux – NAS, Samba, DLNA, Wi‑Fi a doplňkový software srozumitelně.",
+  "category": "system",
+  "platforms": [
+   "linux"
+  ],
+  "color": "#8b5cf6",
+  "repos": [
+   {
+    "repo": "netpanel",
+    "label": "Linux",
+    "tag": "v1.2.0",
+    "updated": "2026-12-03T13:00:45+01:00"
+   }
+  ],
+  "features": [
+   "Průvodci: připojení složek z NASu, připojení disku, sdílení složky",
+   "Stav sítě, Wi‑Fi, vlastní DNS, statistiky a zařízení v síti",
+   "Samba klient i server, editor fstab",
+   "DLNA server pro televize (minidlna)",
+   "Jedním klikem RPM Fusion, Flathub, Steam, Mesa + VA‑API, ffmpeg, Wine",
+   "Fedora, Debian/Ubuntu/Mint, Arch/Manjaro, openSUSE"
+  ],
+  "tech": [
+   "Python",
+   "PyQt6",
+   "NetworkManager",
+   "pkexec"
+  ],
+  "iconPath": "assets/icons/netpanel.png",
+  "icon2Path": "",
+  "shots": [],
+  "updated": "2026-12-03T13:00:45+01:00",
+  "manual": "manual/netpanel.html"
+ },
+ {
+  "id": "virtualdrive",
+  "name": "VirtualDrive",
+  "tagline": "Virtuální mechanika pro Linux – připoj ISO jedním kliknutím, bez hesla správce.",
+  "category": "system",
+  "platforms": [
+   "linux"
+  ],
+  "color": "#06b6d4",
+  "repos": [
+   {
+    "repo": "virtualdrive",
+    "label": "Linux",
+    "tag": "v1.0.0",
+    "updated": "2026-12-03T13:21:03+01:00"
+   }
+  ],
+  "features": [
+   "ISO, IMG, UDF přímo; BIN/CUE, MDF, NRG s automatickým převodem",
+   "Drag & drop, více obrazů najednou",
+   "Ikona v oznamovací oblasti a notifikace",
+   "„Připojit jako virtuální disk“ v Dolphinu",
+   "Bez kernelového modulu – přes udisks2"
+  ],
+  "tech": [
+   "Python",
+   "PyQt6",
+   "udisks2"
+  ],
+  "iconPath": "assets/icons/virtualdrive.svg",
+  "icon2Path": "",
+  "shots": [],
+  "updated": "2026-12-03T13:21:03+01:00",
+  "manual": "manual/virtualdrive.html"
+ },
+ {
+  "id": "strazce",
+  "name": "Strážce",
+  "tagline": "Internet Security pro Linux: antivirus, firewall, bezpečné DNS, hlídání kamery a skóre zabezpečení. Jednoduše jako ESET.",
+  "category": "system",
+  "platforms": [
+   "linux"
+  ],
+  "color": "#0284c7",
+  "repos": [
+   {
+    "repo": "strazce",
+    "label": "Linux",
+    "tag": "v2.0.0",
+    "updated": "2026-12-13T09:50:53+01:00"
+   }
+  ],
+  "features": [
+   "Antivirus na jádře ClamAV s ochranou v reálném čase",
+   "Firewall s profily Domácí / Pracovní / Veřejná síť a režimem úkrytu",
+   "Bezpečné DNS – blokuje podvodné stránky i reklamy",
+   "Upozornění, když aplikace zapne kameru nebo mikrofon",
+   "Skóre zabezpečení 0–100 s tlačítkem Opravit",
+   "Antispyware a kontrola rootkitů",
+   "Průvodce prvním spuštěním, karanténa, plánované kontroly",
+   "Podrobná příručka v PDF"
+  ],
+  "tech": [
+   "Python",
+   "PyQt6",
+   "ClamAV",
+   "systemd"
+  ],
+  "pdf": {
+   "repo": "strazce",
+   "path": "docs/Strazce-prirucka.pdf"
+  },
+  "iconPath": "assets/icons/strazce.svg",
+  "icon2Path": "",
+  "pdfPath": "assets/docs/strazce-prirucka.pdf",
+  "shots": [],
+  "updated": "2026-12-13T09:50:53+01:00",
+  "manual": "manual/strazce.html"
+ },
+ {
+  "id": "dochazka",
+  "name": "Docházka",
+  "tagline": "Univerzální evidence docházky pro firmy – data klidně na síťovém disku.",
+  "category": "work",
+  "platforms": [
+   "linux",
+   "windows"
+  ],
+  "color": "#22c55e",
+  "repos": [
+   {
+    "repo": "dochazka-app",
+    "label": "Linux, Windows",
+    "tag": "v2.2.3",
+    "updated": "2026-12-04T11:48:41+01:00"
+   }
+  ],
+  "features": [
+   "Při prvním spuštění název firmy a admin heslo – žádné výchozí heslo",
+   "Data v jednom JSON souboru, i na sdíleném síťovém disku",
+   "Windows instalátor bez práv správce i portable EXE",
+   "Balíčky DEB, RPM, Arch (pacman) a AUR",
+   "Volitelná barva aplikace"
+  ],
+  "tech": [
+   "Python",
+   "PyQt6",
+   "PyInstaller",
+   "NSIS"
+  ],
+  "iconPath": "assets/icons/dochazka.png",
+  "icon2Path": "",
+  "shots": [],
+  "updated": "2026-12-04T11:48:41+01:00",
+  "manual": "manual/dochazka.html"
+ },
+ {
+  "id": "pruvodka",
+  "name": "Průvodka zboží",
+  "tagline": "Průvodky řezaného materiálu – desky, hrany, parapety. Desktop i Android, tisk po síti.",
+  "category": "work",
+  "platforms": [
+   "linux",
+   "windows",
+   "android"
+  ],
+  "color": "#2563eb",
+  "repos": [
+   {
+    "repo": "pruvodka-generic",
+    "label": "Desktop (Linux, Windows)",
+    "tag": "v3.2",
+    "updated": "2026-12-08T20:07:18+01:00"
+   },
+   {
+    "repo": "pruvodka-android",
+    "label": "Android",
+    "tag": "1.0.8",
+    "updated": "2026-12-08T22:18:40+01:00"
+   }
+  ],
+  "features": [
+   "Průvodky pro překližky, OSB, DTD, LDTD s ABS hranou, parapety a pracovní desky",
+   "Editovatelná databáze materiálů, hran a produktů",
+   "Vlastní název firmy, barva a logo přes config.json",
+   "Databáze vedle EXE – ideální pro sdílení po síti",
+   "Android: tisk přes IPP / RAW TCP, import a export JSON kompatibilní s desktopem"
+  ],
+  "tech": [
+   "Electron",
+   "JavaScript",
+   "React Native",
+   "Expo"
+  ],
+  "iconPath": "assets/icons/pruvodka.png",
+  "icon2Path": "",
+  "shots": [],
+  "updated": "2026-12-08T22:18:40+01:00",
+  "manual": "manual/pruvodka.html"
+ },
+ {
+  "id": "herna",
+  "name": "Herna",
+  "tagline": "Windows hry na Linuxu přes Proton nebo Wine – přetáhni instalátor nebo ISO a hraj. Lutris bez složitostí.",
+  "category": "games",
+  "platforms": [
+   "linux"
+  ],
+  "color": "#5a6cf3",
+  "repos": [
+   {
+    "repo": "herna",
+    "label": "Linux (Fedora, Kubuntu, Arch)",
+    "tag": "v1.4.1",
+    "updated": "2026-12-12T06:18:18+01:00"
+   }
+  ],
+  "features": [
+   "Přetáhni instalátor (.exe/.msi), ISO nebo složku – nebo vlož disk do mechaniky",
+   "Obal, popis a žánr ze Steamu, GOGu, Wikipedie, IGDB a SteamGridDB + hodnocení ProtonDB, vlastní obal",
+   "Proton i Wine: GE-Proton, CachyOS, EM, Sarek, Wine-GE, Kron4ek stáhne sám, najde i verze ze Steamu a Lutrisu",
+   "ISO připojí bez hesla jako mechaniku D:, výměna disků u vícediskových her",
+   "Po instalaci sám najde spouštěcí soubor a vytvoří ikonu v nabídce Start",
+   "Tlačítko Hrát / Spouštím / Zastavit ukazuje stav hry",
+   "Knihovna s herním časem, DXVK/esync/fsync/NVAPI, MangoHud, GameMode, winetricks"
+  ],
+  "tech": [
+   "Python",
+   "PyQt6",
+   "Proton-GE",
+   "umu-launcher",
+   "udisks2"
+  ],
+  "iconPath": "assets/icons/herna.svg",
+  "icon2Path": "",
+  "shots": [],
+  "updated": "2026-12-12T06:18:18+01:00",
+  "manual": "manual/herna.html"
+ },
+ {
+  "id": "alchymie",
+  "name": "Alchymie",
+  "tagline": "Česká hra na míchání prvků. Ze čtyř živlů objev 210 dalších – až ke kameni mudrců.",
+  "category": "games",
+  "platforms": [
+   "android"
+  ],
+  "color": "#4fd1a5",
+  "repos": [
+   {
+    "repo": "alchymie",
+    "label": "Android",
+    "tag": "v1.0.3",
+    "updated": "2026-12-04T17:30:59+01:00"
+   }
+  ],
+  "features": [
+   "214 prvků a 224 receptů",
+   "Nápověda – nejdřív jedna přísada, pak celý recept",
+   "Vybledlé prvky = už nemají neobjevenou kombinaci",
+   "Automatické ukládání, bez reklam, bez internetu"
+  ],
+  "tech": [
+   "Android",
+   "HTML5",
+   "JavaScript"
+  ],
+  "iconPath": "assets/icons/alchymie.svg",
+  "icon2Path": "",
+  "shots": [],
+  "updated": "2026-12-04T17:30:59+01:00",
+  "manual": "manual/alchymie.html"
+ },
+ {
+  "id": "farma-zvirat",
+  "name": "Farma zvířat",
+  "tagline": "Detektivní point-and-click adventura s černým humorem z jižní Moravy, volně podle Orwella. Čtyři akty, pět konců.",
+  "category": "games",
+  "platforms": [
+   "linux",
+   "windows",
+   "android"
+  ],
+  "color": "#d97706",
+  "repos": [
+   {
+    "repo": "farma-zvirat",
+    "label": "Windows, Linux, Android",
+    "tag": "v2.0.0",
+    "updated": "2026-12-12T18:14:34+01:00"
+   }
+  ],
+  "features": [
+   "Inspektor Venda vyšetřuje podezřele dokonalou farmu Zlatý Klas",
+   "13 malovaných místností – i kaplička a větrný mlýn",
+   "Motivy z Orwellovy Farmy zvířat: mlýn, Sedm přikázání, „rovnější“ zvířata",
+   "Inventář, dialogy, hádanky a tlačítko Nápověda",
+   "Pět konců včetně skrytého a minihra Zastav traktor!",
+   "Český dabing, hudba, úvodní menu a nastavení",
+   "Open source, postavené v Godot 4"
+  ],
+  "tech": [
+   "Godot 4",
+   "GDScript"
+  ],
+  "iconPath": "assets/icons/farma-zvirat.png",
+  "icon2Path": "",
+  "shots": [],
+  "updated": "2026-12-12T18:14:34+01:00",
+  "manual": "manual/farma-zvirat.html"
+ },
+ {
+  "id": "mujdoom",
+  "name": "MUJDOOM: INVAZE",
+  "tagline": "FPS střílečka proti ufounům – tři mapy, multiplayer po síti až pro 8 hráčů. Windows, Linux, Android i prohlížeč.",
+  "category": "games",
+  "platforms": [
+   "linux",
+   "windows",
+   "android"
+  ],
+  "color": "#22c55e",
+  "repos": [
+   {
+    "repo": "mujdoom",
+    "label": "Linux, Windows, Android, prohlížeč",
+    "tag": "v1.6.0",
+    "updated": "2026-12-13T13:31:27+01:00"
+   }
+  ],
+  "features": [
+   "3 mapy: noční park, pouštní město a základna s leteckým úderem",
+   "Multiplayer po LAN až pro 8 hráčů – deathmatch, týmy i kooperace",
+   "Boti do multiplayeru, PC, telefon i prohlížeč dohromady",
+   "5 druhů ufounů a boss VLÁDCE každou 5. vlnu",
+   "Pistole, M4A1, brokovnice, plazma, raketomet a granáty",
+   "Dotykové ovládání na Androidu s pomocí s mířením",
+   "Vylepšení mezi vlnami, 4 obtížnosti, nastavení grafiky"
+  ],
+  "tech": [
+   "JavaScript",
+   "Three.js",
+   "Electron",
+   "Capacitor"
+  ],
+  "iconPath": "assets/icons/mujdoom.png",
+  "icon2Path": "",
+  "shots": [
+   {
+    "src": "assets/shots/mujdoom-0.jpg",
+    "caption": "Park – noc"
+   },
+   {
+    "src": "assets/shots/mujdoom-1.jpg",
+    "caption": "Pouštní město"
+   },
+   {
+    "src": "assets/shots/mujdoom-2.jpg",
+    "caption": "Základna"
+   },
+   {
+    "src": "assets/shots/mujdoom-3.jpg",
+    "caption": "Zbraně"
+   }
+  ],
+  "updated": "2026-12-13T13:31:27+01:00",
+  "manual": "manual/mujdoom.html"
+ }
+];
