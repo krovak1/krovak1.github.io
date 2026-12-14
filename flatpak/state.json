@@ -8,11 +8,11 @@
       "built": "2026-12-13"
     },
     "io.github.krovak1.farma-zvirat": {
-      "hash": "9966519bbd2ae0ba",
+      "hash": "4fe89739ed0b3aef",
       "version": "v2.0.0",
       "name": "Farma zvířat",
       "site_id": "farma-zvirat",
-      "built": "2026-12-13"
+      "built": "2026-12-14"
     },
     "io.github.krovak1.fototisk": {
       "hash": "cc008367f180c9f8",
@@ -43,11 +43,11 @@
       "built": "2026-12-13"
     },
     "io.github.krovak1.stahovac": {
-      "hash": "1e2c8d84fad81bb6",
-      "version": "v3.3",
+      "hash": "1cc61ded55f781fc",
+      "version": "v3.7.2",
       "name": "Stahovač",
       "site_id": "stahovac",
-      "built": "2026-12-13"
+      "built": "2026-12-14"
     },
     "io.github.krovak1.tvwatch-desktop": {
       "hash": "8c8d8a071879660d",
@@ -57,5 +57,5 @@
       "built": "2026-12-13"
     }
   },
-  "updated": "2026-12-13 13:38 UTC"
+  "updated": "2026-12-14 05:29 UTC"
 }
