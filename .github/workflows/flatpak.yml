@@ -16,9 +16,6 @@ on:
         default: true
   schedule:
     - cron: '7 */6 * * *'
-  workflow_run:
-    workflows: ['pages build and deployment']
-    types: [completed]
   push:
     branches: [main]
     paths: ['flatpak-src/**', '.github/workflows/flatpak.yml']
