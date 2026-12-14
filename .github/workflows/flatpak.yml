@@ -16,6 +16,8 @@ on:
         default: true
   schedule:
     - cron: '23 2 * * *'
+    - cron: '41 14 * * *'
+    - cron: '*/15 * * * *'
   push:
     branches: [main]
     paths: ['flatpak-src/**', '.github/workflows/flatpak.yml']
@@ -118,7 +120,7 @@ jobs:
           echo "KEYID=$(gpg --list-secret-keys --with-colons | awk -F: '/^fpr/{print $10; exit}')" >> $GITHUB_ENV
       - name: Sloučení a podpis
         run: python3 flatpak-src/publish.py art
-      - name: Zveřejnění (jeden commit, bez historie binárek)
+      - name: Zveřejnění
         run: |
           git config user.name krovak1
           git config user.email krovak1@users.noreply.github.com
@@ -126,11 +128,10 @@ jobs:
           for i in 1 2 3 4 5; do
             git fetch -q origin main && git checkout -q -B main origin/main
             rm -rf flatpak && cp -a $RUNNER_TEMP/fp flatpak
-            BASE=$(git rev-parse HEAD)
             git add -A flatpak
-            git checkout -q --orphan fresh
-            git commit -qm "Web + Flatpak repozitář ($(date -u +%Y-%m-%d))"
-            if git push --force-with-lease=main:$BASE origin fresh:main; then exit 0; fi
-            git checkout -q -f main; git branch -D fresh; sleep 20
+            git diff --cached --quiet && exit 0
+            git commit -qm "Flatpak: aktualizace aplikací ($(date -u +%Y-%m-%d))"
+            if git push origin main; then exit 0; fi
+            sleep 20
           done
           exit 1
