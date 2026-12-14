@@ -24,6 +24,9 @@ def main(art):
     os.makedirs(OUT, exist_ok=True)
     if not os.path.isdir(os.path.join(REPO, "objects")):
         run("ostree", "init", "--mode=archive-z2", "--repo=" + REPO)
+    # git neukládá prázdné složky – ostree je potřebuje
+    for d in ("refs/heads", "refs/remotes", "refs/mirrors", "tmp/cache", "state", "extensions", "objects"):
+        os.makedirs(os.path.join(REPO, d), exist_ok=True)
     state_f = os.path.join(OUT, "state.json")
     state = json.load(open(state_f, encoding="utf-8")) if os.path.exists(state_f) else {"apps": {}}
     built = []
