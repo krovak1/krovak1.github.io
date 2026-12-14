@@ -15,9 +15,10 @@ on:
         type: boolean
         default: true
   schedule:
-    - cron: '23 2 * * *'
-    - cron: '41 14 * * *'
-    - cron: '*/15 * * * *'
+    - cron: '7 */6 * * *'
+  workflow_run:
+    workflows: ['pages build and deployment']
+    types: [completed]
   push:
     branches: [main]
     paths: ['flatpak-src/**', '.github/workflows/flatpak.yml']
