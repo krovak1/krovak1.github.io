@@ -43,11 +43,11 @@
       "built": "2026-12-13"
     },
     "io.github.krovak1.stahovac": {
-      "hash": "1cc61ded55f781fc",
-      "version": "v3.7.2",
+      "hash": "c8728185a6261fe5",
+      "version": "v3.8.0",
       "name": "Stahovač",
       "site_id": "stahovac",
-      "built": "2026-12-14"
+      "built": "2026-12-18"
     },
     "io.github.krovak1.tvwatch-desktop": {
       "hash": "8c8d8a071879660d",
@@ -57,5 +57,5 @@
       "built": "2026-12-13"
     }
   },
-  "updated": "2026-12-14 05:32 UTC"
+  "updated": "2026-12-18 21:56 UTC"
 }
