@@ -1,4 +1,4 @@
-window.SITE = {"owner": "krovak1", "author": "Marek Chromý", "site_title": "Marek Chromý – aplikace", "contact_email": "marekchromy@seznam.cz", "categories": {"media": "Multimédia", "cloud": "Cloud a synchronizace", "system": "Linux a systém", "work": "Práce a firma", "games": "Hry"}, "donate": {"account": "1945649073/0800", "bank": "Česká spořitelna", "iban": "CZ2408000000001945649073", "bic": "GIBACZPX", "message": "Podpora aplikací", "qr": "assets/qr-platba.svg"}, "generated": "2026-12-19T06:55"};
+window.SITE = {"owner": "krovak1", "author": "Marek Chromý", "site_title": "Marek Chromý – aplikace", "contact_email": "marekchromy@seznam.cz", "categories": {"media": "Multimédia", "cloud": "Cloud a synchronizace", "system": "Linux a systém", "work": "Práce a firma", "games": "Hry"}, "donate": {"account": "1945649073/0800", "bank": "Česká spořitelna", "iban": "CZ2408000000001945649073", "bic": "GIBACZPX", "message": "Podpora aplikací", "qr": "assets/qr-platba.svg"}, "generated": "2026-12-19T10:30"};
 window.APPS = [
  {
   "id": "tvwatch",
@@ -62,19 +62,21 @@ window.APPS = [
    {
     "repo": "kinosal",
     "label": "Desktop (Linux, Windows)",
-    "tag": "v1.6.1",
-    "updated": "2026-12-08T21:25:15+01:00"
+    "tag": "v1.7.0",
+    "updated": "2026-12-19T09:28:53+01:00"
    },
    {
     "repo": "kinosal-android",
     "label": "Android, Android TV",
-    "tag": "v1.6.2",
-    "updated": "2026-12-07T22:04:54+01:00"
+    "tag": "v1.7.0",
+    "updated": "2026-12-19T10:05:07+01:00"
    }
   ],
   "features": [
    "Filmy a seriály ze Samba serveru (NAS, sdílená složka ve Windows)",
    "Sám rozpozná tituly a stáhne plakáty, popisy, herce a názvy dílů z TMDB",
+   "Další díl s odpočtem, přeskočení úvodu, paměť zvuku a titulků",
+   "Přehrát v televizi (DLNA, Chromecast), titulky z OpenSubtitles, kolekce",
    "Domů: Pokračovat ve sledování, Další díly, Nově přidané",
    "Přehrávač přímo v okně – MKV, HEVC, 4K, HDR, DTS, titulky, mini přehrávač",
    "Řazení, filtry (nezhlédnuté, rozkoukané), stránka herce, oprava a úprava metadat",
@@ -92,7 +94,7 @@ window.APPS = [
   "iconPath": "assets/icons/kinosal.svg",
   "icon2Path": "",
   "shots": [],
-  "updated": "2026-12-08T21:25:15+01:00",
+  "updated": "2026-12-19T10:05:07+01:00",
   "manual": "manual/kinosal.html"
  },
  {
@@ -222,8 +224,8 @@ window.APPS = [
    {
     "repo": "stahovac",
     "label": "Linux, Windows",
-    "tag": "v3.8.0",
-    "updated": "2026-12-18T14:26:01+01:00"
+    "tag": "v3.8.1",
+    "updated": "2026-12-19T06:56:07+01:00"
    }
   ],
   "features": [
@@ -246,7 +248,7 @@ window.APPS = [
   "iconPath": "assets/icons/stahovac.png",
   "icon2Path": "",
   "shots": [],
-  "updated": "2026-12-18T14:26:01+01:00",
+  "updated": "2026-12-19T06:56:07+01:00",
   "manual": "manual/stahovac.html"
  },
  {
@@ -347,8 +349,8 @@ window.APPS = [
    {
     "repo": "linuxstore",
     "label": "Linux Store + WinStore",
-    "tag": "v1.5.0",
-    "updated": "2026-12-12T12:30:30+01:00"
+    "tag": "v1.5.1",
+    "updated": "2026-12-19T07:24:57+01:00"
    }
   ],
   "features": [
@@ -372,7 +374,7 @@ window.APPS = [
   "iconPath": "assets/icons/linuxstore.svg",
   "icon2Path": "",
   "shots": [],
-  "updated": "2026-12-12T12:30:30+01:00",
+  "updated": "2026-12-19T07:24:57+01:00",
   "manual": "manual/linuxstore.html"
  },
  {
@@ -494,18 +496,19 @@ window.APPS = [
  {
   "id": "cistic",
   "name": "Čistič",
-  "tagline": "Uklízeč počítače pro Linux jako CCleaner – uvolní místo jedním klikem, najde duplicity a podobné fotky, ukáže mapu disku.",
+  "tagline": "Uklízeč počítače pro Linux i Windows jako CCleaner – uvolní místo jedním klikem, najde duplicity a podobné fotky, ukáže mapu disku.",
   "category": "system",
   "platforms": [
-   "linux"
+   "linux",
+   "windows"
   ],
   "color": "#10b981",
   "repos": [
    {
     "repo": "cistic",
-    "label": "Linux",
-    "tag": "v1.5.0",
-    "updated": "2026-12-18T14:35:53+01:00"
+    "label": "Linux, Windows",
+    "tag": "v1.6.1",
+    "updated": "2026-12-19T08:30:18+01:00"
    }
   ],
   "features": [
@@ -524,7 +527,7 @@ window.APPS = [
   "iconPath": "assets/icons/cistic.svg",
   "icon2Path": "",
   "shots": [],
-  "updated": "2026-12-18T14:35:53+01:00",
+  "updated": "2026-12-19T08:30:18+01:00",
   "manual": "manual/cistic.html"
  },
  {
@@ -578,8 +581,8 @@ window.APPS = [
    {
     "repo": "rozpocet",
     "label": "Linux, Windows",
-    "tag": "v1.0.0",
-    "updated": "2026-12-18T14:19:07+01:00"
+    "tag": "v1.0.1",
+    "updated": "2026-12-19T07:59:57+01:00"
    }
   ],
   "features": [
@@ -599,7 +602,7 @@ window.APPS = [
   "iconPath": "assets/icons/rozpocet.png",
   "icon2Path": "",
   "shots": [],
-  "updated": "2026-12-18T14:19:07+01:00",
+  "updated": "2026-12-19T07:59:57+01:00",
   "manual": "manual/rozpocet.html"
  },
  {

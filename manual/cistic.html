@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Manuál – Čistič · Marek Chromý – aplikace</title>
 <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
-<link rel="stylesheet" href="../assets/style.css?v=20261219065532">
+<link rel="stylesheet" href="../assets/style.css?v=20261219103022">
 <script>try{var t=localStorage.getItem('theme');if(t)document.documentElement.dataset.theme=t;else if(matchMedia('(prefers-color-scheme: light)').matches)document.documentElement.dataset.theme='light'}catch(e){}</script>
 <style>
 .m-wrap{display:grid;grid-template-columns:260px 1fr;gap:36px;max-width:1200px;margin:0 auto;padding:0 clamp(16px,4vw,40px)}
@@ -96,8 +96,8 @@ body{--c:#10b981}
 <div class="m-wrap">
   <nav class="m-toc" id="toc"><a class="toc-main" href="#g">Návod krok za krokem</a><a class="toc-sub" href="#g-instalace">Instalace</a><a class="toc-sub" href="#g-jak-vypada-okno">Jak vypadá okno</a><a class="toc-sub" href="#g-uklid-uvolnit-misto-jednim-klikem">Úklid – uvolnit místo jedním klikem</a><a class="toc-sub" href="#g-duplicity-najit-stejne-soubory">Duplicity – najít stejné soubory</a><a class="toc-sub" href="#g-disk-co-zabira-misto">Disk – co zabírá místo</a><a class="toc-sub" href="#g-nastroje">Nástroje</a><a class="toc-sub" href="#g-historie-a-nastaveni">Historie a nastavení</a><a class="toc-sub" href="#g-prikazova-radka">Příkazová řádka</a><a class="toc-sub" href="#g-caste-otazky">Časté otázky</a><a class="toc-sub" href="#g-odinstalace">Odinstalace</a><span class="toc-adv">Pro pokročilé</span><a class="toc-sub" href="#s0">README</a></nav>
   <main style="padding:0;max-width:none;min-width:0">
-    <div class="m-head"><img src="../assets/icons/cistic.svg" alt="" onerror="this.remove()"><div><h1>Manuál – Čistič</h1><p>Uklízeč počítače pro Linux jako CCleaner – uvolní místo jedním klikem, najde duplicity a podobné fotky, ukáže mapu disku.</p></div><a class="btn primary" href="../index.html#/app/cistic/stahnout">Stáhnout</a></div>
-    <section class="doc guide" id="g"><div class="doc-head"><h1>Návod krok za krokem</h1><span class="src-link">aktualizováno 19. 12. 2026</span></div><p>Čistič je <strong>uklízeč počítače pro Linux</strong> – něco jako CCleaner. Jedním klikem uvolní místo na disku (koš, dočasné soubory, cache prohlížečů a aplikací, staré logy, cache balíčků), najde <strong>duplicitní soubory a podobné fotky</strong>, ukáže <strong>mapu disku</strong> a umí spravovat <strong>programy po spuštění</strong> a <strong>odinstalovat aplikace</strong>.</p>
+    <div class="m-head"><img src="../assets/icons/cistic.svg" alt="" onerror="this.remove()"><div><h1>Manuál – Čistič</h1><p>Uklízeč počítače pro Linux i Windows jako CCleaner – uvolní místo jedním klikem, najde duplicity a podobné fotky, ukáže mapu disku.</p></div><a class="btn primary" href="../index.html#/app/cistic/stahnout">Stáhnout</a></div>
+    <section class="doc guide" id="g"><div class="doc-head"><h1>Návod krok za krokem</h1><span class="src-link">aktualizováno 19. 12. 2026</span></div><p>Čistič je <strong>uklízeč počítače pro Linux i Windows 10/11</strong> – něco jako CCleaner. Jedním klikem uvolní místo na disku (koš, dočasné soubory, cache prohlížečů a aplikací, staré logy, cache balíčků), najde <strong>duplicitní soubory a podobné fotky</strong>, ukáže <strong>mapu disku</strong> a umí spravovat <strong>programy po spuštění</strong> a <strong>odinstalovat aplikace</strong>.</p>
 <div class="admonition note">
 <p class="admonition-title">Je to bezpečné?</p>
 <p>Čistič maže jen věci, které se samy vytvoří znovu (cache, miniatury, dočasné soubory). <strong>Dokumenty, fotky ani hesla nemaže.</strong> Před každým smazáním ukáže, co přesně udělá, a duplicity jdou nejdřív do koše.</p>
@@ -128,6 +128,14 @@ body{--c:#10b981}
 </thead>
 <tbody>
 <tr>
+<td>Windows 10/11 – instalace</td>
+<td><code>Cistic-…-setup.exe</code></td>
+</tr>
+<tr>
+<td>Windows 10/11 – bez instalace</td>
+<td><code>Cistic-…-portable.zip</code> → rozbal a spusť <code>Cistic.exe</code></td>
+</tr>
+<tr>
 <td>Ubuntu, Debian, Mint</td>
 <td><code>cistic_…_all.deb</code></td>
 </tr>
@@ -145,6 +153,48 @@ body{--c:#10b981}
 </tr>
 </tbody>
 </table>
+<h3 id="g-instalace-ve-windows">Instalace ve Windows</h3>
+<ol>
+<li>Otevři složku <strong>Stažené soubory</strong> a dvakrát klikni na stažený instalátor (<code>…setup.exe</code>).</li>
+<li>Pokud se objeví modré okno <strong>„Systém Windows ochránil váš počítač“</strong>, klikni na odkaz <strong>Další informace</strong> a pak na tlačítko <strong>Přesto spustit</strong>. Hláška se objevuje u všech programů, které nemají drahý podpisový certifikát – neznamená, že je v programu něco špatně.</li>
+<li>Projdi průvodce instalací: vyber jazyk, nech výchozí složku a klikni na <strong>Další</strong> až do konce. Na závěr klikni na <strong>Dokončit</strong>.</li>
+<li>Aplikaci <strong>Čistič</strong> pak najdeš v nabídce <strong>Start</strong> (stačí začít psát její název) a obvykle i jako ikonu na ploše.</li>
+</ol>
+<div class="admonition note">
+<p class="admonition-title">Portable verze (bez instalace)</p>
+<p>Stáhl jsi <em>Portable</em> soubor? Pokud je to <code>.zip</code>, klikni na něj pravým tlačítkem → <strong>Extrahovat vše…</strong> → <strong>Extrahovat</strong>. Pak v rozbalené složce dvakrát klikni na soubor <code>.exe</code>. Pokud je to rovnou <code>.exe</code>, stačí na něj dvakrát kliknout. Nic se neinstaluje – program můžeš mít třeba na flashce.</p>
+</div>
+<h3 id="g-antivirus">Antivirus hlásí hrozbu? Jde o falešný poplach</h3>
+<div class="admonition warning">
+<p class="admonition-title">Antivirus může aplikaci Čistič označit jako nebezpečnou</p>
+<p>Windows Defender, SmartScreen, Avast, AVG, ESET, Norton a další antiviry občas soubor <code>.exe</code> zablokují, přesunou do karantény nebo napíšou, že jde o virus nebo <em>„neznámou hrozbu“</em> (např. <code>Trojan:Win32/Wacatac</code>, <code>Win32:Malware-gen</code>, <code>Gen:Variant…</code>). Jde o <strong>falešný poplach</strong> – antivirus soubor nezná, a tak ho preventivně označí za podezřelý.</p>
+</div>
+<p><strong>Proč to antivirus dělá:</strong></p>
+<ul>
+<li><strong>Program není podepsaný drahým certifikátem.</strong> Firmy platí za podpisový certifikát stovky eur ročně. U aplikací od nezávislých autorů zdarma podpis chybí, a Windows proto ukáže varování <em>„Neznámý vydavatel“</em>.</li>
+<li><strong>Program je nový a málo stahovaný.</strong> Antiviry hodnotí soubory i podle toho, kolik lidí je už použilo. Novou verzi zatím nikdo „neschválil“.</li>
+<li><strong>Program je zabalený do jednoho souboru nebo instalátoru.</strong> Aplikace jsou zabalené nástroji PyInstaller, NSIS, Electron nebo Godot a rozbalí se až při spuštění. Stejné nástroje občas používají i škodlivé programy, a antiviry proto někdy podezírají vše, co je takto zabalené.</li>
+</ul>
+<p><strong>Proč je aplikace bezpečná:</strong></p>
+<ul>
+<li><strong>Celý zdrojový kód je veřejný na GitHubu</strong> – kdokoli si může přečíst, co program dělá. Nic se neskrývá.</li>
+<li><strong>Instalátor sestavuje automaticky GitHub</strong> (GitHub Actions) přímo z veřejného kódu. Do souboru nemůže nic „přimíchat“ ani autor – co je ke stažení, odpovídá kódu, který vidíš.</li>
+<li><strong>Bez reklam, sledování a sběru dat.</strong> Aplikace nic neposílá autorovi. Připojuje se jen tam, kam má (např. k tvému cloudu nebo filmové databázi).</li>
+<li><strong>Stahuj jen z tohoto webu nebo ze stránky Releases na GitHubu</strong> (<code>github.com/krovak1</code>). Kopie z jiných webů mohou být upravené.</li>
+</ul>
+<p><strong>Chceš si to ověřit sám?</strong> Otevři <strong>virustotal.com</strong>, přetáhni tam stažený soubor a uvidíš výsledek desítek antivirů najednou. U falešného poplachu soubor označí jen pár méně známých antivirů s obecným názvem typu <em>Generic</em>, <em>ML</em> nebo <em>Heur</em> (= „podezřelé podle odhadu“), velká většina žádnou hrozbu nenajde.</p>
+<p><strong>Co dělat, když antivirus soubor zablokuje:</strong></p>
+<ol>
+<li><strong>Modré okno „Systém Windows ochránil váš počítač“</strong> (SmartScreen): klikni na <strong>Další informace</strong> → <strong>Přesto spustit</strong>.</li>
+<li><strong>Windows Defender soubor smazal / dal do karantény:</strong> otevři <strong>Start → Zabezpečení Windows → Ochrana před viry a hrozbami → Historie ochrany</strong>, klikni na záznam se souborem a vyber <strong>Akce → Obnovit</strong> (nebo <strong>Povolit na zařízení</strong>).</li>
+<li><strong>Jiný antivirus</strong> (Avast, AVG, ESET…): otevři antivirus → <strong>Karanténa</strong> (Virová truhla) → vyber soubor → <strong>Obnovit a přidat výjimku</strong>.</li>
+<li>Pokud se to opakuje u každé aktualizace, přidej výjimku pro složku programu: <strong>Zabezpečení Windows → Ochrana před viry a hrozbami → Spravovat nastavení → Vyloučení → Přidat vyloučení → Složka</strong> (složka, kam se aplikace nainstalovala, obvykle v <code>C:\Program Files</code> nebo <code>C:\Users\Jméno\AppData\Local\Programs</code>).</li>
+</ol>
+<div class="admonition tip">
+<p class="admonition-title">Pomoz ostatním</p>
+<p>Falešný poplach můžeš nahlásit Microsoftu na stránce <strong>microsoft.com/wdsi/filesubmission</strong> (<em>Submit a file → Incorrectly detected</em>). Po kontrole soubor do pár dní odblokují pro všechny. Stejný formulář mají i Avast, AVG a ESET.</p>
+</div>
+<p>Pokud si nejsi jistý, nic nespouštěj a napiš autorovi (kontakt je dole na webu) – rád to vysvětlí.</p>
 <h3 id="g-instalace-v-linuxu">Instalace v Linuxu</h3>
 <p><strong>Nejjednodušší cesta – dvojklikem:</strong></p>
 <ol>
@@ -177,6 +227,10 @@ body{--c:#10b981}
 <div class="admonition tip">
 <p class="admonition-title">Když je otevřený prohlížeč</p>
 <p>Cache prohlížeče se smaže, jen když prohlížeč neběží. Čistič ho jinak přeskočí a napíše <em>zavřete Firefox</em> (nebo jiný prohlížeč).</p>
+</div>
+<div class="admonition note">
+<p class="admonition-title">Ve Windows</p>
+<p>Čistí se <strong>dočasné soubory Windows</strong>, koš, miniatury, <strong>hlášení chyb</strong>, cache prohlížečů a aplikací. Systémové položky (<strong>Windows Update – stažené instalační soubory</strong>, výpisy paměti, DISM) maže samostatný proces po potvrzení oknem <strong>Řízení uživatelských účtů (UAC)</strong> – vše ostatní běží bez práv správce.</p>
 </div>
 <h3 id="g-pokrocily-rezim">Pokročilý režim</h3>
 <p>Zapni přepínač <strong>Pokročilý režim</strong> – uvidíš seznam všech položek seřazených od největší a sám vybereš, co se smaže:</p>
@@ -223,7 +277,7 @@ body{--c:#10b981}
 <h2 id="g-nastroje">Nástroje</h2>
 <ul>
 <li><strong>Spouštění</strong> – programy, které se spouštějí po přihlášení. Zrušením zaškrtnutí je vypneš (jde to vrátit).</li>
-<li><strong>Odinstalace aplikací</strong> – aplikace, které jsi nainstaloval (apt, dnf, pacman, flatpak). Před odinstalací Čistič ukáže, co se odstraní spolu s ní. Systémové balíčky se nezobrazují; zaškrtnutím <em>Zobrazit všechny ručně nainstalované balíčky</em> uvidíš i nástroje a knihovny.</li>
+<li><strong>Odinstalace aplikací</strong> – aplikace, které jsi nainstaloval (Linux: apt, dnf, pacman, flatpak; Windows: programy i aplikace z Microsoft Store). Před odinstalací Čistič ukáže, co se odstraní spolu s ní. Systémové balíčky se nezobrazují; zaškrtnutím <em>Zobrazit všechny ručně nainstalované balíčky</em> uvidíš i nástroje a knihovny.</li>
 </ul>
 <h2 id="g-historie-a-nastaveni">Historie a nastavení</h2>
 <ul>
@@ -232,13 +286,14 @@ body{--c:#10b981}
 <li><strong>Jazyk</strong> (<em>Podle systému</em>, Čeština, English) a <strong>Motiv</strong> (Tmavý, Světlý, Mušle),</li>
 <li><strong>Před čištěním zobrazit potvrzení</strong>, <strong>Dočasné soubory mazat starší než (dnů)</strong>,</li>
 <li><strong>Spouštět po přihlášení (do systémové lišty)</strong>, ikona v liště, zavření okna jen skryje do lišty,</li>
-<li><strong>Plánované čištění</strong> – <strong>Pravidelně čistit</strong> <em>denně</em>, <em>jednou týdně</em> nebo <em>jednou měsíčně</em> (běží na pozadí i se zavřeným oknem),</li>
+<li><strong>Plánované čištění</strong> – <strong>Pravidelně čistit</strong> <em>denně</em>, <em>jednou týdně</em> nebo <em>jednou měsíčně</em> (běží na pozadí i se zavřeným oknem; ve Windows přes Plánovač úloh),</li>
 <li><strong>Vlastní pravidla čištění</strong> – vlastní složka, ze které se mažou soubory starší než N dnů,</li>
 <li><strong>Vyloučené složky</strong> – Čistič z nich nikdy nic nesmaže.</li>
 </ul>
 </li>
 </ul>
 <h2 id="g-prikazova-radka">Příkazová řádka</h2>
+<p>Ve Windows použij v terminálu <code>cistic-cli.exe</code>.</p>
 <pre><code>cistic --analyze          # co jde vyčistit
 cistic --clean --yes      # vyčistit bezpečné položky
 cistic --cli ~/Stažené    # duplicity v terminálu
@@ -251,28 +306,41 @@ Cache balíčků a systémové logy patří správci systému. Zadej heslo, kter
 <p><strong>Smazal jsem omylem duplicitu.</strong>
 Pokud jsi zvolil <strong>Do koše</strong>, obnovíš ji z koše ve správci souborů.</p>
 <h2 id="g-odinstalace">Odinstalace</h2>
-<p><code>sudo apt remove cistic</code> / <code>sudo dnf remove cistic</code> / <code>sudo pacman -R cistic</code>. Nastavení je v <code>~/.config/cistic/</code>.</p></section>
+<ul>
+<li><strong>Windows:</strong> Nastavení → Aplikace → Čistič → <strong>Odinstalovat</strong>. Přenosnou verzi stačí smazat.</li>
+<li><strong>Linux:</strong> <code>sudo apt remove cistic</code> / <code>sudo dnf remove cistic</code> / <code>sudo pacman -R cistic</code>. Nastavení je v <code>~/.config/cistic/</code>.</li>
+</ul></section>
 <div class="adv-sep"><span>Pro pokročilé – technické informace z GitHubu</span></div>
 <section class="doc" id="s0"><div class="doc-head"><h1>README</h1><a class="src-link" href="https://github.com/krovak1/cistic/blob/HEAD/README.md" target="_blank" rel="noopener">cistic/README.md ↗</a></div><h1 id="s0-cistic">Čistič</h1>
-<p><strong>Computer cleaner and duplicate file finder for Linux</strong> (PyQt6). A CCleaner-style tool with a clean modern UI, English and Czech.</p>
+<p><strong>Computer cleaner and duplicate file finder for Linux and Windows 10/11</strong> (PyQt6). A CCleaner-style tool with a clean modern UI, English and Czech.</p>
 <ul>
 <li><strong>Cleanup</strong> – trash, temp files, thumbnails, logs, browser caches (Chrome, Chromium, Brave, Edge, Vivaldi, Opera, Firefox), app caches, dev tools (Go, Rust, Gradle, Maven, JetBrains, Conda…), games (Steam, Wine, Lutris) and package caches (APT, DNF, Pacman, Zypper). Simple one-click mode and an advanced mode.</li>
 <li><strong>Duplicates</strong> – by name, size, date and content (BLAKE2b); similar images (perceptual hash); protected folders; preview; review before every action.</li>
 <li><strong>Disk map</strong> – treemap, folders by size, largest files.</li>
-<li><strong>Tools</strong> – startup manager and application uninstaller (apt, dnf, pacman, flatpak).</li>
-<li><strong>Scheduled cleaning</strong> (systemd user timer), history, tray icon, keyboard shortcuts.</li>
+<li><strong>Tools</strong> – startup manager and application uninstaller (apt, dnf, pacman, flatpak; Windows programs and Microsoft Store apps).</li>
+<li><strong>Scheduled cleaning</strong> (systemd user timer / Windows Task Scheduler), history, tray icon, keyboard shortcuts.</li>
 </ul>
 <h2 id="s0-install">Install</h2>
 <p>Download the package for your distro from <a target="_blank" rel="noopener" href="https://github.com/krovak1/cistic/releases">Releases</a>:</p>
 <table>
 <thead>
 <tr>
-<th>Distro</th>
+<th>System</th>
 <th>Package</th>
 <th>Install</th>
 </tr>
 </thead>
 <tbody>
+<tr>
+<td>Windows 10/11</td>
+<td><code>Cistic-*-setup.exe</code></td>
+<td>run the installer (unsigned: <em>More info → Run anyway</em>)</td>
+</tr>
+<tr>
+<td>Windows 10/11</td>
+<td><code>Cistic-*-portable.zip</code></td>
+<td>unzip and run <code>Cistic.exe</code></td>
+</tr>
 <tr>
 <td>Debian, Ubuntu, Mint</td>
 <td><code>cistic_*_all.deb</code></td>
@@ -289,7 +357,7 @@ Pokud jsi zvolil <strong>Do koše</strong>, obnovíš ji z koše ve správci sou
 <td><code>sudo pacman -U cistic-*.pkg.tar.zst</code></td>
 </tr>
 <tr>
-<td>Any</td>
+<td>Any Linux</td>
 <td><code>cistic-*.tar.gz</code></td>
 <td><code>sudo ./install.sh</code></td>
 </tr>
@@ -301,13 +369,14 @@ Pokud jsi zvolil <strong>Do koše</strong>, obnovíš ji z koše ve správci sou
 cistic.py --clean --yes      # clean safe items
 cistic.py --cli ~/Downloads  # duplicates in the terminal
 </code></pre>
-<p>Build packages: <code>./build.sh</code> (DEB; RPM and Arch when <code>rpmbuild</code> / <code>makepkg</code> are available). Pushing a <code>vX.Y.Z</code> tag builds all packages on GitHub Actions and publishes a release.</p>
+<p>Windows: system items (Windows Update leftovers, memory dumps, DISM…) are removed by a separate process after a UAC prompt; everything else runs without administrator rights. In a terminal use <code>cistic-cli.exe</code>.</p>
+<p>Build packages: <code>build.bat</code> on Windows, <code>./build.sh</code> on Linux (DEB; RPM and Arch when <code>rpmbuild</code> / <code>makepkg</code> are available). Pushing a <code>vX.Y.Z</code> tag builds all packages on GitHub Actions and publishes a release.</p>
 <p>License: GPL-3.0-or-later</p></section>
   </main>
 </div>
 <footer class="footer"><div class="footer-inner"><div>Marek Chromý · 2026</div><a href="../index.html">Všechny aplikace</a></div></footer>
-<script src="../data/apps.js?v=20261219065532"></script>
-<script src="../assets/donate.js?v=20261219065532"></script>
+<script src="../data/apps.js?v=20261219103022"></script>
+<script src="../assets/donate.js?v=20261219103022"></script>
 <script>
 document.querySelectorAll('.doc pre').forEach(function(p){var b=document.createElement('button');b.className='cp';b.textContent='Kopírovat';b.onclick=function(){var t=p.innerText.replace(/Kopírovat$/,'').trim();(navigator.clipboard?navigator.clipboard.writeText(t):Promise.reject()).then(function(){b.textContent='Zkopírováno';setTimeout(function(){b.textContent='Kopírovat'},1500)},function(){})};p.appendChild(b)});
 var links=[].slice.call(document.querySelectorAll('#toc a'));

@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Manuál – Rozpočet · Marek Chromý – aplikace</title>
 <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
-<link rel="stylesheet" href="../assets/style.css?v=20261219065532">
+<link rel="stylesheet" href="../assets/style.css?v=20261219103022">
 <script>try{var t=localStorage.getItem('theme');if(t)document.documentElement.dataset.theme=t;else if(matchMedia('(prefers-color-scheme: light)').matches)document.documentElement.dataset.theme='light'}catch(e){}</script>
 <style>
 .m-wrap{display:grid;grid-template-columns:260px 1fr;gap:36px;max-width:1200px;margin:0 auto;padding:0 clamp(16px,4vw,40px)}
@@ -256,7 +256,7 @@ Chyby se zapisují do souboru <code>chyby.log</code> vedle databáze – program
 <li><strong>Linux:</strong> <code>sudo apt remove rozpocet</code> / <code>sudo dnf remove rozpocet</code>. Data zůstanou v <code>~/.local/share/rozpocet/</code>.</li>
 </ul></section>
 <div class="adv-sep"><span>Pro pokročilé – technické informace z GitHubu</span></div>
-<section class="doc" id="s0"><div class="doc-head"><h1>README</h1><a class="src-link" href="https://github.com/krovak1/rozpocet/blob/HEAD/README.md" target="_blank" rel="noopener">rozpocet/README.md ↗</a></div><h1 id="s0-rozpocet-1-0-pyqt6">Rozpočet – 1.0 (PyQt6)</h1>
+<section class="doc" id="s0"><div class="doc-head"><h1>README</h1><a class="src-link" href="https://github.com/krovak1/rozpocet/blob/HEAD/README.md" target="_blank" rel="noopener">rozpocet/README.md ↗</a></div><h1 id="s0-rozpocet-1-0-1-pyqt6">Rozpočet – 1.0.1 (PyQt6)</h1>
 <p>Správa příjmů a výdajů: roční přehled, měsíce, kategorie s ikonami, hromadné zadávání, opakované platby, šablony měsíců, hledání, zpět/znovu, export do PDF, zálohy.
 Databáze <code>rozpocet.db</code> leží vedle programu (po zabalení vedle exe).</p>
 <h2 id="s0-spusteni">Spuštění</h2>
@@ -268,11 +268,11 @@ Pro nainstalovanou verzi ji zkopíruj do <code>~/.local/share/rozpocet/</code>. 
 Další Excel sešity ve stejném formátu jdou nahrát v Nastavení → Import a export → Excel.</p>
 <h2 id="s0-baleni-a-vydani">Balení a vydání</h2>
 <ul>
-<li><strong>Linux:</strong> <code>bash build_linux.sh</code> sestaví <code>dist/Rozpocet</code> a vyrobí v <code>release/</code> balíčky <code>.deb</code>, <code>.rpm</code>, <code>.pkg.tar.zst</code> (Arch/Manjaro; <code>makepkg</code>, jinak ruční sestavení – potřebuje <code>zstd</code>) a archiv <code>-linux-x86_64.tar.gz</code> (rozbalit např. v Ark, <code>install.sh</code> nainstaluje program jen pro uživatele).
-  Samotné balení z hotového binárku: <code>bash package_linux.sh [verze] [pre]</code>. Potřebuje <code>rpm-build</code> a <code>dpkg</code>: <code>sudo dnf install rpm-build dpkg</code>.</li>
+<li><strong>Linux:</strong> <code>bash build_linux.sh</code> sestaví <code>dist/Rozpocet</code> a vyrobí v <code>release/</code> balíčky <code>.deb</code>, <code>.rpm</code>, <code>.pkg.tar.zst</code> (Arch/Manjaro) a archiv <code>-linux-x86_64.tar.gz</code> (rozbalit např. v Ark, <code>install.sh</code> nainstaluje program jen pro uživatele).
+  Samotné balení z hotového binárku: <code>bash package_linux.sh [verze] [pre]</code>. Nic dalšího není potřeba, balíčky umí složit <code>balicky.py</code> jen s Pythonem (když je <code>rpmbuild</code>, rpm udělá ten).</li>
 <li><strong>Windows:</strong> <code>build_windows.bat</code> sestaví <code>dist\Rozpocet.exe</code>, přenosnou kopii a <strong>instalátor NSIS</strong> <code>release\Rozpocet-&lt;verze&gt;-setup.exe</code> (potřebuje <a target="_blank" rel="noopener" href="https://nsis.sourceforge.io">NSIS</a>).
   Instalátor se instaluje bez administrátora do <code>%LOCALAPPDATA%\Programs\Rozpocet</code>; odinstalace databázi nesmaže.</li>
-<li><strong>GitHub:</strong> <code>vydat_github.bat</code> (Windows) nebo <code>vydat_github.sh</code> (Linux) – commit, tag <code>v1.0.0</code> a release se všemi soubory ze složky <code>release/</code> a <code>SHA256SUMS.txt</code>.
+<li><strong>GitHub:</strong> <code>vydat_github.bat</code> (Windows) nebo <code>vydat_github.sh</code> (Linux) – commit, tag <code>v1.0.1</code> a release se všemi soubory ze složky <code>release/</code> a <code>SHA256SUMS.txt</code>.
   Text vydání je v <code>RELEASE_NOTES.md</code>. Osobní data (<code>*.db</code>, zálohy, původní HTML) hlídá <code>.gitignore</code>.</li>
 <li>Složka <code>fonts/</code> (Noto Sans, SIL OFL) se přibalí kvůli češtině v PDF.</li>
 <li>Z balíčku nainstalovaný program leží v <code>/usr/bin</code>, takže databáze se ukládá do <code>~/.local/share/rozpocet/</code>.</li>
@@ -289,8 +289,8 @@ Další Excel sešity ve stejném formátu jdou nahrát v Nastavení → Import 
   </main>
 </div>
 <footer class="footer"><div class="footer-inner"><div>Marek Chromý · 2026</div><a href="../index.html">Všechny aplikace</a></div></footer>
-<script src="../data/apps.js?v=20261219065532"></script>
-<script src="../assets/donate.js?v=20261219065532"></script>
+<script src="../data/apps.js?v=20261219103022"></script>
+<script src="../assets/donate.js?v=20261219103022"></script>
 <script>
 document.querySelectorAll('.doc pre').forEach(function(p){var b=document.createElement('button');b.className='cp';b.textContent='Kopírovat';b.onclick=function(){var t=p.innerText.replace(/Kopírovat$/,'').trim();(navigator.clipboard?navigator.clipboard.writeText(t):Promise.reject()).then(function(){b.textContent='Zkopírováno';setTimeout(function(){b.textContent='Kopírovat'},1500)},function(){})};p.appendChild(b)});
 var links=[].slice.call(document.querySelectorAll('#toc a'));

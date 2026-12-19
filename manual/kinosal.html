@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Manuál – Kinosál · Marek Chromý – aplikace</title>
 <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
-<link rel="stylesheet" href="../assets/style.css?v=20261219065532">
+<link rel="stylesheet" href="../assets/style.css?v=20261219103022">
 <script>try{var t=localStorage.getItem('theme');if(t)document.documentElement.dataset.theme=t;else if(matchMedia('(prefers-color-scheme: light)').matches)document.documentElement.dataset.theme='light'}catch(e){}</script>
 <style>
 .m-wrap{display:grid;grid-template-columns:260px 1fr;gap:36px;max-width:1200px;margin:0 auto;padding:0 clamp(16px,4vw,40px)}
@@ -298,7 +298,10 @@ Seriály/Přátelé/Season 01/Pratele.S01E02.mkv
 <li><strong>Pravé tlačítko na díl:</strong> označit zhlédnuté / nezhlédnuté, <strong>✎ Upravit díl…</strong>, <strong>Celý seriál</strong> → upravit metadata, opravit shodu, označit vše zhlédnuté, <strong>Přesunout jen tento díl do jiného seriálu…</strong></li>
 <li><strong>○ Označit řadu jako zhlédnutou</strong> – celá řada najednou.</li>
 </ol>
-<p>Na konci dílu se automaticky pustí další (lze vypnout v Nastavení → Přehrávání).</p>
+<p>Na konci dílu se objeví odpočet <strong>„Další díl za 10 s“</strong> s tlačítky <strong>Přehrát hned</strong> / <strong>Zrušit</strong>. Délku odpočtu (nebo vypnutí) nastavíš v <strong>Nastavení → Přehrávání</strong>.</p>
+<p><strong>Přeskočit úvod:</strong> když má díl kapitolu <em>Intro / Opening / Úvod</em>, objeví se tlačítko <strong>Přeskočit úvod</strong> (klávesa <kbd>I</kbd>). Když kapitolu nemá, označ úvod jednou ručně: během úvodu otevři <strong>⚙ Možnosti → Úvod seriálu</strong> a klikni na <strong>Začátek = teď</strong>, na konci úvodu <strong>Konec = teď</strong>. Platí pro všechny díly seriálu.</p>
+<p><strong>Seriál si pamatuje zvuk a titulky:</strong> zvolená zvuková stopa i vypnuté titulky platí i pro další díly.</p>
+<p><strong>Kolekce:</strong> filmové série (Matrix 1–3, Rocky…) mají na Domů vlastní řadu – kolekce otevře filmy seřazené podle roku. Na Domů jsou i řady podle žánrů.</p>
 <h3 id="g-ovladani-prehravace">Ovládání přehrávače</h3>
 <p>Video hraje přímo v okně. Lišta s ovládáním se po 3 s schová, pohyb myší ji vrátí.</p>
 <table>
@@ -347,10 +350,18 @@ Seriály/Přátelé/Season 01/Pratele.S01E02.mkv
 <td><kbd>Q</kbd></td>
 <td>zavřít (pozice se uloží)</td>
 </tr>
+<tr>
+<td><kbd>O</kbd></td>
+<td>⚙ Možnosti přehrávání</td>
+<td><kbd>I</kbd></td>
+<td>přeskočit úvod</td>
+</tr>
 </tbody>
 </table>
 <ul>
-<li>V nabídce <strong>Titulky</strong> je i <strong>velikost</strong> a <strong>posun</strong> titulků (když jdou titulky napřed nebo pozadu).</li>
+<li><strong>⚙ Možnosti přehrávání</strong> (klávesa <kbd>O</kbd>): <strong>rychlost</strong> přehrávání, <strong>časovač vypnutí</strong> (i „po tomto dílu“ – na usínání), <strong>posun titulků a zvuku</strong> (když nesedí), <strong>velikost, výška a styl titulků</strong>.</li>
+<li><strong>💬 Titulky → Hledat titulky na internetu</strong> – stáhne titulky z <strong>OpenSubtitles</strong> (potřebuješ vlastní bezplatný API klíč, zadáš ho v <strong>Nastavení → Titulky</strong>).</li>
+<li><strong>📺 Přehrát v televizi</strong> – pošle video do chytré TV (<strong>DLNA</strong>) nebo do <strong>Chromecastu</strong>. Pauzu a čas ovládáš dál z Kinosálu. (Chromecast potřebuje balíček pychromecast – v Linuxu <code>pip install pychromecast</code>.)</li>
 <li><strong>Mini přehrávač:</strong> <strong>‹ Zpět</strong> nebo <kbd>Esc</kbd> video nezastaví, ale zmenší ho do rohu – můžeš dál procházet knihovnu. Klik na video ho zvětší, <strong>✕</strong> ho vypne.</li>
 </ul>
 <h3 id="g-slozky">Složky</h3>
@@ -393,8 +404,16 @@ Seriály/Přátelé/Season 01/Pratele.S01E02.mkv
 <td><strong>Režim:</strong> Podle systému / Tmavý / Světlý</td>
 </tr>
 <tr>
+<td><strong>Titulky</strong></td>
+<td>API klíč pro <strong>OpenSubtitles</strong></td>
+</tr>
+<tr>
+<td><strong>Ostatní</strong></td>
+<td><strong>Režim TV</strong> (vše 1,6× větší, celá obrazovka, ovládání šipkami a Enterem – na počítač připojený k televizi), <strong>Zkontrolovat aktualizace</strong> (Kinosál to dělá sám jednou denně), <strong>Aktualizace knihovny na pozadí</strong> (každou hodinu až jednou denně, s oznámením „nové v knihovně“)</td>
+</tr>
+<tr>
 <td><strong>Přehrávání</strong></td>
-<td><strong>HW dekódování</strong>, <strong>Spouštět přehrávání přes celou obrazovku</strong>, <strong>Automaticky přehrát další díl</strong>, <strong>Preferovaný zvuk</strong>, <strong>Preferované titulky</strong> (Čeština, Slovenština…), <strong>Zhlédnuto od</strong> (kolik procent = zhlédnuto)</td>
+<td><strong>HW dekódování</strong>, <strong>Spouštět přehrávání přes celou obrazovku</strong>, <strong>Další díl s odpočtem</strong> (délka odpočtu), <strong>Preferovaný zvuk</strong>, <strong>Preferované titulky</strong> (Čeština, Slovenština…), <strong>Zhlédnuto od</strong> (kolik procent = zhlédnuto)</td>
 </tr>
 </tbody>
 </table>
@@ -443,7 +462,9 @@ Seriály/Přátelé/Season 01/Pratele.S01E02.mkv
 </ol>
 <h3 id="g-probuzeni-nasu">Probuzení NASu</h3>
 <p>Pokud NAS usíná, vyplň u zdroje <strong>MAC pro probuzení NAS</strong> (najdeš ji v nastavení NASu, tvar <code>00:11:32:AB:CD:EF</code>). Kinosál ho před připojením probudí (Wake-on-LAN musí být na NASu zapnutý).</p>
-<h3 id="g-android-tv">Android TV</h3>
+<h3 id="g-tablet-a-android-tv">Tablet a Android TV</h3>
+<p>Od verze 1.7 má Kinosál pro tablet a Android TV vlastní rozložení: knihovna přes celou šířku s většími plakáty a zvýrazněním vybraného prvku pro ovládání dálkovým ovladačem. Na telefonech s černým obrazem zkus v nastavení <strong>SW dekódování</strong>.</p>
+<h3 id="g-android-tv-instalace">Android TV – instalace</h3>
 <p>Kinosál se objeví v nabídce televize. Ovládá se dálkovým ovladačem – šipky, <strong>OK</strong> = vybrat / pauza, <strong>Zpět</strong> = zpět.</p>
 <hr />
 <h2 id="g-spolecny-prubeh-sledovani-pc-telefon">Společný průběh sledování (PC + telefon)</h2>
@@ -547,6 +568,21 @@ Hesla k Sambě jsou v <code>settings.json</code> (práva jen pro vlastníka).</p
 <p>GPL-2.0-or-later. Přibalený <code>vendor/mpv.py</code> (python-mpv) je pod GPLv2+/LGPLv2.1+.
 Data o filmech poskytuje TMDB – tento produkt používá TMDB API, ale není jím podporován ani certifikován.</p></section>
 <section class="doc" id="s1"><div class="doc-head"><h1>Historie změn – desktop</h1><a class="src-link" href="https://github.com/krovak1/kinosal/blob/HEAD/CHANGELOG.md" target="_blank" rel="noopener">kinosal/CHANGELOG.md ↗</a></div><h1 id="s1-zmeny">Změny</h1>
+<h2 id="s1-1-7-0">1.7.0</h2>
+<ul>
+<li><strong>Další díl s odpočtem</strong> („Další díl za 10 s“ – Přehrát hned / Zrušit), délka v Nastavení → Přehrávání</li>
+<li><strong>Přeskočit úvod</strong>: tlačítko podle kapitoly „Intro/Opening/Úvod“, nebo úvod označený ručně u seriálu
+  (⚙ Možnosti → Úvod seriálu: Začátek = teď / Konec = teď) – platí pro všechny díly; klávesa I</li>
+<li><strong>Paměť zvuku a titulků u seriálu</strong>: zvolená stopa / vypnuté titulky platí i pro další díly</li>
+<li><strong>⚙ Možnosti přehrávání</strong> (klávesa O): rychlost, časovač vypnutí (i „po tomto dílu“), posun titulků
+  a zvuku, velikost, výška a styl titulků</li>
+<li><strong>📺 Přehrát v televizi</strong>: DLNA (chytré TV) a Chromecast (s balíčkem pychromecast), čas a pauza z Kinosálu</li>
+<li><strong>Titulky z OpenSubtitles</strong> (💬 Titulky → Hledat titulky na internetu) – vlastní API klíč v Nastavení → Titulky</li>
+<li><strong>Kolekce</strong> (Matrix 1–3, Rocky…) a řady podle žánrů na Domů; kolekce otevře filmy seřazené podle roku</li>
+<li><strong>Aktualizace knihovny na pozadí</strong> (každou hodinu … jednou denně) s oznámením „nové v knihovně“</li>
+<li><strong>Kontrola nové verze</strong> na GitHubu při spuštění (jednou denně) a tlačítkem v Nastavení → Ostatní</li>
+<li><strong>Režim TV</strong>: vše 1,6× větší, celá obrazovka, ovládání šipkami a Enterem (Nastavení → Ostatní); F11 = celá obrazovka</li>
+</ul>
 <h2 id="s1-1-6-1">1.6.1</h2>
 <ul>
 <li>Oprava: v balíčcích 1.6.0 chyběl modul společného průběhu (chyba „No module named 'kinosal.sync'“)</li>
@@ -698,8 +734,8 @@ serverů požádat o povolení přístupu k <strong>místní síti</strong> (za�
   </main>
 </div>
 <footer class="footer"><div class="footer-inner"><div>Marek Chromý · 2026</div><a href="../index.html">Všechny aplikace</a></div></footer>
-<script src="../data/apps.js?v=20261219065532"></script>
-<script src="../assets/donate.js?v=20261219065532"></script>
+<script src="../data/apps.js?v=20261219103022"></script>
+<script src="../assets/donate.js?v=20261219103022"></script>
 <script>
 document.querySelectorAll('.doc pre').forEach(function(p){var b=document.createElement('button');b.className='cp';b.textContent='Kopírovat';b.onclick=function(){var t=p.innerText.replace(/Kopírovat$/,'').trim();(navigator.clipboard?navigator.clipboard.writeText(t):Promise.reject()).then(function(){b.textContent='Zkopírováno';setTimeout(function(){b.textContent='Kopírovat'},1500)},function(){})};p.appendChild(b)});
 var links=[].slice.call(document.querySelectorAll('#toc a'));
