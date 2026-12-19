@@ -1,4 +1,4 @@
-window.SITE = {"owner": "krovak1", "author": "Marek Chromý", "site_title": "Marek Chromý – aplikace", "contact_email": "marekchromy@seznam.cz", "categories": {"media": "Multimédia", "cloud": "Cloud a synchronizace", "system": "Linux a systém", "work": "Práce a firma", "games": "Hry"}, "donate": {"account": "1945649073/0800", "bank": "Česká spořitelna", "iban": "CZ2408000000001945649073", "bic": "GIBACZPX", "message": "Podpora aplikací", "qr": "assets/qr-platba.svg"}, "generated": "2026-12-19T10:30"};
+window.SITE = {"owner": "krovak1", "author": "Marek Chromý", "site_title": "Marek Chromý – aplikace", "contact_email": "marekchromy@seznam.cz", "categories": {"media": "Multimédia", "cloud": "Cloud a synchronizace", "system": "Linux a systém", "work": "Práce a firma", "games": "Hry"}, "donate": {"account": "1945649073/0800", "bank": "Česká spořitelna", "iban": "CZ2408000000001945649073", "bic": "GIBACZPX", "message": "Podpora aplikací", "qr": "assets/qr-platba.svg"}, "generated": "2026-12-19T19:41"};
 window.APPS = [
  {
   "id": "tvwatch",
@@ -15,14 +15,14 @@ window.APPS = [
    {
     "repo": "tvwatch-desktop",
     "label": "Desktop (Linux, Windows)",
-    "tag": "v3.4",
-    "updated": "2026-12-05T09:23:28+01:00"
+    "tag": "v4.0",
+    "updated": "2026-12-19T14:54:54+01:00"
    },
    {
     "repo": "tvwatch-android",
     "label": "Android, Android TV",
-    "tag": "v3.4",
-    "updated": "2026-12-05T09:14:02+01:00"
+    "tag": "v4.0",
+    "updated": "2026-12-19T14:54:58+01:00"
    }
   ],
   "features": [
@@ -44,7 +44,7 @@ window.APPS = [
   "iconPath": "assets/icons/tvwatch.png",
   "icon2Path": "",
   "shots": [],
-  "updated": "2026-12-05T09:23:28+01:00",
+  "updated": "2026-12-19T14:54:58+01:00",
   "manual": "manual/tvwatch.html"
  },
  {
@@ -62,14 +62,14 @@ window.APPS = [
    {
     "repo": "kinosal",
     "label": "Desktop (Linux, Windows)",
-    "tag": "v1.7.0",
-    "updated": "2026-12-19T09:28:53+01:00"
+    "tag": "v2.2.0",
+    "updated": "2026-12-19T18:31:01+01:00"
    },
    {
     "repo": "kinosal-android",
     "label": "Android, Android TV",
-    "tag": "v1.7.0",
-    "updated": "2026-12-19T10:05:07+01:00"
+    "tag": "v2.1.0",
+    "updated": "2026-12-19T17:40:55+01:00"
    }
   ],
   "features": [
@@ -80,7 +80,8 @@ window.APPS = [
    "Domů: Pokračovat ve sledování, Další díly, Nově přidané",
    "Přehrávač přímo v okně – MKV, HEVC, 4K, HDR, DTS, titulky, mini přehrávač",
    "Řazení, filtry (nezhlédnuté, rozkoukané), stránka herce, oprava a úprava metadat",
-   "Android: hledání serverů v síti, Chromecast, obraz v obraze, stahování do telefonu, sdílený průběh s PC"
+   "Android: hledání serverů v síti, Chromecast, obraz v obraze, stahování do telefonu, sdílený průběh s PC",
+   "Motivy Tmavý / Světlý / Mušle, nastavitelná Domů, plakáty i seznam"
   ],
   "tech": [
    "Python",
@@ -94,7 +95,7 @@ window.APPS = [
   "iconPath": "assets/icons/kinosal.svg",
   "icon2Path": "",
   "shots": [],
-  "updated": "2026-12-19T10:05:07+01:00",
+  "updated": "2026-12-19T18:31:01+01:00",
   "manual": "manual/kinosal.html"
  },
  {
@@ -721,6 +722,41 @@ window.APPS = [
   "shots": [],
   "updated": "2026-12-04T17:30:59+01:00",
   "manual": "manual/alchymie.html"
+ },
+ {
+  "id": "tiskanek",
+  "name": "Tiskánek",
+  "tagline": "Aplikace pro děti na Android – psaní a čtení tiskacího písma, slabikář, počítání a hry. Bez reklam, plateb a internetu.",
+  "category": "games",
+  "platforms": [
+   "android"
+  ],
+  "color": "#ec4899",
+  "repos": [
+   {
+    "repo": "tiskanek",
+    "label": "Android",
+    "tag": "v1.1.1",
+    "updated": "2026-12-19T19:37:20+01:00"
+   }
+  ],
+  "features": [
+   "Píšu – obtahování písmen se šipkami, bez šipek a samostatně",
+   "Slabikář – 30 lekcí, ve slovech jen probraná písmena",
+   "Počítám – čísla do 10, sčítání, odčítání, tvary",
+   "Hry s písmeny a 8 krátkých pohádek",
+   "Mluví na dítě – zvládne i nečtenář",
+   "Až 6 dětí, přehled postupu pro rodiče, připnutí obrazovky"
+  ],
+  "tech": [
+   "Android",
+   "JavaScript"
+  ],
+  "iconPath": "assets/icons/tiskanek.png",
+  "icon2Path": "",
+  "shots": [],
+  "updated": "2026-12-19T19:37:20+01:00",
+  "manual": "manual/tiskanek.html"
  },
  {
   "id": "farma-zvirat",

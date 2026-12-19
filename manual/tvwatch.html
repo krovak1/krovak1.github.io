@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Manuál – TV Watch · Marek Chromý – aplikace</title>
 <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
-<link rel="stylesheet" href="../assets/style.css?v=20261219103022">
+<link rel="stylesheet" href="../assets/style.css?v=20261219194101">
 <script>try{var t=localStorage.getItem('theme');if(t)document.documentElement.dataset.theme=t;else if(matchMedia('(prefers-color-scheme: light)').matches)document.documentElement.dataset.theme='light'}catch(e){}</script>
 <style>
 .m-wrap{display:grid;grid-template-columns:260px 1fr;gap:36px;max-width:1200px;margin:0 auto;padding:0 clamp(16px,4vw,40px)}
@@ -205,9 +205,9 @@ body{--c:#ff5a5f}
 <h2 id="g-verze-pro-pocitac">Verze pro počítač</h2>
 <h3 id="g-jak-vypada-okno">Jak vypadá okno</h3>
 <ul>
-<li><strong>Vlevo</strong> je seznam kanálů. Nad ním je vyhledávání, záložky <strong>Všechny / ★ Oblíbené / Seznamy / 🕘 Nedávné</strong> a tlačítka <strong>Země</strong> a <strong>Filtry</strong>.</li>
+<li><strong>Úplně vlevo</strong> je navigace (od verze 4.0 stejná jako ve Stahovači, Strážci a Čističi): stránky <strong>Přehrávač</strong>, <strong>Program</strong> a <strong>Nahrávky</strong>, pod nadpisem <em>NÁSTROJE</em> <strong>Zdroje a země</strong>, <strong>Plánované nahrávání</strong> a <strong>Nastavení</strong>. Dole je přepínač motivu (<strong>Tmavý / Světlý / Mušle</strong>) a <strong>⋯ Další možnosti</strong>.</li>
+<li><strong>Vedle</strong> je seznam kanálů. Nad ním je vyhledávání, záložky <strong>Všechny / ★ Oblíbené / Seznamy / 🕘 Nedávné</strong> a tlačítka <strong>Země</strong> a <strong>Filtry</strong>.</li>
 <li><strong>Uprostřed</strong> je obraz. Ovládání (pauza, hlasitost, nahrávání…) se objeví, když pohneš myší nad obrazem, a samo se zase schová.</li>
-<li><strong>Nahoře</strong> přepínáš tři stránky: <strong>Přehrávač</strong>, <strong>Program</strong> a <strong>Nahrávky</strong>.</li>
 <li><strong>Dole</strong> je stavový řádek – píše, co aplikace právě dělá (načítání kanálů, kontrola funkčnosti…).</li>
 </ul>
 <h3 id="g-prvni-spusteni-vyber-zemi">První spuštění – výběr zemí</h3>
@@ -360,7 +360,7 @@ body{--c:#ff5a5f}
 <li>Zdroje můžeš zaškrtnutím zapínat a vypínat, <strong>Aktualizovat vybraný</strong> stáhne seznam znovu.</li>
 </ol>
 <h3 id="g-uzitecne-nastaveni">Užitečné nastavení</h3>
-<p>Otevři <strong>⋯ → Nastavení…</strong> Změny se ukládají hned.</p>
+<p>Vlevo v navigaci klikni na <strong>Nastavení</strong> (nebo <strong>⋯ → Nastavení…</strong>). Změny se ukládají hned.</p>
 <table>
 <thead>
 <tr>
@@ -371,7 +371,7 @@ body{--c:#ff5a5f}
 <tbody>
 <tr>
 <td><strong>Vzhled</strong></td>
-<td>tmavý/světlý motiv, barva, jazyk</td>
+<td>motiv <strong>Tmavý / Světlý / Mušle</strong>, barva zvýraznění (podle motivu nebo vlastní), jazyk</td>
 </tr>
 <tr>
 <td><strong>Přehrávání</strong></td>
@@ -505,8 +505,14 @@ Na stránce <strong>Nahrávky</strong> klikni u hotové nahrávky na <strong>Ote
 <li><strong>Android:</strong> podrž prst na ikoně → <strong>Odinstalovat</strong>.</li>
 </ul></section>
 <div class="adv-sep"><span>Pro pokročilé – technické informace z GitHubu</span></div>
-<section class="doc" id="s0"><div class="doc-head"><h1>README – desktop verze</h1><a class="src-link" href="https://github.com/krovak1/tvwatch-desktop/blob/HEAD/README.md" target="_blank" rel="noopener">tvwatch-desktop/README.md ↗</a></div><h1 id="s0-tv-watch-3-4">TV Watch 3.4</h1>
+<section class="doc" id="s0"><div class="doc-head"><h1>README – desktop verze</h1><a class="src-link" href="https://github.com/krovak1/tvwatch-desktop/blob/HEAD/README.md" target="_blank" rel="noopener">tvwatch-desktop/README.md ↗</a></div><h1 id="s0-tv-watch-4-0">TV Watch 4.0</h1>
 <p>IPTV přehrávač s programem (EPG), nahráváním a plánováním (PyQt6).</p>
+<h2 id="s0-novinky-ve-4-0">Novinky ve 4.0</h2>
+<ul>
+<li><strong>Nový vzhled</strong> stejný jako Stahovač, Strážce a Čistič: levá navigace s akcentovým proužkem, karty se zaoblenými rohy,
+  přechodová tlačítka a tři motivy – <strong>Tmavý, Světlý, Mušle</strong> (přepínač dole v navigaci nebo Nastavení → Vzhled).
+  Barva zvýraznění je ve výchozím stavu podle motivu, v Nastavení jde změnit.</li>
+</ul>
 <h2 id="s0-novinky-ve-3-0">Novinky ve 3.0</h2>
 <ul>
 <li>Nové rozhraní: stránky <strong>Přehrávač / Program / Nahrávky</strong>, vektorové ikony, karty kanálů s průběhem pořadu.</li>
@@ -544,9 +550,9 @@ Na stránce <strong>Nahrávky</strong> klikni u hotové nahrávky na <strong>Ote
 G program • I statistiky • W mini • T vždy nahoře • Ctrl+↑/↓ hlasitost</p>
 <h2 id="s0-windows-instalator-nsis">Windows instalátor (NSIS)</h2>
 <p><code>windows\build-windows.bat</code> sestaví EXE, přibalí ffmpeg a (je-li nainstalován NSIS, <code>winget install NSIS.NSIS</code>)
-vyrobí <code>installer\TVWatch-3.4-setup.exe</code>. Průvodce: jazyk (CZ/SK/EN), instalace pro všechny / jen pro mě,
+vyrobí <code>installer\TVWatch-4.0-setup.exe</code>. Průvodce: jazyk (CZ/SK/EN), instalace pro všechny / jen pro mě,
 komponenty (aplikace, ffmpeg, Start menu, plocha, spouštění při přihlášení), složka, odinstalace s dotazem na nastavení.
-Tichá instalace: <code>TVWatch-3.4-setup.exe /S /D=C:\\TVWatch</code> (komponenty podle výchozího výběru).</p>
+Tichá instalace: <code>TVWatch-4.0-setup.exe /S /D=C:\\TVWatch</code> (komponenty podle výchozího výběru).</p>
 <h2 id="s0-vzdalene-ovladani-z-mobilu">Vzdálené ovládání z mobilu</h2>
 <p>Nastavení → Vzdálené ovládání: PIN a adresa PC. Mobilní aplikace TV Watch (Android) PC najde v téže Wi-Fi, ovládá přehrávání a umí na PC poslat kanál. Porty: 47801/TCP (API), 47800/UDP (vyhledání). Spojení je nešifrované – jen domácí síť.</p></section>
 <section class="doc" id="s1"><div class="doc-head"><h1>README – Android verze</h1><a class="src-link" href="https://github.com/krovak1/tvwatch-android/blob/HEAD/README.md" target="_blank" rel="noopener">tvwatch-android/README.md ↗</a></div><h1 id="s1-tv-watch-pro-android-telefon-tablet">TV Watch pro Android (telefon + tablet)</h1>
@@ -571,7 +577,7 @@ První build trvá několik minut.</p>
 </ul>
 <p>Poznámka: kód vznikl bez možnosti kompilace v sandboxu – při chybě buildu pošli výpis a opravím.</p>
 <h2 id="s1-vydani-github-actions">Vydání (GitHub Actions)</h2>
-<p><code>git tag v3.4 &amp;&amp; git push --tags</code> → workflow sestaví APK a přiloží ho k Release.
+<p><code>git tag v3.5 &amp;&amp; git push --tags</code> → workflow sestaví APK a přiloží ho k Release.
 Pozn.: release APK je zatím podepsané ladicím klíčem; pro obchody (Play, F-Droid) je potřeba vlastní klíč.
 Desktop verze (Linux/Windows): repozitář <code>tvwatch-desktop</code>. Licence: MIT.</p>
 <h2 id="s1-ovladani-pc-android-tv-a-prehrani-na-tv-verze-3-4">Ovládání PC, Android TV a přehrání na TV (verze 3.4)</h2>
@@ -579,12 +585,20 @@ Desktop verze (Linux/Windows): repozitář <code>tvwatch-desktop</code>. Licence
 <li><strong>Ovládání PC verze:</strong> ikona počítače v horní liště → vyber PC (najde se sám) nebo zadej IP, opiš PIN z PC (Nastavení → Vzdálené ovládání). Pak ovládáš kanály, pauzu, hlasitost, celou obrazovku. Přepínač „Kanály z telefonu přehrávat na PC“ pošle na PC adresu streamu.</li>
 <li><strong>Přehrát na TV (DLNA):</strong> dlouhý stisk na kanálu → „Přehrát na TV…“ → vyber televizi. TV musí být na stejné Wi-Fi a mít zapnuté DLNA / Media Renderer.</li>
 <li><strong>Android TV:</strong> aplikace se objeví v nabídce TV, ovládá se dálkovým ovladačem (nahoru/dolů = kanál, OK = pauza).</li>
-</ul></section>
+</ul>
+<h2 id="s1-tablet-a-telefon-3-5">Tablet a telefon (3.5)</h2>
+<ul>
+<li>Tablet na výšku: přehrávač nahoře, kanály pod ním ve více sloupcích; tablet/široká obrazovka na šířku: seznam vedle přehrávače (šířka se přizpůsobí).</li>
+<li>Telefon: otočení na šířku při přehrávání = celá obrazovka, otočení zpět = seznam.</li>
+</ul>
+<h2 id="s1-vzhled-4-0">Vzhled (4.0)</h2>
+<p>Stejný designový jazyk jako Stahovač, Strážce, Čistič a TV Watch pro PC: motivy <strong>Tmavý, Světlý, Mušle</strong>
+(tlačítko palety v horní liště seznamu, nebo Nastavení → Vzhled), zaoblené karty kanálů, tyrkysový akcent.</p></section>
   </main>
 </div>
 <footer class="footer"><div class="footer-inner"><div>Marek Chromý · 2026</div><a href="../index.html">Všechny aplikace</a></div></footer>
-<script src="../data/apps.js?v=20261219103022"></script>
-<script src="../assets/donate.js?v=20261219103022"></script>
+<script src="../data/apps.js?v=20261219194101"></script>
+<script src="../assets/donate.js?v=20261219194101"></script>
 <script>
 document.querySelectorAll('.doc pre').forEach(function(p){var b=document.createElement('button');b.className='cp';b.textContent='Kopírovat';b.onclick=function(){var t=p.innerText.replace(/Kopírovat$/,'').trim();(navigator.clipboard?navigator.clipboard.writeText(t):Promise.reject()).then(function(){b.textContent='Zkopírováno';setTimeout(function(){b.textContent='Kopírovat'},1500)},function(){})};p.appendChild(b)});
 var links=[].slice.call(document.querySelectorAll('#toc a'));
