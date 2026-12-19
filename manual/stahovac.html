@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Manuál – Stahovač · Marek Chromý – aplikace</title>
 <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
-<link rel="stylesheet" href="../assets/style.css?v=20261213142907">
+<link rel="stylesheet" href="../assets/style.css?v=20261219065532">
 <script>try{var t=localStorage.getItem('theme');if(t)document.documentElement.dataset.theme=t;else if(matchMedia('(prefers-color-scheme: light)').matches)document.documentElement.dataset.theme='light'}catch(e){}</script>
 <style>
 .m-wrap{display:grid;grid-template-columns:260px 1fr;gap:36px;max-width:1200px;margin:0 auto;padding:0 clamp(16px,4vw,40px)}
@@ -97,15 +97,15 @@ body{--c:#4f8cff}
   <nav class="m-toc" id="toc"><a class="toc-main" href="#g">Návod krok za krokem</a><a class="toc-sub" href="#g-instalace">Instalace</a><a class="toc-sub" href="#g-jak-vypada-okno">Jak vypadá okno</a><a class="toc-sub" href="#g-stazeni-poradu-nebo-videa-krok-za-krokem">Stažení pořadu nebo videa – krok za krokem</a><a class="toc-sub" href="#g-stazeni-souboru-hostingu-nebo-torrentu">Stažení souboru, hostingu nebo torrentu</a><a class="toc-sub" href="#g-torrenty-a-seedovani">Torrenty a seedování</a><a class="toc-sub" href="#g-odkazy-ze-stranky-stazeni-vseho-z-jedne-stranky">Odkazy ze stránky – stažení všeho z jedné stránky</a><a class="toc-sub" href="#g-sledovani-schranky">Sledování schránky</a><a class="toc-sub" href="#g-moje-uloziste-stahovani-z-cloudu-a-sitoveho-disku">Moje úložiště – stahování z cloudu a síťového disku</a><a class="toc-sub" href="#g-prihlaseni-k-webum">Přihlášení k webům</a><a class="toc-sub" href="#g-prace-s-frontou">Práce s frontou</a><a class="toc-sub" href="#g-nastaveni">Nastavení</a><a class="toc-sub" href="#g-caste-otazky-a-potize">Časté otázky a potíže</a><a class="toc-sub" href="#g-odinstalace">Odinstalace</a><span class="toc-adv">Pro pokročilé</span><a class="toc-sub" href="#s0">README</a></nav>
   <main style="padding:0;max-width:none;min-width:0">
     <div class="m-head"><img src="../assets/icons/stahovac.png" alt="" onerror="this.remove()"><div><h1>Manuál – Stahovač</h1><p>Univerzální stahovač ve stylu JDownloaderu – videa z iVysílání, iPrimy a 1800+ webů, soubory, hostingy i torrenty.</p></div><a class="btn primary" href="../index.html#/app/stahovac/stahnout">Stáhnout</a></div>
-    <section class="doc guide" id="g"><div class="doc-head"><h1>Návod krok za krokem</h1><span class="src-link">aktualizováno 13. 12. 2026</span></div><p>Stahovač je <strong>univerzální program na stahování</strong> – podobně jako známý JDownloader, ale česky a jednodušeji. Vložíš do něj odkaz a on sám pozná, co s ním:</p>
+    <section class="doc guide" id="g"><div class="doc-head"><h1>Návod krok za krokem</h1><span class="src-link">aktualizováno 19. 12. 2026</span></div><p>Stahovač je <strong>univerzální program na stahování</strong> – podobně jako známý JDownloader, ale česky a jednodušeji. Vložíš do něj odkaz a on sám pozná, co s ním:</p>
 <ul>
 <li><strong>video nebo pořad</strong> z iVysílání České televize, iPrimy, archivu STVR a z více než <strong>1800 dalších webů</strong> (vybereš kvalitu, CZ/SK dabing, titulky, klidně celý seriál),</li>
 <li><strong>soubor</strong> z internetu (rychle, více spojeními najednou, s navazováním po výpadku),</li>
-<li>soubor z <strong>hostingu</strong> (Webshare, Google Drive, Dropbox, OneDrive, pCloud, MediaFire, Mega),</li>
+<li>soubor z <strong>hostingu</strong> (Webshare, Fastshare, Datoid, Hellspy, Sdílej.cz, Prehraj.to, Rapidgator, 1fichier, Google Drive, Dropbox, OneDrive, pCloud, MediaFire, Mega),</li>
 <li><strong>torrent</strong> nebo magnet odkaz,</li>
 <li>soubory a celé složky z <strong>tvého cloudu</strong> nebo <strong>síťového disku</strong>.</li>
 </ul>
-<p>Všechno jde do jedné <strong>fronty</strong>, kde se stahuje několik věcí najednou.</p>
+<p>Odkazy nejdřív zkontroluje ve <strong>Sběrači odkazů</strong> (jako LinkGrabber v JDownloaderu) a pak je stahuje ve <strong>frontě</strong> ve stylu qBittorrentu – několik najednou.</p>
 <div class="admonition warning">
 <p class="admonition-title">Stahuj jen to, k čemu máš práva</p>
 <p>Stahovač je nástroj – jako prohlížeč nebo nahrávací videorekordér. Používej ho na pořady pro vlastní potřebu, svoje soubory a obsah, který smíš stahovat. Některé pořady jsou kvůli licencím dostupné jen z ČR (nebo jen ze SR).</p>
@@ -172,31 +172,7 @@ body{--c:#4f8cff}
 <p>Falešný poplach můžeš nahlásit Microsoftu na stránce <strong>microsoft.com/wdsi/filesubmission</strong> (<em>Submit a file → Incorrectly detected</em>). Po kontrole soubor do pár dní odblokují pro všechny. Stejný formulář mají i Avast, AVG a ESET.</p>
 </div>
 <p>Pokud si nejsi jistý, nic nespouštěj a napiš autorovi (kontakt je dole na webu) – rád to vysvětlí.</p>
-<h3 id="g-instalace-v-linuxu-pres-flatpak-doporuceno">Instalace v Linuxu přes Flatpak (doporučeno)</h3>
-<p>Flatpak funguje na <strong>každém Linuxu</strong> (Fedora, Ubuntu, Mint, openSUSE, Arch, Steam Deck…), aplikace běží v bezpečném sandboxu a <strong>aktualizuje se sama</strong> spolu s ostatními aplikacemi v Discoveru nebo Softwaru.</p>
-<p><strong>Jednou – přidání repozitáře:</strong></p>
-<ol>
-<li>Na webu otevři stránku <a href="../flatpak/">Flatpak repozitář</a> a klikni na <strong>Přidat repozitář</strong> (stáhne se soubor <code>krovak1.flatpakrepo</code>).</li>
-<li>Dvakrát na něj klikni – Discover / Software se zeptá, jestli repozitář přidat. Potvrď.</li>
-<li>Nebo místo toho do terminálu vlož:
-   <code>flatpak remote-add --if-not-exists krovak1 https://krovak1.github.io/flatpak/krovak1.flatpakrepo</code></li>
-</ol>
-<p><strong>Instalace Stahovač:</strong></p>
-<ol>
-<li>Na stránce aplikace klikni v části <strong>Stažení</strong> na <strong>Instalovat přes Flatpak</strong>, nebo na <a href="../flatpak/">Flatpak stránce</a> na <strong>Instalovat</strong> u Stahovač.</li>
-<li>Stažený soubor <code>.flatpakref</code> otevři dvojklikem – Discover / Software nabídne <strong>Instalovat</strong>.</li>
-<li>Nebo v terminálu:
-   <code>flatpak install krovak1 io.github.krovak1.stahovac</code></li>
-</ol>
-<div class="admonition note">
-<p class="admonition-title">Poprvé to chvíli trvá</p>
-<p>Při první instalaci se z Flathubu stáhne i společný základ (runtime KDE nebo Freedesktop) – stovky MB, ale jen jednou. Další aplikace už jsou rychlé.</p>
-</div>
-<div class="admonition tip">
-<p class="admonition-title">Flatpak není nainstalovaný?</p>
-<p>Na Fedoře, Mintu, openSUSE a Steam Decku už je. Na Ubuntu: <code>sudo apt install flatpak</code> a pro grafickou instalaci ještě <code>sudo apt install plasma-discover-backend-flatpak</code> (KDE) nebo <code>gnome-software-plugin-flatpak</code> (GNOME), pak restartuj počítač.</p>
-</div>
-<h3 id="g-instalace-v-linuxu-z-balicku-rpm-deb">Instalace v Linuxu z balíčku .rpm / .deb</h3>
+<h3 id="g-instalace-v-linuxu">Instalace v Linuxu</h3>
 <p><strong>Nejjednodušší cesta – dvojklikem:</strong></p>
 <ol>
 <li>Otevři správce souborů (Dolphin, Soubory, Nemo…) a jdi do složky <strong>Stažené</strong>.</li>
@@ -216,9 +192,8 @@ body{--c:#4f8cff}
 <p>Novou verzi nainstaluješ úplně stejně – stáhneš nový balíček a nainstaluješ ho přes starý. Nastavení zůstane.</p>
 </div>
 <div class="admonition note">
-<p class="admonition-title">Linux: pomocné programy</p>
-<p>Stahovač potřebuje <strong>yt-dlp</strong> a <strong>ffmpeg</strong> (videa), doporučuje <strong>aria2</strong> (rychlé soubory a torrenty), <strong>rclone</strong> (cloudy), <strong>7-Zip</strong> (RAR/7z) a <strong>megatools</strong> (Mega). Co chybí, uvidíš v <strong>Nastavení → Nástroje</strong> – i s příkazem, kterým to doinstaluješ. Na Fedoře například:
-<code>sudo dnf install yt-dlp ffmpeg aria2 rclone p7zip megatools wl-clipboard</code></p>
+<p class="admonition-title">Pomocné programy se stáhnou samy</p>
+<p>Stahovač potřebuje <strong>yt-dlp</strong> (videa), <strong>ffmpeg</strong> (spojení obrazu a zvuku), <strong>aria2</strong> (rychlé soubory a torrenty), <strong>rclone</strong> (cloudy) a <strong>7-Zip</strong> (archivy). Při <strong>prvním spuštění</strong> se otevře okno <strong>Příprava Stahovače</strong> a chybějící nástroje stáhne <strong>automaticky do tvé uživatelské složky – bez hesla a bez zásahu do systému</strong>. Stačí kliknout na <strong>Stáhnout chybějící</strong>. Kdo chce, může je místo toho <strong>Nainstalovat přes systém</strong> (vyžaduje heslo). Stav najdeš kdykoli v <strong>Nastavení → Nástroje</strong>.</p>
 </div>
 <div class="admonition tip">
 <p class="admonition-title">Přechod z TV Downloaderu</p>
@@ -236,76 +211,119 @@ body{--c:#4f8cff}
 <tbody>
 <tr>
 <td><strong>Vlevo – boční panel</strong></td>
-<td>stránky <strong>Stahování</strong>, <strong>Účty a přihlášení</strong>, <strong>Nastavení</strong>; pod nimi rychlé nástroje <strong>Odkazy ze stránky</strong>, <strong>Moje úložiště</strong>, <strong>Otevřít torrent</strong>, <strong>Složka se staženými</strong>; dole přepínač <strong>světlý / tmavý motiv</strong> a <strong>⋯ Další akce</strong> (menu se všemi příkazy)</td>
+<td><strong>Stahování</strong>, <strong>Sběrač odkazů</strong>, <strong>Účty a přihlášení</strong>, <strong>Nastavení</strong>, <strong>Statistika</strong>; pod nadpisem <em>NÁSTROJE</em> <strong>Odkazy ze stránky</strong>, <strong>Moje úložiště</strong>, <strong>Výpis stahování</strong>; dole přepínač motivu (Tmavý / Světlý / Mušle) a <strong>Menu</strong></td>
 </tr>
 <tr>
-<td><strong>Nahoře na stránce Stahování</strong></td>
-<td>pole <strong>Vložte odkaz…</strong>, tlačítka <strong>Vložit ze schránky</strong> a <strong>Přidat</strong>; pod ním rychlé volby <strong>Jak stahovat</strong> (<em>Automaticky</em>, <em>Video (yt-dlp)</em>, <em>Soubor (přímý odkaz)</em>), <strong>Video / Jen zvuk</strong>, <strong>Maximální kvalita videa</strong> a <strong>Složka pro stahování</strong></td>
+<td><strong>Nahoře – lišta nástrojů</strong></td>
+<td><strong>Otevřít</strong> (torrent), <strong>Otevřít URL</strong>, odebrat, <strong>Spustit</strong> / <strong>Zastavit</strong>, přesun <strong>Výše</strong> / <strong>Níže</strong>, hledání <strong>Filtrovat názvy…</strong></td>
 </tr>
 <tr>
 <td><strong>Uprostřed – fronta</strong></td>
-<td>každé stahování jako <strong>karta</strong> s ikonou zdroje, stavem, průběhem a zbývajícím časem; po najetí myší tlačítka <strong>Pozastavit</strong>, <strong>Pokračovat</strong>, <strong>Stáhnout znovu</strong>…</td>
+<td>tabulka jako v qBittorrentu: název, velikost, průběh, stav, <strong>Stahování</strong> / <strong>Odesílání</strong> (rychlost), <strong>Zbývá</strong>, <strong>Poměr</strong>, <strong>Přidáno</strong>, <strong>Složka</strong>. Kliknutím na záhlaví sloupce se řadí. Filtry <strong>Vše</strong>, <strong>Běží</strong>, <strong>Aktivní</strong>, <strong>Neaktivní</strong>, <strong>Zastavené</strong>, <strong>Dokončené</strong></td>
 </tr>
 <tr>
-<td><strong>Nad frontou</strong></td>
-<td>filtry <strong>Vše</strong>, <strong>Aktivní</strong>, <strong>Čeká</strong>, <strong>Pozastavené</strong>, <strong>Hotové</strong>, <strong>Chyby</strong> a <strong>Hledat ve frontě…</strong> (<kbd>Ctrl</kbd>+<kbd>F</kbd>)</td>
+<td><strong>Dole – podrobnosti</strong></td>
+<td>záložky <strong>Obecné</strong>, <strong>Trackery</strong>, <strong>Peery</strong>, <strong>Soubory</strong> pro vybranou položku (u torrentu i pruh stažených kusů)</td>
 </tr>
 <tr>
-<td><strong>Dole</strong></td>
-<td><strong>▶ Spustit frontu</strong> / <strong>■ Zastavit</strong>, malý <strong>graf rychlosti</strong> a souhrn (kolik stahuje, čeká, hotovo)</td>
+<td><strong>Stavový řádek</strong></td>
+<td>rychlost ↓ / ↑, kolik běží, je ve frontě a hotovo</td>
 </tr>
 </tbody>
 </table>
-<p>Stahovač má i <strong>ikonu v systémové liště</strong> (u hodin) a po dokončení stahování ukáže <strong>oznámení</strong>.</p>
+<p>Stahovač má i <strong>ikonu v systémové liště</strong> a po dokončení stahování ukáže <strong>oznámení</strong>.</p>
 <h2 id="g-stazeni-poradu-nebo-videa-krok-za-krokem">Stažení pořadu nebo videa – krok za krokem</h2>
 <ol>
 <li>V prohlížeči otevři stránku s pořadem (třeba díl seriálu na <strong>iVysílání</strong> nebo <strong>iprima.cz</strong>) a zkopíruj adresu z adresního řádku (<kbd>Ctrl</kbd>+<kbd>L</kbd>, <kbd>Ctrl</kbd>+<kbd>C</kbd>).</li>
-<li>Se zapnutým sledováním schránky (výchozí stav) se odkaz <strong>přidá do fronty sám</strong>. Jinak ve Stahovači klikni na <strong>Vložit ze schránky</strong> (<kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>V</kbd>), nebo odkaz vlož do pole nahoře a klikni na <strong>Přidat</strong>. Odkaz můžeš do okna i <strong>přetáhnout myší</strong>.</li>
-<li>V rychlých volbách pod polem vyber <strong>Video</strong> nebo <strong>Jen zvuk (mp3 / m4a)</strong> a <strong>kvalitu</strong> (<em>Nejlepší</em>, nebo menší jako <em>1080p</em>, <em>720p</em>, když chceš menší soubor).</li>
-<li>Další volby (zvuková stopa, titulky, celý seriál) jsou v <strong>Nastavení → Video</strong>:<ul>
-<li><strong>Zvuková stopa:</strong> <em>CZ/SK dabing (jinak původní)</em>, <em>Pouze CZ/SK dabing</em>, <em>Všechny zvukové stopy</em> nebo <em>Výchozí stopa</em>,</li>
-<li><strong>Stáhnout a vložit CZ/SK titulky</strong>,</li>
-<li><strong>U playlistů a seriálů stáhnout všechny díly</strong>.</li>
-</ul>
-</li>
-<li>Klikni na <strong>▶ Spustit frontu</strong> (<kbd>F5</kbd>). Je-li zapnuté <strong>Spustit stahování hned po přidání</strong>, začne se stahovat samo.</li>
-<li>Hotový soubor najdeš ve složce <strong>Stažené</strong> – klikni vlevo na <strong>Složka se staženými</strong>, nebo na kartě pravým tlačítkem → <strong>Otevřít soubor</strong>.</li>
+<li>Ve Stahovači stiskni <strong><kbd>Ctrl</kbd>+<kbd>V</kbd></strong> (nebo Menu → <strong>Vložit odkazy (Ctrl+V)</strong>). Se zapnutým sledováním schránky se odkaz přidá i sám, bez Ctrl+V.</li>
+<li>Odkaz se objeví ve <strong>Sběrači odkazů</strong>. Stahovač zjistí název, velikost a jestli je dostupný (<strong>Dostupné</strong> / <strong>Nedostupné</strong>).</li>
+<li>Vyber <strong>Uložit do</strong> (složku) a <strong>Způsob stahování</strong> a klikni na <strong>Přidat vybrané do fronty</strong> (nebo <strong>Přidat vše</strong>).</li>
+<li>Je-li zapnuté <strong>Automaticky spouštět stahování</strong>, rozběhne se hned. Jinak <strong>Spustit vše</strong> (<kbd>F5</kbd>).</li>
+<li>Hotový soubor najdeš ve složce <strong>Stažené</strong> – Menu → <strong>Otevřít složku se staženými</strong>, nebo na položce pravým tlačítkem → <strong>Otevřít soubor</strong>.</li>
 </ol>
+<p><strong>Kvalita, dabing a titulky</strong> – nastavíš v <strong>Nastavení → Video a zvuk (yt-dlp)</strong>:</p>
+<ul>
+<li><strong>Režim</strong> – <em>Video</em>, nebo <em>Jen zvuk (mp3 / m4a)</em>,</li>
+<li><strong>Kvalita</strong> – nejvyšší povolené rozlišení (<em>Nejlepší</em>, <em>1080p</em>, <em>720p</em>…),</li>
+<li><strong>Zvuková stopa</strong> – <em>CZ/SK dabing (jinak původní)</em>, <em>Pouze CZ/SK dabing</em>, <em>Všechny zvukové stopy</em> nebo <em>Výchozí stopa</em>,</li>
+<li><strong>CZ/SK titulky</strong>, <strong>Náhledový obrázek</strong>, <strong>Metadata</strong>, <strong>Celé playlisty a seriály</strong> (stáhnou se všechny díly).</li>
+</ul>
+<div class="admonition tip">
+<p class="admonition-title">Rovnou do fronty bez Sběrače</p>
+<p>V <strong>Nastavení → Obecné → Ctrl+V a schránka posílají odkazy</strong> přepni z <em>do Sběrače odkazů</em> na <em>rovnou do fronty</em>.</p>
+</div>
 <div class="admonition note">
 <p class="admonition-title">iPrima potřebuje účet</p>
-<p>Na iPrimě je i pro bezplatné pořady potřeba účet. Nastav ho jednou na stránce <strong>Účty a přihlášení</strong> (viz níže). Česká televize a STVR přihlášení nepotřebují.</p>
+<p>Na iPrimě je i pro bezplatné pořady potřeba účet. Nastav ho jednou na stránce <strong>Účty a přihlášení</strong>. Česká televize a STVR přihlášení nepotřebují.</p>
 </div>
 <h2 id="g-stazeni-souboru-hostingu-nebo-torrentu">Stažení souboru, hostingu nebo torrentu</h2>
 <p>Postup je stejný – vlož odkaz a klikni na <strong>Přidat do fronty</strong>. Program sám pozná, o co jde:</p>
 <ul>
 <li><strong>přímý odkaz na soubor</strong> (<code>…/soubor.zip</code>, <code>…/film.iso</code>) – stahuje se přes <strong>aria2c</strong> více spojeními najednou a po výpadku internetu pokračuje tam, kde skončil,</li>
 <li><strong>hosting</strong> (Webshare, Google Drive, Dropbox, OneDrive, pCloud, MediaFire, Mega) – stáhne skutečný soubor, ne webovou stránku,</li>
-<li><strong>magnet odkaz</strong> nebo soubor <strong>.torrent</strong> – vlevo <strong>Otevřít torrent</strong>, nebo soubor přetáhni do okna.</li>
+<li><strong>magnet odkaz</strong> nebo soubor <strong>.torrent</strong> – tlačítko <strong>Otevřít</strong> na liště, nebo soubor přetáhni do okna.</li>
 </ul>
-<p>Víc odkazů najednou: vlož je do pole oddělené mezerou, nebo zkopíruj celý seznam a klikni na <strong>Vložit ze schránky</strong>.</p>
+<p>Víc odkazů najednou: označ v prohlížeči třeba 50 odkazů, dej <kbd>Ctrl</kbd>+<kbd>C</kbd> a ve Stahovači kdekoli <kbd>Ctrl</kbd>+<kbd>V</kbd> – všechny se ověří ve Sběrači. Nebo <strong>Otevřít URL</strong> a každý odkaz na nový řádek.</p>
+<h3 id="g-hostingy-zdarma-a-opisovani-kodu">Hostingy zdarma a opisování kódu</h3>
+<p>Některé hostingy (Fastshare, Rapidgator…) chtějí při stahování <strong>zdarma</strong> opsat kód z obrázku. Stahovač pak ukáže okno <strong>Opište kód</strong> s obrázkem – napiš kód do pole a klikni na <strong>Pokračovat</strong>. Položka mezitím čeká ve stavu <strong>Čeká na kód</strong>. S účtem (Premium / kredit) se kód neopisuje a stahuje se rychle:</p>
+<table>
+<thead>
+<tr>
+<th>Hosting</th>
+<th>Přihlášení</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Fastshare</strong></td>
+<td>jméno a heslo, nebo <em>Cookies z prohlížeče</em> (nejspolehlivější) – stahuje se z kreditu</td>
+</tr>
+<tr>
+<td><strong>Datoid</strong></td>
+<td>e-mail a heslo (oficiální API, z kreditu)</td>
+</tr>
+<tr>
+<td><strong>Sdílej.cz</strong>, <strong>Hellspy</strong></td>
+<td>jméno a heslo, nebo cookies z prohlížeče</td>
+</tr>
+<tr>
+<td><strong>Prehraj.to</strong></td>
+<td>bez účtu video v nejlepší dostupné kvalitě, s Premium originální soubor</td>
+</tr>
+<tr>
+<td><strong>Rapidgator</strong></td>
+<td>jméno a heslo Premium účtu</td>
+</tr>
+<tr>
+<td><strong>1fichier</strong></td>
+<td>do pole Heslo vlož <strong>API klíč</strong> z nastavení účtu</td>
+</tr>
+</tbody>
+</table>
 <div class="admonition tip">
 <p class="admonition-title">Rozbalení archivů</p>
-<p>V <strong>Nastavení → Obecné</strong> zaškrtni <strong>Rozbalit archivy po stažení</strong> (ZIP, RAR, 7z, tar) a případně <strong>Smazat archiv po rozbalení</strong>. Archivy rozdělené na díly (<code>.part1.rar</code>, <code>.001</code>) se spojí samy.</p>
+<p>V <strong>Nastavení → Soubory a hostingy</strong> zapni <strong>Rozbalit archivy po stažení</strong> (ZIP, RAR, 7z, tar) a případně <strong>Smazat archiv po rozbalení</strong>. Archivy rozdělené na díly (<code>.part1.rar</code>, <code>.001</code>) se spojí samy.</p>
 </div>
 <h2 id="g-torrenty-a-seedovani">Torrenty a seedování</h2>
 <ul>
-<li>U torrentu karta ukazuje <strong>Hledám peery…</strong>, počet spojení a seedů. Po stažení může přejít do stavu <strong>Seeduje</strong> (sdílí dál) – tlačítkem <strong>Ukončit sdílení</strong> to zastavíš. Seedování neblokuje zbytek fronty.</li>
-<li><strong>Privátní trackery</strong> vyžadují sdílení (poměr) – bez něj ti hrozí zablokování účtu. V <strong>Nastavení</strong> je proto zapnuté <strong>Po stažení seedovat privátní torrenty</strong> <em>do poměru</em> a <em>nejdéle</em> zadaný čas. Pro veřejné torrenty to můžeš zapnout volbou <strong>Po stažení seedovat i veřejné torrenty</strong>.</li>
+<li>Vyber torrent ve frontě – dole v záložkách <strong>Obecné</strong>, <strong>Trackery</strong>, <strong>Peery</strong> a <strong>Soubory</strong> uvidíš podrobnosti. V <strong>Soubory</strong> můžeš zaškrtnout jen část souborů a kliknout na <strong>Použít výběr</strong>.</li>
+<li>Stav <strong>Hledám peery…</strong>, pak <strong>Stahuje</strong>. Po stažení může přejít do stavu <strong>Seeduje</strong> (sdílí dál) – tlačítkem <strong>Ukončit sdílení</strong> to zastavíš. Seedování neblokuje zbytek fronty.</li>
+<li><strong>Privátní trackery</strong> vyžadují sdílení (poměr) – bez něj ti hrozí zablokování účtu. V <strong>Nastavení</strong> je proto zapnuté <strong>Seedovat privátní torrenty</strong> – <strong>Seedovat do poměru</strong> (kolikrát odeslat velikost torrentu) a <strong>Seedovat nejdéle</strong>. Pro veřejné torrenty zapni <strong>Seedovat i veřejné torrenty</strong>. <strong>Torrenty stahovat jeden po druhém</strong> a <strong>Limit odesílání</strong> šetří internet.</li>
 <li>Odkaz na torrent z privátního trackeru (typu <code>download.php?id=…</code>) potřebuje přihlášení: na stránce <strong>Účty a přihlášení</strong> přidej web trackeru s <strong>Cookies z prohlížeče</strong>.</li>
 </ul>
 <h2 id="g-odkazy-ze-stranky-stazeni-vseho-z-jedne-stranky">Odkazy ze stránky – stažení všeho z jedné stránky</h2>
 <p>Třeba stránka s návody v PDF, galerie nebo seznam dílů:</p>
 <ol>
-<li>Vlevo klikni na <strong>Odkazy ze stránky</strong> (<kbd>Ctrl</kbd>+<kbd>G</kbd>) a zadej adresu stránky.</li>
+<li>Vlevo klikni na <strong>Odkazy ze stránky</strong> (nebo ve Sběrači <strong>Z webové stránky</strong>, <kbd>Ctrl</kbd>+<kbd>G</kbd>) a zadej adresu stránky.</li>
 <li>Stahovač najde všechny odkazy a roztřídí je: <strong>Vše</strong>, <strong>Videa z podporovaných webů</strong>, <strong>Hostingy a úložiště</strong>, <strong>Torrenty</strong>, <strong>Archivy</strong>, <strong>Dokumenty</strong>, <strong>Obrázky</strong>, <strong>Programy</strong></li>
 <li>Zaškrtni, co chceš (<strong>Vybrat vše</strong> / <strong>Zrušit výběr</strong>), a klikni na <strong>⬇ Přidat vybrané</strong>.</li>
 </ol>
 <h2 id="g-sledovani-schranky">Sledování schránky</h2>
-<p>Je <strong>zapnuté ve výchozím stavu</strong>: stačí v prohlížeči odkaz zkopírovat (<kbd>Ctrl</kbd>+<kbd>C</kbd>) a sám se objeví ve frontě – <strong>i když je okno Stahovače schované nebo na pozadí</strong>. Přidávají se jen odkazy, které umí stáhnout (běžné webové stránky přeskočí), a nic dvakrát. Po přidání se ukáže oznámení <em>Přidáno ze schránky</em>.</p>
-<p>Vypnout nebo upravit to jde v <strong>Nastavení → Obecné</strong> (<strong>Sledovat schránku – zkopírované odkazy přidat samy</strong>).</p>
+<p>Je <strong>zapnuté ve výchozím stavu</strong>: stačí v prohlížeči odkaz zkopírovat (<kbd>Ctrl</kbd>+<kbd>C</kbd>) a sám se objeví ve Sběrači (nebo ve frontě) – <strong>i když je okno Stahovače na pozadí</strong>. Přidávají se jen stažitelné odkazy (<strong>Jen stažitelné odkazy</strong> – běžné webové stránky přeskočí) a nic dvakrát.</p>
+<p>Zapíná se v Menu → <strong>Automaticky přidávat odkazy ze schránky do fronty</strong>, nebo v <strong>Nastavení → Obecné → Automaticky přidávat ze schránky</strong>. Ve stavovém řádku je vidět <em>📋 schránka</em> / <em>📋 schránka vypnuta</em>.</p>
 <div class="admonition note">
 <p class="admonition-title">Linux s Waylandem</p>
-<p>Na KDE Plasma funguje sledování na pozadí samo. V jiných prostředích s Waylandem nainstaluj balíček <strong>wl-clipboard</strong> (<code>sudo dnf install wl-clipboard</code>), jinak se odkazy načtou jen při aktivním okně.</p>
+<p>Na KDE Plasma funguje sledování na pozadí samo. V jiných prostředích s Waylandem nainstaluj balíček <strong>wl-clipboard</strong> (<code>sudo dnf install wl-clipboard</code>).</p>
 </div>
 <h2 id="g-moje-uloziste-stahovani-z-cloudu-a-sitoveho-disku">Moje úložiště – stahování z cloudu a síťového disku</h2>
 <ol>
@@ -373,60 +391,61 @@ body{--c:#4f8cff}
 <tbody>
 <tr>
 <td>Spustit / zastavit vše</td>
-<td><strong>▶ Spustit frontu</strong> (<kbd>F5</kbd>) / <strong>■ Zastavit</strong> (<kbd>Esc</kbd>)</td>
+<td><strong>Spustit vše</strong> (<kbd>F5</kbd>) / <strong>Zastavit vše</strong></td>
 </tr>
 <tr>
-<td>Pozastavit položku</td>
-<td>tlačítko na kartě, nebo vyber kartu → <kbd>Ctrl</kbd>+<kbd>P</kbd></td>
+<td>Spustit / zastavit vybrané</td>
+<td>tlačítka <strong>Spustit</strong> / <strong>Zastavit</strong> na liště</td>
 </tr>
 <tr>
-<td>Pokračovat / zkusit znovu</td>
-<td>tlačítko na kartě, nebo <kbd>Ctrl</kbd>+<kbd>R</kbd></td>
-</tr>
-<tr>
-<td>Změnit pořadí</td>
-<td><kbd>Ctrl</kbd>+<kbd>↑</kbd> / <kbd>↓</kbd></td>
+<td>Pořadí</td>
+<td><strong>Začátek fronty</strong>, <strong>Výše</strong>, <strong>Níže</strong>, <strong>Konec fronty</strong></td>
 </tr>
 <tr>
 <td>Odebrat</td>
-<td><kbd>Del</kbd>; <strong>⋯ Další akce → Smazat dokončené</strong> / <strong>Vyprázdnit frontu</strong></td>
+<td><strong>Odebrat</strong> (<kbd>Del</kbd>), Menu → <strong>Smazat dokončené</strong> / <strong>Vyprázdnit frontu</strong></td>
 </tr>
 <tr>
-<td>Najít položku</td>
-<td>filtry nad frontou, <strong>Hledat ve frontě…</strong> (<kbd>Ctrl</kbd>+<kbd>F</kbd>)</td>
+<td>Najít</td>
+<td><strong>Filtrovat názvy…</strong>, filtry Vše / Běží / Dokončené…, řazení kliknutím na sloupec</td>
 </tr>
 <tr>
 <td>Další možnosti</td>
-<td>pravé tlačítko na kartu: <strong>Kopírovat odkaz</strong>, <strong>Otevřít v prohlížeči</strong>, <strong>Otevřít složku</strong>, <strong>Otevřít soubor</strong>, <strong>Odkazy z této stránky…</strong></td>
+<td>pravé tlačítko: <strong>Kopírovat odkaz</strong>, <strong>Otevřít v prohlížeči</strong>, <strong>Otevřít složku</strong>, <strong>Otevřít soubor</strong>, <strong>Stáhnout znovu od začátku</strong>, u torrentu <strong>Kopírovat info hash</strong></td>
 </tr>
 <tr>
 <td>Podrobný výpis</td>
-<td><strong>Výpis stahování</strong> (<kbd>Ctrl</kbd>+<kbd>L</kbd>)</td>
+<td><strong>Výpis stahování</strong> (vlevo v Nástrojích) – <strong>Kopírovat vše</strong> / <strong>Uložit…</strong></td>
 </tr>
 </tbody>
 </table>
-<p>Fronta se pamatuje i po zavření programu. Rozstahované soubory příště <strong>pokračují tam, kde skončily</strong> – po spuštění se ukáže <em>Obnovena fronta – čeká N položek (F5 = spustit)</em>. Zavřeš-li okno, Stahovač může dál běžet v liště.</p>
+<p>Fronta se pamatuje i po zavření programu a rozstahované soubory příště <strong>pokračují tam, kde skončily</strong> (<em>Obnovena fronta – ve frontě N položek (F5 = spustit vše)</em>).</p>
+<p><strong>Vypnout počítač po dokončení</strong> – Menu → <strong>Vypnout počítač po dokončení stahování</strong>. Po dokončení celé fronty běží odpočet, který jde <strong>Zrušit vypnutí</strong>.</p>
+<p><strong>Statistika</strong> – vlevo <strong>Statistika</strong> (nebo Menu → <strong>Statistiky přenosu…</strong>): staženo, odesláno a poměr pro <strong>toto spuštění</strong> i <strong>celkově</strong>, maximální rychlost a přehled torrentů.</p>
 <h2 id="g-nastaveni">Nastavení</h2>
-<p>Vlevo klikni na <strong>Nastavení</strong>. Volby platí pro nově přidané položky.</p>
+<p>Vlevo klikni na <strong>Nastavení</strong>. Volby se použijí pro nově přidané položky.</p>
 <ul>
-<li><strong>Obecné:</strong> <strong>Složka</strong>, <strong>Souběžně</strong> (kolik stahování najednou), <strong>Limit rychlosti</strong> (např. <code>5M</code> = 5 MB/s, aby zbyl internet ostatním), <strong>Spustit stahování hned po přidání</strong>, <strong>Sledovat schránku</strong>, <strong>Oznámení po dokončení stahování</strong>, <strong>Rychlé stahování přes aria2c</strong> a počet spojení, <strong>Rozbalit archivy po stažení</strong>, seedování torrentů.</li>
-<li><strong>Vzhled:</strong> <strong>Motiv</strong> <em>Tmavý</em> / <em>Světlý</em> (rychle i přepínačem vlevo dole).</li>
-<li><strong>Video:</strong> <strong>Kontejner</strong> (MKV / MP4), <strong>Zvuková stopa</strong>, <strong>Stáhnout a vložit CZ/SK titulky</strong>, <strong>Vložit náhledový obrázek</strong>, <strong>Vložit metadata</strong>, <strong>U playlistů a seriálů stáhnout všechny díly</strong>, <strong>Název souboru</strong> (šablona, např. <code>%(series)s/%(title)s.%(ext)s</code> = každý seriál do vlastní složky). Režim a kvalitu vybíráš přímo u pole pro odkaz.</li>
-<li><strong>Nástroje:</strong> které pomocné programy jsou <strong>✓ nainstalováno</strong> a které <strong>✗ chybí</strong> (s příkazem k instalaci), tlačítko <strong>Zkontrolovat znovu</strong>.</li>
+<li><strong>Obecné:</strong> <strong>Složka pro stahování</strong>, <strong>Souběžná stahování</strong>, <strong>Limit stahování</strong> a <strong>Limit odesílání</strong> (0 = bez omezení), <strong>Automaticky přidávat ze schránky</strong>, kam posílá odkazy Ctrl+V, <strong>Ověřovat odkazy ve Sběrači</strong>, <strong>Jen stažitelné odkazy</strong>, <strong>Automaticky spouštět stahování</strong>, <strong>Oznámení</strong>, <strong>Vypnout počítač po dokončení stahování</strong>, <strong>Statistiky přenosu</strong>.</li>
+<li><strong>Soubory a hostingy:</strong> <strong>Způsob stahování</strong> (automaticky pozná video, soubor, hosting i torrent), <strong>Rychlé stahování (aria2c)</strong>, <strong>Spojení na jeden soubor</strong>, <strong>Rozbalit archivy</strong>, <strong>Smazat archiv po rozbalení</strong>, seedování a pořadí torrentů.</li>
+<li><strong>Vzhled:</strong> <strong>Motiv</strong> Tmavý, Světlý, nebo perleťová Mušle.</li>
+<li><strong>Video a zvuk (yt-dlp):</strong> režim, kvalita, kontejner, zvuková stopa, titulky, náhled, metadata, celé seriály, šablona názvu.</li>
+<li><strong>Nástroje:</strong> co je <strong>✓ stažený</strong> / <strong>✓ v systému</strong> / <strong>chybí</strong>, tlačítko <strong>Stáhnout chybějící</strong>; Menu → <strong>Aktualizovat yt-dlp</strong>, když weby přestanou fungovat.</li>
 </ul>
 <h2 id="g-caste-otazky-a-potize">Časté otázky a potíže</h2>
 <p><strong>„yt-dlp nebyl nalezen“ nebo videa nejdou stáhnout.</strong>
-<strong>Nastavení → Nástroje</strong> ukáže, co chybí, i s příkazem pro instalaci. Weby se často mění – aktualizuj yt-dlp (<code>sudo dnf upgrade yt-dlp</code>, <code>pip install -U yt-dlp</code>), ve Windows nainstaluj novou verzi Stahovače.</p>
+<strong>Nastavení → Nástroje</strong> ukáže, co chybí – klikni na <strong>Stáhnout chybějící</strong>. Weby se často mění: Menu → <strong>Aktualizovat yt-dlp</strong>.</p>
 <p><strong>Video z iPrimy skončí chybou.</strong>
 Zkontroluj <strong>Účty a přihlášení → iPrima</strong> (e-mail a heslo). Pořady s licencí jen pro ČR nejdou stáhnout ze zahraničí.</p>
 <p><strong>Video se stáhne bez zvuku / zvuk a obraz zvlášť.</strong>
-Chybí <strong>ffmpeg</strong>, který je spojuje. Nainstaluj ho (<code>sudo dnf install ffmpeg</code>).</p>
+Chybí <strong>ffmpeg</strong>, který je spojuje. <strong>Nastavení → Nástroje → Stáhnout chybějící</strong>.</p>
 <p><strong>Odkazy ze schránky se nepřidávají, když je okno na pozadí.</strong>
 Na Linuxu s Waylandem (mimo KDE) nainstaluj <code>wl-clipboard</code>. A zkontroluj, že je sledování zapnuté v <strong>Nastavení → Obecné</strong>.</p>
 <p><strong>Soubory se stahují pomalu, torrenty nejdou.</strong>
-Chybí <strong>aria2c</strong> – Stahovač pak použije vestavěný (pomalejší) stahovač bez torrentů. Nainstaluj <code>aria2</code>.</p>
+Chybí <strong>aria2c</strong> – Stahovač pak použije vestavěný (pomalejší) stahovač bez torrentů. <strong>Nastavení → Nástroje → Stáhnout chybějící</strong>.</p>
 <p><strong>Webshare stahuje pomalu.</strong>
 Bez přihlášení je rychlost omezená. Nastav účet v <strong>Účty a přihlášení → Webshare</strong> (nejrychlejší je VIP).</p>
+<p><strong>Hosting stahuje pomalu nebo chce opsat kód.</strong>
+To je stahování zdarma. S účtem (kredit / Premium) nastaveným v <strong>Účty a přihlášení</strong> je stahování rychlé a bez kódu.</p>
 <p><strong>Položka skončila chybou.</strong>
 Najeď na kartu myší – ukáže se důvod. Podrobnosti jsou ve <strong>Výpisu stahování</strong> (<kbd>Ctrl</kbd>+<kbd>L</kbd>). Často pomůže <strong>Pokračovat</strong> (zkusit znovu). Hláška <em>Odkaz vrátil webovou stránku místo souboru</em> znamená, že chybí přihlášení – přidej web v <strong>Účtech</strong> s cookies z prohlížeče.</p>
 <h2 id="g-odinstalace">Odinstalace</h2>
@@ -450,9 +469,77 @@ Najeď na kartu myší – ukáže se důvod. Podrobnosti jsou ve <strong>Výpis
 <li><strong>Cloudová úložiště s přihlášením</strong> (rclone): Google Drive, OneDrive, Dropbox, pCloud, Mega,
   Box, WebDAV/Nextcloud, SFTP, FTP, Samba – procházení složek a stažení souborů i celých složek</li>
 </ul>
+<h2 id="s0-hostingy">Hostingy</h2>
+<table>
+<thead>
+<tr>
+<th>Hosting</th>
+<th>Bez účtu</th>
+<th>S účtem</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Webshare.cz</td>
+<td>pomalu</td>
+<td>přes API (VIP rychle)</td>
+</tr>
+<tr>
+<td>Fastshare (.cz, .cloud)</td>
+<td>zdarma pomalu (kód z obrázku opíšete)</td>
+<td>jméno a heslo nebo cookies z prohlížeče, z kreditu</td>
+</tr>
+<tr>
+<td>Datoid.cz</td>
+<td>–</td>
+<td>e-mail a heslo, oficiální API, z kreditu</td>
+</tr>
+<tr>
+<td>Hellspy</td>
+<td>–</td>
+<td>jméno a heslo nebo cookies z prohlížeče</td>
+</tr>
+<tr>
+<td>Sdílej.cz</td>
+<td>pomalé stahování zdarma (kód z obrázku opíšete)</td>
+<td>jméno a heslo nebo cookies z prohlížeče</td>
+</tr>
+<tr>
+<td>Prehraj.to</td>
+<td>video v nejlepší kvalitě</td>
+<td>Premium: originální soubor</td>
+</tr>
+<tr>
+<td>Rapidgator</td>
+<td>– (captcha)</td>
+<td>Premium přes API</td>
+</tr>
+<tr>
+<td>1fichier</td>
+<td>zdarma (s čekáním)</td>
+<td>Premium: do hesla API klíč</td>
+</tr>
+<tr>
+<td>Google Drive, Dropbox, OneDrive, pCloud, MediaFire, Mega</td>
+<td>ano</td>
+<td>–</td>
+</tr>
+</tbody>
+</table>
+<p>Přihlášení se nastavuje v <strong>Účty a přihlášení</strong>. Nejspolehlivější je „Cookies z prohlížeče“ –
+stačí být na webu hostingu přihlášený ve Firefoxu nebo Chrome.</p>
+<p>Když hosting zdarma chce <strong>opsat kód z obrázku</strong>, Stahovač otevře okno s obrázkem – kód opíšete a stahování pokračuje (víc souborů čeká na opsání postupně). „Nejsem robot“ (reCAPTCHA) zatím podporované není.</p>
 <h2 id="s0-funkce">Funkce</h2>
 <ul>
+<li>okno stahování ve stylu qBittorrentu: panel nástrojů, filtry podle stavu a zdroje, přehledná tabulka
+  (pořadí, průběh, seedy/peery, rychlosti, zbývající čas, poměr), změna pořadí tlačítky i přetažením,
+  skrývání sloupců pravým tlačítkem na hlavičce</li>
+<li>podrobnosti torrentu: pruh stažených kusů, trackery (stav, počty v roji), peery (klient, průběh, rychlost),
+  soubory s výběrem, co stahovat</li>
+<li>vzhled v duchu aplikace Strážce – motivy Tmavý, Světlý a Mušle</li>
 <li>fronta se <strong>souběžným stahováním</strong>, pozastavení / pokračování, obnova fronty po restartu</li>
+<li><strong>Sběrač odkazů</strong> – zkopírujte klidně 50 odkazů najednou a v programu stiskněte <strong>Ctrl+V</strong>; odkazy se
+  ověří (název, velikost, dostupnost) a vybrané pošlete do fronty jedním tlačítkem</li>
 <li><strong>Odkazy ze stránky</strong> (Ctrl+G) – najde na webu odkazy na soubory, hostingy, videa a torrenty</li>
 <li><strong>sledování schránky</strong> – odkaz zkopírovaný v prohlížeči (Ctrl+C) se přidá sám, i když je okno na pozadí
   (KDE: přes Klipper, jiný Wayland: wl-clipboard, X11/Windows: přímo); běžné stránky se přeskočí</li>
@@ -466,8 +553,10 @@ Najeď na kartu myší – ukáže se důvod. Podrobnosti jsou ve <strong>Výpis
 <li>Linux: <code>./spustit.sh</code> (doinstaluje PyQt6 a yt-dlp)</li>
 <li>Windows: <code>spustit.bat</code></li>
 </ul>
-<p>Doporučené nástroje: <strong>ffmpeg</strong> (videa), <strong>aria2</strong> (rychlé soubory, torrenty), <strong>rclone</strong> (úložiště),
-<strong>7-Zip</strong> (RAR/7z), <strong>megatools</strong> (Mega). Stav zjistíte v Nápověda → Stav nástrojů.</p>
+<p>Při prvním spuštění si Stahovač <strong>sám stáhne chybějící nástroje</strong> – yt-dlp, ffmpeg, aria2c, rclone a 7-Zip –
+do uživatelské složky (<code>~/.local/share/stahovac/bin</code>, ve Windows <code>%LOCALAPPDATA%\stahovac\bin</code>), bez hesla.
+Na Linuxu je možné je místo toho nainstalovat přes systém (dnf/apt/pacman/zypper). Kdykoli později:
+Nastavení → Nástroje → <strong>Stáhnout chybějící</strong>. Mega vyžaduje balíček <strong>megatools</strong>.</p>
 <h2 id="s0-balicky">Balíčky</h2>
 <p>Po každém nahrání na GitHub se balíčky sestaví automaticky (GitHub Actions) a objeví se
 v <strong>Releases</strong> jako verze podle <code>APP_VERSION</code> v <code>stahovac.py</code>.</p>
@@ -482,8 +571,8 @@ Stahujte jen obsah, ke kterému máte práva.</p></section>
   </main>
 </div>
 <footer class="footer"><div class="footer-inner"><div>Marek Chromý · 2026</div><a href="../index.html">Všechny aplikace</a></div></footer>
-<script src="../data/apps.js?v=20261213142907"></script>
-<script src="../assets/donate.js?v=20261213142907"></script>
+<script src="../data/apps.js?v=20261219065532"></script>
+<script src="../assets/donate.js?v=20261219065532"></script>
 <script>
 document.querySelectorAll('.doc pre').forEach(function(p){var b=document.createElement('button');b.className='cp';b.textContent='Kopírovat';b.onclick=function(){var t=p.innerText.replace(/Kopírovat$/,'').trim();(navigator.clipboard?navigator.clipboard.writeText(t):Promise.reject()).then(function(){b.textContent='Zkopírováno';setTimeout(function(){b.textContent='Kopírovat'},1500)},function(){})};p.appendChild(b)});
 var links=[].slice.call(document.querySelectorAll('#toc a'));

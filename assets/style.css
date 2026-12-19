@@ -223,11 +223,3 @@ main{flex:1;width:100%;max-width:1200px;margin:0 auto;padding:0 clamp(16px,4vw,4
 .av-note span{color:var(--muted)}
 .av-note span b{color:var(--text)}
 .av-note a{color:#f59e0b;font-weight:600;text-decoration:underline;text-underline-offset:2px}
-
-/* Flatpak */
-.fp-box{border:1px solid color-mix(in srgb,var(--c,#6d5cff) 35%,transparent);background:color-mix(in srgb,var(--c,#6d5cff) 7%,transparent);border-radius:16px;padding:16px 18px;margin:6px 0 18px}
-.fp-head{display:flex;gap:10px;align-items:center;flex-wrap:wrap;margin-bottom:4px}
-.fp-badge{font-size:.78rem;padding:3px 9px;border-radius:99px;background:color-mix(in srgb,#22c55e 18%,transparent);color:#15803d}
-.fp-box p{margin:6px 0 12px}
-.fp-box details{margin-top:12px}.fp-box summary{cursor:pointer;opacity:.8}
-.fp-box pre.cmd{white-space:pre-wrap;word-break:break-all;font-size:.82rem;padding:10px 12px;border-radius:10px;background:rgba(0,0,0,.06);margin:8px 0 0}

@@ -1,4 +1,4 @@
-window.SITE = {"owner": "krovak1", "author": "Marek Chromý", "site_title": "Marek Chromý – aplikace", "contact_email": "marekchromy@seznam.cz", "categories": {"media": "Multimédia", "cloud": "Cloud a synchronizace", "system": "Linux a systém", "work": "Práce a firma", "games": "Hry"}, "donate": {"account": "1945649073/0800", "bank": "Česká spořitelna", "iban": "CZ2408000000001945649073", "bic": "GIBACZPX", "message": "Podpora aplikací", "qr": "assets/qr-platba.svg"}, "generated": "2026-12-13T14:29"};
+window.SITE = {"owner": "krovak1", "author": "Marek Chromý", "site_title": "Marek Chromý – aplikace", "contact_email": "marekchromy@seznam.cz", "categories": {"media": "Multimédia", "cloud": "Cloud a synchronizace", "system": "Linux a systém", "work": "Práce a firma", "games": "Hry"}, "donate": {"account": "1945649073/0800", "bank": "Česká spořitelna", "iban": "CZ2408000000001945649073", "bic": "GIBACZPX", "message": "Podpora aplikací", "qr": "assets/qr-platba.svg"}, "generated": "2026-12-19T06:55"};
 window.APPS = [
  {
   "id": "tvwatch",
@@ -41,7 +41,6 @@ window.APPS = [
    "ExoPlayer",
    "ffmpeg"
   ],
-  "flatpak": "io.github.krovak1.tvwatch-desktop",
   "iconPath": "assets/icons/tvwatch.png",
   "icon2Path": "",
   "shots": [],
@@ -90,7 +89,6 @@ window.APPS = [
    "LibVLC",
    "TMDB"
   ],
-  "flatpak": "io.github.krovak1.kinosal",
   "iconPath": "assets/icons/kinosal.svg",
   "icon2Path": "",
   "shots": [],
@@ -128,7 +126,6 @@ window.APPS = [
    "PyQt6",
    "ffmpeg"
   ],
-  "flatpak": "io.github.krovak1.mediaforge",
   "iconPath": "assets/icons/mediaforge.png",
   "icon2Path": "",
   "shots": [],
@@ -167,12 +164,49 @@ window.APPS = [
    "CUPS",
    "NSIS"
   ],
-  "flatpak": "io.github.krovak1.fototisk",
   "iconPath": "assets/icons/fototisk.svg",
   "icon2Path": "",
   "shots": [],
   "updated": "2026-12-06T09:29:38+01:00",
   "manual": "manual/fototisk.html"
+ },
+ {
+  "id": "mrviewer",
+  "name": "MR Viewer",
+  "tagline": "Prohlížeč lékařských snímků (MR, CT, DICOM) pro lékaře i laiky – otevře CD z nemocnice a ukáže řez po řezu.",
+  "category": "media",
+  "platforms": [
+   "linux",
+   "windows"
+  ],
+  "color": "#0ea5e9",
+  "repos": [
+   {
+    "repo": "mrviewer",
+    "label": "Linux, Windows",
+    "tag": "v1.3.0",
+    "updated": "2026-12-14T10:12:38+01:00"
+   }
+  ],
+  "features": [
+   "DICOM (GE, Siemens, Philips), NIfTI, NRRD, MetaImage, MINC a obrázky",
+   "Režim pro lékaře i zjednodušený režim pro laiky",
+   "Listování, zoom, jas a kontrast myší",
+   "Roviny axiální, koronální a sagitální u 3D objemů",
+   "Export do PNG a PDF s anonymizací",
+   "Pouze pro prohlížení, ne pro diagnostiku"
+  ],
+  "tech": [
+   "Python",
+   "PyQt6",
+   "pydicom",
+   "nibabel"
+  ],
+  "iconPath": "assets/icons/mrviewer.svg",
+  "icon2Path": "",
+  "shots": [],
+  "updated": "2026-12-14T10:12:38+01:00",
+  "manual": "manual/mrviewer.html"
  },
  {
   "id": "stahovac",
@@ -188,8 +222,8 @@ window.APPS = [
    {
     "repo": "stahovac",
     "label": "Linux, Windows",
-    "tag": "v3.3",
-    "updated": "2026-12-12T12:06:52+01:00"
+    "tag": "v3.8.0",
+    "updated": "2026-12-18T14:26:01+01:00"
    }
   ],
   "features": [
@@ -209,11 +243,10 @@ window.APPS = [
    "rclone",
    "ffmpeg"
   ],
-  "flatpak": "io.github.krovak1.stahovac",
   "iconPath": "assets/icons/stahovac.png",
   "icon2Path": "",
   "shots": [],
-  "updated": "2026-12-12T12:06:52+01:00",
+  "updated": "2026-12-18T14:26:01+01:00",
   "manual": "manual/stahovac.html"
  },
  {
@@ -427,8 +460,8 @@ window.APPS = [
    {
     "repo": "strazce",
     "label": "Linux",
-    "tag": "v2.0.0",
-    "updated": "2026-12-13T09:50:53+01:00"
+    "tag": "v2.1.0",
+    "updated": "2026-12-13T14:37:45+01:00"
    }
   ],
   "features": [
@@ -455,8 +488,44 @@ window.APPS = [
   "icon2Path": "",
   "pdfPath": "assets/docs/strazce-prirucka.pdf",
   "shots": [],
-  "updated": "2026-12-13T09:50:53+01:00",
+  "updated": "2026-12-13T14:37:45+01:00",
   "manual": "manual/strazce.html"
+ },
+ {
+  "id": "cistic",
+  "name": "Čistič",
+  "tagline": "Uklízeč počítače pro Linux jako CCleaner – uvolní místo jedním klikem, najde duplicity a podobné fotky, ukáže mapu disku.",
+  "category": "system",
+  "platforms": [
+   "linux"
+  ],
+  "color": "#10b981",
+  "repos": [
+   {
+    "repo": "cistic",
+    "label": "Linux",
+    "tag": "v1.5.0",
+    "updated": "2026-12-18T14:35:53+01:00"
+   }
+  ],
+  "features": [
+   "Úklid jedním klikem: koš, dočasné soubory, cache prohlížečů a aplikací, logy, cache balíčků",
+   "Pokročilý režim s výběrem položek a vysvětlením",
+   "Duplicity podle obsahu i podobné fotky, chráněné složky, náhled",
+   "Mapa disku a největší soubory",
+   "Správce spouštění a odinstalace aplikací",
+   "Plánované čištění na pozadí, historie, česky i anglicky"
+  ],
+  "tech": [
+   "Python",
+   "PyQt6",
+   "systemd"
+  ],
+  "iconPath": "assets/icons/cistic.svg",
+  "icon2Path": "",
+  "shots": [],
+  "updated": "2026-12-18T14:35:53+01:00",
+  "manual": "manual/cistic.html"
  },
  {
   "id": "dochazka",
@@ -489,12 +558,49 @@ window.APPS = [
    "PyInstaller",
    "NSIS"
   ],
-  "flatpak": "io.github.krovak1.dochazka-app",
   "iconPath": "assets/icons/dochazka.png",
   "icon2Path": "",
   "shots": [],
   "updated": "2026-12-04T11:48:41+01:00",
   "manual": "manual/dochazka.html"
+ },
+ {
+  "id": "rozpocet",
+  "name": "Rozpočet",
+  "tagline": "Domácí účetnictví – příjmy a výdaje po měsících, kategorie s ikonami, opakované platby, šablony a hezký výtisk do PDF.",
+  "category": "work",
+  "platforms": [
+   "linux",
+   "windows"
+  ],
+  "color": "#f59e0b",
+  "repos": [
+   {
+    "repo": "rozpocet",
+    "label": "Linux, Windows",
+    "tag": "v1.0.0",
+    "updated": "2026-12-18T14:19:07+01:00"
+   }
+  ],
+  "features": [
+   "Roční přehled se saldem a grafy, výdaje podle kategorií",
+   "Měsíce s odhadovaným i skutečným příjmem",
+   "Opakované platby a šablony měsíců",
+   "Hromadné zadání víc výdajů najednou",
+   "Hledání napříč roky, zpět/znovu",
+   "Export do PDF, CSV a JSON, import z Excelu, automatické zálohy"
+  ],
+  "tech": [
+   "Python",
+   "PyQt6",
+   "SQLite",
+   "ReportLab"
+  ],
+  "iconPath": "assets/icons/rozpocet.png",
+  "icon2Path": "",
+  "shots": [],
+  "updated": "2026-12-18T14:19:07+01:00",
+  "manual": "manual/rozpocet.html"
  },
  {
   "id": "pruvodka",
@@ -629,7 +735,7 @@ window.APPS = [
     "repo": "farma-zvirat",
     "label": "Windows, Linux, Android",
     "tag": "v2.0.0",
-    "updated": "2026-12-12T18:14:34+01:00"
+    "updated": "2026-12-14T05:49:57+01:00"
    }
   ],
   "features": [
@@ -645,11 +751,10 @@ window.APPS = [
    "Godot 4",
    "GDScript"
   ],
-  "flatpak": "io.github.krovak1.farma-zvirat",
   "iconPath": "assets/icons/farma-zvirat.png",
   "icon2Path": "",
   "shots": [],
-  "updated": "2026-12-12T18:14:34+01:00",
+  "updated": "2026-12-14T05:49:57+01:00",
   "manual": "manual/farma-zvirat.html"
  },
  {
@@ -668,7 +773,7 @@ window.APPS = [
     "repo": "mujdoom",
     "label": "Linux, Windows, Android, prohlížeč",
     "tag": "v1.6.1",
-    "updated": "2026-12-13T13:31:27+01:00"
+    "updated": "2026-12-13T13:46:55+01:00"
    }
   ],
   "features": [
@@ -686,7 +791,6 @@ window.APPS = [
    "Electron",
    "Capacitor"
   ],
-  "flatpak": "io.github.krovak1.mujdoom",
   "iconPath": "assets/icons/mujdoom.png",
   "icon2Path": "",
   "shots": [
@@ -707,7 +811,7 @@ window.APPS = [
     "caption": "Zbraně"
    }
   ],
-  "updated": "2026-12-13T13:31:27+01:00",
+  "updated": "2026-12-13T13:46:55+01:00",
   "manual": "manual/mujdoom.html"
  }
 ];
