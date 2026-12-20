@@ -1,4 +1,4 @@
-window.SITE = {"owner": "krovak1", "author": "Marek Chromý", "site_title": "Marek Chromý – aplikace", "contact_email": "marekchromy@seznam.cz", "categories": {"media": "Multimédia", "cloud": "Cloud a synchronizace", "system": "Linux a systém", "work": "Práce a firma", "games": "Hry"}, "donate": {"account": "1945649073/0800", "bank": "Česká spořitelna", "iban": "CZ2408000000001945649073", "bic": "GIBACZPX", "message": "Podpora aplikací", "qr": "assets/qr-platba.svg"}, "generated": "2026-12-20T06:24"};
+window.SITE = {"owner": "krovak1", "author": "Marek Chromý", "site_title": "Marek Chromý – aplikace", "contact_email": "marekchromy@seznam.cz", "categories": {"media": "Multimédia", "cloud": "Cloud a synchronizace", "system": "Linux a systém", "work": "Práce a firma", "games": "Hry"}, "donate": {"account": "1945649073/0800", "bank": "Česká spořitelna", "iban": "CZ2408000000001945649073", "bic": "GIBACZPX", "message": "Podpora aplikací", "qr": "assets/qr-platba.svg"}, "generated": "2026-12-20T06:40"};
 window.APPS = [
  {
   "id": "tvwatch",
@@ -771,8 +771,8 @@ window.APPS = [
    {
     "repo": "mazlicek",
     "label": "Android",
-    "tag": "v2.0.0",
-    "updated": "2026-12-20T06:20:27+01:00"
+    "tag": "v2.0.1",
+    "updated": "2026-12-20T06:26:29+01:00"
    }
   ],
   "features": [
@@ -790,7 +790,7 @@ window.APPS = [
   "iconPath": "assets/icons/mazlicek.png",
   "icon2Path": "",
   "shots": [],
-  "updated": "2026-12-20T06:20:27+01:00",
+  "updated": "2026-12-20T06:26:29+01:00",
   "manual": "manual/mazlicek.html"
  },
  {
