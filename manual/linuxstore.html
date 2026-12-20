@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Manuál – Linux Store / WinStore · Marek Chromý – aplikace</title>
 <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
-<link rel="stylesheet" href="../assets/style.css?v=20261220151358">
+<link rel="stylesheet" href="../assets/style.css?v=20261220180152">
 <script>try{var t=localStorage.getItem('theme');if(t)document.documentElement.dataset.theme=t;else if(matchMedia('(prefers-color-scheme: light)').matches)document.documentElement.dataset.theme='light'}catch(e){}</script>
 <style>
 .m-wrap{display:grid;grid-template-columns:260px 1fr;gap:36px;max-width:1200px;margin:0 auto;padding:0 clamp(16px,4vw,40px)}
@@ -94,7 +94,7 @@ body{--c:#5aa2ff}
   </nav>
 </header>
 <div class="m-wrap">
-  <nav class="m-toc" id="toc"><a class="toc-main" href="#g">Návod krok za krokem</a><a class="toc-sub" href="#g-instalace">Instalace</a><a class="toc-sub" href="#g-jak-vypada-okno">Jak vypadá okno</a><a class="toc-sub" href="#g-najit-a-nainstalovat-aplikaci">Najít a nainstalovat aplikaci</a><a class="toc-sub" href="#g-aktualizace">Aktualizace</a><a class="toc-sub" href="#g-odinstalace-aplikace">Odinstalace aplikace</a><a class="toc-sub" href="#g-instalace-ze-souboru-rpm-deb-flatpak-appimage">Instalace ze souboru (.rpm, .deb, .flatpak, .AppImage…)</a><a class="toc-sub" href="#g-webove-aplikace">Webové aplikace</a><a class="toc-sub" href="#g-aplikace-z-githubu">Aplikace z GitHubu</a><a class="toc-sub" href="#g-zdroje-a-nastaveni">Zdroje a nastavení</a><a class="toc-sub" href="#g-caste-otazky-a-potize">Časté otázky a potíže</a><a class="toc-sub" href="#g-odinstalace-linux-store">Odinstalace Linux Store</a><span class="toc-adv">Pro pokročilé</span><a class="toc-sub" href="#s0">README</a><a class="toc-sub" href="#s1">Jak na to (pro vývojáře)</a></nav>
+  <nav class="m-toc" id="toc"><a class="toc-main" href="#g">Návod krok za krokem</a><a class="toc-sub" href="#g-instalace">Instalace</a><a class="toc-sub" href="#g-jak-vypada-okno">Jak vypadá okno</a><a class="toc-sub" href="#g-najit-a-nainstalovat-aplikaci">Najít a nainstalovat aplikaci</a><a class="toc-sub" href="#g-aktualizace">Aktualizace</a><a class="toc-sub" href="#g-odinstalace-aplikace">Odinstalace aplikace</a><a class="toc-sub" href="#g-instalace-ze-souboru-rpm-deb-flatpak-appimage">Instalace ze souboru (.rpm, .deb, .flatpak, .AppImage…)</a><a class="toc-sub" href="#g-webove-aplikace">Webové aplikace</a><a class="toc-sub" href="#g-aplikace-z-githubu">Aplikace z GitHubu</a><a class="toc-sub" href="#g-nastaveni">Nastavení</a><a class="toc-sub" href="#g-caste-otazky-a-potize">Časté otázky a potíže</a><a class="toc-sub" href="#g-odinstalace-linux-store">Odinstalace Linux Store</a><span class="toc-adv">Pro pokročilé</span><a class="toc-sub" href="#s0">README</a><a class="toc-sub" href="#s1">Jak na to (pro vývojáře)</a></nav>
   <main style="padding:0;max-width:none;min-width:0">
     <div class="m-head"><img src="../assets/icons/linuxstore.svg" alt="" onerror="this.remove()"><div><h1>Manuál – Linux Store / WinStore</h1><p>Jeden obchod pro Flatpak, Snap, AppImage, RPM/DEB i webové aplikace. Pro Windows přes winget a Chocolatey.</p></div><a class="btn primary" href="../index.html#/app/linuxstore/stahnout">Stáhnout</a></div>
     <section class="doc guide" id="g"><div class="doc-head"><h1>Návod krok za krokem</h1><span class="src-link">aktualizováno 20. 12. 2026</span></div><p>Linux Store je <strong>obchod s aplikacemi</strong> – jedno místo, kde najdeš, nainstaluješ, aktualizuješ a odinstaluješ programy. Nemusíš vědět, jestli je program jako Flatpak, Snap, AppImage nebo balíček distribuce – Linux Store prohledá všechno najednou.</p>
@@ -187,8 +187,8 @@ body{--c:#5aa2ff}
 <hr />
 <h2 id="g-jak-vypada-okno">Jak vypadá okno</h2>
 <ul>
-<li><strong>Vlevo</strong> je nabídka: <strong>🏠 Objevovat</strong>, <strong>✔ Nainstalované</strong>, <strong>⟳ Aktualizace</strong>, pod nimi <strong>KATEGORIE</strong> (Hry, Grafika, Internet, Kancelář, Multimédia…) a <strong>⚙ Zdroje a nastavení</strong>. Úplně dole je <strong>FILTR ZDROJŮ</strong>.</li>
-<li><strong>Nahoře</strong> je vyhledávání, <strong>Řadit:</strong>, přepínač mřížka/seznam, 🎨 motiv, <strong>📦 Ze souboru</strong>, <strong>⟳ Obnovit</strong> a <strong>Úlohy</strong>.</li>
+<li><strong>Vlevo</strong> je panel s logem a nabídkou: <strong>Objevovat</strong>, <strong>Nainstalované</strong>, <strong>Aktualizace</strong> (v závorce počet), <strong>Nastavení</strong> a pod nimi <strong>KATEGORIE</strong> (Hry, Grafika, Internet, Kancelář, Multimédia…). Každá položka má vlastní barevnou ikonu. Úplně dole je volba <strong>Vzhled</strong> – motivy <strong>Tmavý</strong>, <strong>Světlý</strong>, <strong>Mušle</strong> a <strong>Šedý</strong>.</li>
+<li><strong>Nahoře</strong> je vyhledávání, <strong>Řadit:</strong>, přepínač mřížka/seznam, <strong>Ze souboru</strong>, <strong>GitHub</strong>, <strong>Obnovit</strong> a <strong>Úlohy</strong>.</li>
 <li><strong>Uprostřed</strong> jsou karty aplikací.</li>
 </ul>
 <p>Každá karta má:</p>
@@ -222,29 +222,33 @@ body{--c:#5aa2ff}
 </ol>
 <h2 id="g-aktualizace">Aktualizace</h2>
 <ol>
-<li>Vlevo klikni na <strong>⟳ Aktualizace</strong>. Uvidíš seznam s verzí <em>stará → nová</em>.</li>
+<li>Vlevo klikni na <strong>Aktualizace</strong>. Uvidíš seznam s verzí <em>stará → nová</em>.</li>
 <li>Klikni na <strong>⟳ Aktualizovat vše</strong> – nebo zaškrtni jen některé a aktualizuj vybrané.</li>
 <li>Položka <strong>Systémové aktualizace</strong> shrnuje knihovny, jádro a další balíčky systému, které nejsou samostatné aplikace. Doporučuju aktualizovat i ty.</li>
 </ol>
 <div class="admonition tip">
-<p class="admonition-title">Automatická kontrola</p>
-<p>V <strong>Zdroje a nastavení → Správa aktualizací</strong> nastav <strong>Automaticky kontrolovat každých</strong> N hodin a zaškrtni <strong>Upozornit systémovou notifikací</strong>. Linux Store ti dá vědět sám.</p>
+<p class="admonition-title">Hlídač aktualizací na pozadí</p>
+<p>V <strong>Nastavení → Vlastní balíčky a instalace ze souboru</strong> zapni <strong>Hlídat aktualizace na pozadí</strong>. Hlídač se pak spouští po přihlášení, sám pravidelně kontroluje aktualizace ve všech zdrojích a při nových ukáže upozornění a <strong>ikonu s počtem aktualizací</strong> v oznamovací oblasti (vedle hodin). Kliknutím na ikonu se otevře stránka <strong>Aktualizace</strong>. Když nic nového není, ikona je skrytá (můžeš ji nechat zobrazenou volbou <strong>Zobrazovat ikonu hlídače i když nejsou žádné aktualizace</strong>). Jak často se kontroluje, nastavíš v <strong>Nastavení → Správa aktualizací → Automaticky kontrolovat každých</strong> N hodin.</p>
 </div>
 <p><strong>Nechceš některou aktualizaci?</strong> Otevři detail aplikace a klikni na <strong>Ignorovat aktualizaci</strong>. Seznam ignorovaných najdeš v nastavení (tlačítko <strong>Zrušit vybrané</strong> / <strong>Zrušit všechna</strong>).</p>
 <h2 id="g-odinstalace-aplikace">Odinstalace aplikace</h2>
 <ol>
-<li>Vlevo klikni na <strong>✔ Nainstalované</strong>.</li>
+<li>Vlevo klikni na <strong>Nainstalované</strong>.</li>
 <li>Otevři aplikaci a klikni na <strong>Odebrat</strong> (nebo zaškrtni víc aplikací → <strong>Odebrat vybrané</strong>).</li>
 <li>Potvrď a případně zadej heslo.</li>
 </ol>
-<p>V <strong>✔ Nainstalované</strong> jsou všechny aplikace, které mají ikonu v nabídce – i ty, co nejsou v katalogu (např. vlastní RPM). Před odebráním systémového balíčku Linux Store ukáže, <strong>co všechno se odebere s ním</strong>, a varuje u důležitých systémových balíčků. Když je v seznamu něco, co neznáš, raději nic nepotvrzuj.</p>
+<p>V <strong>Nainstalované</strong> jsou všechny aplikace, které mají ikonu v nabídce – i ty, co nejsou v katalogu (např. vlastní RPM). Před odebráním systémového balíčku Linux Store ukáže, <strong>co všechno se odebere s ním</strong>, a varuje u důležitých systémových balíčků. Když je v seznamu něco, co neznáš, raději nic nepotvrzuj.</p>
 <h2 id="g-instalace-ze-souboru-rpm-deb-flatpak-appimage">Instalace ze souboru (.rpm, .deb, .flatpak, .AppImage…)</h2>
 <p>Stáhl jsi z internetu balíček?</p>
 <ul>
 <li><strong>Dvojklik na soubor</strong> ve správci souborů ho otevře v Linux Store (nastaví se samo při prvním spuštění).</li>
-<li>Nebo v Linux Store klikni na <strong>📦 Ze souboru</strong> a vyber ho, případně soubory <strong>přetáhni myší</strong> do okna.</li>
+<li>Nebo v Linux Store klikni na <strong>Ze souboru</strong> a vyber ho, případně soubory <strong>přetáhni myší</strong> do okna.</li>
 </ul>
-<p>Otevře se náhled: název, verze, popis a stav (<strong>připraveno k instalaci</strong> / <strong>✔ již nainstalováno</strong> / <strong>starší než nainstalovaná</strong>). Klikni na <strong>Instalovat</strong>.</p>
+<p>Otevře se náhled: název, verze, popis a stav (<strong>připraveno k instalaci</strong> / <strong>✔ již nainstalováno</strong> / <strong>starší než nainstalovaná</strong>). Klikni na <strong>Instalovat</strong>. Stejná verze, jaká už je nainstalovaná, se <strong>přeinstaluje</strong> (hodí se, když se program rozbil); starší verze se nainstaluje místo novější (downgrade).</p>
+<div class="admonition tip">
+<p class="admonition-title">Linux Store jako výchozí obchod</p>
+<p>V <strong>Nastavení → Vlastní balíčky a instalace ze souboru</strong> zaškrtni <strong>Linux Store jako výchozí obchod s aplikacemi</strong>. Pak se místo Discoveru, GNOME Software nebo Pamacu otevře Linux Store – i po dvojkliku na <code>.rpm</code>, <code>.deb</code>, <code>.pkg.tar.zst</code>, <code>.flatpakref</code> a <code>.snap</code> nebo z odkazů <code>appstream://</code> na webu.</p>
+</div>
 <div class="admonition note">
 <p class="admonition-title">Balíček z jiné distribuce</p>
 <p><code>.deb</code> na Fedoře nebo <code>.rpm</code> na Ubuntu Linux Store převede (nástrojem alien), pokud to jde. Lepší je ale vždy stáhnout balíček určený pro tvoji distribuci.</p>
@@ -254,22 +258,23 @@ body{--c:#5aa2ff}
 <p>WhatsApp, Teams, Outlook, Spotify, Mapy.cz… jako samostatné okno s ikonou v nabídce (bez lišty prohlížeče).</p>
 <ol>
 <li>Najdi je v kategorii nebo vyhledáváním (zdroj <strong>Web aplikace</strong>) a klikni na <strong>Instalovat</strong>.</li>
-<li><strong>Vlastní web:</strong> <strong>Zdroje a nastavení → Webové aplikace → Přidat vlastní web…</strong> → zadej název a adresu.</li>
+<li><strong>Vlastní web:</strong> <strong>Nastavení → Webové aplikace → Přidat vlastní web…</strong> → zadej název a adresu.</li>
 <li>Prohlížeč, ve kterém se mají otevírat (Chromium, Chrome, Brave, Edge), vybereš tamtéž.</li>
 </ol>
 <h2 id="g-aplikace-z-githubu">Aplikace z GitHubu</h2>
 <p>Linux Store umí instalovat aplikace přímo z <strong>GitHub Releases</strong> – výchozí jsou <strong>všechny aplikace z tohoto webu</strong> (účet krovak1): TV Watch, Kinosál, MediaForge, Stahovač, Herna a další.</p>
 <ol>
-<li>Vlevo dole ve <strong>FILTR ZDROJŮ</strong> nech zapnutý zdroj <strong>GitHub</strong>. Aplikace z GitHubu se zobrazují v katalogu jako ostatní.</li>
-<li>Otevři aplikaci – v detailu je její <strong>README</strong> a <strong>novinky vydání</strong>. Linux Store sám vybere balíček pro tvůj systém (RPM, DEB, Arch nebo AppImage; ve WinStore instalátor).</li>
-<li>Klikni na <strong>Instalovat</strong>. Nové verze se pak ukážou v <strong>⟳ Aktualizace</strong>, odebrat je jde jako každou jinou aplikaci.</li>
+<li>V <strong>Nastavení → Filtr zdrojů</strong> nech zapnutý zdroj <strong>GitHub</strong>. Aplikace z GitHubu se zobrazují v katalogu jako ostatní.</li>
+<li>Otevři aplikaci – v detailu je její <strong>README</strong> a <strong>novinky vydání</strong>. Linux Store sám vybere balíček pro tvůj systém (RPM, DEB, Arch nebo AppImage; ve WinStore instalátor). Když hotový balíček pro tvůj systém chybí, Linux Store umí program <strong>sestavit ze zdrojových kódů</strong> – způsob nastavíš v <strong>Nastavení → GitHub → Instalace z GitHubu</strong> (<em>Hotový balíček, jinak sestavit ze zdrojových kódů</em> je doporučené).</li>
+<li>Klikni na <strong>Instalovat</strong>. Nové verze se pak ukážou v <strong>Aktualizace</strong>, odebrat je jde jako každou jinou aplikaci.</li>
 </ol>
-<p><strong>Přidání dalšího repozitáře nebo účtu:</strong> klikni na <strong>＋ GitHub</strong> (nebo <strong>Zdroje a nastavení → GitHub → + Přidat…</strong>) a zadej <code>vlastnik/repo</code>, adresu repozitáře, nebo jen <code>vlastnik</code> (všechny jeho repozitáře).</p>
+<p><strong>Přidání dalšího repozitáře nebo účtu:</strong> klikni nahoře na <strong>GitHub</strong> (nebo <strong>Nastavení → GitHub → + Přidat…</strong>) a zadej <code>vlastnik/repo</code>, adresu repozitáře, nebo jen <code>vlastnik</code> (všechny jeho repozitáře).</p>
 <div class="admonition tip">
 <p class="admonition-title">Hláška „vyčerpán limit API“</p>
-<p>GitHub bez přihlášení dovolí 60 dotazů za hodinu. V <strong>Zdroje a nastavení → GitHub</strong> můžeš zadat <strong>GitHub token</strong> (stačí token bez oprávnění, vytvoříš ho na github.com → Settings → Developer settings) – limit stoupne na 5000.</p>
+<p>GitHub bez přihlášení dovolí 60 dotazů za hodinu. V <strong>Nastavení → GitHub</strong> můžeš zadat <strong>GitHub token</strong> (stačí token bez oprávnění, vytvoříš ho na github.com → Settings → Developer settings) – limit stoupne na 5000.</p>
 </div>
-<h2 id="g-zdroje-a-nastaveni">Zdroje a nastavení</h2>
+<h2 id="g-nastaveni">Nastavení</h2>
+<p>Vlevo klikni na <strong>Nastavení</strong>.</p>
 <table>
 <thead>
 <tr>
@@ -278,6 +283,10 @@ body{--c:#5aa2ff}
 </tr>
 </thead>
 <tbody>
+<tr>
+<td><strong>Vzhled</strong></td>
+<td>motiv (Tmavý, Světlý, Mušle, Šedý)</td>
+</tr>
 <tr>
 <td><strong>Správa aktualizací</strong></td>
 <td>automatická kontrola, notifikace, ignorované aktualizace</td>
@@ -296,11 +305,15 @@ body{--c:#5aa2ff}
 </tr>
 <tr>
 <td><strong>Vlastní balíčky a instalace ze souboru</strong></td>
-<td>složky s vlastními balíčky, přiřazení dvojkliku na .rpm/.deb</td>
+<td>složky s vlastními balíčky, přiřazení dvojkliku na .rpm/.deb, <strong>Linux Store jako výchozí obchod</strong>, <strong>hlídač aktualizací na pozadí</strong></td>
+</tr>
+<tr>
+<td><strong>AppImage</strong></td>
+<td>složka pro AppImage, import AppImage ze souboru</td>
 </tr>
 <tr>
 <td><strong>GitHub</strong></td>
-<td>repozitáře a účty jako zdroj aplikací, GitHub token</td>
+<td>repozitáře a účty jako zdroj aplikací, GitHub token, způsob instalace (hotový balíček / sestavení ze zdrojů)</td>
 </tr>
 <tr>
 <td><strong>Webové aplikace</strong></td>
@@ -308,17 +321,25 @@ body{--c:#5aa2ff}
 </tr>
 <tr>
 <td><strong>Údržba</strong></td>
-<td><strong>Znovu načíst všechny zdroje</strong>, vymazání mezipaměti ikon</td>
+<td><strong>Znovu načíst všechny zdroje</strong>, <strong>Vymazat cache ikon</strong></td>
+</tr>
+<tr>
+<td><strong>Filtr zdrojů</strong></td>
+<td>které zdroje a repozitáře se mají zobrazovat</td>
 </tr>
 </tbody>
 </table>
 <div class="admonition tip">
 <p class="admonition-title">Filtr zdrojů</p>
-<p>V levém panelu dole (<strong>FILTR ZDROJŮ</strong>) můžeš dočasně skrýt třeba všechny Snapy nebo jen repozitář <em>fedora</em> u Flatpaku.</p>
+<p>V <strong>Nastavení → Filtr zdrojů</strong> můžeš dočasně skrýt třeba všechny Snapy nebo jen repozitář <em>fedora</em> u Flatpaku. Zdroj zůstane zapnutý, jen se jeho aplikace nezobrazují.</p>
+</div>
+<div class="admonition note">
+<p class="admonition-title">Manjaro</p>
+<p>Na Manjaru Linux Store instaluje a aktualizuje přes <strong>pamac</strong> a umí nainstalovat i balíčky z PKGBUILD (AUR).</p>
 </div>
 <h2 id="g-caste-otazky-a-potize">Časté otázky a potíže</h2>
 <p><strong>Aplikaci nenajdu, přitom vím, že existuje.</strong>
-Zkontroluj <strong>FILTR ZDROJŮ</strong> (není vypnutý?) a klikni na <strong>⟳ Obnovit</strong> (<kbd>F5</kbd>). Na Fedoře může být vypnutý Flathub – zapni ho v <strong>Flatpak repozitáře → Povolit</strong>.</p>
+Zkontroluj <strong>Nastavení → Filtr zdrojů</strong> (není vypnutý?) a klikni na <strong>Obnovit</strong> (<kbd>F5</kbd>). Na Fedoře může být vypnutý Flathub – zapni ho v <strong>Flatpak repozitáře → Povolit</strong>.</p>
 <p><strong>Instalace skončí chybou „Ověření heslem bylo zrušeno“.</strong>
 Okno pro heslo bylo zavřeno nebo heslo bylo špatně. Zkus to znovu.</p>
 <p><strong>Úloha visí.</strong>
@@ -333,7 +354,7 @@ Je v různých zdrojích. Zapni <strong>Sloučit stejné aplikace z více zdroj�
 </ul>
 <p>Aplikace nainstalované přes Linux Store zůstanou.</p></section>
 <div class="adv-sep"><span>Pro pokročilé – technické informace z GitHubu</span></div>
-<section class="doc" id="s0"><div class="doc-head"><h1>README</h1><a class="src-link" href="https://github.com/krovak1/linuxstore/blob/HEAD/README.md" target="_blank" rel="noopener">linuxstore/README.md ↗</a></div><h1 id="s0-linux-store-winstore-1-5-1">Linux Store / WinStore 1.5.1</h1>
+<section class="doc" id="s0"><div class="doc-head"><h1>README</h1><a class="src-link" href="https://github.com/krovak1/linuxstore/blob/HEAD/README.md" target="_blank" rel="noopener">linuxstore/README.md ↗</a></div><h1 id="s0-linux-store-winstore-2-0-1">Linux Store / WinStore 2.0.1</h1>
 <p>Vlastní obchod s aplikacemi pro Linux (PyQt6, tmavé GUI). Jedno místo pro:</p>
 <table>
 <thead>
@@ -458,6 +479,24 @@ apt (Debian, Ubuntu, Kubuntu, KDE Neon, Mint) · pacman (Arch, Manjaro, Endeavou
 (živé hledání v AUR, aktualizace AUR balíčků).</p>
 <h2 id="s0-funkce">Funkce</h2>
 <ul>
+<li><strong>Jednotný vzhled se Strážcem, Čističem a Stahovačem</strong> – motivy Tmavý, Světlý, <strong>Mušle</strong> a Šedý, tyrkysově-modrý
+  přechod, písmo Inter, postranní panel s logem, ikonami a volbou vzhledu, nové logo. Filtr zdrojů je v Nastavení
+  (hned pod Zdroji aplikací), Nastavení je v horní části menu vedle Objevovat / Nainstalované / Aktualizace.</li>
+<li><strong>Hlídač aktualizací na pozadí</strong> (Linux, jako Discover) – po přihlášení se spustí <code>linuxstore --tray</code>, pravidelně
+  kontroluje aktualizace ve všech zdrojích (interval z Nastavení, výchozí 6 h), při nových ukáže upozornění
+  a ikonu s počtem v oznamovací oblasti; kliknutí otevře stránku Aktualizace. Bez aktualizací je ikona skrytá
+  (lze změnit). Zapnutí/vypnutí v Nastavení.</li>
+<li><strong>Výchozí obchod s aplikacemi</strong> (Linux) – Linux Store se otevře místo Discover / GNOME Software / Pamac
+  (nabídka Start, „Spravovat software“, odkazy <code>appstream://</code> z webu), dvojklik na .rpm .deb .pkg.tar.zst .flatpakref
+  .snap ho otevře a po přihlášení upozorní na aktualizace. Ptá se při prvním spuštění, vrátit jde v Nastavení.</li>
+<li><strong>Přeinstalace</strong> – instalace stejné verze .rpm / .deb / .pkg.tar.zst balíček přeinstaluje (dřív „Nothing to do“),
+  starší verze = downgrade (s potvrzením).</li>
+<li><strong>Manjaro / Arch</strong> – operace s repozitáři přes <strong>pamac</strong> (když je nainstalovaný), .pkg.tar.zst přes pacman -U,
+  <strong>PKGBUILD</strong> ze souboru i z GitHubu se sestaví přes makepkg (závislosti a instalaci potvrdí heslo), AUR přes pamac/paru/yay.</li>
+<li><strong>GitHub: instalace ze zdrojových kódů</strong> (všechny distribuce) – když vydání nemá balíček (nebo na přání tlačítkem
+  <em>🔧 Sestavit ze zdrojů</em>): build-rpm.sh / build-deb.sh / PKGBUILD → normální balíček, jinak meson, cmake,
+  configure+make, cargo, python (pipx/pip), go, install.sh, Makefile. Chybějící nástroje se doinstalují.
+  Režim v Nastavení: hotový balíček → zdroje (výchozí) / jen balíčky / vždy ze zdrojů.</li>
 <li><strong>Doporučené = opravdu doporučené</strong> – nahoře ručně vybrané must-have aplikace (zvlášť pro Linux a Windows,
   ★ doporučeno), dál podle skutečné oblíbenosti: instalace z Flathubu za poslední měsíc, stažení z Chocolatey,
   hlasy v AUR, hvězdy na GitHubu (u sloučených aplikací se bere nejlepší zdroj). Nové řazení <strong>Nejoblíbenější</strong>.</li>
@@ -469,7 +508,6 @@ apt (Debian, Ubuntu, Kubuntu, KDE Neon, Mint) · pacman (Arch, Manjaro, Endeavou
 <li><strong>Odinstalace všech aplikací z RPM / DEB / pacman</strong> – v <em>Nainstalovaných</em> je každá aplikace, která má položku
   v nabídce (i vlastní RPM jako NetPanel, aplikace mimo katalog). Před odebráním se ukáže, co dalšího správce
   balíčků smaže (závislosti), a varování u důležitých systémových balíčků.</li>
-<li><strong>3 motivy</strong>: tmavý, šedý, světlý (🎨 v horní liště nebo v Nastavení)</li>
 <li><strong>Fajfka na každé kartě</strong> (vlevo dole) → hromadný výběr, lišta dole: <em>Instalovat vybrané</em>, <em>Aktualizovat</em>, <em>Odebrat</em>.
   Balíčky ze stejného zdroje se instalují jedním příkazem (jedno zadání hesla pro dnf/apt).</li>
 <li><strong>Šipka dolů</strong> (vpravo dole) – jedním klikem začne stahování/instalace; oranžová = aktualizace, zelená ▶ = spustit</li>
@@ -493,8 +531,8 @@ apt (Debian, Ubuntu, Kubuntu, KDE Neon, Mint) · pacman (Arch, Manjaro, Endeavou
 <p>Instalace do systému: <code>./install.sh</code> (do /opt/linuxstore, příkaz <code>linuxstore</code>), odinstalace <code>./uninstall.sh</code>.</p>
 <h2 id="s0-balicky">Balíčky</h2>
 <ul>
-<li><code>./build-rpm.sh</code> → <code>dist/linuxstore-1.5.1-1.noarch.rpm</code> (potřebuje <code>rpm-build</code>)</li>
-<li><code>./build-deb.sh</code> → <code>dist/linuxstore_1.5.1_all.deb</code></li>
+<li><code>./build-rpm.sh</code> → <code>dist/linuxstore-2.0.1-1.noarch.rpm</code> (potřebuje <code>rpm-build</code>)</li>
+<li><code>./build-deb.sh</code> → <code>dist/linuxstore_2.0.1_all.deb</code></li>
 <li><code>./build-arch.sh</code> → balíček pro Arch/Manjaro (<code>packaging/PKGBUILD</code>)</li>
 <li><code>./nahraj\ na\ git.sh</code> – nahraje na GitHub (krovak1/linuxstore)</li>
 </ul>
@@ -507,12 +545,12 @@ apt (Debian, Ubuntu, Kubuntu, KDE Neon, Mint) · pacman (Arch, Manjaro, Endeavou
 <p>Tip: GitHub API má limit 60 dotazů/h; pro hodně AppImage aktualizací nastavte <code>GITHUB_TOKEN</code>.</p>
 <h2 id="s0-reseni-potizi">Řešení potíží</h2>
 <p>Log: <code>~/.cache/linuxstore/linuxstore.log</code> (spuštění, předané soubory, instalační příkazy, chyby).</p></section>
-<section class="doc" id="s1"><div class="doc-head"><h1>Jak na to (pro vývojáře)</h1><a class="src-link" href="https://github.com/krovak1/linuxstore/blob/HEAD/JAK-NA-TO.txt" target="_blank" rel="noopener">linuxstore/JAK-NA-TO.txt ↗</a></div><pre class="plain">LINUX STORE / WINSTORE 1.5.1
+<section class="doc" id="s1"><div class="doc-head"><h1>Jak na to (pro vývojáře)</h1><a class="src-link" href="https://github.com/krovak1/linuxstore/blob/HEAD/JAK-NA-TO.txt" target="_blank" rel="noopener">linuxstore/JAK-NA-TO.txt ↗</a></div><pre class="plain">LINUX STORE / WINSTORE 2.0.1
 =================
 
 Hotové balíčky (složka dist/):
-  Fedora / openSUSE ............ sudo dnf install ./dist/linuxstore-1.5.1-1.noarch.rpm
-  Debian / Ubuntu / Neon / Mint  sudo apt install ./dist/linuxstore_1.5.1_all.deb
+  Fedora / openSUSE ............ sudo dnf install ./dist/linuxstore-2.0.1-1.noarch.rpm
+  Debian / Ubuntu / Neon / Mint  sudo apt install ./dist/linuxstore_2.0.1_all.deb
   Arch / Manjaro ............... ./build-arch.sh  →  sudo pacman -U dist/linuxstore-*.pkg.tar.zst
 
 Spuštění bez instalace:          ./spustit.sh
@@ -523,12 +561,12 @@ Sestavení balíčků znovu:         ./build-rpm.sh  ./build-deb.sh  ./build-arc
 Nahrání na GitHub + Release:     ./nahraj\ na\ git.sh
   - připojí se k existujícímu repozitáři krovak1/linuxstore (nebo ho založí)
   - nahraje zdrojáky i workflow .github/workflows/build.yml
-  - přes gh hned vytvoří Release v1.5.1 s RPM a DEB z dist/
+  - přes gh hned vytvoří Release v2.0.1 s RPM a DEB z dist/
   - GitHub Actions pak automaticky sestaví RPM, DEB i Arch balíček a doplní je do Release
   Nová verze = zvednout VERSION v linuxstore/core.py, ./build-all.sh, ./nahraj\ na\ git.sh
 
 WINDOWS (WinStore – winget + Chocolatey)
-  Instalátor / portable verzi sestaví GitHub Actions (Release: WinStore-Setup-1.5.1.exe, WinStore-portable-1.5.1.zip)
+  Instalátor / portable verzi sestaví GitHub Actions (Release: WinStore-Setup-2.0.1.exe, WinStore-portable-2.0.1.zip)
   Ručně na Windows:  build-windows.bat      (PyInstaller + NSIS)
   Bez sestavení:     spustit.bat            (potřebuje Python 3.10+)
   Chocolatey se při prvním spuštění nainstaluje samo (potvrdit UAC).
@@ -536,8 +574,8 @@ WINDOWS (WinStore – winget + Chocolatey)
   </main>
 </div>
 <footer class="footer"><div class="footer-inner"><div>Marek Chromý · 2026</div><a href="../index.html">Všechny aplikace</a></div></footer>
-<script src="../data/apps.js?v=20261220151358"></script>
-<script src="../assets/donate.js?v=20261220151358"></script>
+<script src="../data/apps.js?v=20261220180152"></script>
+<script src="../assets/donate.js?v=20261220180152"></script>
 <script>
 document.querySelectorAll('.doc pre').forEach(function(p){var b=document.createElement('button');b.className='cp';b.textContent='Kopírovat';b.onclick=function(){var t=p.innerText.replace(/Kopírovat$/,'').trim();(navigator.clipboard?navigator.clipboard.writeText(t):Promise.reject()).then(function(){b.textContent='Zkopírováno';setTimeout(function(){b.textContent='Kopírovat'},1500)},function(){})};p.appendChild(b)});
 var links=[].slice.call(document.querySelectorAll('#toc a'));

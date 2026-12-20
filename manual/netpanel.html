@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Manuál – NetPanel · Marek Chromý – aplikace</title>
 <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
-<link rel="stylesheet" href="../assets/style.css?v=20261220151358">
+<link rel="stylesheet" href="../assets/style.css?v=20261220180152">
 <script>try{var t=localStorage.getItem('theme');if(t)document.documentElement.dataset.theme=t;else if(matchMedia('(prefers-color-scheme: light)').matches)document.documentElement.dataset.theme='light'}catch(e){}</script>
 <style>
 .m-wrap{display:grid;grid-template-columns:260px 1fr;gap:36px;max-width:1200px;margin:0 auto;padding:0 clamp(16px,4vw,40px)}
@@ -148,7 +148,7 @@ body{--c:#8b5cf6}
 </div>
 <hr />
 <h2 id="g-jak-vypada-okno">Jak vypadá okno</h2>
-<p>Vlevo je nabídka stránek:</p>
+<p>Vlevo je panel s logem a nabídkou stránek (nahoře na každé stránce je její celý název a krátký popis):</p>
 <table>
 <thead>
 <tr>
@@ -162,11 +162,11 @@ body{--c:#8b5cf6}
 <td>stav sítě, disků, softwaru a sdílení na jednom místě</td>
 </tr>
 <tr>
-<td><strong>Software a ovladače</strong></td>
+<td><strong>Software</strong></td>
 <td>kodeky, ovladače grafiky, Steam, Wine… zaškrtneš a nainstaluješ</td>
 </tr>
 <tr>
-<td><strong>Síť a internet</strong></td>
+<td><strong>Síť</strong></td>
 <td>Wi-Fi, kabel, DNS a test připojení</td>
 </tr>
 <tr>
@@ -174,7 +174,7 @@ body{--c:#8b5cf6}
 <td>routery, tiskárny, NASy, televize</td>
 </tr>
 <tr>
-<td><strong>Statistiky sítě</strong></td>
+<td><strong>Statistiky</strong></td>
 <td>aktuální rychlost a kolik se přeneslo</td>
 </tr>
 <tr>
@@ -186,11 +186,12 @@ body{--c:#8b5cf6}
 <td>pro zkušené</td>
 </tr>
 <tr>
-<td><strong>DLNA</strong></td>
+<td><strong>DLNA / TV</strong></td>
 <td>filmy a hudba pro televizi</td>
 </tr>
 </tbody>
 </table>
+<p>Vlevo dole v <strong>Vzhled</strong> si vybereš motiv <strong>Tmavý</strong>, <strong>Světlý</strong> nebo <strong>Mušle</strong> – stejný vzhled mají i Strážce, Čistič a další aplikace.</p>
 <div class="admonition note">
 <p class="admonition-title">Heslo</p>
 <p>Když NetPanel mění něco v systému, zeptá se na heslo, kterým se přihlašuješ do počítače. Stačí jednou na jednu akci.</p>
@@ -198,7 +199,7 @@ body{--c:#8b5cf6}
 <h2 id="g-hned-po-instalaci-linuxu-software-a-ovladace">Hned po instalaci Linuxu: Software a ovladače</h2>
 <p>Nejrychlejší cesta k plně funkčnímu systému (filmy, hry, video přes grafiku):</p>
 <ol>
-<li>Klikni na <strong>Software a ovladače</strong> (nebo na Přehledu na <strong>✨ Nastavit systém (doporučené)</strong>).</li>
+<li>Klikni vlevo na <strong>Software</strong> (nebo na Přehledu na <strong>✨ Nastavit systém (doporučené)</strong>).</li>
 <li>Doporučené položky jsou předvybrané. Typicky:<ul>
 <li><strong>Doplňkové zdroje</strong> (na Fedoře <em>RPM Fusion</em>) – kodeky a ovladače, které nejsou v základu z licenčních důvodů,</li>
 <li><strong>Flathub</strong> – obchod s aplikacemi,</li>
@@ -258,7 +259,7 @@ body{--c:#8b5cf6}
 <li>V televizi otevři <strong>Zdroje / Média / Domácí síť</strong> (podle značky) – uvidíš tam svůj server.</li>
 </ol>
 <h2 id="g-sit-a-internet">Síť a internet</h2>
-<p><strong>Nejde internet?</strong> Na stránce <strong>Síť a internet</strong> klikni na <strong>🧪 Otestovat internet</strong>. Výsledek řekne, kde je problém:</p>
+<p><strong>Nejde internet?</strong> Na stránce <strong>Síť</strong> klikni na <strong>🧪 Otestovat internet</strong>. Výsledek řekne, kde je problém:</p>
 <ul>
 <li><strong>✗ Router (brána) neodpovídá</strong> – problém je mezi počítačem a routerem (kabel, Wi-Fi, router),</li>
 <li><strong>✗ Internet (1.1.1.1) nedostupný</strong> – router jde, ale nejde internet (problém u poskytovatele, restartuj router),</li>
@@ -307,7 +308,7 @@ Podporuje <strong>Fedoru, Debian/Ubuntu/Mint, Arch/Manjaro a openSUSE</strong>.<
 <li><strong>Sdílené složky a disky:</strong> Samba klient i server, editor fstab</li>
 <li><strong>DLNA / TV:</strong> minidlna server</li>
 <li><strong>Software:</strong> doplňkové repozitáře (RPM Fusion / non‑free / multilib / Packman), Flathub, Steam, Insync, aktuální Mesa + VA‑API, plný ffmpeg, Wine, Paint.NET (automatické stažení)</li>
-<li>Responzivní okno, světlý i tmavý motiv</li>
+<li>Moderní vzhled sdílený s ostatními aplikacemi (Čistič, Strážce): motivy Tmavý, Světlý a Mušle, SVG ikony, responzivní okno</li>
 </ul>
 <h2 id="s0-instalace">Instalace</h2>
 <table>
@@ -355,8 +356,8 @@ python3 src/netpanel.py --install-launcher   # zástupce v nabídce
   </main>
 </div>
 <footer class="footer"><div class="footer-inner"><div>Marek Chromý · 2026</div><a href="../index.html">Všechny aplikace</a></div></footer>
-<script src="../data/apps.js?v=20261220151358"></script>
-<script src="../assets/donate.js?v=20261220151358"></script>
+<script src="../data/apps.js?v=20261220180152"></script>
+<script src="../assets/donate.js?v=20261220180152"></script>
 <script>
 document.querySelectorAll('.doc pre').forEach(function(p){var b=document.createElement('button');b.className='cp';b.textContent='Kopírovat';b.onclick=function(){var t=p.innerText.replace(/Kopírovat$/,'').trim();(navigator.clipboard?navigator.clipboard.writeText(t):Promise.reject()).then(function(){b.textContent='Zkopírováno';setTimeout(function(){b.textContent='Kopírovat'},1500)},function(){})};p.appendChild(b)});
 var links=[].slice.call(document.querySelectorAll('#toc a'));

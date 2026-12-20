@@ -1,4 +1,4 @@
-window.SITE = {"owner": "krovak1", "author": "Marek Chromý", "site_title": "Marek Chromý – aplikace", "contact_email": "marekchromy@seznam.cz", "categories": {"media": "Multimédia", "cloud": "Cloud a synchronizace", "system": "Linux a systém", "work": "Práce a firma", "games": "Hry"}, "donate": {"account": "1945649073/0800", "bank": "Česká spořitelna", "iban": "CZ2408000000001945649073", "bic": "GIBACZPX", "message": "Podpora aplikací", "qr": "assets/qr-platba.svg"}, "generated": "2026-12-20T15:13"};
+window.SITE = {"owner": "krovak1", "author": "Marek Chromý", "site_title": "Marek Chromý – aplikace", "contact_email": "marekchromy@seznam.cz", "categories": {"media": "Multimédia", "cloud": "Cloud a synchronizace", "system": "Linux a systém", "work": "Práce a firma", "games": "Hry"}, "donate": {"account": "1945649073/0800", "bank": "Česká spořitelna", "iban": "CZ2408000000001945649073", "bic": "GIBACZPX", "message": "Podpora aplikací", "qr": "assets/qr-platba.svg"}, "generated": "2026-12-20T18:01"};
 window.APPS = [
  {
   "id": "tvwatch",
@@ -149,8 +149,8 @@ window.APPS = [
    {
     "repo": "fototisk",
     "label": "Linux, Windows",
-    "tag": "v1.2.0",
-    "updated": "2026-12-06T09:29:38+01:00"
+    "tag": "v1.3.0",
+    "updated": "2026-12-20T17:06:03+01:00"
    }
   ],
   "features": [
@@ -170,7 +170,7 @@ window.APPS = [
   "iconPath": "assets/icons/fototisk.svg",
   "icon2Path": "",
   "shots": [],
-  "updated": "2026-12-06T09:29:38+01:00",
+  "updated": "2026-12-20T17:06:03+01:00",
   "manual": "manual/fototisk.html"
  },
  {
@@ -188,7 +188,7 @@ window.APPS = [
     "repo": "mrviewer",
     "label": "Linux, Windows",
     "tag": "v1.3.0",
-    "updated": "2026-12-14T10:12:38+01:00"
+    "updated": "2026-12-20T17:51:58+01:00"
    }
   ],
   "features": [
@@ -208,7 +208,7 @@ window.APPS = [
   "iconPath": "assets/icons/mrviewer.svg",
   "icon2Path": "",
   "shots": [],
-  "updated": "2026-12-14T10:12:38+01:00",
+  "updated": "2026-12-20T17:51:58+01:00",
   "manual": "manual/mrviewer.html"
  },
  {
@@ -350,8 +350,8 @@ window.APPS = [
    {
     "repo": "linuxstore",
     "label": "Linux Store + WinStore",
-    "tag": "v1.6.0",
-    "updated": "2026-12-19T07:24:57+01:00"
+    "tag": "v2.0.1",
+    "updated": "2026-12-20T17:26:31+01:00"
    }
   ],
   "features": [
@@ -375,7 +375,7 @@ window.APPS = [
   "iconPath": "assets/icons/linuxstore.svg",
   "icon2Path": "",
   "shots": [],
-  "updated": "2026-12-19T07:24:57+01:00",
+  "updated": "2026-12-20T17:26:31+01:00",
   "manual": "manual/linuxstore.html"
  },
  {
@@ -391,8 +391,8 @@ window.APPS = [
    {
     "repo": "netpanel",
     "label": "Linux",
-    "tag": "v1.2.0",
-    "updated": "2026-12-03T13:00:45+01:00"
+    "tag": "v2.0.0",
+    "updated": "2026-12-20T17:53:15+01:00"
    }
   ],
   "features": [
@@ -412,7 +412,7 @@ window.APPS = [
   "iconPath": "assets/icons/netpanel.png",
   "icon2Path": "",
   "shots": [],
-  "updated": "2026-12-03T13:00:45+01:00",
+  "updated": "2026-12-20T17:53:15+01:00",
   "manual": "manual/netpanel.html"
  },
  {
