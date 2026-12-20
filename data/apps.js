@@ -1,4 +1,4 @@
-window.SITE = {"owner": "krovak1", "author": "Marek Chromý", "site_title": "Marek Chromý – aplikace", "contact_email": "marekchromy@seznam.cz", "categories": {"media": "Multimédia", "cloud": "Cloud a synchronizace", "system": "Linux a systém", "work": "Práce a firma", "games": "Hry"}, "donate": {"account": "1945649073/0800", "bank": "Česká spořitelna", "iban": "CZ2408000000001945649073", "bic": "GIBACZPX", "message": "Podpora aplikací", "qr": "assets/qr-platba.svg"}, "generated": "2026-12-20T12:10"};
+window.SITE = {"owner": "krovak1", "author": "Marek Chromý", "site_title": "Marek Chromý – aplikace", "contact_email": "marekchromy@seznam.cz", "categories": {"media": "Multimédia", "cloud": "Cloud a synchronizace", "system": "Linux a systém", "work": "Práce a firma", "games": "Hry"}, "donate": {"account": "1945649073/0800", "bank": "Česká spořitelna", "iban": "CZ2408000000001945649073", "bic": "GIBACZPX", "message": "Podpora aplikací", "qr": "assets/qr-platba.svg"}, "generated": "2026-12-20T12:28"};
 window.APPS = [
  {
   "id": "tvwatch",
@@ -546,7 +546,7 @@ window.APPS = [
     "repo": "dochazka-app",
     "label": "Linux, Windows",
     "tag": "v2.2.3",
-    "updated": "2026-12-04T11:48:41+01:00"
+    "updated": "2026-12-20T12:27:48+01:00"
    }
   ],
   "features": [
@@ -562,10 +562,15 @@ window.APPS = [
    "PyInstaller",
    "NSIS"
   ],
+  "pdf": {
+   "repo": "dochazka-app",
+   "path": "docs/Dochazka-prirucka.pdf"
+  },
   "iconPath": "assets/icons/dochazka.png",
   "icon2Path": "",
+  "pdfPath": "assets/docs/dochazka-prirucka.pdf",
   "shots": [],
-  "updated": "2026-12-04T11:48:41+01:00",
+  "updated": "2026-12-20T12:27:48+01:00",
   "manual": "manual/dochazka.html"
  },
  {
@@ -622,7 +627,7 @@ window.APPS = [
     "repo": "pruvodka-generic",
     "label": "Desktop (Linux, Windows)",
     "tag": "v3.2",
-    "updated": "2026-12-08T20:07:18+01:00"
+    "updated": "2026-12-20T12:27:51+01:00"
    },
    {
     "repo": "pruvodka-android",
@@ -644,10 +649,15 @@ window.APPS = [
    "React Native",
    "Expo"
   ],
+  "pdf": {
+   "repo": "pruvodka-generic",
+   "path": "docs/Pruvodka-prirucka.pdf"
+  },
   "iconPath": "assets/icons/pruvodka.png",
   "icon2Path": "",
+  "pdfPath": "assets/docs/pruvodka-prirucka.pdf",
   "shots": [],
-  "updated": "2026-12-08T22:18:40+01:00",
+  "updated": "2026-12-20T12:27:51+01:00",
   "manual": "manual/pruvodka.html"
  },
  {
