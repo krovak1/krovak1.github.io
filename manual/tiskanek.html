@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Manuál – Tiskánek · Marek Chromý – aplikace</title>
 <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
-<link rel="stylesheet" href="../assets/style.css?v=20261220075700">
+<link rel="stylesheet" href="../assets/style.css?v=20261220121039">
 <script>try{var t=localStorage.getItem('theme');if(t)document.documentElement.dataset.theme=t;else if(matchMedia('(prefers-color-scheme: light)').matches)document.documentElement.dataset.theme='light'}catch(e){}</script>
 <style>
 .m-wrap{display:grid;grid-template-columns:260px 1fr;gap:36px;max-width:1200px;margin:0 auto;padding:0 clamp(16px,4vw,40px)}
@@ -94,10 +94,10 @@ body{--c:#ec4899}
   </nav>
 </header>
 <div class="m-wrap">
-  <nav class="m-toc" id="toc"><a class="toc-main" href="#g">Návod krok za krokem</a><a class="toc-sub" href="#g-instalace">Instalace</a><a class="toc-sub" href="#g-hlavni-nabidka">Hlavní nabídka</a><a class="toc-sub" href="#g-pisu-psani-pismen">Píšu – psaní písmen</a><a class="toc-sub" href="#g-slabikar-cteni">Slabikář – čtení</a><a class="toc-sub" href="#g-pocitam">Počítám</a><a class="toc-sub" href="#g-ctu-si">Čtu si</a><a class="toc-sub" href="#g-hraju-si">Hraju si</a><a class="toc-sub" href="#g-pro-rodice">Pro rodiče</a><a class="toc-sub" href="#g-caste-otazky">Časté otázky</a><a class="toc-sub" href="#g-odinstalace">Odinstalace</a><span class="toc-adv">Pro pokročilé</span><a class="toc-sub" href="#s0">README</a></nav>
+  <nav class="m-toc" id="toc"><a class="toc-main" href="#g">Návod krok za krokem</a><a class="toc-sub" href="#g-instalace">Instalace</a><a class="toc-sub" href="#g-hlavni-nabidka">Hlavní nabídka</a><a class="toc-sub" href="#g-pismena-psani-pismen">Písmena – psaní písmen</a><a class="toc-sub" href="#g-slova-psani-celych-slov">Slova – psaní celých slov</a><a class="toc-sub" href="#g-slabikar-cteni">Slabikář – čtení</a><a class="toc-sub" href="#g-pocitam">Počítám</a><a class="toc-sub" href="#g-ctu-si">Čtu si</a><a class="toc-sub" href="#g-hraji-si">Hraji si</a><a class="toc-sub" href="#g-pro-rodice">Pro rodiče</a><a class="toc-sub" href="#g-caste-otazky">Časté otázky</a><a class="toc-sub" href="#g-odinstalace">Odinstalace</a><span class="toc-adv">Pro pokročilé</span><a class="toc-sub" href="#s0">README</a></nav>
   <main style="padding:0;max-width:none;min-width:0">
     <div class="m-head"><img src="../assets/icons/tiskanek.png" alt="" onerror="this.remove()"><div><h1>Manuál – Tiskánek</h1><p>Aplikace pro děti na Android – psaní a čtení tiskacího písma, slabikář, počítání a hry. Bez reklam, plateb a internetu.</p></div><a class="btn primary" href="../index.html#/app/tiskanek/stahnout">Stáhnout</a></div>
-    <section class="doc guide" id="g"><div class="doc-head"><h1>Návod krok za krokem</h1><span class="src-link">aktualizováno 20. 12. 2026</span></div><p>Tiskánek je <strong>aplikace pro děti na Android</strong> (mobil i tablet), která učí <strong>psát a číst tiskací písmo</strong> a počítat. Obsahuje i <strong>slabikář s 30 lekcemi</strong>, čtení příběhů a pohádek a hry. Mluví na dítě hlasem, takže zvládne i dítě, které ještě neumí číst.</p>
+    <section class="doc guide" id="g"><div class="doc-head"><h1>Návod krok za krokem</h1><span class="src-link">aktualizováno 20. 12. 2026</span></div><p>Tiskánek je <strong>aplikace pro děti na Android</strong> (mobil i tablet), která učí <strong>psát a číst tiskací písmo</strong> a počítat. Obsahuje psaní písmen i celých slov, <strong>slabikář s 30 lekcemi</strong>, čtení příběhů a pohádek a hry. Mluví na dítě hlasem, takže zvládne i dítě, které ještě neumí číst.</p>
 <p><strong>Bez reklam, bez plateb a bez internetu.</strong> Postup se ukládá jen v zařízení. Funguje na Androidu 7 a novějším.</p>
 <h2 id="g-instalace">Instalace</h2>
 <h3 id="g-kde-aplikaci-stahnout">Kde aplikaci stáhnout</h3>
@@ -135,7 +135,7 @@ body{--c:#ec4899}
 </div>
 <hr />
 <h2 id="g-hlavni-nabidka">Hlavní nabídka</h2>
-<p>Po spuštění se Tiskánek ozve <em>„Ahoj! Co dnes budeme dělat?“</em> a nabídne pět činností:</p>
+<p>Po spuštění se Tiskánek ozve <em>„Ahoj! Co dnes budeme dělat?“</em> a nabídne šest činností:</p>
 <table>
 <thead>
 <tr>
@@ -145,12 +145,16 @@ body{--c:#ec4899}
 </thead>
 <tbody>
 <tr>
-<td><strong>Píšu</strong></td>
-<td>psát tiskací písmena (velká i malá, s háčky a čárkami), číslice a uvolňovací čáry</td>
+<td><strong>Písmena</strong></td>
+<td>psát tiskací písmena (velká i malá, s háčky a čárkami), číslice, čáry a tvary</td>
+</tr>
+<tr>
+<td><strong>Slova</strong></td>
+<td>psát celá slova – 129 slov od třípísmenných po sedmipísmenná</td>
 </tr>
 <tr>
 <td><strong>Slabikář</strong></td>
-<td>číst – 30 lekcí od písmene přes slabiky a slova až k větám</td>
+<td>číst – 30 lekcí, skládání slabik a čtení po slabikách s obloučky</td>
 </tr>
 <tr>
 <td><strong>Počítám</strong></td>
@@ -158,18 +162,18 @@ body{--c:#ec4899}
 </tr>
 <tr>
 <td><strong>Čtu si</strong></td>
-<td>čtení slov, vět, krátkých příběhů a pohádek</td>
+<td>čtení slov, prvních vět, krátkých příběhů a pohádek</td>
 </tr>
 <tr>
-<td><strong>Hraju si</strong></td>
+<td><strong>Hraji si</strong></td>
 <td>hry s písmeny a slovy, pexeso</td>
 </tr>
 </tbody>
 </table>
 <p>Za splněná cvičení dítě sbírá <strong>hvězdy</strong> (<em>„Hotovo! Získáváš hvězdu.“</em>).</p>
-<h2 id="g-pisu-psani-pismen">Píšu – psaní písmen</h2>
+<h2 id="g-pismena-psani-pismen">Písmena – psaní písmen</h2>
 <ol>
-<li>Vyber skupinu: <strong>Písmena</strong> (velká / malá), <strong>Číslice</strong> nebo <strong>Čáry</strong> (uvolňovací cviky pro ruku).</li>
+<li>Vyber skupinu: <strong>VELKÁ</strong>, <strong>malá</strong>, <strong>123</strong> (číslice) nebo <strong>Čáry a tvary</strong> (uvolňovací cviky pro ruku).</li>
 <li>Klepni na písmeno. Tiskánek ho přečte a ukáže, jak se píše.</li>
 <li>Dítě <strong>obtahuje písmeno prstem</strong> (nebo stylusem) ve třech stupních:<ul>
 <li><strong>Se šipkami</strong> – šipky ukazují, kde začít a kam táhnout,</li>
@@ -183,18 +187,29 @@ body{--c:#ec4899}
 <p class="admonition-title">Pro menší děti</p>
 <p>V <strong>Pro rodiče → Nastavení</strong> zapni <strong>Tolerantnější obtahování</strong> – aplikace odpustí větší nepřesnost.</p>
 </div>
+<h2 id="g-slova-psani-celych-slov">Slova – psaní celých slov</h2>
+<ol>
+<li>Otevři <strong>Slova</strong> a vyber slovo – začíná se krátkými (<em>Ema, pes, les, dům, míč</em>), postupně přibývají delší až po sedmipísmenná.</li>
+<li>Slovo se píše ve třech stupních:<ul>
+<li><strong>po písmenech</strong> – každé písmeno zvlášť se vzorem,</li>
+<li><strong>celé slovo se vzorem</strong> – dítě píše celé slovo a vidí předlohu,</li>
+<li><strong>samo na linky</strong> – bez předlohy.</li>
+</ul>
+</li>
+</ol>
 <h2 id="g-slabikar-cteni">Slabikář – čtení</h2>
 <ul>
-<li>30 lekcí v pořadí jako ve škole: nejdřív samohlásky a <strong>M, L</strong>, pak postupně další písmena až po <strong>Č, Š, Ž, Ř, Ě</strong>.</li>
-<li>Každá lekce má části <strong>Písmeno</strong>, <strong>Slabiky</strong>, <strong>Slova</strong> a <strong>Věty</strong> (<em>Má máma. Ema má kočku.</em>).</li>
-<li><strong>Ve slovech jsou jen písmena, která už dítě probralo.</strong> Slovo, které by ještě neuměl přečíst, nahradí obrázek.</li>
-<li>Na slovo nebo větu stačí klepnout a Tiskánek je přečte nahlas.</li>
+<li>30 lekcí v pořadí jako ve škole: nejdřív <strong>M, A, Á</strong>, samohlásky a <strong>L</strong>, pak postupně další písmena až po <strong>Ch, F, G, Ď Ť Ň</strong> a <strong>Ě</strong>.</li>
+<li>Dítě v lekci <strong>skládá slabiky</strong> (M + A = MA) a <strong>čte slova po slabikách</strong> – slabiky jsou spojené <strong>obloučky</strong> jako ve školním slabikáři.</li>
+<li><strong>Ve slovech jsou jen písmena, která už dítě probralo.</strong></li>
+<li>Na písmeno, slabiku nebo slovo stačí klepnout a Tiskánek je přečte nahlas. Tlačítko <strong>Napsat</strong> u písmena otevře jeho psaní.</li>
 </ul>
 <h2 id="g-pocitam">Počítám</h2>
 <p><strong>Číslice</strong> (počítání klepáním a psaní číslic), <strong>Najdi číslo</strong>, <strong>Kde je jich víc?</strong>, <strong>Co chybí?</strong>, <strong>Sčítání</strong>, <strong>Odčítání</strong> a <strong>tvary</strong>. Začíná se do 5. Když to dítě zvládá, přejde se samo do 10.</p>
 <h2 id="g-ctu-si">Čtu si</h2>
 <ul>
 <li><strong>Slova</strong> s odkrývacím obrázkem – dítě slovo přečte, pak se odkryje obrázek pro kontrolu.</li>
+<li><strong>První věty</strong> podle lekcí slabikáře – jen z probraných písmen.</li>
 <li><strong>Věty</strong> s výběrem obrázku – přečíst větu a vybrat, co k ní patří.</li>
 <li><strong>12 krátkých příběhů</strong> složených <strong>jen z písmen, která dítě už probralo</strong>, a <strong>12 pohádek</strong> (<em>Kočka Micka</em>, <em>Ztracený míč</em>, <em>Dárek pro mámu</em>, <em>Výlet na hrad</em>…) s otázkou na konci.</li>
 <li><strong>Přečti a najdi</strong> – přečíst slovo a vybrat k němu obrázek.</li>
@@ -203,13 +218,12 @@ body{--c:#ec4899}
 <p class="admonition-title">Nejdřív samo, pak s hlasem</p>
 <p>Dítě vždy nejdřív čte samo. Tlačítko pro přečtení nahlas se odemkne až potom – aby se opravdu učilo číst, ne jen poslouchat.</p>
 </div>
-<h2 id="g-hraju-si">Hraju si</h2>
+<h2 id="g-hraji-si">Hraji si</h2>
 <ul>
 <li><strong>Najdi písmeno</strong> – Tiskánek řekne písmeno, dítě ho najde.</li>
 <li><strong>Co začíná na…</strong> – najít obrázek, který začíná daným písmenem.</li>
 <li><strong>Slož slovo</strong> – poskládat slovo ze slabik.</li>
 <li><strong>Pexeso</strong> – hledání dvojic.</li>
-<li><strong>Napiš slovo</strong> – napsat slovo prstem.</li>
 </ul>
 <p>Tlačítko <strong>Ještě jednou</strong> spustí další kolo.</p>
 <h2 id="g-pro-rodice">Pro rodiče</h2>
@@ -238,11 +252,12 @@ Stáhni APK znovu z odkazu na této stránce (vždy nejnovější). Pokud Androi
 <section class="doc" id="s0"><div class="doc-head"><h1>README</h1><a class="src-link" href="https://github.com/krovak1/tiskanek/blob/HEAD/README.md" target="_blank" rel="noopener">tiskanek/README.md ↗</a></div><h1 id="s0-tiskanek">Tiskánek</h1>
 <p>Android aplikace (mobil i tablet) pro děti: psaní a čtení <strong>tiskacího</strong> písma. Bez reklam, plateb a internetu. Android 7+.</p>
 <ul>
-<li><strong>Píšu</strong> – velká a malá písmena s háčky a čárkami, číslice, uvolňovací čáry. Tři stupně: se šipkami → bez šipek → samostatně na linky.</li>
-<li><strong>Slabikář</strong> – 30 lekcí (písmeno, slabiky, slova, věty). Ve slovech jsou jen probraná písmena, neprobraná slova ve větách nahrazuje obrázek.</li>
+<li><strong>Písmena</strong> – velká a malá písmena s háčky a čárkami, číslice, čáry a tvary. Tři stupně: se šipkami → bez šipek → samostatně na linky.</li>
+<li><strong>Slova</strong> – psaní 129 slov od třípísmenných po sedmipísmenná: po písmenech → celé slovo se vzorem → samo na linky.</li>
+<li><strong>Slabikář</strong> – 30 lekcí: skládání slabik a čtení slov po slabikách s obloučky.</li>
 <li><strong>Počítám</strong> – číslice 0–10 (počítání klepáním, psaní), kolik jich je, najdi číslo, kde je víc, co chybí, sčítání, odčítání, tvary. Začíná do 5, po zvládnutí jde do 10.</li>
-<li><strong>Čtu si</strong> – slova s odkrývacím obrázkem, věty s výběrem obrázku, 12 krátkých příběhů (jen z probraných písmen), 12 pohádek, přečti a najdi. Dítě nejdřív čte samo, hlas se odemkne potom.</li>
-<li><strong>Hraju si</strong> – najdi písmeno, co začíná na…, slož slovo, pexeso, napiš slovo.</li>
+<li><strong>Čtu si</strong> – slova s odkrývacím obrázkem, první věty podle lekcí slabikáře, věty s výběrem obrázku, 12 krátkých příběhů (jen z probraných písmen), 12 pohádek, přečti a najdi. Dítě nejdřív čte samo, hlas se odemkne potom.</li>
+<li><strong>Hraji si</strong> – najdi písmeno, co začíná na…, slož slovo, pexeso.</li>
 <li><strong>Pro rodiče</strong> (za příkladem) – více dětí, postup, nastavení, připnutí obrazovky.</li>
 </ul>
 <h2 id="s0-instalace">Instalace</h2>
@@ -278,8 +293,8 @@ Stáhni APK znovu z odkazu na této stránce (vždy nejnovější). Pokud Androi
   </main>
 </div>
 <footer class="footer"><div class="footer-inner"><div>Marek Chromý · 2026</div><a href="../index.html">Všechny aplikace</a></div></footer>
-<script src="../data/apps.js?v=20261220075700"></script>
-<script src="../assets/donate.js?v=20261220075700"></script>
+<script src="../data/apps.js?v=20261220121039"></script>
+<script src="../assets/donate.js?v=20261220121039"></script>
 <script>
 document.querySelectorAll('.doc pre').forEach(function(p){var b=document.createElement('button');b.className='cp';b.textContent='Kopírovat';b.onclick=function(){var t=p.innerText.replace(/Kopírovat$/,'').trim();(navigator.clipboard?navigator.clipboard.writeText(t):Promise.reject()).then(function(){b.textContent='Zkopírováno';setTimeout(function(){b.textContent='Kopírovat'},1500)},function(){})};p.appendChild(b)});
 var links=[].slice.call(document.querySelectorAll('#toc a'));

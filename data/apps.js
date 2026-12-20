@@ -1,4 +1,4 @@
-window.SITE = {"owner": "krovak1", "author": "Marek Chromý", "site_title": "Marek Chromý – aplikace", "contact_email": "marekchromy@seznam.cz", "categories": {"media": "Multimédia", "cloud": "Cloud a synchronizace", "system": "Linux a systém", "work": "Práce a firma", "games": "Hry"}, "donate": {"account": "1945649073/0800", "bank": "Česká spořitelna", "iban": "CZ2408000000001945649073", "bic": "GIBACZPX", "message": "Podpora aplikací", "qr": "assets/qr-platba.svg"}, "generated": "2026-12-20T07:57"};
+window.SITE = {"owner": "krovak1", "author": "Marek Chromý", "site_title": "Marek Chromý – aplikace", "contact_email": "marekchromy@seznam.cz", "categories": {"media": "Multimédia", "cloud": "Cloud a synchronizace", "system": "Linux a systém", "work": "Práce a firma", "games": "Hry"}, "donate": {"account": "1945649073/0800", "bank": "Česká spořitelna", "iban": "CZ2408000000001945649073", "bic": "GIBACZPX", "message": "Podpora aplikací", "qr": "assets/qr-platba.svg"}, "generated": "2026-12-20T12:10"};
 window.APPS = [
  {
   "id": "tvwatch",
@@ -736,17 +736,17 @@ window.APPS = [
    {
     "repo": "tiskanek",
     "label": "Android",
-    "tag": "v1.2.1",
-    "updated": "2026-12-20T07:54:23+01:00"
+    "tag": "v1.3.1",
+    "updated": "2026-12-20T12:02:24+01:00"
    }
   ],
   "features": [
-   "Píšu – obtahování písmen se šipkami, bez šipek a samostatně",
-   "Slabikář – 30 lekcí, ve slovech jen probraná písmena",
-   "Čtu si – slova, věty, 12 příběhů a 12 pohádek; hlas až po přečtení",
+   "Písmena – obtahování se šipkami, bez šipek a samostatně",
+   "Slova – psaní 129 slov od krátkých po dlouhá",
+   "Slabikář – 30 lekcí, čtení po slabikách s obloučky",
+   "Čtu si – slova, první věty, 12 příběhů a 12 pohádek",
    "Počítám – čísla do 10, sčítání, odčítání, tvary",
-   "Hry: najdi písmeno, co začíná na…, slož slovo, pexeso",
-   "Až 6 dětí, přehled postupu pro rodiče, připnutí obrazovky"
+   "Hry, až 6 dětí, přehled postupu a připnutí obrazovky"
   ],
   "tech": [
    "Android",
@@ -755,7 +755,7 @@ window.APPS = [
   "iconPath": "assets/icons/tiskanek.png",
   "icon2Path": "",
   "shots": [],
-  "updated": "2026-12-20T07:54:23+01:00",
+  "updated": "2026-12-20T12:02:24+01:00",
   "manual": "manual/tiskanek.html"
  },
  {
