@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Manuál – MR Viewer · Marek Chromý – aplikace</title>
 <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
-<link rel="stylesheet" href="../assets/style.css?v=20261219194101">
+<link rel="stylesheet" href="../assets/style.css?v=20261220062440">
 <script>try{var t=localStorage.getItem('theme');if(t)document.documentElement.dataset.theme=t;else if(matchMedia('(prefers-color-scheme: light)').matches)document.documentElement.dataset.theme='light'}catch(e){}</script>
 <style>
 .m-wrap{display:grid;grid-template-columns:260px 1fr;gap:36px;max-width:1200px;margin:0 auto;padding:0 clamp(16px,4vw,40px)}
@@ -97,7 +97,7 @@ body{--c:#0ea5e9}
   <nav class="m-toc" id="toc"><a class="toc-main" href="#g">Návod krok za krokem</a><a class="toc-sub" href="#g-instalace">Instalace</a><a class="toc-sub" href="#g-otevreni-snimku">Otevření snímků</a><a class="toc-sub" href="#g-ovladani">Ovládání</a><a class="toc-sub" href="#g-rezim-pro-lekare-a-pro-laiky">Režim pro lékaře a pro laiky</a><a class="toc-sub" href="#g-roviny-rezu-3d-objemy">Roviny řezu (3D objemy)</a><a class="toc-sub" href="#g-hlavicky-a-udaje">Hlavičky a údaje</a><a class="toc-sub" href="#g-ulozeni-a-tisk">Uložení a tisk</a><a class="toc-sub" href="#g-caste-otazky">Časté otázky</a><a class="toc-sub" href="#g-odinstalace">Odinstalace</a><span class="toc-adv">Pro pokročilé</span><a class="toc-sub" href="#s0">README</a></nav>
   <main style="padding:0;max-width:none;min-width:0">
     <div class="m-head"><img src="../assets/icons/mrviewer.svg" alt="" onerror="this.remove()"><div><h1>Manuál – MR Viewer</h1><p>Prohlížeč lékařských snímků (MR, CT, DICOM) pro lékaře i laiky – otevře CD z nemocnice a ukáže řez po řezu.</p></div><a class="btn primary" href="../index.html#/app/mrviewer/stahnout">Stáhnout</a></div>
-    <section class="doc guide" id="g"><div class="doc-head"><h1>Návod krok za krokem</h1><span class="src-link">aktualizováno 19. 12. 2026</span></div><p>MR Viewer je <strong>prohlížeč lékařských snímků</strong> – magnetické rezonance (MR), CT a dalších vyšetření. Otevře CD nebo složku, kterou dostaneš z nemocnice, a ukáže snímky řez po řezu. Má <strong>režim pro lékaře</strong> (technické údaje) i <strong>zjednodušený režim pro laiky</strong>.</p>
+    <section class="doc guide" id="g"><div class="doc-head"><h1>Návod krok za krokem</h1><span class="src-link">aktualizováno 20. 12. 2026</span></div><p>MR Viewer je <strong>prohlížeč lékařských snímků</strong> – magnetické rezonance (MR), CT a dalších vyšetření. Otevře CD nebo složku, kterou dostaneš z nemocnice, a ukáže snímky řez po řezu. Má <strong>režim pro lékaře</strong> (technické údaje) i <strong>zjednodušený režim pro laiky</strong>.</p>
 <div class="admonition warning">
 <p class="admonition-title">Jen pro prohlížení, ne pro diagnostiku</p>
 <p>MR Viewer <strong>není zdravotnický prostředek</strong>. Slouží k prohlédnutí vlastních snímků a ke studiu. Výsledky vyšetření vždy vysvětlí a vyhodnotí lékař.</p>
@@ -367,8 +367,8 @@ python3 -m mrviewer [složka_nebo_soubory]
   </main>
 </div>
 <footer class="footer"><div class="footer-inner"><div>Marek Chromý · 2026</div><a href="../index.html">Všechny aplikace</a></div></footer>
-<script src="../data/apps.js?v=20261219194101"></script>
-<script src="../assets/donate.js?v=20261219194101"></script>
+<script src="../data/apps.js?v=20261220062440"></script>
+<script src="../assets/donate.js?v=20261220062440"></script>
 <script>
 document.querySelectorAll('.doc pre').forEach(function(p){var b=document.createElement('button');b.className='cp';b.textContent='Kopírovat';b.onclick=function(){var t=p.innerText.replace(/Kopírovat$/,'').trim();(navigator.clipboard?navigator.clipboard.writeText(t):Promise.reject()).then(function(){b.textContent='Zkopírováno';setTimeout(function(){b.textContent='Kopírovat'},1500)},function(){})};p.appendChild(b)});
 var links=[].slice.call(document.querySelectorAll('#toc a'));

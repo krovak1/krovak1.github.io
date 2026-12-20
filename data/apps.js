@@ -1,4 +1,4 @@
-window.SITE = {"owner": "krovak1", "author": "Marek Chromý", "site_title": "Marek Chromý – aplikace", "contact_email": "marekchromy@seznam.cz", "categories": {"media": "Multimédia", "cloud": "Cloud a synchronizace", "system": "Linux a systém", "work": "Práce a firma", "games": "Hry"}, "donate": {"account": "1945649073/0800", "bank": "Česká spořitelna", "iban": "CZ2408000000001945649073", "bic": "GIBACZPX", "message": "Podpora aplikací", "qr": "assets/qr-platba.svg"}, "generated": "2026-12-19T19:41"};
+window.SITE = {"owner": "krovak1", "author": "Marek Chromý", "site_title": "Marek Chromý – aplikace", "contact_email": "marekchromy@seznam.cz", "categories": {"media": "Multimédia", "cloud": "Cloud a synchronizace", "system": "Linux a systém", "work": "Práce a firma", "games": "Hry"}, "donate": {"account": "1945649073/0800", "bank": "Česká spořitelna", "iban": "CZ2408000000001945649073", "bic": "GIBACZPX", "message": "Podpora aplikací", "qr": "assets/qr-platba.svg"}, "generated": "2026-12-20T06:24"};
 window.APPS = [
  {
   "id": "tvwatch",
@@ -736,16 +736,16 @@ window.APPS = [
    {
     "repo": "tiskanek",
     "label": "Android",
-    "tag": "v1.1.1",
-    "updated": "2026-12-19T19:37:20+01:00"
+    "tag": "v1.2.0",
+    "updated": "2026-12-20T06:19:22+01:00"
    }
   ],
   "features": [
    "Píšu – obtahování písmen se šipkami, bez šipek a samostatně",
    "Slabikář – 30 lekcí, ve slovech jen probraná písmena",
+   "Čtu si – slova, věty, 12 příběhů a 12 pohádek; hlas až po přečtení",
    "Počítám – čísla do 10, sčítání, odčítání, tvary",
-   "Hry s písmeny a 8 krátkých pohádek",
-   "Mluví na dítě – zvládne i nečtenář",
+   "Hry: najdi písmeno, co začíná na…, slož slovo, pexeso",
    "Až 6 dětí, přehled postupu pro rodiče, připnutí obrazovky"
   ],
   "tech": [
@@ -755,8 +755,43 @@ window.APPS = [
   "iconPath": "assets/icons/tiskanek.png",
   "icon2Path": "",
   "shots": [],
-  "updated": "2026-12-19T19:37:20+01:00",
+  "updated": "2026-12-20T06:19:22+01:00",
   "manual": "manual/tiskanek.html"
+ },
+ {
+  "id": "mazlicek",
+  "name": "Mazlíček",
+  "tagline": "Virtuální zvířátko pro děti na Android – krmení, koupání, mazlení, mluvení a minihry. Bez reklam, nákupů a internetu.",
+  "category": "games",
+  "platforms": [
+   "android"
+  ],
+  "color": "#f97316",
+  "repos": [
+   {
+    "repo": "mazlicek",
+    "label": "Android",
+    "tag": "v2.0.0",
+    "updated": "2026-12-20T06:20:27+01:00"
+   }
+  ],
+  "features": [
+   "6 zvířátek: Bertík, Micka, Ušák, Rézka, Křupka a Fíček",
+   "Krmení, koupání, zoubky, spaní, hlazení, lechtání a míček",
+   "Zopakuje, co slyší – mikrofon jen na tlačítko, nic se neukládá",
+   "10 miniher, šatník a zařizování pokojíčku za hvězdičky",
+   "Živé pokoje, zahrada se záhonkem, den, noc a roční období",
+   "Denní limit hraní pro rodiče, žádný internet"
+  ],
+  "tech": [
+   "Android",
+   "JavaScript"
+  ],
+  "iconPath": "assets/icons/mazlicek.png",
+  "icon2Path": "",
+  "shots": [],
+  "updated": "2026-12-20T06:20:27+01:00",
+  "manual": "manual/mazlicek.html"
  },
  {
   "id": "farma-zvirat",
