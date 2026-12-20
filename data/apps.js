@@ -1,4 +1,4 @@
-window.SITE = {"owner": "krovak1", "author": "Marek Chromý", "site_title": "Marek Chromý – aplikace", "contact_email": "marekchromy@seznam.cz", "categories": {"media": "Multimédia", "cloud": "Cloud a synchronizace", "system": "Linux a systém", "work": "Práce a firma", "games": "Hry"}, "donate": {"account": "1945649073/0800", "bank": "Česká spořitelna", "iban": "CZ2408000000001945649073", "bic": "GIBACZPX", "message": "Podpora aplikací", "qr": "assets/qr-platba.svg"}, "generated": "2026-12-20T14:50"};
+window.SITE = {"owner": "krovak1", "author": "Marek Chromý", "site_title": "Marek Chromý – aplikace", "contact_email": "marekchromy@seznam.cz", "categories": {"media": "Multimédia", "cloud": "Cloud a synchronizace", "system": "Linux a systém", "work": "Práce a firma", "games": "Hry"}, "donate": {"account": "1945649073/0800", "bank": "Česká spořitelna", "iban": "CZ2408000000001945649073", "bic": "GIBACZPX", "message": "Podpora aplikací", "qr": "assets/qr-platba.svg"}, "generated": "2026-12-20T15:13"};
 window.APPS = [
  {
   "id": "tvwatch",
@@ -350,7 +350,7 @@ window.APPS = [
    {
     "repo": "linuxstore",
     "label": "Linux Store + WinStore",
-    "tag": "v1.5.1",
+    "tag": "v1.6.0",
     "updated": "2026-12-19T07:24:57+01:00"
    }
   ],
@@ -626,14 +626,14 @@ window.APPS = [
    {
     "repo": "pruvodka-generic",
     "label": "Desktop (Linux, Windows)",
-    "tag": "v3.2",
-    "updated": "2026-12-20T12:27:51+01:00"
+    "tag": "v3.2.1",
+    "updated": "2026-12-20T15:13:39+01:00"
    },
    {
     "repo": "pruvodka-android",
     "label": "Android",
-    "tag": "1.0.8",
-    "updated": "2026-12-08T22:18:40+01:00"
+    "tag": "1.0.9",
+    "updated": "2026-12-20T15:00:29+01:00"
    }
   ],
   "features": [
@@ -657,7 +657,7 @@ window.APPS = [
   "icon2Path": "",
   "pdfPath": "assets/docs/pruvodka-prirucka.pdf",
   "shots": [],
-  "updated": "2026-12-20T12:27:51+01:00",
+  "updated": "2026-12-20T15:13:39+01:00",
   "manual": "manual/pruvodka.html"
  },
  {
