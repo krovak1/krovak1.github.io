@@ -1,4 +1,4 @@
-window.SITE = {"owner": "krovak1", "author": "Marek Chromý", "site_title": "Marek Chromý – aplikace", "contact_email": "marekchromy@seznam.cz", "categories": {"media": "Multimédia", "cloud": "Cloud a synchronizace", "system": "Linux a systém", "work": "Práce a firma", "games": "Hry"}, "donate": {"account": "1945649073/0800", "bank": "Česká spořitelna", "iban": "CZ2408000000001945649073", "bic": "GIBACZPX", "message": "Podpora aplikací", "qr": "assets/qr-platba.svg"}, "generated": "2026-12-21T07:05"};
+window.SITE = {"owner": "krovak1", "author": "Marek Chromý", "site_title": "Marek Chromý – aplikace", "contact_email": "marekchromy@seznam.cz", "categories": {"media": "Multimédia", "cloud": "Cloud a synchronizace", "system": "Linux a systém", "work": "Práce a firma", "games": "Hry"}, "donate": {"account": "1945649073/0800", "bank": "Česká spořitelna", "iban": "CZ2408000000001945649073", "bic": "GIBACZPX", "message": "Podpora aplikací", "qr": "assets/qr-platba.svg"}, "generated": "2026-12-21T07:18"};
 window.APPS = [
  {
   "id": "tvwatch",
@@ -41,8 +41,12 @@ window.APPS = [
    "ExoPlayer",
    "ffmpeg"
   ],
+  "pdf": {
+   "doc": "TV-Watch-prirucka.pdf"
+  },
   "iconPath": "assets/icons/tvwatch.png",
   "icon2Path": "",
+  "pdfPath": "assets/docs/tvwatch-prirucka.pdf",
   "shots": [],
   "updated": "2026-12-19T14:54:58+01:00",
   "manual": "manual/tvwatch.html"
@@ -62,7 +66,7 @@ window.APPS = [
    {
     "repo": "kinosal",
     "label": "Desktop (Linux, Windows)",
-    "tag": "v2.2.0",
+    "tag": "v2.3.0",
     "updated": "2026-12-19T18:31:01+01:00"
    },
    {
@@ -92,8 +96,12 @@ window.APPS = [
    "LibVLC",
    "TMDB"
   ],
+  "pdf": {
+   "doc": "Kinosal-prirucka.pdf"
+  },
   "iconPath": "assets/icons/kinosal.svg",
   "icon2Path": "",
+  "pdfPath": "assets/docs/kinosal-prirucka.pdf",
   "shots": [],
   "updated": "2026-12-19T18:31:01+01:00",
   "manual": "manual/kinosal.html"
@@ -129,8 +137,12 @@ window.APPS = [
    "PyQt6",
    "ffmpeg"
   ],
+  "pdf": {
+   "doc": "MediaForge-prirucka.pdf"
+  },
   "iconPath": "assets/icons/mediaforge.png",
   "icon2Path": "",
+  "pdfPath": "assets/docs/mediaforge-prirucka.pdf",
   "shots": [],
   "updated": "2026-12-10T11:33:12+01:00",
   "manual": "manual/mediaforge.html"
@@ -167,8 +179,12 @@ window.APPS = [
    "CUPS",
    "NSIS"
   ],
+  "pdf": {
+   "doc": "FotoTisk-prirucka.pdf"
+  },
   "iconPath": "assets/icons/fototisk.svg",
   "icon2Path": "",
+  "pdfPath": "assets/docs/fototisk-prirucka.pdf",
   "shots": [],
   "updated": "2026-12-20T17:06:03+01:00",
   "manual": "manual/fototisk.html"
@@ -205,8 +221,12 @@ window.APPS = [
    "pydicom",
    "nibabel"
   ],
+  "pdf": {
+   "doc": "MR-Viewer-prirucka.pdf"
+  },
   "iconPath": "assets/icons/mrviewer.svg",
   "icon2Path": "",
+  "pdfPath": "assets/docs/mrviewer-prirucka.pdf",
   "shots": [],
   "updated": "2026-12-20T17:51:58+01:00",
   "manual": "manual/mrviewer.html"
@@ -246,8 +266,12 @@ window.APPS = [
    "rclone",
    "ffmpeg"
   ],
+  "pdf": {
+   "doc": "Stahovac-prirucka.pdf"
+  },
   "iconPath": "assets/icons/stahovac.png",
   "icon2Path": "",
+  "pdfPath": "assets/docs/stahovac-prirucka.pdf",
   "shots": [],
   "updated": "2026-12-19T06:56:07+01:00",
   "manual": "manual/stahovac.html"
@@ -284,8 +308,12 @@ window.APPS = [
    "C++ (KDE Frameworks 6)",
    "OAuth2 PKCE"
   ],
+  "pdf": {
+   "doc": "OneDrive-a-pCloud-Klient-prirucka.pdf"
+  },
   "iconPath": "assets/icons/cloud-klient.png",
   "icon2Path": "assets/icons/cloud-klient-2.png",
+  "pdfPath": "assets/docs/cloud-klient-prirucka.pdf",
   "shots": [],
   "updated": "2026-12-03T22:55:05+01:00",
   "manual": "manual/cloud-klient.html"
@@ -321,8 +349,12 @@ window.APPS = [
    "PyQt6",
    "rclone"
   ],
+  "pdf": {
+   "doc": "RClone-Klient-prirucka.pdf"
+  },
   "iconPath": "assets/icons/rclone-klient.png",
   "icon2Path": "",
+  "pdfPath": "assets/docs/rclone-klient-prirucka.pdf",
   "shots": [
    {
     "src": "assets/shots/rclone-klient-0.png",
@@ -372,8 +404,12 @@ window.APPS = [
    "winget",
    "Chocolatey"
   ],
+  "pdf": {
+   "doc": "Linux-Store-prirucka.pdf"
+  },
   "iconPath": "assets/icons/linuxstore.svg",
   "icon2Path": "",
+  "pdfPath": "assets/docs/linuxstore-prirucka.pdf",
   "shots": [],
   "updated": "2026-12-20T17:26:31+01:00",
   "manual": "manual/linuxstore.html"
@@ -409,8 +445,12 @@ window.APPS = [
    "NetworkManager",
    "pkexec"
   ],
+  "pdf": {
+   "doc": "NetPanel-prirucka.pdf"
+  },
   "iconPath": "assets/icons/netpanel.png",
   "icon2Path": "",
+  "pdfPath": "assets/docs/netpanel-prirucka.pdf",
   "shots": [],
   "updated": "2026-12-20T17:53:15+01:00",
   "manual": "manual/netpanel.html"
@@ -448,8 +488,12 @@ window.APPS = [
    "xorriso",
    "ffmpeg"
   ],
+  "pdf": {
+   "doc": "DiskForge-prirucka.pdf"
+  },
   "iconPath": "assets/icons/diskforge.svg",
   "icon2Path": "",
+  "pdfPath": "assets/docs/diskforge-prirucka.pdf",
   "shots": [],
   "updated": "2026-12-20T22:02:06+01:00",
   "manual": "manual/diskforge.html"
@@ -529,8 +573,12 @@ window.APPS = [
    "PyQt6",
    "systemd"
   ],
+  "pdf": {
+   "doc": "Cistic-prirucka.pdf"
+  },
   "iconPath": "assets/icons/cistic.svg",
   "icon2Path": "",
+  "pdfPath": "assets/docs/cistic-prirucka.pdf",
   "shots": [],
   "updated": "2026-12-19T08:30:18+01:00",
   "manual": "manual/cistic.html"
@@ -609,8 +657,12 @@ window.APPS = [
    "SQLite",
    "ReportLab"
   ],
+  "pdf": {
+   "doc": "Rozpocet-prirucka.pdf"
+  },
   "iconPath": "assets/icons/rozpocet.png",
   "icon2Path": "",
+  "pdfPath": "assets/docs/rozpocet-prirucka.pdf",
   "shots": [],
   "updated": "2026-12-19T07:59:57+01:00",
   "manual": "manual/rozpocet.html"
@@ -697,8 +749,12 @@ window.APPS = [
    "umu-launcher",
    "udisks2"
   ],
+  "pdf": {
+   "doc": "Herna-prirucka.pdf"
+  },
   "iconPath": "assets/icons/herna.svg",
   "icon2Path": "",
+  "pdfPath": "assets/docs/herna-prirucka.pdf",
   "shots": [],
   "updated": "2026-12-12T06:18:18+01:00",
   "manual": "manual/herna.html"
@@ -766,8 +822,12 @@ window.APPS = [
    "Android",
    "JavaScript"
   ],
+  "pdf": {
+   "doc": "Tiskanek-prirucka.pdf"
+  },
   "iconPath": "assets/icons/tiskanek.png",
   "icon2Path": "",
+  "pdfPath": "assets/docs/tiskanek-prirucka.pdf",
   "shots": [],
   "updated": "2026-12-20T13:35:37+01:00",
   "manual": "manual/tiskanek.html"
