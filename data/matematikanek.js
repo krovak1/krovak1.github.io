@@ -31,5 +31,6 @@ window.APPS.push({
  "iconPath": "assets/icons/matematikanek.svg",
  "icon2Path": "",
  "shots": [],
- "updated": "2026-12-21T14:47:12+01:00"
+ "updated": "2026-12-21T14:47:12+01:00",
+ "manual": "manual/matematikanek.html"
 });
