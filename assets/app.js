@@ -100,6 +100,7 @@
       return '<p class="note">Hotové balíčky zatím nejsou vydané – aplikaci lze sestavit ze zdrojů podle manuálu.</p>' +
         '<a class="btn sm" href="https://github.com/' + OWNER + '/' + repo.repo + '/archive/HEAD.zip">' + ICONS.down + 'Stáhnout zdrojové kódy (ZIP)</a>';
     }
+    if (repo.match) { var mre = new RegExp(repo.match, 'i'); rel = Object.assign({}, rel, { assets: rel.assets.filter(function (x) { return mre.test(x.name); }) }); }
     var items = rel.assets.map(function (a) { var c = classify(a.name); return c ? Object.assign({}, a, c) : null; }).filter(Boolean);
     var recDone = false, html = '';
     GROUPS.forEach(function (g) {
@@ -269,7 +270,7 @@
     if (h === 'aplikace' || h === 'stahnout') return;
     var parts = h.split('/');
     $$('.nav a[data-nav]').forEach(function (a) { a.classList.toggle('active', (parts[0] === 'o-projektu') === (a.dataset.nav === 'about')); });
-    var ALIAS = { virtualdrive: 'diskforge', chalupa: 'farma-zvirat' };
+    var ALIAS = { virtualdrive: 'diskforge', chalupa: 'farma-zvirat', 'cloud-klient': 'onedrive-klient' };
     if (parts[0] === 'app' && ALIAS[parts[1]]) { location.replace('#/app/' + ALIAS[parts[1]] + (parts[2] ? '/' + parts[2] : '')); return; }
     if (parts[0] === 'app' && parts[1]) pageApp(parts[1], parts[2]);
     else if (parts[0] === 'o-projektu') pageAbout();

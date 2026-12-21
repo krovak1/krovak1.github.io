@@ -1,4 +1,4 @@
-window.SITE = {"owner": "krovak1", "author": "Marek Chromý", "site_title": "Marek Chromý – aplikace", "contact_email": "marekchromy@seznam.cz", "categories": {"media": "Multimédia", "cloud": "Cloud a synchronizace", "system": "Linux a systém", "work": "Práce a firma", "games": "Hry"}, "donate": {"account": "1945649073/0800", "bank": "Česká spořitelna", "iban": "CZ2408000000001945649073", "bic": "GIBACZPX", "message": "Podpora aplikací", "qr": "assets/qr-platba.svg"}, "generated": "2026-12-21T07:22"};
+window.SITE = {"owner": "krovak1", "author": "Marek Chromý", "site_title": "Marek Chromý – aplikace", "contact_email": "marekchromy@seznam.cz", "categories": {"media": "Multimédia", "cloud": "Cloud a synchronizace", "system": "Linux a systém", "work": "Práce a firma", "games": "Hry"}, "donate": {"account": "1945649073/0800", "bank": "Česká spořitelna", "iban": "CZ2408000000001945649073", "bic": "GIBACZPX", "message": "Podpora aplikací", "qr": "assets/qr-platba.svg"}, "generated": "2026-12-21T07:27"};
 window.APPS = [
  {
   "id": "tvwatch",
@@ -283,9 +283,9 @@ window.APPS = [
   "manual": "manual/stahovac.html"
  },
  {
-  "id": "cloud-klient",
-  "name": "OneDrive a pCloud Klient",
-  "tagline": "Dvě samostatné sync aplikace s moderním GUI, ikonou v liště a pluginem pro Dolphin.",
+  "id": "onedrive-klient",
+  "name": "OneDrive Klient",
+  "tagline": "Synchronizace Microsoft OneDrive pro Linux a Windows – moderní okno, ikona v liště a stav souborů v Dolphinu i Průzkumníku.",
   "category": "cloud",
   "platforms": [
    "linux",
@@ -295,13 +295,14 @@ window.APPS = [
   "repos": [
    {
     "repo": "onedrive-pcloud-klient",
-    "label": "OneDrive Klient + pCloud Klient",
+    "label": "Linux, Windows",
+    "match": "^onedrive-klient",
     "tag": "v4.1.6",
-    "updated": "2026-12-21T07:21:43+01:00"
+    "updated": "2026-12-21T07:27:31+01:00"
    }
   ],
   "features": [
-   "Obousměrná synchronizace bez externího enginu (Microsoft Graph, pCloud API)",
+   "Obousměrná synchronizace bez externího enginu (Microsoft Graph)",
    "Řešení konfliktů – porovnání vedle sebe, sloučení textových verzí",
    "Ochrana proti hromadnému mazání, selektivní synchronizace složek",
    "Paralelní přenosy, omezení rychlosti, rozpoznání přesunů",
@@ -316,14 +317,57 @@ window.APPS = [
   ],
   "pdf": {
    "repo": "onedrive-pcloud-klient",
-   "path": "docs/OneDrive-a-pCloud-Klient-prirucka.pdf"
+   "path": "docs/OneDrive-Klient-prirucka.pdf"
   },
-  "iconPath": "assets/icons/cloud-klient.png",
-  "icon2Path": "assets/icons/cloud-klient-2.png",
-  "pdfPath": "assets/docs/cloud-klient-prirucka.pdf",
+  "iconPath": "assets/icons/onedrive-klient.png",
+  "icon2Path": "",
+  "pdfPath": "assets/docs/onedrive-klient-prirucka.pdf",
   "shots": [],
-  "updated": "2026-12-21T07:21:43+01:00",
-  "manual": "manual/cloud-klient.html"
+  "updated": "2026-12-21T07:27:31+01:00",
+  "manual": "manual/onedrive-klient.html"
+ },
+ {
+  "id": "pcloud-klient",
+  "name": "pCloud Klient",
+  "tagline": "Synchronizace pCloudu pro Linux a Windows – soubory skutečně v počítači, ikona v liště a stav souborů v Dolphinu i Průzkumníku.",
+  "category": "cloud",
+  "platforms": [
+   "linux",
+   "windows"
+  ],
+  "color": "#f59e0b",
+  "repos": [
+   {
+    "repo": "onedrive-pcloud-klient",
+    "label": "Linux, Windows",
+    "match": "^pcloud-klient",
+    "tag": "v4.1.6",
+    "updated": "2026-12-21T07:27:31+01:00"
+   }
+  ],
+  "features": [
+   "Obousměrná synchronizace bez externího enginu (pCloud API), přihlášení i s dvoufázovým ověřením",
+   "Řešení konfliktů – porovnání vedle sebe, sloučení textových verzí",
+   "Ochrana proti hromadnému mazání, selektivní synchronizace složek",
+   "Paralelní přenosy, omezení rychlosti, rozpoznání přesunů",
+   "Overlay ikony stavu a „Sdílený odkaz“ v Dolphinu i Průzkumníku Windows",
+   "Historie s exportem do CSV, logy, tmavý i světlý motiv"
+  ],
+  "tech": [
+   "Python",
+   "PyQt6",
+   "C++ (KDE Frameworks 6)"
+  ],
+  "pdf": {
+   "repo": "onedrive-pcloud-klient",
+   "path": "docs/pCloud-Klient-prirucka.pdf"
+  },
+  "iconPath": "assets/icons/pcloud-klient.png",
+  "icon2Path": "",
+  "pdfPath": "assets/docs/pcloud-klient-prirucka.pdf",
+  "shots": [],
+  "updated": "2026-12-21T07:27:31+01:00",
+  "manual": "manual/pcloud-klient.html"
  },
  {
   "id": "rclone-klient",
