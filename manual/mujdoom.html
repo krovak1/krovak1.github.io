@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Manuál – MUJDOOM: INVAZE · Marek Chromý – aplikace</title>
 <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
-<link rel="stylesheet" href="../assets/style.css?v=20261220180152">
+<link rel="stylesheet" href="../assets/style.css?v=20261221070522">
 <script>try{var t=localStorage.getItem('theme');if(t)document.documentElement.dataset.theme=t;else if(matchMedia('(prefers-color-scheme: light)').matches)document.documentElement.dataset.theme='light'}catch(e){}</script>
 <style>
 .m-wrap{display:grid;grid-template-columns:260px 1fr;gap:36px;max-width:1200px;margin:0 auto;padding:0 clamp(16px,4vw,40px)}
@@ -97,7 +97,7 @@ body{--c:#22c55e}
   <nav class="m-toc" id="toc"><a class="toc-main" href="#g">Návod krok za krokem</a><a class="toc-sub" href="#g-instalace">Instalace</a><a class="toc-sub" href="#g-zacatek-hry">Začátek hry</a><a class="toc-sub" href="#g-ovladani">Ovládání</a><a class="toc-sub" href="#g-ovladani-na-telefonu-android">Ovládání na telefonu (Android)</a><a class="toc-sub" href="#g-mapy">Mapy</a><a class="toc-sub" href="#g-co-vidis-na-obrazovce">Co vidíš na obrazovce</a><a class="toc-sub" href="#g-zbrane">Zbraně</a><a class="toc-sub" href="#g-nepratele">Nepřátelé</a><a class="toc-sub" href="#g-vlny-a-vylepseni">Vlny a vylepšení</a><a class="toc-sub" href="#g-multiplayer-po-mistni-siti">Multiplayer po místní síti</a><a class="toc-sub" href="#g-pauza-a-nastaveni">Pauza a nastavení</a><a class="toc-sub" href="#g-caste-otazky">Časté otázky</a><a class="toc-sub" href="#g-odinstalace">Odinstalace</a><span class="toc-adv">Pro pokročilé</span><a class="toc-sub" href="#s0">README</a></nav>
   <main style="padding:0;max-width:none;min-width:0">
     <div class="m-head"><img src="../assets/icons/mujdoom.png" alt="" onerror="this.remove()"><div><h1>Manuál – MUJDOOM: INVAZE</h1><p>FPS střílečka proti ufounům – tři mapy, multiplayer po síti až pro 8 hráčů. Windows, Linux, Android i prohlížeč.</p></div><a class="btn primary" href="../index.html#/app/mujdoom/stahnout">Stáhnout</a></div>
-    <section class="doc guide" id="g"><div class="doc-head"><h1>Návod krok za krokem</h1><span class="src-link">aktualizováno 20. 12. 2026</span></div><p><strong>FPS střílečka z pohledu první osoby.</strong> Noční park pod obří mateřskou lodí – ufouni se snášejí v paprscích a ty je odrážíš vlnu za vlnou. Mezi vlnami si vybíráš vylepšení, každou 5. vlnu přiletí boss <strong>VLÁDCE</strong>.</p>
+    <section class="doc guide" id="g"><div class="doc-head"><h1>Návod krok za krokem</h1><span class="src-link">aktualizováno 21. 12. 2026</span></div><p><strong>FPS střílečka z pohledu první osoby.</strong> Noční park pod obří mateřskou lodí – ufouni se snášejí v paprscích a ty je odrážíš vlnu za vlnou. Mezi vlnami si vybíráš vylepšení, každou 5. vlnu přiletí boss <strong>VLÁDCE</strong>.</p>
 <p>Hra běží ve <strong>Windows</strong>, v <strong>Linuxu</strong>, na <strong>Androidu</strong> i přímo v prohlížeči. Má <strong>tři mapy</strong> a <strong>multiplayer po místní síti</strong> až pro 8 hráčů (i s boty) – PC, telefon i prohlížeč dohromady.</p>
 <h2 id="g-instalace">Instalace</h2>
 <h3 id="g-kde-aplikaci-stahnout">Kde aplikaci stáhnout</h3>
@@ -584,6 +584,20 @@ Napsáno v JavaScriptu nad <a target="_blank" rel="noopener" href="https://three
 <li>Park: tráva, květiny, štěrkové cestičky, živé ploty, plot kolem parku, lavičky a koše. Poušť: okenice, parapety, nádrže a klimatizace na střechách, kamínky. Základna: hesco valy, stany, maskovací sítě, strážní věže, světlomety.</li>
 <li>Osvětlení z oblohy (odlesky na kovu), světlejší pancíř ufounů.</li>
 </ul>
+<h2 id="s0-novinky-1-8-0">Novinky 1.8.0</h2>
+<ul>
+<li><strong>Ufouni v kresleném stylu</strong> ladí s postavami hráčů: Šedivec (zelený mužíček ve skafandru s tykadly), Lovec (jednooká potvora s ostny), Dron (talíř s ufounem v kopuli), Kolos (tříoký obr v pancíři), Vládce (červeno-zlatý s korunou).</li>
+<li>Postavy už nezapadají do svahů, skal a předmětů (výška země přesně podle terénu, kolize balvanů podle tvaru).</li>
+</ul>
+<h2 id="s0-novinky-1-7-0">Novinky 1.7.0</h2>
+<ul>
+<li><strong>Zóny zásahu:</strong> zásahové zóny hráčů se pohybují s animací (hlava = celá helma, trup, pánev, ruce a nohy). Zásah do končetin dává 75 % poškození (u ufounů 80 %). Ufouni mají férové slabé místo na hlavě, kolos a boss navíc svítící jádro na hrudi, dron kopuli a spodní jádro.</li>
+<li><strong>Skiny zbraní</strong> (Nastavení → SKIN ZBRANÍ): Standard, Poušť, Les, Zima, Tygr, Zlato, UFO.</li>
+<li><strong>Nový granát</strong> (tříštivý, s pojistkou a blikající diodou, která zrychluje před výbuchem) a ruka s granátem při hodu.</li>
+<li><strong>Nové zvuky zbraní:</strong> vrstvené výstřely (prásknutí, úder, mechanika, nábojnice), dozvuk a ozvěna podle mapy (v kaňonu dlouhá ozvěna), tlumené vzdálené výstřely, vlastní zvuky přebíjení pro každou zbraň.</li>
+<li><strong>Mapy:</strong> park – fontány, dětské hřiště, světlušky; poušť – tržní stánky, šňůry s prádlem, poletující prach; základna – heliport s vrtulníkem, otáčející se radar, větrný rukáv, žhavé částice.</li>
+<li>Ufouni se už neobjevují mimo hratelnou oblast (za stěnami kaňonu apod.).</li>
+</ul>
 <h2 id="s0-licence-modelu">Licence modelů</h2>
 <p>Postavy a rekvizity ve složce <code>game/models</code> pochází z <strong>Toon Shooter Game Kit</strong> od <a target="_blank" rel="noopener" href="https://quaternius.com">Quaternius</a> – licence <strong>CC0 1.0</strong> (public domain).</p>
 <h2 id="s0-co-ve-hre-je">Co ve hře je</h2>
@@ -622,8 +636,8 @@ build/           ikony
   </main>
 </div>
 <footer class="footer"><div class="footer-inner"><div>Marek Chromý · 2026</div><a href="../index.html">Všechny aplikace</a></div></footer>
-<script src="../data/apps.js?v=20261220180152"></script>
-<script src="../assets/donate.js?v=20261220180152"></script>
+<script src="../data/apps.js?v=20261221070522"></script>
+<script src="../assets/donate.js?v=20261221070522"></script>
 <script>
 document.querySelectorAll('.doc pre').forEach(function(p){var b=document.createElement('button');b.className='cp';b.textContent='Kopírovat';b.onclick=function(){var t=p.innerText.replace(/Kopírovat$/,'').trim();(navigator.clipboard?navigator.clipboard.writeText(t):Promise.reject()).then(function(){b.textContent='Zkopírováno';setTimeout(function(){b.textContent='Kopírovat'},1500)},function(){})};p.appendChild(b)});
 var links=[].slice.call(document.querySelectorAll('#toc a'));

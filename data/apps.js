@@ -1,4 +1,4 @@
-window.SITE = {"owner": "krovak1", "author": "Marek Chromý", "site_title": "Marek Chromý – aplikace", "contact_email": "marekchromy@seznam.cz", "categories": {"media": "Multimédia", "cloud": "Cloud a synchronizace", "system": "Linux a systém", "work": "Práce a firma", "games": "Hry"}, "donate": {"account": "1945649073/0800", "bank": "Česká spořitelna", "iban": "CZ2408000000001945649073", "bic": "GIBACZPX", "message": "Podpora aplikací", "qr": "assets/qr-platba.svg"}, "generated": "2026-12-20T18:01"};
+window.SITE = {"owner": "krovak1", "author": "Marek Chromý", "site_title": "Marek Chromý – aplikace", "contact_email": "marekchromy@seznam.cz", "categories": {"media": "Multimédia", "cloud": "Cloud a synchronizace", "system": "Linux a systém", "work": "Práce a firma", "games": "Hry"}, "donate": {"account": "1945649073/0800", "bank": "Česká spořitelna", "iban": "CZ2408000000001945649073", "bic": "GIBACZPX", "message": "Podpora aplikací", "qr": "assets/qr-platba.svg"}, "generated": "2026-12-21T07:05"};
 window.APPS = [
  {
   "id": "tvwatch",
@@ -416,39 +416,43 @@ window.APPS = [
   "manual": "manual/netpanel.html"
  },
  {
-  "id": "virtualdrive",
-  "name": "VirtualDrive",
-  "tagline": "Virtuální mechanika pro Linux – připoj ISO jedním kliknutím, bez hesla správce.",
+  "id": "diskforge",
+  "name": "DiskForge",
+  "tagline": "Virtuální mechanika a vypalování disků – připoj ISO, vypal CD/DVD, převeď audio CD a DVD.",
   "category": "system",
   "platforms": [
-   "linux"
+   "linux",
+   "windows"
   ],
   "color": "#06b6d4",
   "repos": [
    {
-    "repo": "virtualdrive",
-    "label": "Linux",
-    "tag": "v1.0.0",
-    "updated": "2026-12-03T13:21:03+01:00"
+    "repo": "diskforge",
+    "label": "Linux, Windows",
+    "tag": "v2.0.1",
+    "updated": "2026-12-20T22:02:06+01:00"
    }
   ],
   "features": [
-   "ISO, IMG, UDF přímo; BIN/CUE, MDF, NRG s automatickým převodem",
-   "Drag & drop, více obrazů najednou",
-   "Ikona v oznamovací oblasti a notifikace",
-   "„Připojit jako virtuální disk“ v Dolphinu",
-   "Bez kernelového modulu – přes udisks2"
+   "Připojení ISO, IMG, BIN/CUE, MDF, NRG bez hesla správce",
+   "Vytvoření obrazu z CD/DVD/BD, kopie disku i s jednou mechanikou",
+   "Vypalování obrazů, datových disků s ověřením bajt po bajtu",
+   "MP3 → Audio CD s CD-Text, Audio CD → MP3 s názvy skladeb",
+   "MP4 → DVD Video, DVD → MP4 (H.265 i na grafické kartě)",
+   "Katalog obrazů, kontrolní součty, mazání RW disků"
   ],
   "tech": [
    "Python",
    "PyQt6",
-   "udisks2"
+   "udisks2",
+   "xorriso",
+   "ffmpeg"
   ],
-  "iconPath": "assets/icons/virtualdrive.svg",
+  "iconPath": "assets/icons/diskforge.svg",
   "icon2Path": "",
   "shots": [],
-  "updated": "2026-12-03T13:21:03+01:00",
-  "manual": "manual/virtualdrive.html"
+  "updated": "2026-12-20T22:02:06+01:00",
+  "manual": "manual/diskforge.html"
  },
  {
   "id": "strazce",
@@ -856,8 +860,8 @@ window.APPS = [
    {
     "repo": "mujdoom",
     "label": "Linux, Windows, Android, prohlížeč",
-    "tag": "v1.6.1",
-    "updated": "2026-12-13T13:46:55+01:00"
+    "tag": "v1.8.0",
+    "updated": "2026-12-21T06:55:16+01:00"
    }
   ],
   "features": [
@@ -895,7 +899,7 @@ window.APPS = [
     "caption": "Zbraně"
    }
   ],
-  "updated": "2026-12-13T13:46:55+01:00",
+  "updated": "2026-12-21T06:55:16+01:00",
   "manual": "manual/mujdoom.html"
  }
 ];

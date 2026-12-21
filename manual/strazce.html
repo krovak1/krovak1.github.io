@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Manuál – Strážce · Marek Chromý – aplikace</title>
 <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
-<link rel="stylesheet" href="../assets/style.css?v=20261220180152">
+<link rel="stylesheet" href="../assets/style.css?v=20261221070522">
 <script>try{var t=localStorage.getItem('theme');if(t)document.documentElement.dataset.theme=t;else if(matchMedia('(prefers-color-scheme: light)').matches)document.documentElement.dataset.theme='light'}catch(e){}</script>
 <style>
 .m-wrap{display:grid;grid-template-columns:260px 1fr;gap:36px;max-width:1200px;margin:0 auto;padding:0 clamp(16px,4vw,40px)}
@@ -97,7 +97,7 @@ body{--c:#0284c7}
   <nav class="m-toc" id="toc"><a class="toc-main" href="#g">Návod krok za krokem</a><a class="toc-sub" href="#g-instalace">Instalace</a><a class="toc-sub" href="#g-prvni-spusteni-pruvodce">První spuštění – průvodce</a><a class="toc-sub" href="#g-jak-vypada-okno">Jak vypadá okno</a><a class="toc-sub" href="#g-prehled-je-vsechno-v-poradku">Přehled – je všechno v pořádku?</a><a class="toc-sub" href="#g-kontrola-pocitace">Kontrola počítače</a><a class="toc-sub" href="#g-kdyz-strazce-najde-hrozbu">Když Strážce najde hrozbu</a><a class="toc-sub" href="#g-firewall-a-sit">Firewall a síť</a><a class="toc-sub" href="#g-soukromi-kamera-a-mikrofon">Soukromí – kamera a mikrofon</a><a class="toc-sub" href="#g-zabezpeceni-skore-a-antispyware">Zabezpečení – skóre a antispyware</a><a class="toc-sub" href="#g-aktualizace">Aktualizace</a><a class="toc-sub" href="#g-ochrana-v-realnem-case">Ochrana v reálném čase</a><a class="toc-sub" href="#g-karantena">Karanténa</a><a class="toc-sub" href="#g-nastroje">Nástroje</a><a class="toc-sub" href="#g-protokoly">Protokoly</a><a class="toc-sub" href="#g-nastaveni">Nastavení</a><a class="toc-sub" href="#g-ikona-v-liste">Ikona v liště</a><a class="toc-sub" href="#g-caste-otazky-a-potize">Časté otázky a potíže</a><a class="toc-sub" href="#g-odinstalace">Odinstalace</a><span class="toc-adv">Pro pokročilé</span><a class="toc-sub" href="#s0">README</a></nav>
   <main style="padding:0;max-width:none;min-width:0">
     <div class="m-head"><img src="../assets/icons/strazce.svg" alt="" onerror="this.remove()"><div><h1>Manuál – Strážce</h1><p>Internet Security pro Linux: antivirus, firewall, bezpečné DNS, hlídání kamery a skóre zabezpečení. Jednoduše jako ESET.</p></div><a class="btn primary" href="../index.html#/app/strazce/stahnout">Stáhnout</a></div>
-    <section class="doc guide" id="g"><div class="doc-head"><h1>Návod krok za krokem</h1><span class="src-link">aktualizováno 20. 12. 2026</span></div><p>Strážce je <strong>Internet Security pro Linux</strong> – antivirus, firewall, bezpečné DNS, hlídání kamery a mikrofonu a kontrola zabezpečení v jednom, s jednoduchým rozhraním ve stylu ESET. Pod kapotou běží osvědčené jádro <strong>ClamAV</strong>, ale nemusíš o něm nic vědět. Všechno důležité se nastaví samo nebo jedním kliknutím, a když je něco špatně, Strážce řekne co a nabídne tlačítko <strong>Opravit</strong>.</p>
+    <section class="doc guide" id="g"><div class="doc-head"><h1>Návod krok za krokem</h1><span class="src-link">aktualizováno 21. 12. 2026</span></div><p>Strážce je <strong>Internet Security pro Linux</strong> – antivirus, firewall, bezpečné DNS, hlídání kamery a mikrofonu a kontrola zabezpečení v jednom, s jednoduchým rozhraním ve stylu ESET. Pod kapotou běží osvědčené jádro <strong>ClamAV</strong>, ale nemusíš o něm nic vědět. Všechno důležité se nastaví samo nebo jedním kliknutím, a když je něco špatně, Strážce řekne co a nabídne tlačítko <strong>Opravit</strong>.</p>
 <div class="admonition tip">
 <p class="admonition-title">Kompletní příručka v PDF</p>
 <p>K verzi 2.0 je i podrobná <strong><a href="../assets/docs/strazce-prirucka.pdf">uživatelská příručka v PDF (43 stran, s obrázky)</a></strong> – hodí se k vytištění. Tento návod je její stručnější verze krok za krokem.</p>
@@ -514,8 +514,8 @@ strazce --update              # update the database
   </main>
 </div>
 <footer class="footer"><div class="footer-inner"><div>Marek Chromý · 2026</div><a href="../index.html">Všechny aplikace</a></div></footer>
-<script src="../data/apps.js?v=20261220180152"></script>
-<script src="../assets/donate.js?v=20261220180152"></script>
+<script src="../data/apps.js?v=20261221070522"></script>
+<script src="../assets/donate.js?v=20261221070522"></script>
 <script>
 document.querySelectorAll('.doc pre').forEach(function(p){var b=document.createElement('button');b.className='cp';b.textContent='Kopírovat';b.onclick=function(){var t=p.innerText.replace(/Kopírovat$/,'').trim();(navigator.clipboard?navigator.clipboard.writeText(t):Promise.reject()).then(function(){b.textContent='Zkopírováno';setTimeout(function(){b.textContent='Kopírovat'},1500)},function(){})};p.appendChild(b)});
 var links=[].slice.call(document.querySelectorAll('#toc a'));

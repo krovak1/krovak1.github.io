@@ -269,6 +269,8 @@
     if (h === 'aplikace' || h === 'stahnout') return;
     var parts = h.split('/');
     $$('.nav a[data-nav]').forEach(function (a) { a.classList.toggle('active', (parts[0] === 'o-projektu') === (a.dataset.nav === 'about')); });
+    var ALIAS = { virtualdrive: 'diskforge', chalupa: 'farma-zvirat' };
+    if (parts[0] === 'app' && ALIAS[parts[1]]) { location.replace('#/app/' + ALIAS[parts[1]] + (parts[2] ? '/' + parts[2] : '')); return; }
     if (parts[0] === 'app' && parts[1]) pageApp(parts[1], parts[2]);
     else if (parts[0] === 'o-projektu') pageAbout();
     else { document.title = (SITE.site_title || 'Aplikace') + ' – Linux, Windows, Android'; pageHome(); }
