@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Manuál – Kinosál · Marek Chromý – aplikace</title>
 <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
-<link rel="stylesheet" href="../assets/style.css?v=20261221071801">
+<link rel="stylesheet" href="../assets/style.css?v=20261221072238">
 <script>try{var t=localStorage.getItem('theme');if(t)document.documentElement.dataset.theme=t;else if(matchMedia('(prefers-color-scheme: light)').matches)document.documentElement.dataset.theme='light'}catch(e){}</script>
 <style>
 .m-wrap{display:grid;grid-template-columns:260px 1fr;gap:36px;max-width:1200px;margin:0 auto;padding:0 clamp(16px,4vw,40px)}
@@ -237,24 +237,19 @@ Seriály/Přátelé/Season 01/Pratele.S01E02.mkv
 <li><strong>Uprostřed</strong> jsou plakáty. Vpravo nahoře přepneš <strong>zobrazení</strong>: <strong>Velké plakáty</strong>, <strong>Malé plakáty</strong>, <strong>Seznam</strong> (s rokem, hodnocením, délkou a žánry) nebo <strong>Kompaktní seznam</strong> (jen text). Volba se pamatuje.</li>
 </ul>
 <h3 id="g-prvni-spusteni">První spuštění</h3>
-<p><strong>Krok 1 – přidat zdroj videí</strong></p>
+<p><strong>Krok 1 – přidat zdroj videí (Najít v síti)</strong></p>
 <ol>
-<li>Spusť Kinosál. Uvidíš <strong>Vítejte v Kinosálu</strong>. Klikni na <strong>＋ Přidat Samba zdroj</strong>.</li>
-<li>Vyber <strong>Samba / Windows sdílení (SMB)</strong> (nebo <strong>Místní nebo připojená složka</strong>, máš-li filmy na disku počítače).</li>
-<li>
-<p>Vyplň:</p>
-<ul>
-<li><strong>Název:</strong> jak chceš zdroj vidět, např. <em>NAS – Filmy</em>,</li>
-<li><strong>Server:</strong> IP adresa nebo jméno NASu (např. <code>192.168.1.10</code>),</li>
-<li><strong>Sdílení:</strong> název sdílené složky na NASu (např. <code>video</code>),</li>
-<li><strong>Složka:</strong> podsložka, např. <code>Filmy</code> (nepovinné),</li>
-<li><strong>Uživatel</strong> a heslo k NASu (prázdné = přihlášení jako host).</li>
-</ul>
-<p>Místo vyplňování můžeš vložit celou cestu, např. <code>\\192.168.1.10\video\Filmy</code> nebo <code>smb://192.168.1.10/video/Filmy</code>.
-4. Klikni na <strong>Otestovat připojení</strong>. Musí se objevit <strong>✓ Připojeno</strong> a výpis složek.
-5. Klikni na <strong>Uložit</strong>. Filmy a seriály můžou být ve stejném zdroji, nebo přidej každý zvlášť.</p>
-</li>
+<li>Spusť Kinosál. Uvidíš <strong>Vítejte v Kinosálu</strong>. Klikni na <strong>🔍 Najít server v síti</strong>.</li>
+<li>Kinosál sám prohledá domácí síť a najde počítače a NAS se sdílenými složkami (Samba / Windows sdílení). Za chvíli uvidíš seznam <strong>Servery v síti</strong>. Server s klíčkem <strong>🔑</strong> už má uložené přihlášení.</li>
+<li>Vyber server a klikni na <strong>Pokračovat</strong>.</li>
+<li><strong>Přihlášení:</strong> vyplň <strong>Uživatel</strong> a <strong>Heslo</strong> k NASu (případně <strong>Doména</strong>), nebo zaškrtni <strong>Přihlásit jako host (bez jména a hesla)</strong>. Nech zaškrtnuté <strong>Uložit přihlašovací údaje pro tento server</strong> – příště se doplní samy, i u dalších zdrojů na tomto serveru. Klikni na <strong>Připojit</strong>.</li>
+<li><strong>Složky na serveru:</strong> zaškrtni jednu nebo <strong>víc složek najednou</strong> – třeba <em>Filmy</em> i <em>Seriály</em>. Šipkou rozbalíš podsložky. Sdílení, které v seznamu není, dopíšeš do pole <strong>Sdílení, které není v seznamu</strong> a klikneš na <strong>Přidat do seznamu</strong>.</li>
+<li>Klikni na <strong>Přidat označené (N)</strong>. Každá označená složka se přidá jako samostatný zdroj (už přidané se přeskočí) a Kinosál knihovnu jednou naskenuje.</li>
 </ol>
+<div class="admonition note">
+<p class="admonition-title">Server se nenašel?</p>
+<p>Některé sítě hledání blokují. Pak klikni na <strong>⚙ Nastavení → Zdroje → ＋ Přidat ručně</strong> a vyplň <strong>Server</strong> (IP adresa nebo jméno NASu, např. <code>192.168.1.10</code>), <strong>Sdílení</strong> (např. <code>video</code>), <strong>Složku</strong> (nepovinné), <strong>Uživatele</strong> a heslo. Místo vyplňování můžeš vložit celou cestu, např. <code>\\192.168.1.10\video\Filmy</code> nebo <code>smb://192.168.1.10/video/Filmy</code>. Když je server uložený z hledání, jméno a heslo se doplní samo. <strong>Otestovat připojení</strong> musí ukázat <strong>✓ Připojeno</strong>, pak <strong>Uložit</strong>. Filmy na disku počítače přidáš volbou <strong>Místní nebo připojená složka</strong>.</p>
+</div>
 <div class="admonition tip">
 <p class="admonition-title">IP adresu NASu nevíš?</p>
 <p>Najdeš ji v aplikaci <a href="netpanel.html">NetPanel</a> na stránce <strong>Zařízení v síti</strong>, nebo v nastavení routeru.</p>
@@ -399,7 +394,7 @@ Seriály/Přátelé/Season 01/Pratele.S01E02.mkv
 <tbody>
 <tr>
 <td><strong>Zdroje</strong></td>
-<td>seznam složek a sdílení, <strong>＋ Přidat</strong>, úprava, odebrání (soubory na serveru zůstanou)</td>
+<td>seznam složek a sdílení, <strong>🔍 Najít v síti</strong>, <strong>＋ Přidat ručně</strong>, <strong>Upravit</strong>, <strong>Odebrat</strong> (soubory na serveru zůstanou)</td>
 </tr>
 <tr>
 <td><strong>Metadata</strong></td>
@@ -574,6 +569,17 @@ Hesla k Sambě jsou v <code>settings.json</code> (práva jen pro vlastníka).</p
 <p>GPL-2.0-or-later. Přibalený <code>vendor/mpv.py</code> (python-mpv) je pod GPLv2+/LGPLv2.1+.
 Data o filmech poskytuje TMDB – tento produkt používá TMDB API, ale není jím podporován ani certifikován.</p></section>
 <section class="doc" id="s1"><div class="doc-head"><h1>Historie změn – desktop</h1><a class="src-link" href="https://github.com/krovak1/kinosal/blob/HEAD/CHANGELOG.md" target="_blank" rel="noopener">kinosal/CHANGELOG.md ↗</a></div><h1 id="s1-zmeny">Změny</h1>
+<h2 id="s1-2-3-0">2.3.0</h2>
+<ul>
+<li><strong>Najít v síti</strong> (jako v Androidu): automatické vyhledání Samba/Windows serverů a NAS v místní síti
+  (porty 445/139, jména přes NetBIOS, DNS a mDNS), případně ruční zadání adresy.</li>
+<li><strong>Uložené přihlašovací údaje</strong> pro každý server – příště se doplní a připojí samo (🔑 v seznamu),
+  doplňují se i v ručním formuláři. Možnost přihlášení jako host.</li>
+<li><strong>Výběr více složek najednou</strong>: strom sdílení a podsložek se zaškrtávátky, „Přidat označené (N)“ –
+  každá složka = samostatný zdroj, už přidané se přeskočí, pak jedno skenování.</li>
+<li>Tlačítko „🔍 Najít v síti“ v Nastavení → Zdroje i na úvodní obrazovce; ruční přidání zůstává.</li>
+<li>Nová závislost: pysmb (výpis sdílení), záloha přes smbclient / net view.</li>
+</ul>
 <h2 id="s1-2-2-0">2.2.0</h2>
 <ul>
 <li><strong>Zobrazení knihovny jako v Androidu</strong>: Velké plakáty, Malé plakáty, <strong>Seznam</strong> (malý plakát, rok, hodnocení,
@@ -762,8 +768,8 @@ serverů požádat o povolení přístupu k <strong>místní síti</strong> (za�
   </main>
 </div>
 <footer class="footer"><div class="footer-inner"><div>Marek Chromý · 2026</div><a href="../index.html">Všechny aplikace</a></div></footer>
-<script src="../data/apps.js?v=20261221071801"></script>
-<script src="../assets/donate.js?v=20261221071801"></script>
+<script src="../data/apps.js?v=20261221072238"></script>
+<script src="../assets/donate.js?v=20261221072238"></script>
 <script>
 document.querySelectorAll('.doc pre').forEach(function(p){var b=document.createElement('button');b.className='cp';b.textContent='Kopírovat';b.onclick=function(){var t=p.innerText.replace(/Kopírovat$/,'').trim();(navigator.clipboard?navigator.clipboard.writeText(t):Promise.reject()).then(function(){b.textContent='Zkopírováno';setTimeout(function(){b.textContent='Kopírovat'},1500)},function(){})};p.appendChild(b)});
 var links=[].slice.call(document.querySelectorAll('#toc a'));
