@@ -1,0 +1,47 @@
+name: Kontrola katalogu
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/catalog.yml','data/**','assets/app.js','index.html','manual/**']
+permissions:
+  contents: read
+jobs:
+  catalog:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Ověřit katalog a načíst stabilní vydání
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          node <<'JS'
+          const fs=require('node:fs');
+          global.window=global;
+          for(const [,path] of fs.readFileSync('index.html','utf8').matchAll(/src="(data\/[^"?]+\.js)/g)) require('./'+path);
+          const repos=new Set(), missing=[];
+          for(const a of APPS){
+            for(const path of [a.manual,a.iconPath,a.icon2Path,...a.shots.map(s=>s.src)])
+              if(path && !fs.existsSync(path)) missing.push(path);
+            for(const r of a.repos) repos.add(r.repo);
+          }
+          console.log(APPS.length, repos.size, missing);
+          (async()=>{
+            const data={};
+            for(const repo of repos){
+              const res=await fetch('https://api.github.com/repos/krovak1/'+encodeURIComponent(repo)+'/releases/latest',{headers:{authorization:'Bearer '+process.env.GH_TOKEN}});
+              if(res.status===404){console.log(repo,'bez vydání');continue;}
+              if(!res.ok) throw Error(repo+' '+res.status);
+              const j=await res.json();
+              console.log(repo,j.tag_name,j.assets.length);
+              data[repo]={tag:j.tag_name,name:j.name,date:j.published_at,url:j.html_url,body:j.body,assets:j.assets.map(a=>({name:a.name,url:a.browser_download_url,size:a.size,n:a.download_count}))};
+            }
+            fs.writeFileSync('catalog.json',JSON.stringify({data,missing,files:fs.readdirSync('manual')}));
+            if(missing.length)process.exitCode=1;
+          })();
+          JS
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: catalog
+          path: catalog.json
