@@ -1,7 +1,7 @@
 window.APPS.push({
  "id": "matematikanek",
  "name": "Matematikánek",
- "tagline": "Matematika pro děti jako hra – 1. až 6. třída, 98 okruhů, učebnice a denní výzva. Bez reklam a internetu.",
+ "tagline": "Matematika pro děti jako hra – 1. až 9. třída, 116 témat, mapa s cestami, dětské profily a trénink slabších míst. Bez reklam a internetu.",
  "category": "games",
  "platforms": [
   "android"
@@ -11,17 +11,17 @@ window.APPS.push({
   {
    "repo": "matematikanek",
    "label": "Android",
-   "tag": "v3.5.2",
-   "updated": "2026-12-21T14:47:12+01:00"
+   "tag": "v4.0.0",
+   "updated": "2026-12-22T10:15:26+01:00"
   }
  ],
  "features": [
-  "6 ročníků (1.–6. třída) a 98 okruhů podle RVP ZV",
-  "Každý okruh má 5 úrovní – až 490 lekcí po 10 příkladech",
-  "Počty, násobilka, zlomky, procenta, geometrie, rovnice i slovní úlohy",
-  "Učebnice o čtyřech stránkách s pravidlem, ukázkou a postupem",
-  "Denní výzva, Mix, série dní, album nálepek a rejstřík učebnic",
-  "Dabing stejný jako v Tiskánku, nastavení za rodičovským zámkem"
+  "1. až 9. třída a 116 témat, každé s pěti úrovněmi",
+  "Nový medvídek, mapa s cestami mezi tématy, medaile a diplomy",
+  "Pro starší žáky přehled témat a číselná klávesnice",
+  "Dětské profily, rodičovský PIN, výsledky po tématech a trénink slabších míst",
+  "Zálohování všech profilů do souboru JSON (Rodiče → Zálohovat všechny profily)",
+  "Český dabing včetně nápovědy, funguje offline a bez reklam"
  ],
  "tech": [
   "Android",
@@ -31,6 +31,6 @@ window.APPS.push({
  "iconPath": "assets/icons/matematikanek.svg",
  "icon2Path": "",
  "shots": [],
- "updated": "2026-12-21T14:47:12+01:00",
+ "updated": "2026-12-22T10:15:26+01:00",
  "manual": "manual/matematikanek.html"
 });
