@@ -21,7 +21,7 @@ jobs:
           for(const [,path] of fs.readFileSync('index.html','utf8').matchAll(/src="(data\/[^"?]+\.js)/g)) require('./'+path);
           const repos=new Set(), missing=[];
           for(const a of APPS){
-            for(const path of [a.manual,a.iconPath,a.icon2Path,...a.shots.map(s=>s.src)])
+            for(const path of [a.manual,a.pdfPath,a.iconPath,a.icon2Path,...a.shots.map(s=>s.src)])
               if(path && !fs.existsSync(path)) missing.push(path);
             for(const r of a.repos) repos.add(r.repo);
           }
@@ -45,3 +45,58 @@ jobs:
         with:
           name: catalog
           path: catalog.json
+  browser:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Ověřit všechny detaily bez živého API na mobilu a desktopu
+        run: |
+          npm install --prefix /tmp/preview playwright-core@1.51.1
+          python3 -m http.server 8111 --bind 127.0.0.1 >/tmp/catalog-server.log 2>&1 &
+          node <<'JS'
+          const {chromium}=require('/tmp/preview/node_modules/playwright-core');
+          const assert=require('node:assert/strict');
+          (async()=>{
+            const b=await chromium.launch({executablePath:'/usr/bin/google-chrome',args:['--no-sandbox']});
+            try{
+              const p=await b.newPage(),errors=[];
+              p.on('pageerror',e=>{errors.push(e.message);console.log(e.message)});
+              await p.route('https://api.github.com/**',r=>r.abort());
+              await p.goto('http://127.0.0.1:8111/');
+              const ids=await p.evaluate(()=>APPS.map(a=>a.id));
+              assert.equal(new Set(ids).size,ids.length);
+              await p.fill('#q','cistic');
+              assert.equal(await p.locator('.card[data-id=cistic]').count(),1);
+              await p.fill('#q','');
+              for(const width of [1280,380]){
+                await p.setViewportSize({width,height:810});
+                await p.evaluate(()=>location.hash='#/');
+                await p.waitForSelector('#cards');
+                assert.equal(await p.locator('.card').count(),ids.length);
+                for(const id of ids){
+                  await p.evaluate(id=>location.hash='#/app/'+id,id);
+                  await p.waitForFunction(id=>document.title.startsWith(APPS.find(a=>a.id===id).name)&&!!document.querySelector('.asset'),id,{timeout:5000});
+                  const sw=await p.evaluate(()=>document.documentElement.scrollWidth);
+                  if(sw>width+1)errors.push(id+' '+width+' overflow '+sw);
+                  assert(await p.evaluate(()=>Array.from(document.querySelectorAll('.asset')).every(a=>a.href.startsWith('https://github.com/krovak1/'))));
+                  if(id==='mujdoom')assert.equal(await p.locator('.asset').count(),8);
+                }
+                console.log(width,ids.length);
+              }
+              console.log(errors);assert.equal(errors.length,0);
+            }finally{await b.close()}
+          })();
+          JS
+  published:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Ověřit publikovanou verzi GitHub Pages
+        run: |
+          for i in {1..15}; do
+            if curl -fsSL --max-time 12 "https://krovak1.github.io/?build=$GITHUB_SHA" | cmp - index.html &&
+               curl -fsSL --max-time 12 "https://krovak1.github.io/data/apps.js?build=$GITHUB_SHA" | cmp - data/apps.js &&
+               curl -fsSL --max-time 12 "https://krovak1.github.io/assets/app.js?build=$GITHUB_SHA" | cmp - assets/app.js; then exit 0; fi
+            sleep 10
+          done
+          exit 1

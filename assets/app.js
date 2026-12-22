@@ -51,20 +51,20 @@
     return '<span class="plats">' + app.platforms.map(function (p) { return '<span class="plat" title="' + PLAT_NAME[p] + '">' + ICONS[p] + PLAT_NAME[p] + '</span>'; }).join('') + '</span>';
   }
 
-  /* ---------- GitHub Releases (živě, s mezipamětí 1 h) ---------- */
-  var relCache = {};
+  /* ---------- GitHub Releases (živě, s mezipamětí 10 minut) ---------- */
+  var relCache = {}, snapshot = window.RELEASES || {};
   function getRelease(repo) {
     if (relCache[repo]) return relCache[repo];
     // mezipaměť platí 10 min a jen pro aktuální sestavení webu (po každém nahrání webu se zahodí)
     var key = 'rel2:' + (SITE.generated || '') + ':' + OWNER + '/' + repo, c = store(key);
     if (c && Date.now() - c.t < 600e3) return (relCache[repo] = Promise.resolve(c.d));
     relCache[repo] = fetch('https://api.github.com/repos/' + OWNER + '/' + repo + '/releases/latest', { headers: { Accept: 'application/vnd.github+json' } })
-      .then(function (r) { if (r.status === 404) return null; if (!r.ok) throw new Error(r.status); return r.json(); })
+      .then(function (r) { if (!r.ok) throw new Error(r.status); return r.json(); })
       .then(function (j) {
         var d = j ? { tag: j.tag_name, name: j.name, date: j.published_at, url: j.html_url, assets: (j.assets || []).map(function (a) { return { name: a.name, url: a.browser_download_url, size: a.size, n: a.download_count }; }) } : null;
         store(key, { t: Date.now(), d: d }); return d;
       })
-      .catch(function () { return c ? c.d : undefined; });
+      .catch(function () { return (c && c.d) || snapshot[repo]; });
     return relCache[repo];
   }
 
@@ -74,6 +74,8 @@
   function classify(name) {
     var n = name.toLowerCase();
     if (/\.(sha256|sha512|md5|sig|asc|blockmap|yml|yaml|json)$/.test(n) || /checksums?/.test(n)) return null;
+    if (/^mujdoom-web-.*\.zip$/.test(n)) return { plat: 'web', label: 'Hra pro prohlížeč (ZIP)', rank: 1 };
+    if (/^sha256sums/i.test(n)) return { plat: 'source', label: 'Kontrolní součty SHA-256', rank: 10 };
     if (/\.apk$/.test(n)) return { plat: 'android', label: 'APK pro Android', rank: 1 };
     if (/\.(exe|msi)$/.test(n)) return /setup|install|instal/.test(n) ? { plat: 'windows', label: 'Instalátor pro Windows', rank: 1 } : { plat: 'windows', label: 'Portable EXE (bez instalace)', rank: 2 };
     if (/\.zip$/.test(n) && /win|portable|x64/.test(n)) return { plat: 'windows', label: 'Portable ZIP (bez instalace)', rank: 3 };
@@ -88,7 +90,7 @@
     return { plat: 'source', label: 'Další soubor', rank: 9 };
   }
   var MY_DISTRO = /Ubuntu|Debian|Mint/i.test(navigator.userAgent) ? 'deb' : '';
-  var GROUPS = [['windows', 'Windows'], ['linux', 'Linux'], ['android', 'Android'], ['source', 'Ostatní']];
+  var GROUPS = [['windows', 'Windows'], ['linux', 'Linux'], ['android', 'Android'], ['web', 'Prohlížeč'], ['source', 'Ostatní']];
 
   function renderAssets(rel, repo, color) {
     var releasesUrl = 'https://github.com/' + OWNER + '/' + repo.repo + '/releases';
@@ -123,12 +125,15 @@
   }
 
   /* ---------- seznam aplikací ---------- */
+  function normalizeQuery(value) {
+    return value.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase();
+  }
   function matches(a) {
     if (state.cat !== 'all' && a.category !== state.cat) return false;
     if (state.plat !== 'all' && a.platforms.indexOf(state.plat) < 0) return false;
     if (state.q) {
-      var hay = (a.name + ' ' + a.tagline + ' ' + a.features.join(' ') + ' ' + a.tech.join(' ') + ' ' + (SITE.categories[a.category] || '')).toLowerCase();
-      return state.q.toLowerCase().split(/\s+/).every(function (w) { return hay.indexOf(w) >= 0; });
+      var hay = normalizeQuery(a.name + ' ' + a.tagline + ' ' + a.features.join(' ') + ' ' + a.tech.join(' ') + ' ' + (SITE.categories[a.category] || ''));
+      return normalizeQuery(state.q).split(/\s+/).every(function (w) { return hay.indexOf(w) >= 0; });
     }
     return true;
   }
@@ -162,20 +167,26 @@
   function pageHome() {
     var cats = Object.keys(SITE.categories);
     var platCount = {}; APPS.forEach(function (a) { a.platforms.forEach(function (p) { platCount[p] = 1; }); });
-    var last = APPS.map(function (a) { return a.updated; }).filter(Boolean).sort().pop();
+    var latest = APPS.slice().sort(function(a,b){return Date.parse(b.updated)-Date.parse(a.updated);});
+    var last = latest[0] && latest[0].updated;
+    var repoCount = new Set(APPS.flatMap(function(a){return a.repos.map(function(r){return r.repo;});})).size;
     view.innerHTML =
       '<section class="hero fade-in">' +
       '<span class="pill"><span class="dot"></span>Open source · zdarma · česky</span>' +
       '<h1>Aplikace pro <span class="grad">Linux, Windows a Android</span></h1>' +
-      '<p class="lead">Přehrávač IPTV, domácí kino z NASu, převodník médií, tisk fotek, synchronizace cloudů, vlastní obchod s aplikacemi, nástroje pro síť, Windows hry na Linuxu i vlastní hry. Všechno od jednoho autora, bez reklam a sledování.</p>' +
+      '<p class="lead">Od hudebního přehrávače LinAmp přes správu cloudu a domácí kino až po hry a výuku čtení a matematiky. Vyber si aplikaci, prohlédni si návod a stáhni balíček pro svůj systém.</p>' +
       '<div class="hero-cta"><a class="btn primary" href="#aplikace">' + ICONS.box + 'Prohlédnout aplikace</a><a class="btn" href="https://github.com/' + OWNER + '" target="_blank" rel="noopener">' + ICONS.gh + 'GitHub</a></div>' +
       '<div class="stats">' +
       '<div class="stat"><b>' + APPS.length + '</b><span>aplikací</span></div>' +
       '<div class="stat"><b>' + Object.keys(platCount).length + '</b><span>platformy</span></div>' +
-      '<div class="stat"><b>' + APPS.reduce(function (s, a) { return s + a.repos.length; }, 0) + '</b><span>repozitářů</span></div>' +
+      '<div class="stat"><b>' + repoCount + '</b><span>repozitářů</span></div>' +
       '<div class="stat"><b>' + (last ? new Date(last).toLocaleDateString('cs-CZ', { day: 'numeric', month: 'numeric' }) : '–') + '</b><span>poslední změna</span></div>' +
       '</div></section>' +
-      '<div class="toolbar" id="aplikace">' +
+      '<section class="recent"><h2>Nejnovější vydání</h2><div>' + latest.slice(0,4).map(function(a){
+        var r=a.repos.find(function(r){return r.updated===a.updated;}) || a.repos[0];
+        return '<a href="#/app/'+a.id+'" style="--c:'+a.color+'">'+iconHTML(a)+'<span><b>'+esc(a.name)+'</b><small>'+esc(r.tag)+' · '+esc(fmtDate(r.updated))+'</small></span></a>';
+      }).join('')+'</div></section>' +
+      '<div class="toolbar"  id="aplikace">' +
       '<label class="search">' + ICONS.search + '<input id="q" type="search" placeholder="Hledat aplikaci, funkci, technologii…" value="' + esc(state.q) + '" autocomplete="off"><kbd>/</kbd></label>' +
       '<div class="chips"><button class="chip" data-cat="all">Vše</button>' + cats.map(function (c) { return '<button class="chip" data-cat="' + c + '">' + esc(SITE.categories[c]) + '</button>'; }).join('') +
       '<span class="chip-sep"></span>' + ['linux', 'windows', 'android'].map(function (p) { return '<button class="chip" data-plat="' + p + '">' + ICONS[p] + ' ' + PLAT_NAME[p] + '</button>'; }).join('') + '</div></div>' +
@@ -212,11 +223,7 @@
       '<section class="panel fade-in" style="--c:' + a.color + '"><h2>Co umí</h2><ul class="feat">' + a.features.map(function (f) { return '<li>' + esc(f) + '</li>'; }).join('') + '</ul></section>' +
       (a.shots && a.shots.length ? '<section class="panel fade-in"><h2>Snímky obrazovky</h2><div class="shots">' + a.shots.map(function (s) { return '<figure data-full="' + esc(s.src) + '"><img src="' + esc(s.src) + '" alt="' + esc(s.caption) + '" loading="lazy"><figcaption>' + esc(s.caption) + '</figcaption></figure>'; }).join('') + '</div></section>' : '') +
       '<section class="panel fade-in" id="stahnout" style="--c:' + a.color + '"><h2>' + ICONS.down + 'Stažení</h2>' +
-      (a.platforms.indexOf('windows') >= 0 ? '<div class="av-note"><b>⚠ Windows: antivirus může hlásit falešný poplach</b>' +
-        '<span>Aplikace nemá placený podpisový certifikát a je nová, proto ji Windows Defender nebo jiný antivirus může zablokovat či označit jako hrozbu. ' +
-        'Je bezpečná: celý kód je veřejný na GitHubu a instalátor sestavuje automaticky GitHub přímo z tohoto kódu. ' +
-        'Stačí kliknout na <b>Další informace → Přesto spustit</b>, případně soubor obnovit z karantény.</span>' +
-        (a.manual ? '<a href="' + a.manual + '#g-antivirus">Proč se to děje a jak to vyřešit →</a>' : '') + '</div>' : '') +
+      (a.platforms.indexOf('windows') >= 0 ? '<div class="av-note"><b>Instalace ve Windows</b><span>Pokud Windows zobrazí varování, před spuštěním ověř původ souboru a případný kontrolní součet na stránce vydání.</span></div>' : '') +
       a.repos.map(function (r) { return '<div class="dl-repo" data-repo="' + r.repo + '"><div class="dl-head"><b>' + esc(r.label) + '</b><span class="ver" data-v>' + esc(r.tag || '') + '</span></div><div class="dl-body"><div class="loading"><span class="spin"></span>Načítám soubory z GitHubu…</div></div></div>'; }).join('') +
       '</section></div>' +
       '<aside>' +
@@ -260,14 +267,15 @@
       '<b>Android:</b> stáhni APK, otevři ho a povol instalaci z neznámých zdrojů.</p>' +
       '<h2>Licence a zdrojové kódy</h2><p>Všechny aplikace jsou na <a style="text-decoration:underline" href="https://github.com/' + OWNER + '" target="_blank" rel="noopener">GitHubu</a>. Chyby a nápady pište do Issues u konkrétního repozitáře' +
       (SITE.contact_email ? ', nebo e-mailem na <a style="text-decoration:underline" href="mailto:' + esc(SITE.contact_email) + '">' + esc(SITE.contact_email) + '</a>' : '') + '.</p>' +
-      '<p class="muted">Seznam souborů ke stažení se načítá živě z GitHub Releases, takže web je vždy aktuální.</p></article>';
+      '<p class="muted">Soubory ke stažení pocházejí ze stabilních vydání na GitHubu. Pokud se GitHub API neozve, zobrazí se poslední uložený seznam.</p></article>';
     window.scrollTo(0, 0);
   }
 
   /* ---------- router ---------- */
   function route() {
     var h = location.hash.replace(/^#\/?/, '');
-    if (h === 'aplikace' || h === 'stahnout') return;
+    if(h==='aplikace'){pageHome();$('#aplikace').scrollIntoView();return;}
+    if(h==='stahnout' && $('#stahnout')) return;
     var parts = h.split('/');
     $$('.nav a[data-nav]').forEach(function (a) { a.classList.toggle('active', (parts[0] === 'o-projektu') === (a.dataset.nav === 'about')); });
     var ALIAS = { virtualdrive: 'diskforge', chalupa: 'farma-zvirat', 'cloud-klient': 'onedrive-klient' };
