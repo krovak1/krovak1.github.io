@@ -1,4 +1,4 @@
-window.SITE = {"owner": "krovak1", "author": "Marek Chromý", "site_title": "Marek Chromý – aplikace", "contact_email": "marekchromy@seznam.cz", "categories": {"media": "Multimédia", "cloud": "Cloud a synchronizace", "system": "Linux a systém", "work": "Práce a firma", "games": "Hry"}, "donate": {"account": "1945649073/0800", "bank": "Česká spořitelna", "iban": "CZ2408000000001945649073", "bic": "GIBACZPX", "message": "Podpora aplikací", "qr": "assets/qr-platba.svg"}, "generated": "2026-12-21T07:27"};
+window.SITE = {"owner":"krovak1","author":"Marek Chromý","site_title":"Marek Chromý – aplikace","contact_email":"marekchromy@seznam.cz","categories":{"media":"Multimédia","cloud":"Cloud a synchronizace","system":"Linux a systém","work":"Práce a firma","games":"Hry"},"donate":{"account":"1945649073/0800","bank":"Česká spořitelna","iban":"CZ2408000000001945649073","bic":"GIBACZPX","message":"Podpora aplikací","qr":"assets/qr-platba.svg"},"generated":"2026-12-22T09:15"};
 window.APPS = [
  {
   "id": "tvwatch",
@@ -53,6 +53,40 @@ window.APPS = [
   "manual": "manual/tvwatch.html"
  },
  {
+  "id": "linamp",
+  "name": "LinAmp",
+  "tagline": "Připravovaný open-source hudební přehrávač založený na Qmmp, inspirovaný klasickým Winampem.",
+  "category": "media",
+  "platforms": [
+   "linux",
+   "windows"
+  ],
+  "color": "#64748b",
+  "repos": [
+   {
+    "repo": "LinAmp",
+    "label": "Linux, Windows – ve vývoji",
+    "tag": "",
+    "updated": "2026-12-22T08:04:31Z"
+   }
+  ],
+  "features": [
+   "Projekt ve vývoji – první veřejné vydání zatím není k dispozici",
+   "Cílem je klasické rozhraní ve stylu Winampu s podporou vysokého DPI",
+   "Plánovaná hudební knihovna SQLite a integrace Last.fm",
+   "Připravované instalační balíčky pro Linux a Windows"
+  ],
+  "tech": [
+   "C++",
+   "Qt 6",
+   "Qmmp"
+  ],
+  "iconPath": "",
+  "icon2Path": "",
+  "shots": [],
+  "updated": "2026-12-22T08:04:31Z"
+ },
+ {
   "id": "kinosal",
   "name": "Kinosál",
   "tagline": "Domácí kino ve stylu Infuse – filmy a seriály z NASu s plakáty, popisy a herci. PC i Android.",
@@ -67,14 +101,14 @@ window.APPS = [
    {
     "repo": "kinosal",
     "label": "Desktop (Linux, Windows)",
-    "tag": "v2.3.0",
-    "updated": "2026-12-21T07:21:27+01:00"
+    "tag": "v2.4.1",
+    "updated": "2026-12-21T07:37:35Z"
    },
    {
     "repo": "kinosal-android",
     "label": "Android, Android TV",
-    "tag": "v2.1.0",
-    "updated": "2026-12-19T17:40:55+01:00"
+    "tag": "v2.3.0",
+    "updated": "2026-12-21T08:19:20Z"
    }
   ],
   "features": [
@@ -105,7 +139,7 @@ window.APPS = [
   "icon2Path": "",
   "pdfPath": "assets/docs/kinosal-prirucka.pdf",
   "shots": [],
-  "updated": "2026-12-21T07:21:27+01:00",
+  "updated": "2026-12-21T08:19:20Z",
   "manual": "manual/kinosal.html"
  },
  {
@@ -523,8 +557,8 @@ window.APPS = [
    {
     "repo": "diskforge",
     "label": "Linux, Windows",
-    "tag": "v2.0.1",
-    "updated": "2026-12-21T07:21:57+01:00"
+    "tag": "v2.3.0",
+    "updated": "2026-12-22T06:01:52Z"
    }
   ],
   "features": [
@@ -550,7 +584,7 @@ window.APPS = [
   "icon2Path": "",
   "pdfPath": "assets/docs/diskforge-prirucka.pdf",
   "shots": [],
-  "updated": "2026-12-21T07:21:57+01:00",
+  "updated": "2026-12-22T06:01:52Z",
   "manual": "manual/diskforge.html"
  },
  {
@@ -864,8 +898,8 @@ window.APPS = [
    {
     "repo": "tiskanek",
     "label": "Android",
-    "tag": "v1.4.0",
-    "updated": "2026-12-21T07:22:10+01:00"
+    "tag": "v1.6.1",
+    "updated": "2026-12-22T08:03:19Z"
    }
   ],
   "features": [
@@ -874,7 +908,8 @@ window.APPS = [
    "Slabikář – 30 lekcí, čtení po slabikách s obloučky",
    "Čtu si – slova, první věty, 12 příběhů a 12 pohádek",
    "Počítám – čísla do 10, sčítání, odčítání, tvary",
-   "Hry, až 6 dětí, přehled postupu a připnutí obrazovky"
+   "Hry, až 6 dětí, přehled postupu a připnutí obrazovky",
+   "Kompletní český dabing hlasem Vlasta (verze 1.6.1)"
   ],
   "tech": [
    "Android",
@@ -888,7 +923,7 @@ window.APPS = [
   "icon2Path": "",
   "pdfPath": "assets/docs/tiskanek-prirucka.pdf",
   "shots": [],
-  "updated": "2026-12-21T07:22:10+01:00",
+  "updated": "2026-12-22T08:03:19Z",
   "manual": "manual/tiskanek.html"
  },
  {
