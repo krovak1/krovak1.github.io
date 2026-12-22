@@ -28,6 +28,7 @@ window.APPS.push({
   "HTML5",
   "JavaScript"
  ],
+ "pdfPath": "assets/docs/matematikanek-prirucka.pdf",
  "iconPath": "assets/icons/matematikanek.svg",
  "icon2Path": "",
  "shots": [],
