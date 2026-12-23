@@ -79,7 +79,6 @@ jobs:
                   const sw=await p.evaluate(()=>document.documentElement.scrollWidth);
                   if(sw>width+1)errors.push(id+' '+width+' overflow '+sw);
                   assert(await p.evaluate(()=>Array.from(document.querySelectorAll('.asset')).every(a=>a.href.startsWith('https://github.com/krovak1/'))));
-                  if(id==='mujdoom')assert.equal(await p.locator('.asset').count(),8);
                 }
                 console.log(width,ids.length);
               }

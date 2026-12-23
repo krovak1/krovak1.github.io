@@ -174,7 +174,7 @@
       '<section class="hero fade-in">' +
       '<span class="pill"><span class="dot"></span>Open source · zdarma · česky</span>' +
       '<h1>Aplikace pro <span class="grad">Linux, Windows a Android</span></h1>' +
-      '<p class="lead">Od hudebního přehrávače LinAmp přes správu cloudu a domácí kino až po hry a výuku čtení a matematiky. Vyber si aplikaci, prohlédni si návod a stáhni balíček pro svůj systém.</p>' +
+      '<p class="lead">Hudební přehrávače, IPTV, domácí kino z NASu, převodník médií, synchronizace cloudů, antivirus, nástroje pro síť a disky, aplikace do práce, výuka čtení a matematiky i vlastní hry. Všechno od jednoho autora, zdarma, bez reklam a sledování.</p>' +
       '<div class="hero-cta"><a class="btn primary" href="#aplikace">' + ICONS.box + 'Prohlédnout aplikace</a><a class="btn" href="https://github.com/' + OWNER + '" target="_blank" rel="noopener">' + ICONS.gh + 'GitHub</a></div>' +
       '<div class="stats">' +
       '<div class="stat"><b>' + APPS.length + '</b><span>aplikací</span></div>' +
@@ -186,7 +186,7 @@
         var r=a.repos.find(function(r){return r.updated===a.updated;}) || a.repos[0];
         return '<a href="#/app/'+a.id+'" style="--c:'+a.color+'">'+iconHTML(a)+'<span><b>'+esc(a.name)+'</b><small>'+esc(r.tag)+' · '+esc(fmtDate(r.updated))+'</small></span></a>';
       }).join('')+'</div></section>' +
-      '<div class="toolbar"  id="aplikace">' +
+      '<div class="toolbar" id="aplikace">' +
       '<label class="search">' + ICONS.search + '<input id="q" type="search" placeholder="Hledat aplikaci, funkci, technologii…" value="' + esc(state.q) + '" autocomplete="off"><kbd>/</kbd></label>' +
       '<div class="chips"><button class="chip" data-cat="all">Vše</button>' + cats.map(function (c) { return '<button class="chip" data-cat="' + c + '">' + esc(SITE.categories[c]) + '</button>'; }).join('') +
       '<span class="chip-sep"></span>' + ['linux', 'windows', 'android'].map(function (p) { return '<button class="chip" data-plat="' + p + '">' + ICONS[p] + ' ' + PLAT_NAME[p] + '</button>'; }).join('') + '</div></div>' +
@@ -223,7 +223,11 @@
       '<section class="panel fade-in" style="--c:' + a.color + '"><h2>Co umí</h2><ul class="feat">' + a.features.map(function (f) { return '<li>' + esc(f) + '</li>'; }).join('') + '</ul></section>' +
       (a.shots && a.shots.length ? '<section class="panel fade-in"><h2>Snímky obrazovky</h2><div class="shots">' + a.shots.map(function (s) { return '<figure data-full="' + esc(s.src) + '"><img src="' + esc(s.src) + '" alt="' + esc(s.caption) + '" loading="lazy"><figcaption>' + esc(s.caption) + '</figcaption></figure>'; }).join('') + '</div></section>' : '') +
       '<section class="panel fade-in" id="stahnout" style="--c:' + a.color + '"><h2>' + ICONS.down + 'Stažení</h2>' +
-      (a.platforms.indexOf('windows') >= 0 ? '<div class="av-note"><b>Instalace ve Windows</b><span>Pokud Windows zobrazí varování, před spuštěním ověř původ souboru a případný kontrolní součet na stránce vydání.</span></div>' : '') +
+      (a.platforms.indexOf('windows') >= 0 ? '<div class="av-note"><b>⚠ Windows: antivirus může hlásit falešný poplach</b>' +
+        '<span>Aplikace nemá placený podpisový certifikát a je nová, proto ji Windows Defender nebo jiný antivirus může zablokovat či označit jako hrozbu. ' +
+        'Je bezpečná: celý kód je veřejný na GitHubu a instalátor sestavuje automaticky GitHub přímo z tohoto kódu. ' +
+        'Stačí kliknout na <b>Další informace → Přesto spustit</b>, případně soubor obnovit z karantény.</span>' +
+        (a.manual ? '<a href="' + a.manual + '#g-antivirus">Proč se to děje a jak to vyřešit →</a>' : '') + '</div>' : '') +
       a.repos.map(function (r) { return '<div class="dl-repo" data-repo="' + r.repo + '"><div class="dl-head"><b>' + esc(r.label) + '</b><span class="ver" data-v>' + esc(r.tag || '') + '</span></div><div class="dl-body"><div class="loading"><span class="spin"></span>Načítám soubory z GitHubu…</div></div></div>'; }).join('') +
       '</section></div>' +
       '<aside>' +
