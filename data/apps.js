@@ -580,8 +580,8 @@ window.APPS = [
       {
         "repo": "diskforge",
         "label": "Linux, Windows",
-        "tag": "v2.3.0",
-        "updated": "2026-12-22T06:01:52Z"
+        "tag": "v2.3.4",
+        "updated": "2026-12-23T10:21:58Z"
       }
     ],
     "features": [
@@ -589,7 +589,7 @@ window.APPS = [
       "Vytvoření obrazu z CD/DVD/BD, kopie disku i s jednou mechanikou",
       "Vypalování obrazů, datových disků s ověřením bajt po bajtu",
       "MP3 → Audio CD s CD-Text, Audio CD → MP3 s názvy skladeb",
-      "MP4 → DVD Video, DVD → MP4 (H.265 i na grafické kartě)",
+      "MP4 → DVD Video, převod DVD do videa pomocí H.264 nebo Xvid; problematický H.265 byl odstraněn",
       "Katalog obrazů, kontrolní součty, mazání RW disků"
     ],
     "tech": [
@@ -607,7 +607,7 @@ window.APPS = [
     "icon2Path": "",
     "pdfPath": "assets/docs/diskforge-prirucka.pdf",
     "shots": [],
-    "updated": "2026-12-22T06:01:52Z",
+    "updated": "2026-12-23T10:21:58Z",
     "manual": "manual/diskforge.html"
   },
   {
