@@ -1026,7 +1026,7 @@ window.APPS = [
   {
     "id": "mujdoom",
     "name": "MUJDOOM: INVAZE",
-    "tagline": "Braň Zemi v arénách nebo se v multiplayeru přidej k Ufounům. Novinkou ve vývoji je obchodní dům ORBIT. Hraj na PC, Androidu i v prohlížeči.",
+    "tagline": "Verze 3.0 přináší realistické textury, horská panoramata, moderní HUD a čtyři mapy včetně obchodního domu ORBIT. Hraj na PC, Androidu i v prohlížeči.",
     "category": "games",
     "platforms": [
       "linux",
@@ -1038,14 +1038,15 @@ window.APPS = [
       {
         "repo": "mujdoom",
         "label": "Linux, Windows, Android, prohlížeč",
-        "tag": "v2.0.0",
+        "tag": "v3.0.0",
         "updated": "2026-12-22T21:33:47Z"
       }
     ],
     "features": [
-      "Výběr postavy: Voják, Žoldák, Chemik a Ufoun. Nová hlavní nabídka se skupinovou fotografií v řadě 2.1",
+      "Moderní HUD: zdraví, vesta, munice, radar a dotyková tlačítka",
+      "Realistické textury a modely, skalnaté hřebeny a obloha z Poly Haven; nastavitelné i na Androidu",
       "České hlášky, nahrávky střelby a výbuchu granátu",
-      "Noční park, pouštní město a základna s leteckým úderem; nová čtvrtá mapa ORBIT v řadě 2.1",
+      "Čtyři mapy: noční park, pouštní město, základna a obchodní dům ORBIT",
       "Multiplayer po LAN až pro 8 hráčů – deathmatch, týmy i kooperace",
       "Boti do multiplayeru, PC, telefon i prohlížeč dohromady",
       "5 druhů ufounů a boss VLÁDCE každou 5. vlnu",
