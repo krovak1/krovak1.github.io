@@ -93,8 +93,8 @@ window.APPS = [
     ],
     "features": [
       "Česká a chorvatská internetová rádia",
-      "Hudební knihovna, chytré playlisty a obaly alb",
-      "Motivy Midnight a Mušle i klasické skiny",
+      "Hudební knihovna, chytré playlisty a obaly alb; v řadě 2.0 hledání Ctrl+F a integrace s Dolphinem",
+      "Motivy Midnight a Mušle i klasické skiny; řada 2.0 přináší přepracované palety a klasický skin Mušle",
       "Spektrální analyzátor a podpora Last.fm",
       "Ruční kontrola aktualizací"
     ],
@@ -1026,7 +1026,7 @@ window.APPS = [
   {
     "id": "mujdoom",
     "name": "MUJDOOM: INVAZE",
-    "tagline": "Braň Zemi ve třech arénách nebo se v multiplayeru přidej k Ufounům. Hraj na PC, Androidu i v prohlížeči.",
+    "tagline": "Braň Zemi v arénách nebo se v multiplayeru přidej k Ufounům. Novinkou ve vývoji je obchodní dům ORBIT. Hraj na PC, Androidu i v prohlížeči.",
     "category": "games",
     "platforms": [
       "linux",
@@ -1043,9 +1043,9 @@ window.APPS = [
       }
     ],
     "features": [
-      "Živá 3D postava v hangáru. Na výběr je Voják, Žoldák, Chemik a Ufoun",
+      "Výběr postavy: Voják, Žoldák, Chemik a Ufoun. Nová hlavní nabídka se skupinovou fotografií v řadě 2.1",
       "České hlášky, nahrávky střelby a výbuchu granátu",
-      "3 mapy: noční park, pouštní město a základna s leteckým úderem",
+      "Noční park, pouštní město a základna s leteckým úderem; nová čtvrtá mapa ORBIT v řadě 2.1",
       "Multiplayer po LAN až pro 8 hráčů – deathmatch, týmy i kooperace",
       "Boti do multiplayeru, PC, telefon i prohlížeč dohromady",
       "5 druhů ufounů a boss VLÁDCE každou 5. vlnu",
