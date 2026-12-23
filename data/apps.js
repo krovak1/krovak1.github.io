@@ -1,4 +1,4 @@
-window.SITE = {"owner": "krovak1", "author": "Marek Chromý", "site_title": "Marek Chromý – aplikace", "contact_email": "marekchromy@seznam.cz", "categories": {"media": "Multimédia", "cloud": "Cloud a synchronizace", "system": "Linux a systém", "work": "Práce a firma", "games": "Hry"}, "donate": {"account": "1945649073/0800", "bank": "Česká spořitelna", "iban": "CZ2408000000001945649073", "bic": "GIBACZPX", "message": "Podpora aplikací", "qr": "assets/qr-platba.svg"}, "generated": "2026-12-23T21:27"};
+window.SITE = {"owner": "krovak1", "author": "Marek Chromý", "site_title": "Marek Chromý – aplikace", "contact_email": "marekchromy@seznam.cz", "categories": {"media": "Multimédia", "cloud": "Cloud a synchronizace", "system": "Linux a systém", "work": "Práce a firma", "games": "Hry"}, "donate": {"account": "1945649073/0800", "bank": "Česká spořitelna", "iban": "CZ2408000000001945649073", "bic": "GIBACZPX", "message": "Podpora aplikací", "qr": "assets/qr-platba.svg"}, "generated": "2026-12-23T22:04"};
 window.APPS = [
  {
   "id": "audioforge",
@@ -637,8 +637,8 @@ window.APPS = [
    {
     "repo": "diskforge",
     "label": "Linux, Windows",
-    "tag": "v2.3.4",
-    "updated": "2026-12-23T21:27:16+01:00"
+    "tag": "v2.3.5",
+    "updated": "2026-12-23T22:04:36+01:00"
    }
   ],
   "features": [
@@ -664,7 +664,7 @@ window.APPS = [
   "icon2Path": "",
   "pdfPath": "assets/docs/diskforge-prirucka.pdf",
   "shots": [],
-  "updated": "2026-12-23T21:27:16+01:00",
+  "updated": "2026-12-23T22:04:36+01:00",
   "manual": "manual/diskforge.html"
  },
  {

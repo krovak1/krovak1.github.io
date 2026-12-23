@@ -141,40 +141,40 @@ window.RELEASES = {
   ]
  },
  "diskforge": {
-  "tag": "v2.3.4",
-  "name": "DiskForge 2.3.4",
-  "date": "2026-12-23T10:33:46Z",
-  "url": "https://github.com/krovak1/diskforge/releases/tag/v2.3.4",
+  "tag": "v2.3.5",
+  "name": "DiskForge 2.3.5",
+  "date": "2026-12-23T21:04:04Z",
+  "url": "https://github.com/krovak1/diskforge/releases/tag/v2.3.5",
   "assets": [
    {
-    "name": "diskforge-2.3.4-1-any.pkg.tar.zst",
-    "url": "https://github.com/krovak1/diskforge/releases/download/v2.3.4/diskforge-2.3.4-1-any.pkg.tar.zst",
-    "size": 115020,
-    "n": 1
+    "name": "diskforge-2.3.5-1-any.pkg.tar.zst",
+    "url": "https://github.com/krovak1/diskforge/releases/download/v2.3.5/diskforge-2.3.5-1-any.pkg.tar.zst",
+    "size": 115367,
+    "n": 0
    },
    {
-    "name": "diskforge-2.3.4-1.noarch.rpm",
-    "url": "https://github.com/krovak1/diskforge/releases/download/v2.3.4/diskforge-2.3.4-1.noarch.rpm",
-    "size": 104451,
-    "n": 2
+    "name": "diskforge-2.3.5-1.noarch.rpm",
+    "url": "https://github.com/krovak1/diskforge/releases/download/v2.3.5/diskforge-2.3.5-1.noarch.rpm",
+    "size": 104782,
+    "n": 0
    },
    {
-    "name": "DiskForge-2.3.4-setup.exe",
-    "url": "https://github.com/krovak1/diskforge/releases/download/v2.3.4/DiskForge-2.3.4-setup.exe",
-    "size": 126961128,
-    "n": 1
+    "name": "DiskForge-2.3.5-setup.exe",
+    "url": "https://github.com/krovak1/diskforge/releases/download/v2.3.5/DiskForge-2.3.5-setup.exe",
+    "size": 126965406,
+    "n": 0
    },
    {
-    "name": "diskforge-2.3.4.tar.gz",
-    "url": "https://github.com/krovak1/diskforge/releases/download/v2.3.4/diskforge-2.3.4.tar.gz",
-    "size": 138478,
-    "n": 1
+    "name": "diskforge-2.3.5.tar.gz",
+    "url": "https://github.com/krovak1/diskforge/releases/download/v2.3.5/diskforge-2.3.5.tar.gz",
+    "size": 137286,
+    "n": 0
    },
    {
-    "name": "diskforge_2.3.4_all.deb",
-    "url": "https://github.com/krovak1/diskforge/releases/download/v2.3.4/diskforge_2.3.4_all.deb",
-    "size": 103678,
-    "n": 1
+    "name": "diskforge_2.3.5_all.deb",
+    "url": "https://github.com/krovak1/diskforge/releases/download/v2.3.5/diskforge_2.3.5_all.deb",
+    "size": 104006,
+    "n": 0
    }
   ]
  },
