@@ -1,4 +1,4 @@
-window.SITE = {"owner": "krovak1", "author": "Marek Chromý", "site_title": "Marek Chromý – aplikace", "contact_email": "marekchromy@seznam.cz", "categories": {"media": "Multimédia", "cloud": "Cloud a synchronizace", "system": "Linux a systém", "work": "Práce a firma", "games": "Hry"}, "donate": {"account": "1945649073/0800", "bank": "Česká spořitelna", "iban": "CZ2408000000001945649073", "bic": "GIBACZPX", "message": "Podpora aplikací", "qr": "assets/qr-platba.svg"}, "generated": "2026-12-24T08:12"};
+window.SITE = {"owner": "krovak1", "author": "Marek Chromý", "site_title": "Marek Chromý – aplikace", "contact_email": "marekchromy@seznam.cz", "categories": {"media": "Multimédia", "cloud": "Cloud a synchronizace", "system": "Linux a systém", "work": "Práce a firma", "games": "Hry"}, "donate": {"account": "1945649073/0800", "bank": "Česká spořitelna", "iban": "CZ2408000000001945649073", "bic": "GIBACZPX", "message": "Podpora aplikací", "qr": "assets/qr-platba.svg"}, "generated": "2026-12-24T10:42"};
 window.APPS = [
  {
   "id": "audioforge",
@@ -15,18 +15,19 @@ window.APPS = [
    {
     "repo": "audioforge",
     "label": "Linux a Windows",
-    "tag": "v1.2.0",
-    "updated": "2026-12-24T08:12:04+01:00"
+    "tag": "v1.3.0",
+    "updated": "2026-12-24T10:42:15+01:00"
    },
    {
     "repo": "audioforge-android",
     "label": "Android",
-    "tag": "v1.0.0",
-    "updated": "2026-12-24T07:47:57+01:00"
+    "tag": "v1.2.0",
+    "updated": "2026-12-24T09:51:13+01:00"
    }
   ],
   "features": [
-   "Karta Domů: náhodné album a playlist, Proud a šest Daily Mixů podle stylu a období",
+   "Karta Domů: náhodné album a playlist, Proud, šest Daily Mixů a měsíční i roční Best of",
+   "Společné s mobilem přes cloud: Daily Mixy, playlisty, historie a pokračování v poslechu",
    "MP3, FLAC, OGG, Opus, M4A, WAV… bez mezery mezi skladbami, prolínání, ReplayGain",
    "Knihovna podle ID3, editor značek a rozpoznání hudby podle zvuku",
    "Rádia z celého světa a nahrávání rádia do MP3 rozdělené na skladby",
@@ -74,7 +75,7 @@ window.APPS = [
     "caption": "DJ pult"
    }
   ],
-  "updated": "2026-12-24T08:12:04+01:00",
+  "updated": "2026-12-24T10:42:15+01:00",
   "manual": "manual/audioforge.html"
  },
  {

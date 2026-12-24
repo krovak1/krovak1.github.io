@@ -47,65 +47,65 @@ window.RELEASES = {
   ]
  },
  "audioforge": {
-  "tag": "v1.2.0",
-  "name": "AudioForge 1.2.0",
-  "date": "2026-12-24T07:07:30Z",
-  "url": "https://github.com/krovak1/audioforge/releases/tag/v1.2.0",
+  "tag": "v1.3.0",
+  "name": "AudioForge 1.3.0",
+  "date": "2026-12-24T09:18:59Z",
+  "url": "https://github.com/krovak1/audioforge/releases/tag/v1.3.0",
   "assets": [
    {
-    "name": "audioforge-1.2.0-1-any.pkg.tar.zst",
-    "url": "https://github.com/krovak1/audioforge/releases/download/v1.2.0/audioforge-1.2.0-1-any.pkg.tar.zst",
-    "size": 198907,
-    "n": 0
+    "name": "audioforge-1.3.0-1-any.pkg.tar.zst",
+    "url": "https://github.com/krovak1/audioforge/releases/download/v1.3.0/audioforge-1.3.0-1-any.pkg.tar.zst",
+    "size": 211208,
+    "n": 1
    },
    {
-    "name": "audioforge-1.2.0-1.fc44.noarch.rpm",
-    "url": "https://github.com/krovak1/audioforge/releases/download/v1.2.0/audioforge-1.2.0-1.fc44.noarch.rpm",
-    "size": 172762,
-    "n": 0
+    "name": "audioforge-1.3.0-1.fc44.noarch.rpm",
+    "url": "https://github.com/krovak1/audioforge/releases/download/v1.3.0/audioforge-1.3.0-1.fc44.noarch.rpm",
+    "size": 183071,
+    "n": 1
    },
    {
-    "name": "AudioForge-1.2.0-portable.exe",
-    "url": "https://github.com/krovak1/audioforge/releases/download/v1.2.0/AudioForge-1.2.0-portable.exe",
-    "size": 101774526,
-    "n": 0
+    "name": "AudioForge-1.3.0-portable.exe",
+    "url": "https://github.com/krovak1/audioforge/releases/download/v1.3.0/AudioForge-1.3.0-portable.exe",
+    "size": 101813057,
+    "n": 1
    },
    {
-    "name": "AudioForge-1.2.0-portable.zip",
-    "url": "https://github.com/krovak1/audioforge/releases/download/v1.2.0/AudioForge-1.2.0-portable.zip",
-    "size": 102026507,
-    "n": 0
+    "name": "AudioForge-1.3.0-portable.zip",
+    "url": "https://github.com/krovak1/audioforge/releases/download/v1.3.0/AudioForge-1.3.0-portable.zip",
+    "size": 102065507,
+    "n": 1
    },
    {
-    "name": "AudioForge-1.2.0-setup.exe",
-    "url": "https://github.com/krovak1/audioforge/releases/download/v1.2.0/AudioForge-1.2.0-setup.exe",
-    "size": 75532813,
-    "n": 0
+    "name": "AudioForge-1.3.0-setup.exe",
+    "url": "https://github.com/krovak1/audioforge/releases/download/v1.3.0/AudioForge-1.3.0-setup.exe",
+    "size": 75598203,
+    "n": 1
    },
    {
-    "name": "audioforge-1.2.0.tar.gz",
-    "url": "https://github.com/krovak1/audioforge/releases/download/v1.2.0/audioforge-1.2.0.tar.gz",
-    "size": 261693,
-    "n": 0
+    "name": "audioforge-1.3.0.tar.gz",
+    "url": "https://github.com/krovak1/audioforge/releases/download/v1.3.0/audioforge-1.3.0.tar.gz",
+    "size": 274189,
+    "n": 1
    },
    {
-    "name": "audioforge_1.2.0_all.deb",
-    "url": "https://github.com/krovak1/audioforge/releases/download/v1.2.0/audioforge_1.2.0_all.deb",
-    "size": 157844,
-    "n": 0
+    "name": "audioforge_1.3.0_all.deb",
+    "url": "https://github.com/krovak1/audioforge/releases/download/v1.3.0/audioforge_1.3.0_all.deb",
+    "size": 167438,
+    "n": 1
    }
   ]
  },
  "audioforge-android": {
-  "tag": "v1.0.0",
-  "name": "AudioForge 1.0.0 pro Android",
-  "date": "2026-12-24T07:05:55Z",
-  "url": "https://github.com/krovak1/audioforge-android/releases/tag/v1.0.0",
+  "tag": "v1.2.0",
+  "name": "AudioForge 1.2.0 pro Android",
+  "date": "2026-12-24T09:30:45Z",
+  "url": "https://github.com/krovak1/audioforge-android/releases/tag/v1.2.0",
   "assets": [
    {
-    "name": "AudioForge-1.0.0.apk",
-    "url": "https://github.com/krovak1/audioforge-android/releases/download/v1.0.0/AudioForge-1.0.0.apk",
-    "size": 14598370,
+    "name": "AudioForge-1.2.0.apk",
+    "url": "https://github.com/krovak1/audioforge-android/releases/download/v1.2.0/AudioForge-1.2.0.apk",
+    "size": 14647526,
     "n": 0
    }
   ]
@@ -920,7 +920,7 @@ window.RELEASES = {
     "name": "Tiskanek-4.0.apk",
     "url": "https://github.com/krovak1/tiskanek/releases/download/v4.0/Tiskanek-4.0.apk",
     "size": 66995077,
-    "n": 6
+    "n": 8
    },
    {
     "name": "Tiskanek-4.0.zip",
