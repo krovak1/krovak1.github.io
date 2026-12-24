@@ -47,52 +47,66 @@ window.RELEASES = {
   ]
  },
  "audioforge": {
-  "tag": "v1.0.1",
-  "name": "AudioForge 1.0.1",
-  "date": "2026-12-23T20:10:14Z",
-  "url": "https://github.com/krovak1/audioforge/releases/tag/v1.0.1",
+  "tag": "v1.2.0",
+  "name": "AudioForge 1.2.0",
+  "date": "2026-12-24T07:07:30Z",
+  "url": "https://github.com/krovak1/audioforge/releases/tag/v1.2.0",
   "assets": [
    {
-    "name": "audioforge-1.0.1-1-any.pkg.tar.zst",
-    "url": "https://github.com/krovak1/audioforge/releases/download/v1.0.1/audioforge-1.0.1-1-any.pkg.tar.zst",
-    "size": 176986,
-    "n": 1
+    "name": "audioforge-1.2.0-1-any.pkg.tar.zst",
+    "url": "https://github.com/krovak1/audioforge/releases/download/v1.2.0/audioforge-1.2.0-1-any.pkg.tar.zst",
+    "size": 198907,
+    "n": 0
    },
    {
-    "name": "audioforge-1.0.1-1.fc44.noarch.rpm",
-    "url": "https://github.com/krovak1/audioforge/releases/download/v1.0.1/audioforge-1.0.1-1.fc44.noarch.rpm",
-    "size": 155273,
-    "n": 1
+    "name": "audioforge-1.2.0-1.fc44.noarch.rpm",
+    "url": "https://github.com/krovak1/audioforge/releases/download/v1.2.0/audioforge-1.2.0-1.fc44.noarch.rpm",
+    "size": 172762,
+    "n": 0
    },
    {
-    "name": "AudioForge-1.0.1-portable.exe",
-    "url": "https://github.com/krovak1/audioforge/releases/download/v1.0.1/AudioForge-1.0.1-portable.exe",
-    "size": 101703942,
-    "n": 1
+    "name": "AudioForge-1.2.0-portable.exe",
+    "url": "https://github.com/krovak1/audioforge/releases/download/v1.2.0/AudioForge-1.2.0-portable.exe",
+    "size": 101774526,
+    "n": 0
    },
    {
-    "name": "AudioForge-1.0.1-portable.zip",
-    "url": "https://github.com/krovak1/audioforge/releases/download/v1.0.1/AudioForge-1.0.1-portable.zip",
-    "size": 101956531,
-    "n": 1
+    "name": "AudioForge-1.2.0-portable.zip",
+    "url": "https://github.com/krovak1/audioforge/releases/download/v1.2.0/AudioForge-1.2.0-portable.zip",
+    "size": 102026507,
+    "n": 0
    },
    {
-    "name": "AudioForge-1.0.1-setup.exe",
-    "url": "https://github.com/krovak1/audioforge/releases/download/v1.0.1/AudioForge-1.0.1-setup.exe",
-    "size": 75443896,
-    "n": 1
+    "name": "AudioForge-1.2.0-setup.exe",
+    "url": "https://github.com/krovak1/audioforge/releases/download/v1.2.0/AudioForge-1.2.0-setup.exe",
+    "size": 75532813,
+    "n": 0
    },
    {
-    "name": "audioforge-1.0.1.tar.gz",
-    "url": "https://github.com/krovak1/audioforge/releases/download/v1.0.1/audioforge-1.0.1.tar.gz",
-    "size": 238023,
-    "n": 1
+    "name": "audioforge-1.2.0.tar.gz",
+    "url": "https://github.com/krovak1/audioforge/releases/download/v1.2.0/audioforge-1.2.0.tar.gz",
+    "size": 261693,
+    "n": 0
    },
    {
-    "name": "audioforge_1.0.1_all.deb",
-    "url": "https://github.com/krovak1/audioforge/releases/download/v1.0.1/audioforge_1.0.1_all.deb",
-    "size": 140598,
-    "n": 1
+    "name": "audioforge_1.2.0_all.deb",
+    "url": "https://github.com/krovak1/audioforge/releases/download/v1.2.0/audioforge_1.2.0_all.deb",
+    "size": 157844,
+    "n": 0
+   }
+  ]
+ },
+ "audioforge-android": {
+  "tag": "v1.0.0",
+  "name": "AudioForge 1.0.0 pro Android",
+  "date": "2026-12-24T07:05:55Z",
+  "url": "https://github.com/krovak1/audioforge-android/releases/tag/v1.0.0",
+  "assets": [
+   {
+    "name": "AudioForge-1.0.0.apk",
+    "url": "https://github.com/krovak1/audioforge-android/releases/download/v1.0.0/AudioForge-1.0.0.apk",
+    "size": 14598370,
+    "n": 0
    }
   ]
  },
@@ -150,31 +164,31 @@ window.RELEASES = {
     "name": "diskforge-2.3.5-1-any.pkg.tar.zst",
     "url": "https://github.com/krovak1/diskforge/releases/download/v2.3.5/diskforge-2.3.5-1-any.pkg.tar.zst",
     "size": 115367,
-    "n": 0
+    "n": 1
    },
    {
     "name": "diskforge-2.3.5-1.noarch.rpm",
     "url": "https://github.com/krovak1/diskforge/releases/download/v2.3.5/diskforge-2.3.5-1.noarch.rpm",
     "size": 104782,
-    "n": 0
+    "n": 2
    },
    {
     "name": "DiskForge-2.3.5-setup.exe",
     "url": "https://github.com/krovak1/diskforge/releases/download/v2.3.5/DiskForge-2.3.5-setup.exe",
     "size": 126965406,
-    "n": 0
+    "n": 1
    },
    {
     "name": "diskforge-2.3.5.tar.gz",
     "url": "https://github.com/krovak1/diskforge/releases/download/v2.3.5/diskforge-2.3.5.tar.gz",
     "size": 137286,
-    "n": 0
+    "n": 1
    },
    {
     "name": "diskforge_2.3.5_all.deb",
     "url": "https://github.com/krovak1/diskforge/releases/download/v2.3.5/diskforge_2.3.5_all.deb",
     "size": 104006,
-    "n": 0
+    "n": 1
    }
   ]
  },

@@ -1,37 +1,45 @@
-window.SITE = {"owner": "krovak1", "author": "Marek Chromý", "site_title": "Marek Chromý – aplikace", "contact_email": "marekchromy@seznam.cz", "categories": {"media": "Multimédia", "cloud": "Cloud a synchronizace", "system": "Linux a systém", "work": "Práce a firma", "games": "Hry"}, "donate": {"account": "1945649073/0800", "bank": "Česká spořitelna", "iban": "CZ2408000000001945649073", "bic": "GIBACZPX", "message": "Podpora aplikací", "qr": "assets/qr-platba.svg"}, "generated": "2026-12-23T22:04"};
+window.SITE = {"owner": "krovak1", "author": "Marek Chromý", "site_title": "Marek Chromý – aplikace", "contact_email": "marekchromy@seznam.cz", "categories": {"media": "Multimédia", "cloud": "Cloud a synchronizace", "system": "Linux a systém", "work": "Práce a firma", "games": "Hry"}, "donate": {"account": "1945649073/0800", "bank": "Česká spořitelna", "iban": "CZ2408000000001945649073", "bic": "GIBACZPX", "message": "Podpora aplikací", "qr": "assets/qr-platba.svg"}, "generated": "2026-12-24T08:12"};
 window.APPS = [
  {
   "id": "audioforge",
   "name": "AudioForge",
-  "tagline": "Přehrávač hudby a rádií jako moderní Winamp – knihovna, texty, Auto DJ a DJ pult se dvěma gramofony.",
+  "tagline": "Přehrávač hudby a rádií jako moderní Winamp – karta Domů s Daily Mixy, knihovna, texty, Auto DJ a DJ pult. Pro Linux, Windows i Android.",
   "category": "media",
   "platforms": [
    "linux",
-   "windows"
+   "windows",
+   "android"
   ],
   "color": "#14b8a6",
   "repos": [
    {
     "repo": "audioforge",
     "label": "Linux a Windows",
-    "tag": "v1.0.1",
-    "updated": "2026-12-23T21:27:04+01:00"
+    "tag": "v1.2.0",
+    "updated": "2026-12-24T08:12:04+01:00"
+   },
+   {
+    "repo": "audioforge-android",
+    "label": "Android",
+    "tag": "v1.0.0",
+    "updated": "2026-12-24T07:47:57+01:00"
    }
   ],
   "features": [
+   "Karta Domů: náhodné album a playlist, Proud a šest Daily Mixů podle stylu a období",
    "MP3, FLAC, OGG, Opus, M4A, WAV… bez mezery mezi skladbami, prolínání, ReplayGain",
    "Knihovna podle ID3, editor značek a rozpoznání hudby podle zvuku",
    "Rádia z celého světa a nahrávání rádia do MP3 rozdělené na skladby",
    "Texty skladeb běžící s hudbou",
    "Auto DJ (tempo, tónina, výměna basů) a DJ pult se scratchem",
    "Ekvalizér, vizualizace, skiny i původní skiny Winampu .wsz",
-   "SoundCloud, OneDrive, pCloud, Nextcloud a Last.fm"
+   "Android: pCloud, OneDrive, WebDAV, offline stahování, widgety a auto"
   ],
   "tech": [
    "Python",
    "PyQt6",
    "ffmpeg",
-   "numpy"
+   "Kotlin (Android)"
   ],
   "pdf": {
    "repo": "audioforge",
@@ -43,26 +51,30 @@ window.APPS = [
   "shots": [
    {
     "src": "assets/shots/audioforge-0.webp",
-    "caption": "Playlist a přehrávač"
+    "caption": "Domů – náhodné album, playlist a řady"
    },
    {
     "src": "assets/shots/audioforge-1.webp",
-    "caption": "Knihovna podle interpretů a alb"
+    "caption": "Playlist a přehrávač"
    },
    {
     "src": "assets/shots/audioforge-2.webp",
-    "caption": "Rádia z celého světa"
+    "caption": "Knihovna podle interpretů a alb"
    },
    {
     "src": "assets/shots/audioforge-3.webp",
-    "caption": "Texty běžící s hudbou"
+    "caption": "Rádia z celého světa"
    },
    {
     "src": "assets/shots/audioforge-4.webp",
-    "caption": "Skiny"
+    "caption": "Texty běžící s hudbou"
+   },
+   {
+    "src": "assets/shots/audioforge-5.webp",
+    "caption": "DJ pult"
    }
   ],
-  "updated": "2026-12-23T21:27:04+01:00",
+  "updated": "2026-12-24T08:12:04+01:00",
   "manual": "manual/audioforge.html"
  },
  {
