@@ -1,4 +1,4 @@
-window.SITE = {"owner": "krovak1", "author": "Marek Chromý", "site_title": "Marek Chromý – aplikace", "contact_email": "marekchromy@seznam.cz", "categories": {"media": "Multimédia", "cloud": "Cloud a synchronizace", "system": "Linux a systém", "work": "Práce a firma", "games": "Hry"}, "donate": {"account": "1945649073/0800", "bank": "Česká spořitelna", "iban": "CZ2408000000001945649073", "bic": "GIBACZPX", "message": "Podpora aplikací", "qr": "assets/qr-platba.svg"}, "generated": "2026-12-25T08:42"};
+window.SITE = {"owner": "krovak1", "author": "Marek Chromý", "site_title": "Marek Chromý – aplikace", "contact_email": "marekchromy@seznam.cz", "categories": {"media": "Multimédia", "cloud": "Cloud a synchronizace", "system": "Linux a systém", "work": "Práce a firma", "games": "Hry"}, "donate": {"account": "1945649073/0800", "bank": "Česká spořitelna", "iban": "CZ2408000000001945649073", "bic": "GIBACZPX", "message": "Podpora aplikací", "qr": "assets/qr-platba.svg"}, "generated": "2026-12-25T14:04"};
 window.APPS = [
  {
   "id": "audioforge",
@@ -15,19 +15,19 @@ window.APPS = [
    {
     "repo": "audioforge",
     "label": "Linux a Windows",
-    "tag": "v1.7.2",
-    "updated": "2026-12-24T10:42:15+01:00"
+    "tag": "v1.8.0",
+    "updated": "2026-12-25T13:59:40+01:00"
    },
    {
     "repo": "audioforge-android",
     "label": "Android",
-    "tag": "v1.5.1",
-    "updated": "2026-12-24T09:51:13+01:00"
+    "tag": "v1.6.0",
+    "updated": "2026-12-25T13:21:28+01:00"
    }
   ],
   "features": [
-   "Karta Domů: náhodné album a playlist, Proud, šest Daily Mixů a měsíční i roční Best of",
-   "Společné s mobilem přes cloud: Daily Mixy, playlisty, historie a pokračování v poslechu",
+   "Karta Domů: Proud, šest Daily Mixů, oblíbené, náhodná alba a měsíční i roční Best of",
+   "Společné s mobilem přes cloud: playlisty, oblíbené, historie, nastavení, pokračování v poslechu a obnova po přeinstalaci",
    "MP3, FLAC, OGG, Opus, M4A, WAV… bez mezery mezi skladbami, prolínání, ReplayGain",
    "Knihovna podle ID3, editor značek a rozpoznání hudby podle zvuku",
    "Rádia z celého světa a nahrávání rádia do MP3 rozdělené na skladby",
@@ -75,7 +75,7 @@ window.APPS = [
     "caption": "DJ pult"
    }
   ],
-  "updated": "2026-12-24T10:42:15+01:00",
+  "updated": "2026-12-25T13:59:40+01:00",
   "manual": "manual/audioforge.html"
  },
  {
@@ -194,14 +194,14 @@ window.APPS = [
    {
     "repo": "kinosal",
     "label": "Desktop (Linux, Windows)",
-    "tag": "v2.5.1",
-    "updated": "2026-12-25T08:41:42+01:00"
+    "tag": "v2.6.0",
+    "updated": "2026-12-25T14:00:08+01:00"
    },
    {
     "repo": "kinosal-android",
     "label": "Android, Android TV",
-    "tag": "v2.4.2",
-    "updated": "2026-12-25T08:19:50+01:00"
+    "tag": "v2.5.0",
+    "updated": "2026-12-25T09:12:35+01:00"
    }
   ],
   "features": [
@@ -212,7 +212,8 @@ window.APPS = [
    "Domů: Pokračovat ve sledování, Další díly, Nově přidané",
    "Přehrávač přímo v okně – MKV, HEVC, 4K, HDR, DTS, titulky, mini přehrávač",
    "Řazení, filtry (nezhlédnuté, rozkoukané), stránka herce, oprava a úprava metadat",
-   "Android: hledání serverů v síti, Chromecast, obraz v obraze, stahování do telefonu, sdílený průběh s PC",
+   "Android: hledání serverů v síti, Chromecast, obraz v obraze, stahování do telefonu",
+   "Společná databáze na NASu pro PC i Android: rozkoukané, knihovna, plakáty a nastavení, obnova po přeinstalaci",
    "Motivy Tmavý / Světlý / Mušle, nastavitelná Domů, plakáty i seznam"
   ],
   "tech": [
@@ -232,7 +233,7 @@ window.APPS = [
   "icon2Path": "",
   "pdfPath": "assets/docs/kinosal-prirucka.pdf",
   "shots": [],
-  "updated": "2026-12-25T08:41:42+01:00",
+  "updated": "2026-12-25T14:00:08+01:00",
   "manual": "manual/kinosal.html"
  },
  {
@@ -250,15 +251,17 @@ window.APPS = [
     "repo": "mediaforge",
     "label": "Linux, Windows",
     "tag": "v2.5",
-    "updated": "2026-12-21T07:21:30+01:00"
+    "updated": "2026-12-25T14:03:23+01:00"
    }
   ],
   "features": [
-   "Přetažení mediálních souborů kamkoli do okna",
-   "Video converter s GPU akcelerací (VAAPI, NVENC, AMF)",
-   "Audio converter s doplněním ID3 tagů",
-   "Vypalování titulků do videa",
-   "Extrakce titulků z MKV a jejich překlad",
+   "Video converter s GPU akcelerací (VAAPI, NVENC, AMF), audio stopy u každého videa zvlášť",
+   "Vypalování titulků do videa s náhledem 720p / 1080p / 4K",
+   "Audio converter pro soubory i celé složky, profily a doplnění ID3 tagů",
+   "MKV titulky: vytažení, přibalení a odebrání stop",
+   "Překlad titulků: Gemini AI, DeepL, Microsoft, Ollama, Google – s pamětí překladů",
+   "Ořez (vystřihnout reklamy) a spojení klipů bez ztráty kvality",
+   "Motivy Tmavý, Světlý, Mušle, Retro 97, Jantar, Neon; přetažení souborů do okna",
    "Windows verze má ffmpeg přibalený – nic se nestahuje"
   ],
   "tech": [
@@ -273,8 +276,33 @@ window.APPS = [
   "iconPath": "assets/icons/mediaforge.png",
   "icon2Path": "",
   "pdfPath": "assets/docs/mediaforge-prirucka.pdf",
-  "shots": [],
-  "updated": "2026-12-21T07:21:30+01:00",
+  "shots": [
+   {
+    "src": "assets/shots/mediaforge-0.webp",
+    "caption": "Video – převod s GPU"
+   },
+   {
+    "src": "assets/shots/mediaforge-1.webp",
+    "caption": "Vypálení titulků s náhledem"
+   },
+   {
+    "src": "assets/shots/mediaforge-2.webp",
+    "caption": "Audio – soubory i celé složky"
+   },
+   {
+    "src": "assets/shots/mediaforge-3.webp",
+    "caption": "MKV titulky"
+   },
+   {
+    "src": "assets/shots/mediaforge-4.webp",
+    "caption": "Překlad titulků přes AI"
+   },
+   {
+    "src": "assets/shots/mediaforge-5.webp",
+    "caption": "Ořez a spojení"
+   }
+  ],
+  "updated": "2026-12-25T14:03:23+01:00",
   "manual": "manual/mediaforge.html"
  },
  {
@@ -364,6 +392,91 @@ window.APPS = [
   "manual": "manual/mrviewer.html"
  },
  {
+  "id": "casovaosa",
+  "name": "Časová osa",
+  "tagline": "Kde jsem byl den po dni – historie polohy na mapě OpenStreetMap s vlastními fotkami, statistikami a vzpomínkami. Bez služeb Google, pro PC i Android.",
+  "category": "media",
+  "platforms": [
+   "linux",
+   "windows",
+   "android"
+  ],
+  "color": "#14b8a6",
+  "repos": [
+   {
+    "repo": "casovaosa",
+    "label": "Linux a Windows",
+    "tag": "v1.2.0",
+    "updated": "2026-12-25T13:57:52+01:00"
+   },
+   {
+    "repo": "casovaosa-android",
+    "label": "Android",
+    "tag": "v1.2.0",
+    "updated": "2026-12-25T13:09:34+01:00"
+   }
+  ],
+  "features": [
+   "Telefon zapisuje polohu sám – pobyty, cesty i dopravu, úsporně na baterii",
+   "Načte export Časové osy Google (Timeline.json), Takeout i GPX – bez zdvojení",
+   "Den po dni: kalendář, trasa podle dopravy, přehrání dne, fotky na trase, export GPX",
+   "Rok po roku přehraný na mapě, místa s historií návštěv",
+   "Fotky z OneDrivu, pCloudu, telefonu nebo složky v počítači",
+   "Statistiky: kilometry, doprava, čas doma a v práci, rekordy",
+   "Domů: tento den v historii, vzpomínky a zajímavosti",
+   "Jedna databáze v tvém cloudu (OneDrive, pCloud, WebDAV) pro PC i telefon"
+  ],
+  "tech": [
+   "Python",
+   "PyQt6 WebEngine",
+   "Leaflet",
+   "Java (Android)"
+  ],
+  "pdf": {
+   "repo": "casovaosa",
+   "path": "docs/CasovaOsa-prirucka.pdf"
+  },
+  "iconPath": "assets/icons/casovaosa.svg",
+  "icon2Path": "",
+  "pdfPath": "assets/docs/casovaosa-prirucka.pdf",
+  "shots": [
+   {
+    "src": "assets/shots/casovaosa-0.webp",
+    "caption": "Domů – tento den v historii a vzpomínky"
+   },
+   {
+    "src": "assets/shots/casovaosa-1.webp",
+    "caption": "Den po dni – trasa a přehrávání dne"
+   },
+   {
+    "src": "assets/shots/casovaosa-2.webp",
+    "caption": "Rok po roku"
+   },
+   {
+    "src": "assets/shots/casovaosa-3.webp",
+    "caption": "Místa"
+   },
+   {
+    "src": "assets/shots/casovaosa-4.webp",
+    "caption": "Fotky na mapě"
+   },
+   {
+    "src": "assets/shots/casovaosa-5.webp",
+    "caption": "Statistiky"
+   },
+   {
+    "src": "assets/shots/casovaosa-6.webp",
+    "caption": "Cloud – společná databáze"
+   },
+   {
+    "src": "assets/shots/casovaosa-7.webp",
+    "caption": "Nastavení"
+   }
+  ],
+  "updated": "2026-12-25T13:57:52+01:00",
+  "manual": "manual/casovaosa.html"
+ },
+ {
   "id": "stahovac",
   "name": "Stahovač",
   "tagline": "Univerzální stahovač ve stylu JDownloaderu – videa z iVysílání, iPrimy a 1800+ webů, soubory, hostingy i torrenty.",
@@ -378,13 +491,13 @@ window.APPS = [
     "repo": "stahovac",
     "label": "Linux, Windows",
     "tag": "v3.9.2",
-    "updated": "2026-12-21T07:21:40+01:00"
+    "updated": "2026-12-25T14:04:06+01:00"
    }
   ],
   "features": [
    "Videa z České televize, iPrimy, STVR a 1800+ dalších webů – kvalita, CZ/SK dabing, titulky, celé seriály",
-   "Rychlé stahování souborů s navazováním (aria2c) a torrenty",
-   "Veřejné i privátní torrenty se seedováním do poměru",
+   "Rychlé stahování souborů s navazováním (aria2c)",
+   "Torrenty přes libtorrent: magnety s DHT/PEX, navazování, seedování do poměru i u privátních trackerů",
    "Hostingy: Webshare, Google Drive, Dropbox, OneDrive, pCloud, MediaFire, Mega",
    "Moje úložiště: soubory i celé složky z cloudů a ze síťového disku",
    "Fronta jako karty s filtry a grafem rychlosti, sledování schránky i na pozadí",
@@ -406,7 +519,7 @@ window.APPS = [
   "icon2Path": "",
   "pdfPath": "assets/docs/stahovac-prirucka.pdf",
   "shots": [],
-  "updated": "2026-12-21T07:21:40+01:00",
+  "updated": "2026-12-25T14:04:06+01:00",
   "manual": "manual/stahovac.html"
  },
  {

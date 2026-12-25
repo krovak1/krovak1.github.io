@@ -47,66 +47,124 @@ window.RELEASES = {
   ]
  },
  "audioforge": {
-  "tag": "v1.7.2",
-  "name": "AudioForge 1.7.2",
-  "date": "2026-12-24T22:04:14Z",
-  "url": "https://github.com/krovak1/audioforge/releases/tag/v1.7.2",
+  "tag": "v1.8.0",
+  "name": "AudioForge 1.8.0",
+  "date": "2026-12-25T13:00:36Z",
+  "url": "https://github.com/krovak1/audioforge/releases/tag/v1.8.0",
   "assets": [
    {
-    "name": "audioforge-1.7.2-1-any.pkg.tar.zst",
-    "url": "https://github.com/krovak1/audioforge/releases/download/v1.7.2/audioforge-1.7.2-1-any.pkg.tar.zst",
-    "size": 234598,
+    "name": "audioforge-1.8.0-1-any.pkg.tar.zst",
+    "url": "https://github.com/krovak1/audioforge/releases/download/v1.8.0/audioforge-1.8.0-1-any.pkg.tar.zst",
+    "size": 239673,
     "n": 0
    },
    {
-    "name": "audioforge-1.7.2-1.fc44.noarch.rpm",
-    "url": "https://github.com/krovak1/audioforge/releases/download/v1.7.2/audioforge-1.7.2-1.fc44.noarch.rpm",
-    "size": 202266,
-    "n": 1
-   },
-   {
-    "name": "AudioForge-1.7.2-portable.exe",
-    "url": "https://github.com/krovak1/audioforge/releases/download/v1.7.2/AudioForge-1.7.2-portable.exe",
-    "size": 101889292,
+    "name": "audioforge-1.8.0-1.fc44.noarch.rpm",
+    "url": "https://github.com/krovak1/audioforge/releases/download/v1.8.0/audioforge-1.8.0-1.fc44.noarch.rpm",
+    "size": 206611,
     "n": 0
    },
    {
-    "name": "AudioForge-1.7.2-portable.zip",
-    "url": "https://github.com/krovak1/audioforge/releases/download/v1.7.2/AudioForge-1.7.2-portable.zip",
-    "size": 102141488,
+    "name": "AudioForge-1.8.0-portable.exe",
+    "url": "https://github.com/krovak1/audioforge/releases/download/v1.8.0/AudioForge-1.8.0-portable.exe",
+    "size": 101906416,
     "n": 0
    },
    {
-    "name": "AudioForge-1.7.2-setup.exe",
-    "url": "https://github.com/krovak1/audioforge/releases/download/v1.7.2/AudioForge-1.7.2-setup.exe",
-    "size": 75634659,
+    "name": "AudioForge-1.8.0-portable.zip",
+    "url": "https://github.com/krovak1/audioforge/releases/download/v1.8.0/AudioForge-1.8.0-portable.zip",
+    "size": 102158504,
     "n": 0
    },
    {
-    "name": "audioforge-1.7.2.tar.gz",
-    "url": "https://github.com/krovak1/audioforge/releases/download/v1.7.2/audioforge-1.7.2.tar.gz",
-    "size": 300838,
+    "name": "AudioForge-1.8.0-setup.exe",
+    "url": "https://github.com/krovak1/audioforge/releases/download/v1.8.0/AudioForge-1.8.0-setup.exe",
+    "size": 75657172,
     "n": 0
    },
    {
-    "name": "audioforge_1.7.2_all.deb",
-    "url": "https://github.com/krovak1/audioforge/releases/download/v1.7.2/audioforge_1.7.2_all.deb",
-    "size": 185198,
+    "name": "audioforge-1.8.0.tar.gz",
+    "url": "https://github.com/krovak1/audioforge/releases/download/v1.8.0/audioforge-1.8.0.tar.gz",
+    "size": 307352,
+    "n": 0
+   },
+   {
+    "name": "audioforge_1.8.0_all.deb",
+    "url": "https://github.com/krovak1/audioforge/releases/download/v1.8.0/audioforge_1.8.0_all.deb",
+    "size": 189364,
     "n": 0
    }
   ]
  },
  "audioforge-android": {
-  "tag": "v1.5.1",
-  "name": "AudioForge 1.5.1 pro Android",
-  "date": "2026-12-24T18:31:20Z",
-  "url": "https://github.com/krovak1/audioforge-android/releases/tag/v1.5.1",
+  "tag": "v1.6.0",
+  "name": "AudioForge 1.6.0 pro Android",
+  "date": "2026-12-25T12:55:12Z",
+  "url": "https://github.com/krovak1/audioforge-android/releases/tag/v1.6.0",
   "assets": [
    {
-    "name": "AudioForge-1.5.1.apk",
-    "url": "https://github.com/krovak1/audioforge-android/releases/download/v1.5.1/AudioForge-1.5.1.apk",
-    "size": 14663910,
-    "n": 2
+    "name": "AudioForge-1.6.0.apk",
+    "url": "https://github.com/krovak1/audioforge-android/releases/download/v1.6.0/AudioForge-1.6.0.apk",
+    "size": 14680294,
+    "n": 0
+   }
+  ]
+ },
+ "casovaosa": {
+  "tag": "v1.2.0",
+  "name": "Časová osa 1.2.0",
+  "date": "2026-12-25T12:32:25Z",
+  "url": "https://github.com/krovak1/casovaosa/releases/tag/v1.2.0",
+  "assets": [
+   {
+    "name": "casova-osa-1.2.0-1-any.pkg.tar.zst",
+    "url": "https://github.com/krovak1/casovaosa/releases/download/v1.2.0/casova-osa-1.2.0-1-any.pkg.tar.zst",
+    "size": 143398,
+    "n": 1
+   },
+   {
+    "name": "casova-osa-1.2.0-1.fc44.noarch.rpm",
+    "url": "https://github.com/krovak1/casovaosa/releases/download/v1.2.0/casova-osa-1.2.0-1.fc44.noarch.rpm",
+    "size": 130278,
+    "n": 1
+   },
+   {
+    "name": "casova-osa-1.2.0.tar.gz",
+    "url": "https://github.com/krovak1/casovaosa/releases/download/v1.2.0/casova-osa-1.2.0.tar.gz",
+    "size": 223967,
+    "n": 1
+   },
+   {
+    "name": "casova-osa_1.2.0_all.deb",
+    "url": "https://github.com/krovak1/casovaosa/releases/download/v1.2.0/casova-osa_1.2.0_all.deb",
+    "size": 116216,
+    "n": 1
+   },
+   {
+    "name": "CasovaOsa-1.2.0-portable.zip",
+    "url": "https://github.com/krovak1/casovaosa/releases/download/v1.2.0/CasovaOsa-1.2.0-portable.zip",
+    "size": 207602810,
+    "n": 1
+   },
+   {
+    "name": "CasovaOsa-1.2.0-setup.exe",
+    "url": "https://github.com/krovak1/casovaosa/releases/download/v1.2.0/CasovaOsa-1.2.0-setup.exe",
+    "size": 144024399,
+    "n": 1
+   }
+  ]
+ },
+ "casovaosa-android": {
+  "tag": "v1.2.0",
+  "name": "Časová osa 1.2.0",
+  "date": "2026-12-25T12:42:09Z",
+  "url": "https://github.com/krovak1/casovaosa-android/releases/tag/v1.2.0",
+  "assets": [
+   {
+    "name": "CasovaOsa-1.2.0.apk",
+    "url": "https://github.com/krovak1/casovaosa-android/releases/download/v1.2.0/CasovaOsa-1.2.0.apk",
+    "size": 212048,
+    "n": 1
    }
   ]
  },
@@ -345,59 +403,59 @@ window.RELEASES = {
   ]
  },
  "kinosal": {
-  "tag": "v2.5.1",
-  "name": "Kinosál 2.5.1",
-  "date": "2026-12-24T21:47:22Z",
-  "url": "https://github.com/krovak1/kinosal/releases/tag/v2.5.1",
+  "tag": "v2.6.0",
+  "name": "Kinosál 2.6.0",
+  "date": "2026-12-25T08:32:15Z",
+  "url": "https://github.com/krovak1/kinosal/releases/tag/v2.6.0",
   "assets": [
    {
-    "name": "kinosal-2.5.1-1.noarch.rpm",
-    "url": "https://github.com/krovak1/kinosal/releases/download/v2.5.1/kinosal-2.5.1-1.noarch.rpm",
-    "size": 142087,
-    "n": 2
-   },
-   {
-    "name": "Kinosal-2.5.1-Setup.exe",
-    "url": "https://github.com/krovak1/kinosal/releases/download/v2.5.1/Kinosal-2.5.1-Setup.exe",
-    "size": 71266851,
+    "name": "kinosal-2.6.0-1.noarch.rpm",
+    "url": "https://github.com/krovak1/kinosal/releases/download/v2.6.0/kinosal-2.6.0-1.noarch.rpm",
+    "size": 146842,
     "n": 1
    },
    {
-    "name": "Kinosal-2.5.1-Windows-prenosna.zip",
-    "url": "https://github.com/krovak1/kinosal/releases/download/v2.5.1/Kinosal-2.5.1-Windows-prenosna.zip",
-    "size": 100060659,
-    "n": 1
+    "name": "Kinosal-2.6.0-Setup.exe",
+    "url": "https://github.com/krovak1/kinosal/releases/download/v2.6.0/Kinosal-2.6.0-Setup.exe",
+    "size": 71298354,
+    "n": 0
    },
    {
-    "name": "kinosal_2.5.1_all.deb",
-    "url": "https://github.com/krovak1/kinosal/releases/download/v2.5.1/kinosal_2.5.1_all.deb",
-    "size": 130284,
-    "n": 1
+    "name": "Kinosal-2.6.0-Windows-prenosna.zip",
+    "url": "https://github.com/krovak1/kinosal/releases/download/v2.6.0/Kinosal-2.6.0-Windows-prenosna.zip",
+    "size": 100076648,
+    "n": 0
+   },
+   {
+    "name": "kinosal_2.6.0_all.deb",
+    "url": "https://github.com/krovak1/kinosal/releases/download/v2.6.0/kinosal_2.6.0_all.deb",
+    "size": 134792,
+    "n": 0
    }
   ]
  },
  "kinosal-android": {
-  "tag": "v2.4.2",
-  "name": "Kinosál 2.4.2 (Android)",
-  "date": "2026-12-25T07:26:04Z",
-  "url": "https://github.com/krovak1/kinosal-android/releases/tag/v2.4.2",
+  "tag": "v2.5.0",
+  "name": "Kinosál 2.5 (Android)",
+  "date": "2026-12-25T08:32:25Z",
+  "url": "https://github.com/krovak1/kinosal-android/releases/tag/v2.5.0",
   "assets": [
    {
-    "name": "Kinosal-2.4.2-arm64-v8a.apk",
-    "url": "https://github.com/krovak1/kinosal-android/releases/download/v2.4.2/Kinosal-2.4.2-arm64-v8a.apk",
-    "size": 39378016,
-    "n": 1
+    "name": "Kinosal-2.5.0-arm64-v8a.apk",
+    "url": "https://github.com/krovak1/kinosal-android/releases/download/v2.5.0/Kinosal-2.5.0-arm64-v8a.apk",
+    "size": 39395500,
+    "n": 0
    },
    {
-    "name": "Kinosal-2.4.2-armeabi-v7a.apk",
-    "url": "https://github.com/krovak1/kinosal-android/releases/download/v2.4.2/Kinosal-2.4.2-armeabi-v7a.apk",
-    "size": 36541640,
-    "n": 1
+    "name": "Kinosal-2.5.0-armeabi-v7a.apk",
+    "url": "https://github.com/krovak1/kinosal-android/releases/download/v2.5.0/Kinosal-2.5.0-armeabi-v7a.apk",
+    "size": 36559124,
+    "n": 0
    },
    {
-    "name": "Kinosal-2.4.2.apk",
-    "url": "https://github.com/krovak1/kinosal-android/releases/download/v2.4.2/Kinosal-2.4.2.apk",
-    "size": 103747227,
+    "name": "Kinosal-2.5.0.apk",
+    "url": "https://github.com/krovak1/kinosal-android/releases/download/v2.5.0/Kinosal-2.5.0.apk",
+    "size": 103764711,
     "n": 1
    }
   ]

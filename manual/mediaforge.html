@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Manuál – MediaForge · Marek Chromý – aplikace</title>
 <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
-<link rel="stylesheet" href="../assets/style.css?v=20261225084206">
+<link rel="stylesheet" href="../assets/style.css?v=20261225140442">
 <script>try{var t=localStorage.getItem('theme');if(t)document.documentElement.dataset.theme=t;else if(matchMedia('(prefers-color-scheme: light)').matches)document.documentElement.dataset.theme='light'}catch(e){}</script>
 <style>
 .m-wrap{display:grid;grid-template-columns:260px 1fr;gap:36px;max-width:1200px;margin:0 auto;padding:0 clamp(16px,4vw,40px)}
@@ -94,7 +94,7 @@ body{--c:#f59e0b}
   </nav>
 </header>
 <div class="m-wrap">
-  <nav class="m-toc" id="toc"><a class="toc-main" href="#g">Návod krok za krokem</a><a class="toc-sub" href="#g-instalace">Instalace</a><a class="toc-sub" href="#g-jak-vypada-okno">Jak vypadá okno</a><a class="toc-sub" href="#g-video-prevod-a-zmenseni-videa">Video – převod a zmenšení videa</a><a class="toc-sub" href="#g-titulky-vypaleni-titulku-do-obrazu">Titulky – vypálení titulků do obrazu</a><a class="toc-sub" href="#g-audio-prevod-hudby">Audio – převod hudby</a><a class="toc-sub" href="#g-mp3-batch-zmenseni-cele-hudebni-sbirky">MP3 Batch – zmenšení celé hudební sbírky</a><a class="toc-sub" href="#g-mkv-titulky-vytazeni-titulku-z-filmu">MKV Titulky – vytažení titulků z filmu</a><a class="toc-sub" href="#g-preklad-titulku">Překlad titulků</a><a class="toc-sub" href="#g-caste-otazky-a-potize">Časté otázky a potíže</a><a class="toc-sub" href="#g-odinstalace">Odinstalace</a><span class="toc-adv">Pro pokročilé</span><a class="toc-sub" href="#s0">README</a></nav>
+  <nav class="m-toc" id="toc"><a class="toc-main" href="#g">Návod krok za krokem</a><a class="toc-sub" href="#g-instalace">Instalace</a><a class="toc-sub" href="#g-jak-vypada-okno">Jak vypadá okno</a><a class="toc-sub" href="#g-video-prevod-a-zmenseni-videa">Video – převod a zmenšení videa</a><a class="toc-sub" href="#g-titulky-vypaleni-titulku-do-obrazu">Titulky – vypálení titulků do obrazu</a><a class="toc-sub" href="#g-audio-prevod-hudby">Audio – převod hudby</a><a class="toc-sub" href="#g-mkv-titulky-vytazeni-pribaleni-a-odebrani-titulku">MKV Titulky – vytažení, přibalení a odebrání titulků</a><a class="toc-sub" href="#g-preklad-titulku">Překlad titulků</a><a class="toc-sub" href="#g-orez-a-spojeni-vystrihnout-reklamy-nebo-spojit-klipy">Ořez a spojení – vystřihnout reklamy nebo spojit klipy</a><a class="toc-sub" href="#g-caste-otazky-a-potize">Časté otázky a potíže</a><a class="toc-sub" href="#g-odinstalace">Odinstalace</a><span class="toc-adv">Pro pokročilé</span><a class="toc-sub" href="#s0">README</a></nav>
   <main style="padding:0;max-width:none;min-width:0">
     <div class="m-head"><img src="../assets/icons/mediaforge.png" alt="" onerror="this.remove()"><div><h1>Manuál – MediaForge</h1><p>Převod videa a zvuku s GPU akcelerací, titulky a ID3 tagy v jednom.</p></div><a class="btn primary" href="../index.html#/app/mediaforge/stahnout">Stáhnout</a></div>
     <section class="doc guide" id="g"><div class="doc-head"><h1>Návod krok za krokem</h1><span class="src-link">aktualizováno 25. 12. 2026</span></div><p>MediaForge je „švýcarský nožík“ na video, hudbu a titulky. Umí:</p>
@@ -103,12 +103,13 @@ body{--c:#f59e0b}
 <li><strong>vypálit titulky natrvalo do obrazu</strong> (pro přehrávače, které titulky neumí),</li>
 <li><strong>převést hudbu</strong> mezi formáty a doplnit k ní informace (interpret, album, rok),</li>
 <li><strong>zmenšit celou hudební sbírku</strong> najednou,</li>
-<li><strong>vytáhnout titulky z MKV</strong> a <strong>přeložit titulky</strong> do jiného jazyka.</li>
+<li><strong>vytáhnout, přibalit nebo odebrat titulky v MKV</strong> a <strong>přeložit titulky</strong> pomocí AI,</li>
+<li><strong>vystřihnout reklamy</strong> z nahrávky nebo <strong>spojit klipy</strong> bez ztráty kvality.</li>
 </ul>
 <p>Vše přes grafickou kartu, pokud ji máš – je to pak několikanásobně rychlejší.</p>
 <div class="admonition tip">
 <p class="admonition-title">Kompletní příručka v PDF</p>
-<p>Podrobná <strong><a href="../assets/docs/mediaforge-prirucka.pdf">uživatelská příručka v PDF (13 stran, s obrázky)</a></strong> – hodí se k vytištění nebo do tabletu.</p>
+<p>Podrobná <strong><a href="../assets/docs/mediaforge-prirucka.pdf">uživatelská příručka v PDF (s obrázky)</a></strong> – hodí se k vytištění nebo do tabletu.</p>
 </div>
 <h2 id="g-instalace">Instalace</h2>
 <h3 id="g-kde-aplikaci-stahnout">Kde aplikaci stáhnout</h3>
@@ -198,16 +199,12 @@ body{--c:#f59e0b}
 <hr />
 <h2 id="g-jak-vypada-okno">Jak vypadá okno</h2>
 <ul>
-<li><strong>Vlevo</strong> je nabídka nástrojů: <strong>Video</strong>, <strong>Titulky</strong>, <strong>Audio</strong>, <strong>MP3 Batch</strong>, <strong>MKV Titulky</strong>, <strong>Překlad</strong>.</li>
-<li><strong>Vpravo</strong> je vždy seznam souborů, nastavení a tlačítko pro spuštění.</li>
-<li><strong>Dole</strong> je výpis (log) – ukazuje průběh a případné chyby.</li>
-<li>Vlevo dole přepneš <strong>Motiv</strong> (tmavý / šedý / světlý).</li>
-<li>Soubory můžeš do okna <strong>přetáhnout myší</strong> odkudkoli (třeba ze správce souborů) – přidají se do nástroje, který máš zrovna otevřený.</li>
+<li><strong>Vlevo</strong> je nabídka nástrojů: <strong>Video</strong>, <strong>Titulky</strong>, <strong>Audio</strong>, <strong>MKV Titulky</strong>, <strong>Překlad</strong> a <strong>Ořez</strong>.</li>
+<li><strong>Uprostřed</strong> je seznam souborů (přetáhni je do velkého pole), pod ním <strong>Výstup</strong>, průběh, tlačítko pro spuštění a <strong>Log</strong> s průběhem a případnými chybami.</li>
+<li><strong>Vpravo</strong> je <strong>Profil</strong> a nastavení převodu. Ruční změna parametru přepne profil na <strong>— Vlastní nastavení —</strong>.</li>
+<li>Vlevo dole je <strong>Vzhled</strong>: <strong>Tmavý</strong>, <strong>Šedý</strong>, <strong>Světlý</strong>, <strong>Mušle</strong>, <strong>Retro 97</strong>, <strong>Jantar</strong> a <strong>Neon</strong>, a pod ním stav <strong>ffmpeg OK</strong> a nalezené grafické karty (GPU).</li>
+<li>Soubory můžeš do okna <strong>přetáhnout myší</strong> odkudkoli – přidají se do nástroje, který máš zrovna otevřený. Výstupní složku si MediaForge pamatuje.</li>
 </ul>
-<div class="admonition note">
-<p class="admonition-title">MediaForge 2.0</p>
-<p>Verze 2.0 má nový, přehlednější vzhled. Dialogy pro výběr souborů jsou vždy světlé a v Linuxu ukazují stejná místa jako Dolphin.</p>
-</div>
 <h2 id="g-video-prevod-a-zmenseni-videa">Video – převod a zmenšení videa</h2>
 <p>Typický úkol: <em>„Mám film 8 GB, chci ho menší, aby šel do mobilu / na flashku.“</em></p>
 <ol>
@@ -268,7 +265,7 @@ body{--c:#f59e0b}
 <li><strong>Kvalita (CRF):</strong> menší číslo = lepší kvalita a větší soubor. 23 je dobrý střed, 28 je už znatelně menší.</li>
 <li><strong>Audio:</strong> <em>copy</em> nechá zvuk beze změny (nejrychlejší); <em>aac</em> je nejbezpečnější pro MP4.</li>
 </ul>
-<p><strong>Jen některé zvukové stopy</strong> (třeba jen češtinu): v části Audio klikni na <strong>🔍 Načíst stopy ze souboru</strong> a nech zaškrtnuté jen stopy, které chceš. Nic nezaškrtnuto = zůstanou všechny.</p>
+<p><strong>Jen některé zvukové stopy</strong> (třeba jen češtinu): v části <strong>Audio stopy (u každého videa zvlášť)</strong> klikni v seznamu na video – ukážou se jeho stopy a zaškrtneš, které zachovat. Tlačítka <strong>Jen česky</strong>, <strong>Všechny stopy</strong> a <strong>Česky u všech</strong> to udělají jedním klikem; volba <strong>Automaticky nechat jen českou stopu (když existuje)</strong> to dělá sama.</p>
 <h2 id="g-titulky-vypaleni-titulku-do-obrazu">Titulky – vypálení titulků do obrazu</h2>
 <p>Pro televize a přehrávače, které neumí zobrazit titulky ze souboru <code>.srt</code>.</p>
 <ol>
@@ -280,7 +277,7 @@ body{--c:#f59e0b}
 <li><strong>🌐 Stáhnout titulky</strong> – titulky se najdou a stáhnou z internetu podle názvu filmu (vybereš jazyk).</li>
 </ul>
 </li>
-<li>V rámečku <strong>Styl písma</strong> nastav písmo, velikost, barvu (<strong>⬤ Bílá</strong> / <strong>⬤ Černá</strong> / vlastní), obrys a stín. V <strong>Pozice a okraje</strong> zvol, jestli mají být titulky dole, nahoře nebo uprostřed.</li>
+<li>Vpravo v <strong>Náhledu</strong> uvidíš, jak budou titulky vypadat (přepínač <strong>720p / 1080p / 4K</strong>). V rámečku <strong>Styl písma</strong> nastav písmo, velikost, barvu (<strong>⬤ Bílá</strong> / <strong>⬤ Černá</strong> / vlastní), obrys a stín. V <strong>Pozice a okraje</strong> zvol, jestli mají být titulky dole, nahoře nebo uprostřed.</li>
 <li>Kvalitu videa nastavíš stejně jako u Videa – nebo klikni na <strong>📋 Načíst z Video profilu</strong> a převezmou se nastavení ze stránky Video.</li>
 <li><strong>Suffix výstupu</strong> je připona za název, aby se originál nepřepsal (<code>film.mp4</code> → <code>film_sub.mp4</code>).</li>
 <li>Klikni na <strong>▶ Vypálit titulky</strong>.</li>
@@ -290,51 +287,127 @@ body{--c:#f59e0b}
 <p>Jsou natrvalo součástí obrazu. Originál videa proto vždy zůstává beze změny.</p>
 </div>
 <h2 id="g-audio-prevod-hudby">Audio – převod hudby</h2>
+<p>Nahoře přepneš mezi <strong>Soubory</strong> (vybrané skladby) a <strong>Celá složka</strong> (celá sbírka i s podsložkami).</p>
+<p><strong>Soubory:</strong></p>
 <ol>
-<li>Vlevo klikni na <strong>🎵 Audio</strong>.</li>
-<li>Přidej soubory (<strong>➕ Přidat soubory</strong> nebo celou <strong>📂 Složka</strong>) – podporuje MP3, FLAC, WAV, OGG, AAC, M4A, OPUS, WMA.</li>
-<li>V nastavení vyber <strong>Formát</strong> (pro běžné přehrávače <strong>MP3</strong>), <strong>bitrate</strong> (192 kbps = dobrá kvalita, 320 = nejvyšší) a případně <strong>VBR</strong> (lepší kvalita při stejné velikosti).</li>
-<li>Klikni na <strong>▶ Konvertovat</strong>.</li>
+<li>Vlevo klikni na <strong>Audio</strong>, nech zvolené <strong>Soubory</strong>.</li>
+<li>Přidej skladby (<strong>Přidat soubory</strong>, <strong>Složka</strong>, nebo je přetáhni) – MP3, FLAC, WAV, OGG, AAC, M4A, OPUS, WMA.</li>
+<li>Vpravo vyber <strong>Profil</strong>, nebo sám <strong>Formát</strong> (pro běžné přehrávače <strong>MP3</strong>), <strong>Bitrate</strong> (192k = dobrá kvalita, 320k = nejvyšší), <strong>Sample rate</strong>, <strong>Kanály</strong> a případně <strong>VBR</strong> (lepší kvalita při stejné velikosti).</li>
+<li>Klikni na <strong>▶ Konvertovat</strong>. Obal alba se zachová.</li>
 </ol>
-<p><strong>Doplnění informací o skladbách (ID3 tagy):</strong></p>
+<p><strong>Celá složka – zmenšení celé hudební sbírky</strong> (třeba do auta nebo telefonu):</p>
 <ol>
-<li>V rámečku <strong>ID3 tagy z databáze</strong> vyber zdroj <strong>MusicBrainz</strong> (zdarma, doporučeno).</li>
-<li>Klikni na <strong>🔍 Vyhledat tagy nyní</strong>. Podle názvu souboru se doplní interpret, album, název a rok.</li>
-<li>Nejlépe to funguje, když se soubory jmenují <code>Interpret - Název skladby.mp3</code>.</li>
+<li>Přepni na <strong>Celá složka</strong>.</li>
+<li>Vyber <strong>Zdrojovou složku</strong> s hudbou a <strong>Cílovou složku</strong> – jinou, prázdnou (např. <code>Hudba-do-auta</code>). Struktura podsložek se zachová.</li>
+<li>Nastav formát a bitrate (např. MP3 128k). Volby <strong>Jen MP3</strong>, <strong>Přepsat existující</strong> a <strong>Kopírovat ostatní soubory (obálky, playlisty…)</strong>.</li>
+<li>Klikni na <strong>▶ Konvertovat</strong>. Informace o skladbách (tagy) se zachovají.</li>
 </ol>
-<h2 id="g-mp3-batch-zmenseni-cele-hudebni-sbirky">MP3 Batch – zmenšení celé hudební sbírky</h2>
-<p>Máš sbírku v 320 kbps a chceš ji do auta nebo telefonu v menší velikosti? Tohle projde i všechny podsložky.</p>
+<div class="admonition tip">
+<p class="admonition-title">Vlastní profil</p>
+<p>Svoje nastavení uložíš tlačítkem <strong>Uložit profil</strong> (označí se ⭐), smažeš ho <strong>Smazat profil</strong>. Vestavěné profily smazat nejdou.</p>
+</div>
+<p><strong>Doplnění informací o skladbách (ID3 tagy):</strong> v rámečku <strong>ID3 tagy z databáze</strong> vyber zdroj <strong>MusicBrainz</strong> (zdarma) nebo Last.fm (s klíčem) a spusť vyhledání – podle názvu souboru se doplní interpret, album, název a rok. Zaškrtnutím <strong>Vyhledat ID3 tagy po konverzi</strong> se to udělá samo. Nejlépe to funguje, když se soubory jmenují <code>Interpret - Název skladby.mp3</code>.</p>
+<h2 id="g-mkv-titulky-vytazeni-pribaleni-a-odebrani-titulku">MKV Titulky – vytažení, přibalení a odebrání titulků</h2>
 <ol>
-<li>Vlevo klikni na <strong>📦 MP3 Batch</strong>.</li>
-<li><strong>Zdrojová složka</strong> – klikni na <strong>📂 Procházet…</strong> a vyber složku se sbírkou.</li>
-<li><strong>Cílová složka</strong> – vyber <strong>jinou</strong>, prázdnou složku (třeba <code>Hudba-do-auta</code>). Struktura složek se zachová.</li>
-<li>Nastav bitrate (např. 128 nebo 160 kbps).</li>
-<li>Volitelně zaškrtni <strong>Kopírovat ostatní soubory (cover, playlists…)</strong> – obaly alb a playlisty se zkopírují taky.</li>
-<li>Klikni na <strong>▶ Spustit dávkovou konverzi</strong>. Informace o skladbách (tagy) se zachovají.</li>
-</ol>
-<h2 id="g-mkv-titulky-vytazeni-titulku-z-filmu">MKV Titulky – vytažení titulků z filmu</h2>
-<ol>
-<li>Vlevo klikni na <strong>📝 MKV Titulky</strong>.</li>
-<li>Klikni na <strong>➕ Přidat MKV</strong> a vyber film.</li>
-<li>V seznamu <strong>Titulkové stopy</strong> zaškrtni, které titulky chceš (jazyk je u každé stopy uveden).</li>
+<li>Vlevo klikni na <strong>MKV Titulky</strong>.</li>
+<li>Klikni na <strong>Přidat MKV</strong> (nebo <strong>Ze složky</strong>) a vyber film.</li>
+<li>V tabulce <strong>Titulkové stopy</strong> vyber stopu – dole v <strong>Náhledu vybrané stopy</strong> uvidíš prvních pár minut textu.</li>
 <li>Klikni na <strong>▶ Extrahovat vybrané stopy</strong>. Vznikne soubor <code>.srt</code> (nebo <code>.ass</code>) vedle filmu.</li>
 </ol>
-<p><strong>Celá složka najednou:</strong> nastav <strong>Preferovaný jazyk</strong> (např. <em>cze / ces (Čeština)</em>) a klikni na <strong>⬇️ Extrahovat vše</strong> – vybereš složku a z každého MKV se vytáhnou titulky v tom jazyce.</p>
+<table>
+<thead>
+<tr>
+<th>Tlačítko</th>
+<th>Co dělá</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Extrahovat a přeložit</strong></td>
+<td>vytáhne vybranou stopu do SRT a rovnou ji pošle na stránku <strong>Překlad</strong></td>
+</tr>
+<tr>
+<td><strong>Přibalit titulky</strong></td>
+<td>vloží externí <code>.srt</code> / <code>.ass</code> do <strong>kopie</strong> MKV (originál zůstane)</td>
+</tr>
+<tr>
+<td><strong>Odebrat stopu</strong></td>
+<td>vytvoří kopii MKV bez vybraných titulkových stop (bez překódování)</td>
+</tr>
+<tr>
+<td><strong>Extrahovat vše</strong></td>
+<td>celá složka najednou: z každého MKV vytáhne titulky v <strong>Preferovaném jazyce</strong> (např. <em>cze / ces (Čeština)</em>), nebo <strong>Vše (všechny stopy)</strong></td>
+</tr>
+</tbody>
+</table>
 <div class="admonition note">
 <p class="admonition-title">Obrázkové titulky</p>
-<p>Některé filmy (hlavně z DVD a Blu-ray) mají titulky jako obrázky. Ty převést na text nejde – aplikace je přeskočí a napíše to do výpisu.</p>
+<p>Některé filmy (hlavně z DVD a Blu-ray) mají titulky jako obrázky. Ty převést na text nejde – aplikace je přeskočí a napíše to do logu.</p>
 </div>
 <h2 id="g-preklad-titulku">Překlad titulků</h2>
 <ol>
-<li>Vlevo klikni na <strong>🌍 Překlad</strong>.</li>
-<li>Přidej soubory <code>.srt</code> (<strong>➕ Přidat SRT</strong>, nebo celou složku).</li>
-<li>V <strong>Jazyky překladu</strong> nech zdrojový jazyk na <strong>Automaticky</strong> a vyber <strong>Cíl</strong> (např. <strong>Čeština (cs)</strong>).</li>
-<li>Klikni na <strong>▶ Přeložit</strong>. Vznikne nový soubor, např. <code>film_translated_cs.srt</code> – originál zůstane.</li>
+<li>Vlevo klikni na <strong>Překlad</strong>.</li>
+<li>Přidej soubory <code>.srt</code> (<strong>Přidat SRT</strong>, <strong>Ze složky</strong>, nebo je pošli z MKV Titulků tlačítkem <strong>Extrahovat a přeložit</strong>).</li>
+<li>
+<p>V rámečku <strong>Překladač</strong> vyber službu:</p>
+<table>
+<thead>
+<tr>
+<th>Překladač</th>
+<th>Poznámka</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Gemini – AI s kontextem</strong></td>
+<td>zdarma, <strong>doporučeno</strong> – překládá přirozeně a chápe souvislosti mezi titulky</td>
+</tr>
+<tr>
+<td><strong>DeepL Free</strong></td>
+<td>přirozený překlad, zdarma 500 000 znaků měsíčně</td>
+</tr>
+<tr>
+<td><strong>Microsoft Translator (Azure)</strong></td>
+<td>2 mil. znaků měsíčně zdarma</td>
+</tr>
+<tr>
+<td><strong>Groq</strong>, <strong>OpenRouter</strong> (modely :free)</td>
+<td>AI překlad zdarma s vlastním klíčem</td>
+</tr>
+<tr>
+<td><strong>Ollama</strong></td>
+<td>AI lokálně v počítači, funguje i offline</td>
+</tr>
+<tr>
+<td><strong>Google Translate</strong></td>
+<td>bez klíče, základní – překládá větu po větě bez kontextu</td>
+</tr>
+</tbody>
+</table>
+</li>
+<li>
+<p>U služby s klíčem vlož <strong>API klíč</strong> (uloží se jen u tebe v počítači), u AI případně <strong>Model</strong>.</p>
+</li>
+<li><strong>Vyzkoušet na prvních titulcích</strong> ukáže, jak bude překlad vypadat.</li>
+<li>V <strong>Jazycích překladu</strong> nech <strong>Zdroj</strong> na <strong>Automaticky</strong> a vyber <strong>Cíl</strong> (např. <strong>Čeština (cs)</strong>).</li>
+<li>Klikni na <strong>▶ Přeložit</strong>. Vznikne nový soubor s příponou <strong>_translated</strong> (nastavíš v <strong>Výstup → Suffix</strong>), s volbou <strong>Uložit vedle originálu</strong>.</li>
 </ol>
-<div class="admonition note">
-<p class="admonition-title">Potřebuje internet</p>
-<p>Překládá se přes Google Překladač. Dlouhý film trvá pár minut. Strojový překlad není dokonalý, ale pro pochopení děje stačí.</p>
+<div class="admonition tip">
+<p class="admonition-title">Paměť překladů</p>
+<p>Už přeložené věty si MediaForge pamatuje, takže opakovaný překlad stejných titulků je rychlý a nespotřebuje limit služby. Dlouhé řádky se po překladu samy zalomí.</p>
 </div>
+<h2 id="g-orez-a-spojeni-vystrihnout-reklamy-nebo-spojit-klipy">Ořez a spojení – vystřihnout reklamy nebo spojit klipy</h2>
+<p>Nahoře přepneš <strong>Ořez</strong> a <strong>Spojení</strong>.</p>
+<p><strong>Ořez:</strong></p>
+<ol>
+<li>Vlevo klikni na <strong>Ořez</strong>, vyber <strong>Vybrat video</strong> (nebo ho přetáhni).</li>
+<li>Posuvníkem pod náhledem najdi začátek a klikni na <strong>◀ Začátek sem</strong>, pak najdi konec a klikni na <strong>Konec sem ▶</strong>. Čas můžeš i napsat (<code>h:mm:ss</code>).</li>
+<li><strong>Přidat úsek</strong> ho uloží do seznamu <strong>Úseky</strong>. Úseků může být víc.</li>
+<li>Vyber, co s nimi: <strong>Zachovat označené úseky</strong>, nebo <strong>Vystřihnout označené úseky (např. reklamy)</strong>.</li>
+<li><strong>Režim:</strong> <strong>Rychle – bez překódování</strong> (bez ztráty kvality, řez na klíčových snímcích), nebo <strong>Přesně – překódovat</strong> (H.264, přesně na snímek, trvá déle).</li>
+<li>Nastav <strong>Název souboru</strong> ve <strong>Výstupu</strong> a spusť uložení.</li>
+</ol>
+<p><strong>Spojení:</strong> přepni na <strong>Spojení</strong>, <strong>Vybrat klipy</strong> (nebo je přetáhni) – spojí se v pořadí seznamu. Musí být aspoň dva. Když mají klipy stejný formát, spojí se bez ztráty kvality.</p>
 <h2 id="g-caste-otazky-a-potize">Časté otázky a potíže</h2>
 <p><strong>Převod přes grafickou kartu selže.</strong>
 MediaForge to pozná a zkusí to znovu přes procesor (CPU) – ve výpisu uvidíš <em>CPU fallback</em>. Je to jen pomalejší. Na Linuxu s AMD/Intel nainstaluj ovladače VA-API (NetPanel → Grafika AMD – video přes GPU).</p>
@@ -350,7 +423,33 @@ Ve Windows nenastává. V Linuxu: <code>sudo dnf install ffmpeg</code> (s RPM Fu
 <li><strong>Linux:</strong> <code>sudo dnf remove mediaforge</code> nebo <code>sudo apt remove mediaforge</code>.</li>
 </ul></section>
 <div class="adv-sep"><span>Pro pokročilé – technické informace z GitHubu</span></div>
-<section class="doc" id="s0"><div class="doc-head"><h1>README</h1><a class="src-link" href="https://github.com/krovak1/mediaforge/blob/HEAD/README.md" target="_blank" rel="noopener">mediaforge/README.md ↗</a></div><h1 id="s0-mediaforge-2-0">MediaForge 2.0</h1>
+<section class="doc" id="s0"><div class="doc-head"><h1>README</h1><a class="src-link" href="https://github.com/krovak1/mediaforge/blob/HEAD/README.md" target="_blank" rel="noopener">mediaforge/README.md ↗</a></div><h1 id="s0-mediaforge-2-5-2">MediaForge 2.5.2</h1>
+<h2 id="s0-novinky-ve-verzi-2-5-2">Novinky ve verzi 2.5.2</h2>
+<ul>
+<li><strong>Audio stopy po souborech</strong> (sekce Video i Titulky): stopy se načtou automaticky u každého souboru zvlášť, výchozí je <strong>jen česká stopa</strong> (jazyk cs/cze nebo „CZ“ v názvu; když ji soubor nemá, zůstanou všechny). U každého souboru lze výběr ručně změnit, tlačítka „Jen česky“, „Všechny stopy“, „Česky u všech“. Vybraná stopa se nastaví jako výchozí.</li>
+<li><strong>Vypalování titulků:</strong> blok Profil je nahoře.</li>
+<li><strong>Výstupní složka se pamatuje</strong> v každé sekci (Video, Titulky, Audio, MKV, Překlad, Ořez); tlačítko ↩ ji zruší.</li>
+</ul>
+<h2 id="s0-novinky-ve-verzi-2-5-1">Novinky ve verzi 2.5.1</h2>
+<ul>
+<li><strong>Vzdušnější vzhled</strong>: větší mezery a zaoblení, přehlednější karty, lepší kontrast textu na tlačítkách ve všech motivech</li>
+<li><strong>Karty souborů</strong> s miniaturou, délkou, rozlišením, kodekem a velikostí (Video, Audio, MKV, Překlad)</li>
+<li><strong>Odhad velikosti výstupu</strong> před převodem videa; čas se odhaduje podle rychlosti předchozích převodů</li>
+<li><strong>Audio a MP3 Batch jsou jedna stránka</strong>: přepínač „Soubory / Celá složka“ – celá složka zachová strukturu podsložek, ID3 tagy a zkopíruje obálky a playlisty; používá stejné profily a formáty jako běžná konverze</li>
+<li><strong>MKV Titulky</strong>: náhled obsahu stopy, příznaky (výchozí / vynucené / pro neslyšící), „Extrahovat a přeložit“ (pošle SRT rovnou do Překladu), přibalení externích titulků do kopie MKV, odebrání vybraných stop bez překódování</li>
+<li><strong>Překlad</strong>: karty s počtem titulků, „Vyzkoušet na prvních titulcích“ (náhled stylu před celým filmem), klíč se dá zadat i proměnnou <code>GEMINI_API_KEY</code></li>
+<li><strong>Nový modul Ořez a spojení</strong>: vystřižení části videa (rychle bez překódování, nebo přesně), více úseků, vystřižení reklam, spojení klipů (bez ztráty, když mají stejné parametry)</li>
+</ul>
+<h2 id="s0-novinky-ve-verzi-2-5">Novinky ve verzi 2.5</h2>
+<ul>
+<li><strong>Nový vzhled</strong> podle AudioForge / Strážce: 7 motivů (Tmavý, Šedý, Světlý, <strong>Mušle</strong>, Retro 97, Jantar, Neon), barevné dlaždice modulů, volba se pamatuje</li>
+<li><strong>Souborová okna</strong> jsou nativní systémová (Průzkumník / Dolphin), v prostředí bez nativní integrace světlý Qt dialog s místy z Dolphinu</li>
+<li><strong>Audio profily</strong> (vestavěné i vlastní ⭐), jako u videa</li>
+<li><strong>Titulky</strong>: velikost písma v předvolbách a v % výšky obrazu + živý <strong>náhled na 720p / 1080p / 4K</strong> se snímkem z videa</li>
+<li><strong>Překlad titulků</strong> přirozeně: Gemini AI (zdarma, s kontextem), DeepL Free, Microsoft Translator (Azure F0), Groq/OpenRouter/Mistral/Ollama, Google Translate funguje i bez klíče (výchozí); automatické zalomení řádků, paměť překladů (navázání po vyčerpání limitu)</li>
+<li><strong>Přetahování souborů</strong> kamkoli do okna (Video, Audio, MKV, Titulky, Překlad)</li>
+<li><strong>Opravy</strong>: konverze do stejného formátu a složky (MP3→MP3), Opus 44,1 kHz, chybějící vyhledávání ID3 tagů, filtr jazyka a hromadná extrakce titulků z MKV, vlákna při stahování titulků, globální ochrana proti pádu (log <code>~/.mediaforge-error.log</code>)</li>
+</ul>
 <p>Mediální nástroj v PyQt6 pro Linux a Windows: video converter s GPU akcelerací
 (VAAPI / NVENC / AMF), audio converter s doplněním ID3 tagů, vypalování titulků,
 extrakce titulků z MKV a překlad titulků.</p>
@@ -366,7 +465,7 @@ extrakce titulků z MKV a překlad titulků.</p>
 <tbody>
 <tr>
 <td>Windows (instalátor)</td>
-<td><code>MediaForge-Setup-2.0.exe</code></td>
+<td><code>MediaForge-Setup-2.5.2.exe</code></td>
 <td>spustit</td>
 </tr>
 <tr>
@@ -376,13 +475,13 @@ extrakce titulků z MKV a překlad titulků.</p>
 </tr>
 <tr>
 <td>Fedora / openSUSE</td>
-<td><code>mediaforge-2.0-1.noarch.rpm</code></td>
-<td><code>sudo dnf install ./mediaforge-2.0-1.noarch.rpm</code></td>
+<td><code>mediaforge-2.5.2-1.noarch.rpm</code></td>
+<td><code>sudo dnf install ./mediaforge-2.5.2-1.noarch.rpm</code></td>
 </tr>
 <tr>
 <td>Debian / Ubuntu</td>
-<td><code>mediaforge_2.0_all.deb</code></td>
-<td><code>sudo apt install ./mediaforge_2.0_all.deb</code></td>
+<td><code>mediaforge_2.5.2_all.deb</code></td>
+<td><code>sudo apt install ./mediaforge_2.5.2_all.deb</code></td>
 </tr>
 </tbody>
 </table>
@@ -402,7 +501,7 @@ linux/                   build_deb.sh, build_rpm.sh, mediaforge.desktop, rpm_bui
 release/                 hotové balíčky (jen v ZIPu, v gitu ignorováno)
 </code></pre>
 <h2 id="s0-build">Build</h2>
-<p><strong>Nejjednodušeji přes GitHub Actions:</strong> pushni tag <code>v2.0</code>, workflow <code>Build MediaForge</code>
+<p><strong>Nejjednodušeji přes GitHub Actions:</strong> pushni tag <code>v2.5.2</code>, workflow <code>Build MediaForge</code>
 postaví <code>.exe</code>, instalátor, <code>.deb</code> i <code>.rpm</code> a přiloží je k novému GitHub Release.
 Windows počítač nepotřebuješ.</p>
 <p><strong>Lokálně na Windows</strong> (Python 3.11+, volitelně <a target="_blank" rel="noopener" href="https://nsis.sourceforge.io">NSIS</a>):</p>
@@ -410,7 +509,7 @@ Windows počítač nepotřebuješ.</p>
 build_windows.bat
 </code></pre>
 <p>Skript stáhne ffmpeg, postaví <code>windows\dist\MediaForge.exe</code> (onefile) a pokud je
-v PATH <code>makensis</code>, i <code>windows\MediaForge-Setup-2.0.exe</code>.</p>
+v PATH <code>makensis</code>, i <code>windows\MediaForge-Setup-2.5.2.exe</code>.</p>
 <p><strong>Lokálně na Linuxu:</strong></p>
 <pre><code>bash linux/build_deb.sh     # potřebuje dpkg-deb
 bash linux/build_rpm.sh     # potřebuje rpmbuild
@@ -429,8 +528,8 @@ bash linux/build_rpm.sh     # potřebuje rpmbuild
   </main>
 </div>
 <footer class="footer"><div class="footer-inner"><div>Marek Chromý · 2026</div><a href="../index.html">Všechny aplikace</a></div></footer>
-<script src="../data/apps.js?v=20261225084206"></script>
-<script src="../assets/donate.js?v=20261225084206"></script>
+<script src="../data/apps.js?v=20261225140442"></script>
+<script src="../assets/donate.js?v=20261225140442"></script>
 <script>
 document.querySelectorAll('.doc pre').forEach(function(p){var b=document.createElement('button');b.className='cp';b.textContent='Kopírovat';b.onclick=function(){var t=p.innerText.replace(/Kopírovat$/,'').trim();(navigator.clipboard?navigator.clipboard.writeText(t):Promise.reject()).then(function(){b.textContent='Zkopírováno';setTimeout(function(){b.textContent='Kopírovat'},1500)},function(){})};p.appendChild(b)});
 var links=[].slice.call(document.querySelectorAll('#toc a'));

@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Manuál – Kinosál · Marek Chromý – aplikace</title>
 <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
-<link rel="stylesheet" href="../assets/style.css?v=20261225084206">
+<link rel="stylesheet" href="../assets/style.css?v=20261225140442">
 <script>try{var t=localStorage.getItem('theme');if(t)document.documentElement.dataset.theme=t;else if(matchMedia('(prefers-color-scheme: light)').matches)document.documentElement.dataset.theme='light'}catch(e){}</script>
 <style>
 .m-wrap{display:grid;grid-template-columns:260px 1fr;gap:36px;max-width:1200px;margin:0 auto;padding:0 clamp(16px,4vw,40px)}
@@ -94,7 +94,7 @@ body{--c:#ff8a1f}
   </nav>
 </header>
 <div class="m-wrap">
-  <nav class="m-toc" id="toc"><a class="toc-main" href="#g">Návod krok za krokem</a><a class="toc-sub" href="#g-instalace">Instalace</a><a class="toc-sub" href="#g-nez-zacnes-jak-pojmenovat-soubory">Než začneš: jak pojmenovat soubory</a><a class="toc-sub" href="#g-klic-tmdb-plakaty-a-popisy">Klíč TMDB (plakáty a popisy)</a><a class="toc-sub" href="#g-verze-pro-pocitac">Verze pro počítač</a><a class="toc-sub" href="#g-verze-pro-android">Verze pro Android</a><a class="toc-sub" href="#g-databaze-sledovani-na-nasu-pc-telefon">Databáze sledování na NASu (PC + telefon)</a><a class="toc-sub" href="#g-caste-otazky-a-potize">Časté otázky a potíže</a><a class="toc-sub" href="#g-odinstalace">Odinstalace</a><span class="toc-adv">Pro pokročilé</span><a class="toc-sub" href="#s0">README – desktop verze</a><a class="toc-sub" href="#s1">Historie změn – desktop</a><a class="toc-sub" href="#s2">README – Android verze</a></nav>
+  <nav class="m-toc" id="toc"><a class="toc-main" href="#g">Návod krok za krokem</a><a class="toc-sub" href="#g-instalace">Instalace</a><a class="toc-sub" href="#g-nez-zacnes-jak-pojmenovat-soubory">Než začneš: jak pojmenovat soubory</a><a class="toc-sub" href="#g-klic-tmdb-plakaty-a-popisy">Klíč TMDB (plakáty a popisy)</a><a class="toc-sub" href="#g-verze-pro-pocitac">Verze pro počítač</a><a class="toc-sub" href="#g-verze-pro-android">Verze pro Android</a><a class="toc-sub" href="#g-spolecna-databaze-na-nasu-pc-telefon">Společná databáze na NASu (PC + telefon)</a><a class="toc-sub" href="#g-caste-otazky-a-potize">Časté otázky a potíže</a><a class="toc-sub" href="#g-odinstalace">Odinstalace</a><span class="toc-adv">Pro pokročilé</span><a class="toc-sub" href="#s0">README – desktop verze</a><a class="toc-sub" href="#s1">Historie změn – desktop</a><a class="toc-sub" href="#s2">README – Android verze</a></nav>
   <main style="padding:0;max-width:none;min-width:0">
     <div class="m-head"><img src="../assets/icons/kinosal.svg" alt="" onerror="this.remove()"><div><h1>Manuál – Kinosál</h1><p>Domácí kino ve stylu Infuse – filmy a seriály z NASu s plakáty, popisy a herci. PC i Android.</p></div><a class="btn primary" href="../index.html#/app/kinosal/stahnout">Stáhnout</a></div>
     <section class="doc guide" id="g"><div class="doc-head"><h1>Návod krok za krokem</h1><span class="src-link">aktualizováno 25. 12. 2026</span></div><p>Kinosál udělá z tvých filmů a seriálů <strong>domácí kino ve stylu Netflixu</strong> (podobně jako aplikace Infuse). Vezme videa z <strong>NASu</strong> nebo ze <strong>sdílené složky ve Windows</strong>, sám pozná, co je který film a seriál, stáhne k nim <strong>plakáty, popisy, hodnocení, herce a názvy dílů</strong> a přehraje je – včetně MKV, 4K, HDR a titulků. Pamatuje si, kde jsi skončil, a u seriálů pustí další díl.</p>
@@ -243,7 +243,7 @@ Seriály/Přátelé/Season 01/Pratele.S01E02.mkv
 <h3 id="g-prvni-spusteni">První spuštění</h3>
 <p><strong>Krok 1 – přidat zdroj videí (Najít v síti)</strong></p>
 <ol>
-<li>Spusť Kinosál. Uvidíš <strong>Vítejte v Kinosálu</strong>. Klikni na <strong>🔍 Najít server v síti</strong>.</li>
+<li>Spusť Kinosál. Uvidíš <strong>Vítejte v Kinosálu</strong>. Klikni na <strong>🔍 Najít server v síti</strong>. (Pokud už Kinosál používáš na jiném zařízení, klikni místo toho na <strong>⟲ Obnovit z databáze na NASu</strong> – viz <em>Obnova po čisté instalaci</em> níže.)</li>
 <li>Kinosál sám prohledá domácí síť a najde počítače a NAS se sdílenými složkami (Samba / Windows sdílení). Za chvíli uvidíš seznam <strong>Servery v síti</strong>. Server s klíčkem <strong>🔑</strong> už má uložené přihlášení.</li>
 <li>Vyber server a klikni na <strong>Pokračovat</strong>.</li>
 <li><strong>Přihlášení:</strong> vyplň <strong>Uživatel</strong> a <strong>Heslo</strong> k NASu (případně <strong>Doména</strong>), nebo zaškrtni <strong>Přihlásit jako host (bez jména a hesla)</strong>. Nech zaškrtnuté <strong>Uložit přihlašovací údaje pro tento server</strong> – příště se doplní samy, i u dalších zdrojů na tomto serveru. Klikni na <strong>Připojit</strong>.</li>
@@ -474,8 +474,15 @@ Seriály/Přátelé/Season 01/Pratele.S01E02.mkv
 <h3 id="g-android-tv-instalace">Android TV – instalace</h3>
 <p>Kinosál se objeví v nabídce televize. Ovládá se dálkovým ovladačem – šipky, <strong>OK</strong> = vybrat / pauza, <strong>Zpět</strong> = zpět.</p>
 <hr />
-<h2 id="g-databaze-sledovani-na-nasu-pc-telefon">Databáze sledování na NASu (PC + telefon)</h2>
-<p>Viděl jsi půlku filmu na PC a chceš dokoukat v posteli na tabletu? Kinosál na PC i v Androidu (a na dalších počítačích) si <strong>pokračování</strong> a <strong>zhlédnuté / nezhlédnuté</strong> ukládá do společné <strong>databáze sledování</strong> přímo na NASu.</p>
+<h2 id="g-spolecna-databaze-na-nasu-pc-telefon">Společná databáze na NASu (PC + telefon)</h2>
+<p>Kinosál na PC, v Androidu i na dalších počítačích si ukládá společnou <strong>databázi</strong> přímo na NAS. Sdílí se:</p>
+<ul>
+<li><strong>pokračování</strong> a <strong>zhlédnuté / nezhlédnuté</strong> – viděl jsi půlku filmu na PC, dokoukáš ho v posteli na tabletu,</li>
+<li><strong>rozpoznané filmy a seriály</strong> včetně ručních oprav – co se rozpoznalo na jednom zařízení, druhé převezme bez hledání,</li>
+<li><strong>metadata z TMDB</strong> (popisy, herci, díly, kolekce) a <strong>plakáty a fotky</strong> – stahují se jen jednou pro všechna zařízení,</li>
+<li><strong>společné nastavení</strong>: zdroje (Samba), TMDB klíč, jazyk a karta Domů. Ostatní nastavení (motiv, přehrávání, titulky…) se zálohuje zvlášť pro PC a pro Android.</li>
+</ul>
+<h3 id="g-nastaveni_1">Nastavení</h3>
 <ol>
 <li><strong>Při prvním spuštění</strong> (nebo po přidání prvního zdroje) se Kinosál zeptá, <strong>do které složky na NASu</strong> databázi ukládat.</li>
 <li>Na <strong>všech zařízeních vyber stejnou složku</strong> – soubory jsou v její podsložce <code>kinosal-sync</code>. Každé zařízení si píše svůj soubor, takže si navzájem nic nepřepíšou.</li>
@@ -485,13 +492,15 @@ Seriály/Přátelé/Season 01/Pratele.S01E02.mkv
 <li><strong>PC:</strong> <strong>⚙ Nastavení → Metadata</strong> – zaškrtávátko <strong>Databáze sledování na NASu</strong>, tlačítko <strong>Vybrat složku…</strong> a <strong>Sladit teď</strong>.</li>
 <li><strong>Android:</strong> <strong>⚙</strong> → <strong>Databáze sledování na NASu (společná s PC)</strong> – <strong>Změnit</strong> složku a <strong>Sladit teď</strong>. Uvidíš i ostatní zařízení a čas jejich poslední změny.</li>
 </ul>
+<h3 id="g-obnova-po-ciste-instalaci">Obnova po čisté instalaci</h3>
+<p>Přeinstaloval jsi počítač nebo máš nový telefon? Na úvodní obrazovce klikni na <strong>⟲ Obnovit z databáze na NASu</strong> a vyber stejnou složku jako dřív. Kinosál převezme <strong>všechno</strong> – nastavení, zdroje, knihovnu, metadata, obrázky i rozkoukané filmy – bez stahování z TMDB.</p>
 <div class="admonition tip">
 <p class="admonition-title">Co když jsou filmy na každém zařízení jinak?</p>
 <p>Filmy se párují podle <strong>TMDB</strong>, takže to funguje i pro jinou verzi souboru nebo jinak nastavený zdroj. Při rozporu vyhrává novější změna.</p>
 </div>
 <div class="admonition note">
-<p class="admonition-title">Starší verze</p>
-<p>Od verze 2.5 (Android 2.4) nahrazuje databáze sledování starý soubor <code>.kinosal-sync.json</code> v kořeni zdroje.</p>
+<p class="admonition-title">NAS neodpovídá?</p>
+<p>Když NAS nejde, Kinosál ho na 5 minut přestane používat a všechno jde postaru přímo z TMDB. Od verze 2.5 (Android 2.4) databáze nahrazuje starý soubor <code>.kinosal-sync.json</code> v kořeni zdroje.</p>
 </div>
 <h2 id="g-caste-otazky-a-potize">Časté otázky a potíže</h2>
 <p><strong>„Chybí libmpv“ (PC).</strong>
@@ -587,6 +596,17 @@ Hesla k Sambě jsou v <code>settings.json</code> (práva jen pro vlastníka).</p
 <p>GPL-2.0-or-later. Přibalený <code>vendor/mpv.py</code> (python-mpv) je pod GPLv2+/LGPLv2.1+.
 Data o filmech poskytuje TMDB – tento produkt používá TMDB API, ale není jím podporován ani certifikován.</p></section>
 <section class="doc" id="s1"><div class="doc-head"><h1>Historie změn – desktop</h1><a class="src-link" href="https://github.com/krovak1/kinosal/blob/HEAD/CHANGELOG.md" target="_blank" rel="noopener">kinosal/CHANGELOG.md ↗</a></div><h1 id="s1-zmeny">Změny</h1>
+<h2 id="s1-2-6-0">2.6.0</h2>
+<ul>
+<li><strong>Společná databáze knihovny na NASu</strong> (PC ↔ Android ↔ další zařízení), ve složce zvolené pro databázi sledování:</li>
+<li><strong>rozpoznané filmy a seriály</strong> včetně ručních oprav – co se rozpoznalo na jednom zařízení, druhé převezme bez hledání</li>
+<li><strong>metadata z TMDB</strong> (popisy, herci, díly, kolekce) a <strong>plakáty a fotky</strong> – stahují se jen jednou, pro všechna zařízení</li>
+<li><strong>společné nastavení</strong>: zdroje (Samba), TMDB klíč, jazyk, karta Domů – změna na jednom zařízení se převezme na ostatních</li>
+<li>záloha ostatního nastavení (motiv, přehrávání, titulky…) zvlášť pro PC a pro Android</li>
+<li><strong>Čistá instalace</strong>: na úvodní obrazovce „⟲ Obnovit z databáze na NASu“ → vyberete složku → převezme se vše
+  (nastavení, zdroje, knihovna, metadata, obrázky, rozkoukané) bez stahování z TMDB</li>
+<li>Když NAS neodpovídá, na 5 minut se nepoužívá a vše jde postaru přímo z TMDB</li>
+</ul>
 <h2 id="s1-2-5-1">2.5.1</h2>
 <ul>
 <li>Databáze sledování: <strong>při prvním spuštění (nebo po přidání prvního zdroje) se zeptá, do které složky na NASu ji
@@ -822,8 +842,8 @@ serverů požádat o povolení přístupu k <strong>místní síti</strong> (za�
   </main>
 </div>
 <footer class="footer"><div class="footer-inner"><div>Marek Chromý · 2026</div><a href="../index.html">Všechny aplikace</a></div></footer>
-<script src="../data/apps.js?v=20261225084206"></script>
-<script src="../assets/donate.js?v=20261225084206"></script>
+<script src="../data/apps.js?v=20261225140442"></script>
+<script src="../assets/donate.js?v=20261225140442"></script>
 <script>
 document.querySelectorAll('.doc pre').forEach(function(p){var b=document.createElement('button');b.className='cp';b.textContent='Kopírovat';b.onclick=function(){var t=p.innerText.replace(/Kopírovat$/,'').trim();(navigator.clipboard?navigator.clipboard.writeText(t):Promise.reject()).then(function(){b.textContent='Zkopírováno';setTimeout(function(){b.textContent='Kopírovat'},1500)},function(){})};p.appendChild(b)});
 var links=[].slice.call(document.querySelectorAll('#toc a'));

@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Manuál – Stahovač · Marek Chromý – aplikace</title>
 <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
-<link rel="stylesheet" href="../assets/style.css?v=20261225084206">
+<link rel="stylesheet" href="../assets/style.css?v=20261225140442">
 <script>try{var t=localStorage.getItem('theme');if(t)document.documentElement.dataset.theme=t;else if(matchMedia('(prefers-color-scheme: light)').matches)document.documentElement.dataset.theme='light'}catch(e){}</script>
 <style>
 .m-wrap{display:grid;grid-template-columns:260px 1fr;gap:36px;max-width:1200px;margin:0 auto;padding:0 clamp(16px,4vw,40px)}
@@ -197,7 +197,7 @@ body{--c:#4f8cff}
 </div>
 <div class="admonition note">
 <p class="admonition-title">Pomocné programy se stáhnou samy</p>
-<p>Stahovač potřebuje <strong>yt-dlp</strong> (videa), <strong>ffmpeg</strong> (spojení obrazu a zvuku), <strong>aria2</strong> (rychlé soubory a torrenty), <strong>rclone</strong> (cloudy) a <strong>7-Zip</strong> (archivy). Při <strong>prvním spuštění</strong> se otevře okno <strong>Příprava Stahovače</strong> a chybějící nástroje stáhne <strong>automaticky do tvé uživatelské složky – bez hesla a bez zásahu do systému</strong>. Stačí kliknout na <strong>Stáhnout chybějící</strong>. Kdo chce, může je místo toho <strong>Nainstalovat přes systém</strong> (vyžaduje heslo). Stav najdeš kdykoli v <strong>Nastavení → Nástroje</strong>.</p>
+<p>Stahovač potřebuje <strong>yt-dlp</strong> (videa), <strong>ffmpeg</strong> (spojení obrazu a zvuku), <strong>aria2</strong> (rychlé soubory), <strong>libtorrent</strong> (torrenty a magnety), <strong>rclone</strong> (cloudy) a <strong>7-Zip</strong> (archivy). Při <strong>prvním spuštění</strong> se otevře okno <strong>Příprava Stahovače</strong> a chybějící nástroje stáhne <strong>automaticky do tvé uživatelské složky – bez hesla a bez zásahu do systému</strong>. Stačí kliknout na <strong>Stáhnout chybějící</strong>. Kdo chce, může je místo toho <strong>Nainstalovat přes systém</strong> (vyžaduje heslo). Stav najdeš kdykoli v <strong>Nastavení → Nástroje</strong>.</p>
 </div>
 <div class="admonition tip">
 <p class="admonition-title">Přechod z TV Downloaderu</p>
@@ -310,6 +310,8 @@ body{--c:#4f8cff}
 </div>
 <h2 id="g-torrenty-a-seedovani">Torrenty a seedování</h2>
 <ul>
+<li>Od verze <strong>3.9</strong> stahuje torrenty knihovna <strong>libtorrent</strong> (jako qBittorrent): <strong>magnet odkazy</strong> najdou zdroje přes <strong>DHT, PEX a LSD</strong>, přerušené stahování <strong>naváže</strong>, kde skončilo, i po restartu, a u torrentu uvidíš <strong>velikost roje</strong> (seedy a peery). Balíčky RPM, DEB a Arch ho nainstalují jako závislost, ve Windows verzi je přibalený; když chybí, doinstaluje se při prvním spuštění.</li>
+<li><strong>Nastavení → Engine pro torrenty</strong>: <strong>Automaticky</strong> (libtorrent, když je k dispozici), <strong>libtorrent</strong>, nebo <strong>aria2</strong>. Volba <strong>Stahovat kusy souvisle od začátku do konce</strong> se hodí, když chceš video pouštět už během stahování.</li>
 <li>Vyber torrent ve frontě – dole v záložkách <strong>Obecné</strong>, <strong>Trackery</strong>, <strong>Peery</strong> a <strong>Soubory</strong> uvidíš podrobnosti. V <strong>Soubory</strong> můžeš zaškrtnout jen část souborů a kliknout na <strong>Použít výběr</strong>.</li>
 <li>Stav <strong>Hledám peery…</strong>, pak <strong>Stahuje</strong>. Po stažení může přejít do stavu <strong>Seeduje</strong> (sdílí dál) – tlačítkem <strong>Ukončit sdílení</strong> to zastavíš. Seedování neblokuje zbytek fronty.</li>
 <li><strong>Privátní trackery</strong> vyžadují sdílení (poměr) – bez něj ti hrozí zablokování účtu. V <strong>Nastavení</strong> je proto zapnuté <strong>Seedovat privátní torrenty</strong> – <strong>Seedovat do poměru</strong> (kolikrát odeslat velikost torrentu) a <strong>Seedovat nejdéle</strong>. Pro veřejné torrenty zapni <strong>Seedovat i veřejné torrenty</strong>. <strong>Torrenty stahovat jeden po druhém</strong> a <strong>Limit odesílání</strong> šetří internet.</li>
@@ -445,7 +447,7 @@ Chybí <strong>ffmpeg</strong>, který je spojuje. <strong>Nastavení → Nástr
 <p><strong>Odkazy ze schránky se nepřidávají, když je okno na pozadí.</strong>
 Na Linuxu s Waylandem (mimo KDE) nainstaluj <code>wl-clipboard</code>. A zkontroluj, že je sledování zapnuté v <strong>Nastavení → Obecné</strong>.</p>
 <p><strong>Soubory se stahují pomalu, torrenty nejdou.</strong>
-Chybí <strong>aria2c</strong> – Stahovač pak použije vestavěný (pomalejší) stahovač bez torrentů. <strong>Nastavení → Nástroje → Stáhnout chybějící</strong>.</p>
+Chybí <strong>aria2c</strong> nebo <strong>libtorrent</strong> – <strong>Nastavení → Nástroje → Stáhnout chybějící</strong>. Bez libtorrentu jdou torrenty přes aria2 (magnety jsou méně spolehlivé), bez aria2 se soubory stahují vestavěným, pomalejším stahovačem.</p>
 <p><strong>Webshare stahuje pomalu.</strong>
 Bez přihlášení je rychlost omezená. Nastav účet v <strong>Účty a přihlášení → Webshare</strong> (nejrychlejší je VIP).</p>
 <p><strong>Hosting stahuje pomalu nebo chce opsat kód.</strong>
@@ -473,6 +475,12 @@ Najeď na kartu myší – ukáže se důvod. Podrobnosti jsou ve <strong>Výpis
 <li><strong>Cloudová úložiště s přihlášením</strong> (rclone): Google Drive, OneDrive, Dropbox, pCloud, Mega,
   Box, WebDAV/Nextcloud, SFTP, FTP, Samba – procházení složek a stažení souborů i celých složek</li>
 </ul>
+<h2 id="s0-torrenty-a-magnety">Torrenty a magnety</h2>
+<p>Torrenty stahuje <strong>libtorrent</strong> (stejná knihovna jako qBittorrent), pokud je nainstalovaný. Magnety se díky DHT,
+PEX, LSD a veřejným trackerům rozjedou i bez trackeru v odkazu, stav se ukládá a stahování po restartu navazuje.
+Balíčky rpm, deb a Arch ho instalují automaticky jako závislost, ve Windows je přímo v instalátoru. Při spuštění bez balíčku ho okno Příprava nabídne nainstalovat. Bez libtorrentu se použije aria2. Ručně: Fedora <code>sudo dnf install rb_libtorrent-python3</code>,
+Debian/Ubuntu <code>sudo apt install python3-libtorrent</code>, Arch <code>sudo pacman -S libtorrent-rasterbar</code>.
+Engine lze zvolit v Nastavení → Torrenty. Privátní torrenty mají DHT, PEX i LSD vypnuté a nepřidávají se k nim žádné trackery.</p>
 <h2 id="s0-hostingy">Hostingy</h2>
 <table>
 <thead>
@@ -575,8 +583,8 @@ Stahujte jen obsah, ke kterému máte práva.</p></section>
   </main>
 </div>
 <footer class="footer"><div class="footer-inner"><div>Marek Chromý · 2026</div><a href="../index.html">Všechny aplikace</a></div></footer>
-<script src="../data/apps.js?v=20261225084206"></script>
-<script src="../assets/donate.js?v=20261225084206"></script>
+<script src="../data/apps.js?v=20261225140442"></script>
+<script src="../assets/donate.js?v=20261225140442"></script>
 <script>
 document.querySelectorAll('.doc pre').forEach(function(p){var b=document.createElement('button');b.className='cp';b.textContent='Kopírovat';b.onclick=function(){var t=p.innerText.replace(/Kopírovat$/,'').trim();(navigator.clipboard?navigator.clipboard.writeText(t):Promise.reject()).then(function(){b.textContent='Zkopírováno';setTimeout(function(){b.textContent='Kopírovat'},1500)},function(){})};p.appendChild(b)});
 var links=[].slice.call(document.querySelectorAll('#toc a'));
