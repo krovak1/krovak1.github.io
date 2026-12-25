@@ -47,66 +47,66 @@ window.RELEASES = {
   ]
  },
  "audioforge": {
-  "tag": "v1.3.0",
-  "name": "AudioForge 1.3.0",
-  "date": "2026-12-24T09:18:59Z",
-  "url": "https://github.com/krovak1/audioforge/releases/tag/v1.3.0",
+  "tag": "v1.7.2",
+  "name": "AudioForge 1.7.2",
+  "date": "2026-12-24T22:04:14Z",
+  "url": "https://github.com/krovak1/audioforge/releases/tag/v1.7.2",
   "assets": [
    {
-    "name": "audioforge-1.3.0-1-any.pkg.tar.zst",
-    "url": "https://github.com/krovak1/audioforge/releases/download/v1.3.0/audioforge-1.3.0-1-any.pkg.tar.zst",
-    "size": 211208,
+    "name": "audioforge-1.7.2-1-any.pkg.tar.zst",
+    "url": "https://github.com/krovak1/audioforge/releases/download/v1.7.2/audioforge-1.7.2-1-any.pkg.tar.zst",
+    "size": 234598,
+    "n": 0
+   },
+   {
+    "name": "audioforge-1.7.2-1.fc44.noarch.rpm",
+    "url": "https://github.com/krovak1/audioforge/releases/download/v1.7.2/audioforge-1.7.2-1.fc44.noarch.rpm",
+    "size": 202266,
     "n": 1
    },
    {
-    "name": "audioforge-1.3.0-1.fc44.noarch.rpm",
-    "url": "https://github.com/krovak1/audioforge/releases/download/v1.3.0/audioforge-1.3.0-1.fc44.noarch.rpm",
-    "size": 183071,
-    "n": 1
+    "name": "AudioForge-1.7.2-portable.exe",
+    "url": "https://github.com/krovak1/audioforge/releases/download/v1.7.2/AudioForge-1.7.2-portable.exe",
+    "size": 101889292,
+    "n": 0
    },
    {
-    "name": "AudioForge-1.3.0-portable.exe",
-    "url": "https://github.com/krovak1/audioforge/releases/download/v1.3.0/AudioForge-1.3.0-portable.exe",
-    "size": 101813057,
-    "n": 1
+    "name": "AudioForge-1.7.2-portable.zip",
+    "url": "https://github.com/krovak1/audioforge/releases/download/v1.7.2/AudioForge-1.7.2-portable.zip",
+    "size": 102141488,
+    "n": 0
    },
    {
-    "name": "AudioForge-1.3.0-portable.zip",
-    "url": "https://github.com/krovak1/audioforge/releases/download/v1.3.0/AudioForge-1.3.0-portable.zip",
-    "size": 102065507,
-    "n": 1
+    "name": "AudioForge-1.7.2-setup.exe",
+    "url": "https://github.com/krovak1/audioforge/releases/download/v1.7.2/AudioForge-1.7.2-setup.exe",
+    "size": 75634659,
+    "n": 0
    },
    {
-    "name": "AudioForge-1.3.0-setup.exe",
-    "url": "https://github.com/krovak1/audioforge/releases/download/v1.3.0/AudioForge-1.3.0-setup.exe",
-    "size": 75598203,
-    "n": 1
+    "name": "audioforge-1.7.2.tar.gz",
+    "url": "https://github.com/krovak1/audioforge/releases/download/v1.7.2/audioforge-1.7.2.tar.gz",
+    "size": 300838,
+    "n": 0
    },
    {
-    "name": "audioforge-1.3.0.tar.gz",
-    "url": "https://github.com/krovak1/audioforge/releases/download/v1.3.0/audioforge-1.3.0.tar.gz",
-    "size": 274189,
-    "n": 1
-   },
-   {
-    "name": "audioforge_1.3.0_all.deb",
-    "url": "https://github.com/krovak1/audioforge/releases/download/v1.3.0/audioforge_1.3.0_all.deb",
-    "size": 167438,
-    "n": 1
+    "name": "audioforge_1.7.2_all.deb",
+    "url": "https://github.com/krovak1/audioforge/releases/download/v1.7.2/audioforge_1.7.2_all.deb",
+    "size": 185198,
+    "n": 0
    }
   ]
  },
  "audioforge-android": {
-  "tag": "v1.2.0",
-  "name": "AudioForge 1.2.0 pro Android",
-  "date": "2026-12-24T09:30:45Z",
-  "url": "https://github.com/krovak1/audioforge-android/releases/tag/v1.2.0",
+  "tag": "v1.5.1",
+  "name": "AudioForge 1.5.1 pro Android",
+  "date": "2026-12-24T18:31:20Z",
+  "url": "https://github.com/krovak1/audioforge-android/releases/tag/v1.5.1",
   "assets": [
    {
-    "name": "AudioForge-1.2.0.apk",
-    "url": "https://github.com/krovak1/audioforge-android/releases/download/v1.2.0/AudioForge-1.2.0.apk",
-    "size": 14647526,
-    "n": 0
+    "name": "AudioForge-1.5.1.apk",
+    "url": "https://github.com/krovak1/audioforge-android/releases/download/v1.5.1/AudioForge-1.5.1.apk",
+    "size": 14663910,
+    "n": 2
    }
   ]
  },
@@ -345,60 +345,60 @@ window.RELEASES = {
   ]
  },
  "kinosal": {
-  "tag": "v2.4.1",
-  "name": "Kinosál 2.4.1",
-  "date": "2026-12-21T07:37:35Z",
-  "url": "https://github.com/krovak1/kinosal/releases/tag/v2.4.1",
+  "tag": "v2.5.1",
+  "name": "Kinosál 2.5.1",
+  "date": "2026-12-24T21:47:22Z",
+  "url": "https://github.com/krovak1/kinosal/releases/tag/v2.5.1",
   "assets": [
    {
-    "name": "kinosal-2.4.1-1.noarch.rpm",
-    "url": "https://github.com/krovak1/kinosal/releases/download/v2.4.1/kinosal-2.4.1-1.noarch.rpm",
-    "size": 139859,
-    "n": 1
-   },
-   {
-    "name": "Kinosal-2.4.1-Setup.exe",
-    "url": "https://github.com/krovak1/kinosal/releases/download/v2.4.1/Kinosal-2.4.1-Setup.exe",
-    "size": 71224117,
+    "name": "kinosal-2.5.1-1.noarch.rpm",
+    "url": "https://github.com/krovak1/kinosal/releases/download/v2.5.1/kinosal-2.5.1-1.noarch.rpm",
+    "size": 142087,
     "n": 2
    },
    {
-    "name": "Kinosal-2.4.1-Windows-prenosna.zip",
-    "url": "https://github.com/krovak1/kinosal/releases/download/v2.4.1/Kinosal-2.4.1-Windows-prenosna.zip",
-    "size": 99961656,
+    "name": "Kinosal-2.5.1-Setup.exe",
+    "url": "https://github.com/krovak1/kinosal/releases/download/v2.5.1/Kinosal-2.5.1-Setup.exe",
+    "size": 71266851,
     "n": 1
    },
    {
-    "name": "kinosal_2.4.1_all.deb",
-    "url": "https://github.com/krovak1/kinosal/releases/download/v2.4.1/kinosal_2.4.1_all.deb",
-    "size": 128132,
+    "name": "Kinosal-2.5.1-Windows-prenosna.zip",
+    "url": "https://github.com/krovak1/kinosal/releases/download/v2.5.1/Kinosal-2.5.1-Windows-prenosna.zip",
+    "size": 100060659,
+    "n": 1
+   },
+   {
+    "name": "kinosal_2.5.1_all.deb",
+    "url": "https://github.com/krovak1/kinosal/releases/download/v2.5.1/kinosal_2.5.1_all.deb",
+    "size": 130284,
     "n": 1
    }
   ]
  },
  "kinosal-android": {
-  "tag": "v2.3.0",
-  "name": "Kinosál 2.3 (Android)",
-  "date": "2026-12-21T08:19:20Z",
-  "url": "https://github.com/krovak1/kinosal-android/releases/tag/v2.3.0",
+  "tag": "v2.4.2",
+  "name": "Kinosál 2.4.2 (Android)",
+  "date": "2026-12-25T07:26:04Z",
+  "url": "https://github.com/krovak1/kinosal-android/releases/tag/v2.4.2",
   "assets": [
    {
-    "name": "Kinosal-2.3.0-arm64-v8a.apk",
-    "url": "https://github.com/krovak1/kinosal-android/releases/download/v2.3.0/Kinosal-2.3.0-arm64-v8a.apk",
-    "size": 39370252,
+    "name": "Kinosal-2.4.2-arm64-v8a.apk",
+    "url": "https://github.com/krovak1/kinosal-android/releases/download/v2.4.2/Kinosal-2.4.2-arm64-v8a.apk",
+    "size": 39378016,
     "n": 1
    },
    {
-    "name": "Kinosal-2.3.0-armeabi-v7a.apk",
-    "url": "https://github.com/krovak1/kinosal-android/releases/download/v2.3.0/Kinosal-2.3.0-armeabi-v7a.apk",
-    "size": 36533876,
+    "name": "Kinosal-2.4.2-armeabi-v7a.apk",
+    "url": "https://github.com/krovak1/kinosal-android/releases/download/v2.4.2/Kinosal-2.4.2-armeabi-v7a.apk",
+    "size": 36541640,
     "n": 1
    },
    {
-    "name": "Kinosal-2.3.0.apk",
-    "url": "https://github.com/krovak1/kinosal-android/releases/download/v2.3.0/Kinosal-2.3.0.apk",
-    "size": 103739463,
-    "n": 3
+    "name": "Kinosal-2.4.2.apk",
+    "url": "https://github.com/krovak1/kinosal-android/releases/download/v2.4.2/Kinosal-2.4.2.apk",
+    "size": 103747227,
+    "n": 1
    }
   ]
  },
@@ -469,28 +469,28 @@ window.RELEASES = {
   ]
  },
  "mediaforge": {
-  "tag": "v2.0",
-  "name": "v2.0",
-  "date": "2026-12-10T10:04:32Z",
-  "url": "https://github.com/krovak1/mediaforge/releases/tag/v2.0",
+  "tag": "v2.5",
+  "name": "v2.5",
+  "date": "2026-12-24T13:18:29Z",
+  "url": "https://github.com/krovak1/mediaforge/releases/tag/v2.5",
   "assets": [
    {
-    "name": "mediaforge-2.0-1.noarch.rpm",
-    "url": "https://github.com/krovak1/mediaforge/releases/download/v2.0/mediaforge-2.0-1.noarch.rpm",
-    "size": 123499,
-    "n": 1
-   },
-   {
-    "name": "MediaForge-Setup-2.0.exe",
-    "url": "https://github.com/krovak1/mediaforge/releases/download/v2.0/MediaForge-Setup-2.0.exe",
-    "size": 172367121,
+    "name": "mediaforge-2.5-1.noarch.rpm",
+    "url": "https://github.com/krovak1/mediaforge/releases/download/v2.5/mediaforge-2.5-1.noarch.rpm",
+    "size": 139655,
     "n": 2
    },
    {
-    "name": "mediaforge_2.0_all.deb",
-    "url": "https://github.com/krovak1/mediaforge/releases/download/v2.0/mediaforge_2.0_all.deb",
-    "size": 114998,
-    "n": 0
+    "name": "MediaForge-Setup-2.5.exe",
+    "url": "https://github.com/krovak1/mediaforge/releases/download/v2.5/MediaForge-Setup-2.5.exe",
+    "size": 172666351,
+    "n": 1
+   },
+   {
+    "name": "mediaforge_2.5_all.deb",
+    "url": "https://github.com/krovak1/mediaforge/releases/download/v2.5/mediaforge_2.5_all.deb",
+    "size": 130968,
+    "n": 1
    }
   ]
  },
@@ -835,39 +835,39 @@ window.RELEASES = {
   ]
  },
  "stahovac": {
-  "tag": "v3.8.1",
-  "name": "Stahovač 3.8.1",
-  "date": "2026-12-19T06:17:02Z",
-  "url": "https://github.com/krovak1/stahovac/releases/tag/v3.8.1",
+  "tag": "v3.9.2",
+  "name": "Stahovač 3.9.2",
+  "date": "2026-12-24T11:12:28Z",
+  "url": "https://github.com/krovak1/stahovac/releases/tag/v3.9.2",
   "assets": [
    {
-    "name": "stahovac-3.8.1-1-any.pkg.tar.zst",
-    "url": "https://github.com/krovak1/stahovac/releases/download/v3.8.1/stahovac-3.8.1-1-any.pkg.tar.zst",
-    "size": 139166,
+    "name": "stahovac-3.9.2-1-any.pkg.tar.zst",
+    "url": "https://github.com/krovak1/stahovac/releases/download/v3.9.2/stahovac-3.9.2-1-any.pkg.tar.zst",
+    "size": 146033,
     "n": 1
    },
    {
-    "name": "stahovac-3.8.1-1.noarch.rpm",
-    "url": "https://github.com/krovak1/stahovac/releases/download/v3.8.1/stahovac-3.8.1-1.noarch.rpm",
-    "size": 121246,
+    "name": "stahovac-3.9.2-1.noarch.rpm",
+    "url": "https://github.com/krovak1/stahovac/releases/download/v3.9.2/stahovac-3.9.2-1.noarch.rpm",
+    "size": 127734,
     "n": 2
    },
    {
-    "name": "Stahovac-3.8.1-portable.zip",
-    "url": "https://github.com/krovak1/stahovac/releases/download/v3.8.1/Stahovac-3.8.1-portable.zip",
-    "size": 232061311,
+    "name": "Stahovac-3.9.2-portable.zip",
+    "url": "https://github.com/krovak1/stahovac/releases/download/v3.9.2/Stahovac-3.9.2-portable.zip",
+    "size": 235918719,
     "n": 1
    },
    {
-    "name": "Stahovac-Setup-3.8.1.exe",
-    "url": "https://github.com/krovak1/stahovac/releases/download/v3.8.1/Stahovac-Setup-3.8.1.exe",
-    "size": 174351518,
+    "name": "Stahovac-Setup-3.9.2.exe",
+    "url": "https://github.com/krovak1/stahovac/releases/download/v3.9.2/Stahovac-Setup-3.9.2.exe",
+    "size": 177010361,
     "n": 1
    },
    {
-    "name": "stahovac_3.8.1-1_all.deb",
-    "url": "https://github.com/krovak1/stahovac/releases/download/v3.8.1/stahovac_3.8.1-1_all.deb",
-    "size": 112324,
+    "name": "stahovac_3.9.2-1_all.deb",
+    "url": "https://github.com/krovak1/stahovac/releases/download/v3.9.2/stahovac_3.9.2-1_all.deb",
+    "size": 118706,
     "n": 1
    }
   ]
@@ -920,7 +920,7 @@ window.RELEASES = {
     "name": "Tiskanek-4.0.apk",
     "url": "https://github.com/krovak1/tiskanek/releases/download/v4.0/Tiskanek-4.0.apk",
     "size": 66995077,
-    "n": 8
+    "n": 9
    },
    {
     "name": "Tiskanek-4.0.zip",

@@ -1,4 +1,4 @@
-window.SITE = {"owner": "krovak1", "author": "Marek Chromý", "site_title": "Marek Chromý – aplikace", "contact_email": "marekchromy@seznam.cz", "categories": {"media": "Multimédia", "cloud": "Cloud a synchronizace", "system": "Linux a systém", "work": "Práce a firma", "games": "Hry"}, "donate": {"account": "1945649073/0800", "bank": "Česká spořitelna", "iban": "CZ2408000000001945649073", "bic": "GIBACZPX", "message": "Podpora aplikací", "qr": "assets/qr-platba.svg"}, "generated": "2026-12-24T10:42"};
+window.SITE = {"owner": "krovak1", "author": "Marek Chromý", "site_title": "Marek Chromý – aplikace", "contact_email": "marekchromy@seznam.cz", "categories": {"media": "Multimédia", "cloud": "Cloud a synchronizace", "system": "Linux a systém", "work": "Práce a firma", "games": "Hry"}, "donate": {"account": "1945649073/0800", "bank": "Česká spořitelna", "iban": "CZ2408000000001945649073", "bic": "GIBACZPX", "message": "Podpora aplikací", "qr": "assets/qr-platba.svg"}, "generated": "2026-12-25T08:42"};
 window.APPS = [
  {
   "id": "audioforge",
@@ -15,13 +15,13 @@ window.APPS = [
    {
     "repo": "audioforge",
     "label": "Linux a Windows",
-    "tag": "v1.3.0",
+    "tag": "v1.7.2",
     "updated": "2026-12-24T10:42:15+01:00"
    },
    {
     "repo": "audioforge-android",
     "label": "Android",
-    "tag": "v1.2.0",
+    "tag": "v1.5.1",
     "updated": "2026-12-24T09:51:13+01:00"
    }
   ],
@@ -194,14 +194,14 @@ window.APPS = [
    {
     "repo": "kinosal",
     "label": "Desktop (Linux, Windows)",
-    "tag": "v2.4.1",
-    "updated": "2026-12-23T21:27:13+01:00"
+    "tag": "v2.5.1",
+    "updated": "2026-12-25T08:41:42+01:00"
    },
    {
     "repo": "kinosal-android",
     "label": "Android, Android TV",
-    "tag": "v2.3.0",
-    "updated": "2026-12-21T09:02:18+01:00"
+    "tag": "v2.4.2",
+    "updated": "2026-12-25T08:19:50+01:00"
    }
   ],
   "features": [
@@ -232,7 +232,7 @@ window.APPS = [
   "icon2Path": "",
   "pdfPath": "assets/docs/kinosal-prirucka.pdf",
   "shots": [],
-  "updated": "2026-12-23T21:27:13+01:00",
+  "updated": "2026-12-25T08:41:42+01:00",
   "manual": "manual/kinosal.html"
  },
  {
@@ -249,7 +249,7 @@ window.APPS = [
    {
     "repo": "mediaforge",
     "label": "Linux, Windows",
-    "tag": "v2.0",
+    "tag": "v2.5",
     "updated": "2026-12-21T07:21:30+01:00"
    }
   ],
@@ -377,7 +377,7 @@ window.APPS = [
    {
     "repo": "stahovac",
     "label": "Linux, Windows",
-    "tag": "v3.8.1",
+    "tag": "v3.9.2",
     "updated": "2026-12-21T07:21:40+01:00"
    }
   ],
