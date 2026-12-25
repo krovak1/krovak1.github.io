@@ -527,28 +527,28 @@ window.RELEASES = {
   ]
  },
  "mediaforge": {
-  "tag": "v2.5",
-  "name": "v2.5",
-  "date": "2026-12-24T13:18:29Z",
-  "url": "https://github.com/krovak1/mediaforge/releases/tag/v2.5",
+  "tag": "v2.5.2",
+  "name": "v2.5.2",
+  "date": "2026-12-25T13:06:30Z",
+  "url": "https://github.com/krovak1/mediaforge/releases/tag/v2.5.2",
   "assets": [
    {
-    "name": "mediaforge-2.5-1.noarch.rpm",
-    "url": "https://github.com/krovak1/mediaforge/releases/download/v2.5/mediaforge-2.5-1.noarch.rpm",
-    "size": 139655,
-    "n": 2
+    "name": "mediaforge-2.5.2-1.noarch.rpm",
+    "url": "https://github.com/krovak1/mediaforge/releases/download/v2.5.2/mediaforge-2.5.2-1.noarch.rpm",
+    "size": 153750,
+    "n": 0
    },
    {
-    "name": "MediaForge-Setup-2.5.exe",
-    "url": "https://github.com/krovak1/mediaforge/releases/download/v2.5/MediaForge-Setup-2.5.exe",
-    "size": 172666351,
-    "n": 1
+    "name": "MediaForge-Setup-2.5.2.exe",
+    "url": "https://github.com/krovak1/mediaforge/releases/download/v2.5.2/MediaForge-Setup-2.5.2.exe",
+    "size": 172716228,
+    "n": 0
    },
    {
-    "name": "mediaforge_2.5_all.deb",
-    "url": "https://github.com/krovak1/mediaforge/releases/download/v2.5/mediaforge_2.5_all.deb",
-    "size": 130968,
-    "n": 1
+    "name": "mediaforge_2.5.2_all.deb",
+    "url": "https://github.com/krovak1/mediaforge/releases/download/v2.5.2/mediaforge_2.5.2_all.deb",
+    "size": 144860,
+    "n": 0
    }
   ]
  },
