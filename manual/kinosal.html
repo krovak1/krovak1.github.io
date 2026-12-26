@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Manuál – Kinosál · Marek Chromý – aplikace</title>
 <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
-<link rel="stylesheet" href="../assets/style.css?v=20261225140707">
+<link rel="stylesheet" href="../assets/style.css?v=20261226132729">
 <script>try{var t=localStorage.getItem('theme');if(t)document.documentElement.dataset.theme=t;else if(matchMedia('(prefers-color-scheme: light)').matches)document.documentElement.dataset.theme='light'}catch(e){}</script>
 <style>
 .m-wrap{display:grid;grid-template-columns:260px 1fr;gap:36px;max-width:1200px;margin:0 auto;padding:0 clamp(16px,4vw,40px)}
@@ -94,10 +94,10 @@ body{--c:#ff8a1f}
   </nav>
 </header>
 <div class="m-wrap">
-  <nav class="m-toc" id="toc"><a class="toc-main" href="#g">Návod krok za krokem</a><a class="toc-sub" href="#g-instalace">Instalace</a><a class="toc-sub" href="#g-nez-zacnes-jak-pojmenovat-soubory">Než začneš: jak pojmenovat soubory</a><a class="toc-sub" href="#g-klic-tmdb-plakaty-a-popisy">Klíč TMDB (plakáty a popisy)</a><a class="toc-sub" href="#g-verze-pro-pocitac">Verze pro počítač</a><a class="toc-sub" href="#g-verze-pro-android">Verze pro Android</a><a class="toc-sub" href="#g-spolecna-databaze-na-nasu-pc-telefon">Společná databáze na NASu (PC + telefon)</a><a class="toc-sub" href="#g-caste-otazky-a-potize">Časté otázky a potíže</a><a class="toc-sub" href="#g-odinstalace">Odinstalace</a><span class="toc-adv">Pro pokročilé</span><a class="toc-sub" href="#s0">README – desktop verze</a><a class="toc-sub" href="#s1">Historie změn – desktop</a><a class="toc-sub" href="#s2">README – Android verze</a></nav>
+  <nav class="m-toc" id="toc"><a class="toc-main" href="#g">Návod krok za krokem</a><a class="toc-sub" href="#g-instalace">Instalace</a><a class="toc-sub" href="#g-nez-zacnes-jak-pojmenovat-soubory">Než začneš: jak pojmenovat soubory</a><a class="toc-sub" href="#g-klic-tmdb-plakaty-a-popisy">Klíč TMDB (plakáty a popisy)</a><a class="toc-sub" href="#g-verze-pro-pocitac">Verze pro počítač</a><a class="toc-sub" href="#g-verze-pro-android">Verze pro Android</a><a class="toc-sub" href="#g-data-kinosalu-spolecna-databaze-pc-telefon">Data Kinosálu – společná databáze (PC + telefon)</a><a class="toc-sub" href="#g-mimo-domov-filmy-na-cestach-pres-cloud">Mimo domov – filmy na cestách přes cloud</a><a class="toc-sub" href="#g-caste-otazky-a-potize">Časté otázky a potíže</a><a class="toc-sub" href="#g-odinstalace">Odinstalace</a><span class="toc-adv">Pro pokročilé</span><a class="toc-sub" href="#s0">README – desktop verze</a><a class="toc-sub" href="#s1">Historie změn – desktop</a><a class="toc-sub" href="#s2">README – Android verze</a></nav>
   <main style="padding:0;max-width:none;min-width:0">
     <div class="m-head"><img src="../assets/icons/kinosal.svg" alt="" onerror="this.remove()"><div><h1>Manuál – Kinosál</h1><p>Domácí kino ve stylu Infuse – filmy a seriály z NASu s plakáty, popisy a herci. PC i Android.</p></div><a class="btn primary" href="../index.html#/app/kinosal/stahnout">Stáhnout</a></div>
-    <section class="doc guide" id="g"><div class="doc-head"><h1>Návod krok za krokem</h1><span class="src-link">aktualizováno 25. 12. 2026</span></div><p>Kinosál udělá z tvých filmů a seriálů <strong>domácí kino ve stylu Netflixu</strong> (podobně jako aplikace Infuse). Vezme videa z <strong>NASu</strong> nebo ze <strong>sdílené složky ve Windows</strong>, sám pozná, co je který film a seriál, stáhne k nim <strong>plakáty, popisy, hodnocení, herce a názvy dílů</strong> a přehraje je – včetně MKV, 4K, HDR a titulků. Pamatuje si, kde jsi skončil, a u seriálů pustí další díl.</p>
+    <section class="doc guide" id="g"><div class="doc-head"><h1>Návod krok za krokem</h1><span class="src-link">aktualizováno 26. 12. 2026</span></div><p>Kinosál udělá z tvých filmů a seriálů <strong>domácí kino ve stylu Netflixu</strong> (podobně jako aplikace Infuse). Vezme videa z <strong>NASu</strong> nebo ze <strong>sdílené složky ve Windows</strong>, sám pozná, co je který film a seriál, stáhne k nim <strong>plakáty, popisy, hodnocení, herce a názvy dílů</strong> a přehraje je – včetně MKV, 4K, HDR a titulků. Pamatuje si, kde jsi skončil, a u seriálů pustí další díl.</p>
 <p>Existuje verze pro <strong>počítač</strong> (Linux, Windows) a pro <strong>Android</strong> (telefon, tablet, Android TV). Obě si umí sdílet, co už jsi viděl.</p>
 <div class="admonition note">
 <p class="admonition-title">Co budeš potřebovat</p>
@@ -404,7 +404,7 @@ Seriály/Přátelé/Season 01/Pratele.S01E02.mkv
 </tr>
 <tr>
 <td><strong>Metadata</strong></td>
-<td><strong>TMDB klíč</strong> + <strong>Ověřit</strong>, jazyk, <strong>Ignorovat menší soubory</strong> (ukázky, reklamy), <strong>Aktualizovat knihovnu při každém spuštění</strong>, <strong>Databáze sledování na NASu</strong> (<strong>Vybrat složku…</strong>, <strong>Sladit teď</strong>), <strong>Znovu stáhnout všechna metadata</strong>, <strong>Vymazat cache obrázků</strong></td>
+<td><strong>TMDB klíč</strong> + <strong>Ověřit</strong>, jazyk, <strong>Ignorovat menší soubory</strong> (ukázky, reklamy), <strong>Aktualizovat knihovnu při každém spuštění</strong>, <strong>Data Kinosálu</strong> (<strong>Změnit cloud nebo složku…</strong>, <strong>Sladit teď</strong>), <strong>Znovu stáhnout všechna metadata</strong>, <strong>Vymazat cache obrázků</strong></td>
 </tr>
 <tr>
 <td><strong>Vzhled</strong></td>
@@ -474,34 +474,73 @@ Seriály/Přátelé/Season 01/Pratele.S01E02.mkv
 <h3 id="g-android-tv-instalace">Android TV – instalace</h3>
 <p>Kinosál se objeví v nabídce televize. Ovládá se dálkovým ovladačem – šipky, <strong>OK</strong> = vybrat / pauza, <strong>Zpět</strong> = zpět.</p>
 <hr />
-<h2 id="g-spolecna-databaze-na-nasu-pc-telefon">Společná databáze na NASu (PC + telefon)</h2>
-<p>Kinosál na PC, v Androidu i na dalších počítačích si ukládá společnou <strong>databázi</strong> přímo na NAS. Sdílí se:</p>
+<h2 id="g-data-kinosalu-spolecna-databaze-pc-telefon">Data Kinosálu – společná databáze (PC + telefon)</h2>
+<p>Kinosál na PC, v Androidu i na dalších počítačích si ukládá společná <strong>Data Kinosálu</strong>. Sdílí se:</p>
 <ul>
 <li><strong>pokračování</strong> a <strong>zhlédnuté / nezhlédnuté</strong> – viděl jsi půlku filmu na PC, dokoukáš ho v posteli na tabletu,</li>
 <li><strong>rozpoznané filmy a seriály</strong> včetně ručních oprav – co se rozpoznalo na jednom zařízení, druhé převezme bez hledání,</li>
 <li><strong>metadata z TMDB</strong> (popisy, herci, díly, kolekce) a <strong>plakáty a fotky</strong> – stahují se jen jednou pro všechna zařízení,</li>
 <li><strong>společné nastavení</strong>: zdroje (Samba), TMDB klíč, jazyk a karta Domů. Ostatní nastavení (motiv, přehrávání, titulky…) se zálohuje zvlášť pro PC a pro Android.</li>
 </ul>
+<p>Data mohou být <strong>na NASu</strong> (jen doma), nebo <strong>v pCloudu či na OneDrivu</strong> – pak se rozkoukané slaďuje i mimo domov a v cloudu jsou i videa na cestu.</p>
 <h3 id="g-nastaveni_1">Nastavení</h3>
 <ol>
-<li><strong>Při prvním spuštění</strong> (nebo po přidání prvního zdroje) se Kinosál zeptá, <strong>do které složky na NASu</strong> databázi ukládat.</li>
-<li>Na <strong>všech zařízeních vyber stejnou složku</strong> – soubory jsou v její podsložce <code>kinosal-sync</code>. Každé zařízení si píše svůj soubor, takže si navzájem nic nepřepíšou.</li>
-<li>Hotovo. Synchronizuje se samo: při spuštění, po přehrávání, při návratu do aplikace (Android) a na PC každé 3 minuty. Po spuštění se může ukázat <strong>Převzato z jiných zařízení</strong>.</li>
+<li><strong>Při prvním spuštění</strong> (nebo po přidání prvního zdroje) se Kinosál zeptá, kam data ukládat.</li>
+<li>Na PC otevři <strong>⚙ Nastavení → Metadata</strong> (nebo <strong>Mimo domov</strong>) → <strong>Data Kinosálu</strong> → <strong>Změnit cloud nebo složku…</strong>. V Androidu je <strong>Data Kinosálu</strong> v nastavení nahoře, hned za zdroji.</li>
+<li>Vyber <strong>složku na NASu</strong>, nebo <strong>pCloud / OneDrive</strong> – přihlásíš se v prohlížeči a klikáním vybereš složku. Nabízí se <code>Databáze/Kinosál</code>. V kořeni cloudu nic nevzniká.</li>
+<li>Na <strong>všech zařízeních vyber stejné místo</strong>. Každé zařízení si píše svůj soubor, takže si navzájem nic nepřepíšou.</li>
+<li>Hotovo. Synchronizuje se samo: při spuštění, po přehrávání, při návratu do aplikace (Android) a na PC každé 3 minuty. Po spuštění se může ukázat <strong>Převzato z jiných zařízení</strong>. <strong>Sladit teď</strong> to spustí hned.</li>
 </ol>
-<ul>
-<li><strong>PC:</strong> <strong>⚙ Nastavení → Metadata</strong> – zaškrtávátko <strong>Databáze sledování na NASu</strong>, tlačítko <strong>Vybrat složku…</strong> a <strong>Sladit teď</strong>.</li>
-<li><strong>Android:</strong> <strong>⚙</strong> → <strong>Databáze sledování na NASu (společná s PC)</strong> – <strong>Změnit</strong> složku a <strong>Sladit teď</strong>. Uvidíš i ostatní zařízení a čas jejich poslední změny.</li>
-</ul>
+<div class="admonition tip">
+<p class="admonition-title">Přesun složky</p>
+<p>Složku v pCloudu můžeš kdykoli změnit (<strong>Změnit složku…</strong>) – přesune se i s obsahem a ostatní zařízení si ji najdou sama.</p>
+</div>
 <h3 id="g-obnova-po-ciste-instalaci">Obnova po čisté instalaci</h3>
-<p>Přeinstaloval jsi počítač nebo máš nový telefon? Na úvodní obrazovce klikni na <strong>⟲ Obnovit z databáze na NASu</strong> a vyber stejnou složku jako dřív. Kinosál převezme <strong>všechno</strong> – nastavení, zdroje, knihovnu, metadata, obrázky i rozkoukané filmy – bez stahování z TMDB.</p>
+<p>Přeinstaloval jsi počítač nebo máš nový telefon? Na úvodní obrazovce klikni na <strong>⟲ Obnovit z databáze na NASu</strong> a vyber stejné místo jako dřív (NAS nebo cloud). Kinosál převezme <strong>všechno</strong> – nastavení, zdroje, knihovnu, metadata, obrázky i rozkoukané filmy – bez stahování z TMDB.</p>
 <div class="admonition tip">
 <p class="admonition-title">Co když jsou filmy na každém zařízení jinak?</p>
 <p>Filmy se párují podle <strong>TMDB</strong>, takže to funguje i pro jinou verzi souboru nebo jinak nastavený zdroj. Při rozporu vyhrává novější změna.</p>
 </div>
-<div class="admonition note">
-<p class="admonition-title">NAS neodpovídá?</p>
-<p>Když NAS nejde, Kinosál ho na 5 minut přestane používat a všechno jde postaru přímo z TMDB. Od verze 2.5 (Android 2.4) databáze nahrazuje starý soubor <code>.kinosal-sync.json</code> v kořeni zdroje.</p>
+<h2 id="g-mimo-domov-filmy-na-cestach-pres-cloud">Mimo domov – filmy na cestách přes cloud</h2>
+<p>Doma se hraje přímo ze serveru (NASu) jako vždy. Když jsi pryč (data v mobilu, cizí wifi, notebook na chalupě) a server není vidět, Kinosál nabídne <strong>nahrání do cloudu</strong>: počítač doma video nahraje do pCloudu nebo na OneDrive a ty ho odtud přehraješ jako stream. Nic se nestahuje celé.</p>
+<h3 id="g-jednou-pocitac-doma-jako-server">Jednou: počítač doma jako Server</h3>
+<ol>
+<li>Na počítači, který je doma pořád zapnutý a vidí na NAS, otevři <strong>⚙ Nastavení → Mimo domov</strong>.</li>
+<li>Zvol <strong>Server – i nahrává do cloudu</strong> a připoj <strong>pCloud</strong> nebo <strong>OneDrive</strong>. Serverem je vždy jen jeden počítač – když označíš jiný, původní se sám přepne na <strong>Klient – přehrává</strong>.</li>
+<li>Zapni <strong>Spouštět Kinosál po přihlášení do počítače</strong> – server pak běží schovaný v oznamovací oblasti a nenechá počítač usnout. Na Linuxu jde i bez okna: <code>systemctl --user enable --now kinosal-server</code>.</li>
+</ol>
+<h3 id="g-na-cestach">Na cestách</h3>
+<ol>
+<li>V mobilu nebo na notebooku vyber film a dej <strong>Přehrát</strong>. Když server doma není vidět, Kinosál se zeptá na nahrání do cloudu.</li>
+<li>Průběh nahrávání uvidíš v aplikaci i v oznámení. Když je hotovo, přijde upozornění <strong>Připraveno</strong> – klepnutím se film spustí.</li>
+<li>Výpadek signálu nebo přechod mezi wifi a daty nevadí – přehrávání počká a naváže od stejného místa.</li>
+</ol>
+<div class="admonition tip">
+<p class="admonition-title">Připrav si film předem</p>
+<p>V detailu filmu nebo dílu klikni na <strong>☁ Do cloudu</strong> – nahraje se ještě doma, na cestě se pustí hned. U seriálů se další díl chystá sám.</p>
 </div>
+<table>
+<thead>
+<tr>
+<th>Volba (Nastavení → Mimo domov)</th>
+<th>Co dělá</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Výchozí cloud</strong></td>
+<td>vždy se zeptat / pCloud / OneDrive / kde je víc místa. S vybraným cloudem se video nahrává hned po stisku Přehrát</td>
+</tr>
+<tr>
+<td><strong>Mazat z cloudu po</strong></td>
+<td>videa v cloudu se samy smažou po 14 dnech (nastavitelné); smazat jde i ručně z PC i mobilu. Originály doma zůstanou</td>
+</tr>
+<tr>
+<td><strong>Před odesláním zmenšit na</strong></td>
+<td>menší video přes grafickou kartu – rychlejší nahrání a menší spotřeba dat</td>
+</tr>
+</tbody>
+</table>
 <h2 id="g-caste-otazky-a-potize">Časté otázky a potíže</h2>
 <p><strong>„Chybí libmpv“ (PC).</strong>
 Linux: <code>sudo dnf install mpv-libs</code> nebo <code>sudo apt install libmpv2</code>. Windows: spusť instalátor znovu (knihovnu obsahuje).</p>
@@ -583,6 +622,15 @@ a názvy dílů z <strong>TMDB</strong> a přehrává přes <strong>libmpv</stro
 <li><strong>Aktualizovat knihovnu</strong> (F5).</li>
 </ol>
 <p>Tip k pojmenování: <code>Filmy/Název (Rok)/soubor.mkv</code>, <code>Seriály/Název/Season 01/Název.S01E02.mkv</code>.</p>
+<h2 id="s0-prehravani-mimo-domov">Přehrávání mimo domov</h2>
+<ol>
+<li>Na počítači, který je doma pořád zapnutý: Nastavení → <strong>Mimo domov</strong> → <strong>Server</strong>, přihlásit k pCloudu nebo OneDrivu
+   a zaškrtnout spouštění po přihlášení do počítače.</li>
+<li>Na notebooku (nechat <strong>Klient</strong>) a v mobilu se přihlásit ke stejnému účtu.</li>
+<li>Venku stačí dát Přehrát. Server doma video nahraje do cloudu, Kinosál ukáže průběh a pak ho přehraje.
+   Tlačítkem <strong>☁ Do cloudu</strong> jde film připravit předem.</li>
+</ol>
+<p>Původní soubor se nepřevádí; zmenšování je volitelné a potřebuje program ffmpeg. Videa se z cloudu mažou po 14 dnech.</p>
 <h2 id="s0-ovladani-prehravace">Ovládání přehrávače</h2>
 <p>Video hraje přímo v okně, ovládací lišta se po 3 s nečinnosti skryje (pohyb myší ji vrátí).
 Mezerník / klik pauza · ← −10 s · → +30 s (Shift ±1 min) · ↑/↓ nebo kolečko hlasitost ·
@@ -596,6 +644,52 @@ Hesla k Sambě jsou v <code>settings.json</code> (práva jen pro vlastníka).</p
 <p>GPL-2.0-or-later. Přibalený <code>vendor/mpv.py</code> (python-mpv) je pod GPLv2+/LGPLv2.1+.
 Data o filmech poskytuje TMDB – tento produkt používá TMDB API, ale není jím podporován ani certifikován.</p></section>
 <section class="doc" id="s1"><div class="doc-head"><h1>Historie změn – desktop</h1><a class="src-link" href="https://github.com/krovak1/kinosal/blob/HEAD/CHANGELOG.md" target="_blank" rel="noopener">kinosal/CHANGELOG.md ↗</a></div><h1 id="s1-zmeny">Změny</h1>
+<h2 id="s1-2-7-5">2.7.5</h2>
+<ul>
+<li><strong>Jedna volba pro všechna data</strong> (Nastavení → Mimo domov nebo Metadata → Data Kinosálu → Změnit): vyberete cloud, přihlásíte se
+  a vyberete složku, třeba <code>Databáze/Kinosál</code>. Je v ní databáze, metadata, nastavení i videa na cestu, v kořeni nic nevzniká</li>
+<li>Složku jde vybrat <strong>i na OneDrivu</strong> (chce to jedno nové přihlášení), dřív jen ve složce aplikace</li>
+<li>Nastavení ukazuje skutečnou cestu k databázi (dřív u cloudu vždy „složka Kinosal“)</li>
+</ul>
+<h2 id="s1-2-7-4">2.7.4</h2>
+<ul>
+<li><strong>Výběr složky v pCloudu</strong>: po připojení si složku vyberete klikáním, později ji změníte v Nastavení → Mimo domov →
+  <strong>Změnit složku…</strong>. Přesune se i s obsahem a ostatní zařízení si ji najdou sama (mobil od verze 2.6.2)</li>
+<li>Nově se nabízí <code>Databáze/Kinosál</code>, ne složka v kořeni pCloudu</li>
+</ul>
+<h2 id="s1-2-7-3">2.7.3</h2>
+<ul>
+<li><strong>OneDrive</strong>: oprava čtení souborů – po přihlášení Kinosál hlásil „Přihlášení k OneDrivu neplatí“ a server přes něj
+  nevyřizoval požadavky. Případné další chyby OneDrivu teď ukáže i s důvodem</li>
+</ul>
+<h2 id="s1-2-7-2">2.7.2</h2>
+<ul>
+<li>Nastavení → Mimo domov: <strong>Výchozí cloud</strong> (vždy se zeptat / pCloud / OneDrive / kde je víc místa). S vybraným cloudem se
+  video mimo domov začne nahrávat hned po stisku Přehrát, bez potvrzování</li>
+<li><strong>Přihlášení k OneDrivu na čerstvých Windows</strong>: chyběl kořenový certifikát Microsoftu, teď je součástí Kinosálu</li>
+<li>Když se přihlášení ke cloudu nepovede, Kinosál ukáže důvod (dřív okno jen zmizelo)</li>
+<li>Windows: oprava občasného pádu při spuštění videa</li>
+</ul>
+<h2 id="s1-2-7-1">2.7.1</h2>
+<ul>
+<li>Windows: přehrávač se načte i na počítači bez ovladače grafické karty s Vulkanem (server, virtuální stroj) – dřív hlásil
+  „Chybí libmpv“. Potřebná knihovna je teď součástí instalace</li>
+</ul>
+<h2 id="s1-2-7-0">2.7.0</h2>
+<ul>
+<li><strong>Přehrávání mimo domov přes pCloud nebo OneDrive</strong> (notebook i mobil): doma se hraje přímo ze serveru jako dosud. Když
+  server není vidět, Kinosál nabídne nahrání do cloudu – počítač doma video nahraje a odtud se přehraje jako stream</li>
+<li>Nastavení → <strong>Mimo domov</strong>: „Tento počítač je Klient / Server“. Pořád jeden program; server jen navíc vyřizuje požadavky,
+  jinak je to běžný přehrávač. Serverem je vždy jen jeden počítač, při označení jiného se původní přepne na klienta</li>
+<li>pCloud a OneDrive jsou přímo v Kinosálu, na server není potřeba nic dalšího instalovat</li>
+<li><strong>☁ Do cloudu</strong> v detailu a v menu: připravit film předem na cestu; u seriálů se další díl chystá sám</li>
+<li>Výpadek signálu nebo změna sítě: přehrávání počká a naváže od stejného místa</li>
+<li>Videa v cloudu se mažou po <strong>14 dnech</strong> (nastavitelné), ručně z PC i mobilu; volitelné zmenšení přes grafickou kartu</li>
+<li><strong>Databáze i v pCloudu nebo na OneDrivu</strong>, takže se rozkoukané slaďuje i mimo domov</li>
+<li>Server běží v oznamovací oblasti, může se spouštět po přihlášení a nenechá počítač usnout. Na Linuxu i bez okna:
+  <code>kinosal --server</code> a služba <code>systemctl --user enable --now kinosal-server</code></li>
+<li>Oprava vzácného pádu při úlohách na pozadí</li>
+</ul>
 <h2 id="s1-2-6-0">2.6.0</h2>
 <ul>
 <li><strong>Společná databáze knihovny na NASu</strong> (PC ↔ Android ↔ další zařízení), ve složce zvolené pro databázi sledování:</li>
@@ -842,8 +936,8 @@ serverů požádat o povolení přístupu k <strong>místní síti</strong> (za�
   </main>
 </div>
 <footer class="footer"><div class="footer-inner"><div>Marek Chromý · 2026</div><a href="../index.html">Všechny aplikace</a></div></footer>
-<script src="../data/apps.js?v=20261225140707"></script>
-<script src="../assets/donate.js?v=20261225140707"></script>
+<script src="../data/apps.js?v=20261226132729"></script>
+<script src="../assets/donate.js?v=20261226132729"></script>
 <script>
 document.querySelectorAll('.doc pre').forEach(function(p){var b=document.createElement('button');b.className='cp';b.textContent='Kopírovat';b.onclick=function(){var t=p.innerText.replace(/Kopírovat$/,'').trim();(navigator.clipboard?navigator.clipboard.writeText(t):Promise.reject()).then(function(){b.textContent='Zkopírováno';setTimeout(function(){b.textContent='Kopírovat'},1500)},function(){})};p.appendChild(b)});
 var links=[].slice.call(document.querySelectorAll('#toc a'));

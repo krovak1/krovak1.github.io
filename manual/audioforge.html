@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Manuál – AudioForge · Marek Chromý – aplikace</title>
 <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
-<link rel="stylesheet" href="../assets/style.css?v=20261225140707">
+<link rel="stylesheet" href="../assets/style.css?v=20261226132729">
 <script>try{var t=localStorage.getItem('theme');if(t)document.documentElement.dataset.theme=t;else if(matchMedia('(prefers-color-scheme: light)').matches)document.documentElement.dataset.theme='light'}catch(e){}</script>
 <style>
 .m-wrap{display:grid;grid-template-columns:260px 1fr;gap:36px;max-width:1200px;margin:0 auto;padding:0 clamp(16px,4vw,40px)}
@@ -97,7 +97,7 @@ body{--c:#14b8a6}
   <nav class="m-toc" id="toc"><a class="toc-main" href="#g">Návod krok za krokem</a><a class="toc-sub" href="#g-instalace">Instalace</a><a class="toc-sub" href="#g-jak-vypada-okno">Jak vypadá okno</a><a class="toc-sub" href="#g-domu-daily-mix-proud-a-nahodne-vybery">Domů – Daily Mix, Proud a náhodné výběry</a><a class="toc-sub" href="#g-prehravani-hudby">Přehrávání hudby</a><a class="toc-sub" href="#g-knihovna">Knihovna</a><a class="toc-sub" href="#g-radia">Rádia</a><a class="toc-sub" href="#g-texty-skladeb">Texty skladeb</a><a class="toc-sub" href="#g-soundcloud-a-cloud">SoundCloud a Cloud</a><a class="toc-sub" href="#g-auto-dj-nonstop-mix">Auto DJ – nonstop mix</a><a class="toc-sub" href="#g-dj-pult-michej-sam">DJ pult – míchej sám</a><a class="toc-sub" href="#g-ekvalizer-vizualizace-a-skiny">Ekvalizér, vizualizace a skiny</a><a class="toc-sub" href="#g-spolecne-s-mobilem-pres-cloud">Společné s mobilem přes cloud</a><a class="toc-sub" href="#g-audioforge-pro-android">AudioForge pro Android</a><a class="toc-sub" href="#g-last-fm">Last.fm</a><a class="toc-sub" href="#g-nastaveni">Nastavení</a><a class="toc-sub" href="#g-caste-potize">Časté potíže</a><span class="toc-adv">Pro pokročilé</span><a class="toc-sub" href="#s0">README</a><a class="toc-sub" href="#s1">Co je nového</a><a class="toc-sub" href="#s2">Android</a></nav>
   <main style="padding:0;max-width:none;min-width:0">
     <div class="m-head"><img src="../assets/icons/audioforge.svg" alt="" onerror="this.remove()"><div><h1>Manuál – AudioForge</h1><p>Přehrávač hudby a rádií jako moderní Winamp – karta Domů s Daily Mixy, knihovna, texty, Auto DJ a DJ pult. Pro Linux, Windows i Android.</p></div><a class="btn primary" href="../index.html#/app/audioforge/stahnout">Stáhnout</a></div>
-    <section class="doc guide" id="g"><div class="doc-head"><h1>Návod krok za krokem</h1><span class="src-link">aktualizováno 25. 12. 2026</span></div><p>AudioForge je <strong>přehrávač hudby a internetových rádií</strong> pro Linux, Windows a <strong>Android</strong> – takový moderní Winamp. Na kartě <strong>Domů</strong> ti každý den připraví <strong>Proud</strong> a <strong>Daily Mixy</strong> jako Spotify a s mobilem sdílí playlisty, oblíbené i místo, kde jsi přestal poslouchat. Přehraje tvoji sbírku MP3 a FLAC, roztřídí ji podle interpretů a alb, naladí rádia z celého světa, ukáže texty písniček, které běží s hudbou, a umí i <strong>míchat skladby jako DJ</strong> – automaticky (Auto DJ) nebo ručně na dvou virtuálních gramofonech. Kdo má rád starý Winamp, přepne se do <strong>klasického okna</strong> a použije i původní skiny <code>.wsz</code>.</p>
+    <section class="doc guide" id="g"><div class="doc-head"><h1>Návod krok za krokem</h1><span class="src-link">aktualizováno 26. 12. 2026</span></div><p>AudioForge je <strong>přehrávač hudby a internetových rádií</strong> pro Linux, Windows a <strong>Android</strong> – takový moderní Winamp. Na kartě <strong>Domů</strong> ti každý den připraví <strong>Proud</strong> a <strong>Daily Mixy</strong> jako Spotify a s mobilem sdílí playlisty, oblíbené i místo, kde jsi přestal poslouchat. Přehraje tvoji sbírku MP3 a FLAC, roztřídí ji podle interpretů a alb, naladí rádia z celého světa, ukáže texty písniček, které běží s hudbou, a umí i <strong>míchat skladby jako DJ</strong> – automaticky (Auto DJ) nebo ručně na dvou virtuálních gramofonech. Kdo má rád starý Winamp, přepne se do <strong>klasického okna</strong> a použije i původní skiny <code>.wsz</code>.</p>
 <div class="admonition tip">
 <p class="admonition-title">Kompletní příručka v PDF</p>
 <p>Podrobná <strong><a href="../assets/docs/audioforge-prirucka.pdf">uživatelská příručka v PDF (s obrázky)</a></strong> – hodí se k vytištění nebo do tabletu.</p>
@@ -444,7 +444,7 @@ body{--c:#14b8a6}
 <li><strong>historii poslechu</strong> pro přehledy Best of a <strong>oblíbené</strong>,</li>
 <li><strong>nastavení</strong>: řady na Domů a velikost obrázků, filtr ID3, hraní po konci playlistu, hledání textů a oblíbená rádia. Vyhrává novější změna.</li>
 </ul>
-<p>Vše se ukládá do složky <strong>AudioForge</strong> v připojeném cloudu, včetně <strong>zálohy ostatního nastavení</strong> (zvlášť pro počítač a mobil). Hesla, přihlášení ani klíče se tam neukládají. Synchronizuje se každých pět minut a po návratu do okna.</p>
+<p>Vše se ukládá do složky <strong>Databáze/audioforge</strong> v připojeném cloudu (starší složka AudioForge v kořeni se přesune sama), včetně <strong>zálohy ostatního nastavení</strong> (zvlášť pro počítač a mobil). Hesla, přihlášení ani klíče se tam neukládají. Synchronizuje se každých pět minut a po návratu do okna.</p>
 <p>V <strong>Nastavení → Synchronizace mezi počítačem a mobilem</strong> vybereš v poli <strong>Ukládat do</strong>, do kterého cloudu (nebo synchronizaci vypneš), <strong>Sladit teď</strong> spustí synchronizaci hned a uvidíš, která zařízení se synchronizují.</p>
 <div class="admonition tip">
 <p class="admonition-title">Obnova po čisté instalaci</p>
@@ -617,6 +617,11 @@ body{--c:#14b8a6}
 <p>Klíč aplikace je součástí programu. Od 1. ledna 2027 chce AcoustID ještě osobní klíč každého uživatele: zdarma ho najdete po přihlášení na <a target="_blank" rel="noopener" href="https://acoustid.org/api-key">acoustid.org/api-key</a> a zadáte v Nastavení → Rozpoznávání hudby. Bez něj se hledá podle názvu souboru a délky.</p>
 <p>Odesílá se jen otisk a délka skladby.</p></section>
 <section class="doc" id="s1"><div class="doc-head"><h1>Co je nového</h1><a class="src-link" href="https://github.com/krovak1/audioforge/blob/HEAD/CHANGELOG.md" target="_blank" rel="noopener">audioforge/CHANGELOG.md ↗</a></div><h1 id="s1-zmeny">Změny</h1>
+<h2 id="s1-1-8-1-26-12-2026">1.8.1 – 26. 12. 2026</h2>
+<ul>
+<li><strong>Složka v cloudu:</strong> společné soubory jsou nově v Databáze/audioforge, ne v kořenu cloudu. Aplikace je sama přesune a prázdnou složku AudioForge smaže; na OneDrivu zůstává Aplikace/AudioForge.</li>
+<li><strong>Proud se neopakuje:</strong> co hrálo za posledních 14 dní, se vrátí, až když se vystřídá půlka stylu. Počítá se i to, co jste přeskočili nebo poslouchali na druhém zařízení, a remaster nebo jiná kopie platí za stejnou skladbu. Víc skladeb, které ještě nehrály.</li>
+</ul>
 <h2 id="s1-1-8-0-25-12-2026">1.8.0 – 25. 12. 2026</h2>
 <ul>
 <li><strong>Společné nastavení s mobilem:</strong> pořadí a výběr řad na Domů, velikost obrázků, filtr ID3 tagů, hraní po konci playlistu, hledání textů a oblíbená rádia jsou stejné v počítači i v mobilu. Změna na jednom zařízení se sama ukáže na druhém, vyhrává ta novější.</li>
@@ -731,7 +736,7 @@ body{--c:#14b8a6}
 <section class="doc" id="s2"><div class="doc-head"><h1>Android</h1><a class="src-link" href="https://github.com/krovak1/audioforge-android/blob/HEAD/README.md" target="_blank" rel="noopener">audioforge-android/README.md ↗</a></div><h1 id="s2-audioforge-pro-android">AudioForge pro Android</h1>
 <p>Přehrávač hudby, cloudů a internetových rádií pro Android 8 a novější. Mobilní verze <a target="_blank" rel="noopener" href="https://github.com/krovak1/audioforge">AudioForge</a> pro Linux a Windows.</p>
 <ul>
-<li><strong>Jedna knihovna</strong> z telefonu, pCloudu, OneDrivu a jakéhokoli WebDAVu (Nextcloud, NAS). Hudba se v cloudu jen čte, aplikace si tam ukládá jen svoje společné údaje do složky AudioForge (jde vypnout).</li>
+<li><strong>Jedna knihovna</strong> z telefonu, pCloudu, OneDrivu a jakéhokoli WebDAVu (Nextcloud, NAS). Hudba se v cloudu jen čte, aplikace si tam ukládá jen svoje společné údaje do složky Databáze/audioforge (jde vypnout).</li>
 <li><strong>Domů:</strong> Proud, šest Daily Mixů, náhodný výběr alb, naposledy hrané a další řady, pět velikostí dlaždic. Vybírá hlavně z cloudu, zdroj jde změnit v nastavení.</li>
 <li><strong>Best of:</strong> měsíční a roční přehled poslechu s playlistem, přes vlastní cloud společný s verzí pro počítač.</li>
 <li><strong>Společné s počítačem:</strong> stejné Daily Mixy, playlisty a oblíbené skladby jako v AudioForge pro počítač a pokračování v hudbě tam, kde jste na druhém zařízení skončili. Stačí být na obou přihlášený ke stejnému cloudu.</li>
@@ -756,8 +761,8 @@ base64 -w0 audioforge.jks
   </main>
 </div>
 <footer class="footer"><div class="footer-inner"><div>Marek Chromý · 2026</div><a href="../index.html">Všechny aplikace</a></div></footer>
-<script src="../data/apps.js?v=20261225140707"></script>
-<script src="../assets/donate.js?v=20261225140707"></script>
+<script src="../data/apps.js?v=20261226132729"></script>
+<script src="../assets/donate.js?v=20261226132729"></script>
 <script>
 document.querySelectorAll('.doc pre').forEach(function(p){var b=document.createElement('button');b.className='cp';b.textContent='Kopírovat';b.onclick=function(){var t=p.innerText.replace(/Kopírovat$/,'').trim();(navigator.clipboard?navigator.clipboard.writeText(t):Promise.reject()).then(function(){b.textContent='Zkopírováno';setTimeout(function(){b.textContent='Kopírovat'},1500)},function(){})};p.appendChild(b)});
 var links=[].slice.call(document.querySelectorAll('#toc a'));

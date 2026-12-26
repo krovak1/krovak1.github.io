@@ -1,4 +1,4 @@
-window.SITE = {"owner": "krovak1", "author": "Marek Chromý", "site_title": "Marek Chromý – aplikace", "contact_email": "marekchromy@seznam.cz", "categories": {"media": "Multimédia", "cloud": "Cloud a synchronizace", "system": "Linux a systém", "work": "Práce a firma", "games": "Hry"}, "donate": {"account": "1945649073/0800", "bank": "Česká spořitelna", "iban": "CZ2408000000001945649073", "bic": "GIBACZPX", "message": "Podpora aplikací", "qr": "assets/qr-platba.svg"}, "generated": "2026-12-25T14:07"};
+window.SITE = {"owner": "krovak1", "author": "Marek Chromý", "site_title": "Marek Chromý – aplikace", "contact_email": "marekchromy@seznam.cz", "categories": {"media": "Multimédia", "cloud": "Cloud a synchronizace", "system": "Linux a systém", "work": "Práce a firma", "games": "Hry"}, "donate": {"account": "1945649073/0800", "bank": "Česká spořitelna", "iban": "CZ2408000000001945649073", "bic": "GIBACZPX", "message": "Podpora aplikací", "qr": "assets/qr-platba.svg"}, "generated": "2026-12-26T13:27"};
 window.APPS = [
  {
   "id": "audioforge",
@@ -15,14 +15,14 @@ window.APPS = [
    {
     "repo": "audioforge",
     "label": "Linux a Windows",
-    "tag": "v1.8.0",
-    "updated": "2026-12-25T13:59:40+01:00"
+    "tag": "v1.8.1",
+    "updated": "2026-12-26T13:25:57+01:00"
    },
    {
     "repo": "audioforge-android",
     "label": "Android",
-    "tag": "v1.6.0",
-    "updated": "2026-12-25T13:21:28+01:00"
+    "tag": "v1.6.1",
+    "updated": "2026-12-26T10:22:54+01:00"
    }
   ],
   "features": [
@@ -75,7 +75,7 @@ window.APPS = [
     "caption": "DJ pult"
    }
   ],
-  "updated": "2026-12-25T13:59:40+01:00",
+  "updated": "2026-12-26T13:25:57+01:00",
   "manual": "manual/audioforge.html"
  },
  {
@@ -194,14 +194,14 @@ window.APPS = [
    {
     "repo": "kinosal",
     "label": "Desktop (Linux, Windows)",
-    "tag": "v2.6.0",
-    "updated": "2026-12-25T14:00:08+01:00"
+    "tag": "v2.7.5",
+    "updated": "2026-12-26T13:25:54+01:00"
    },
    {
     "repo": "kinosal-android",
     "label": "Android, Android TV",
-    "tag": "v2.5.0",
-    "updated": "2026-12-25T09:12:35+01:00"
+    "tag": "v2.6.3",
+    "updated": "2026-12-26T12:24:38+01:00"
    }
   ],
   "features": [
@@ -213,7 +213,8 @@ window.APPS = [
    "Přehrávač přímo v okně – MKV, HEVC, 4K, HDR, DTS, titulky, mini přehrávač",
    "Řazení, filtry (nezhlédnuté, rozkoukané), stránka herce, oprava a úprava metadat",
    "Android: hledání serverů v síti, Chromecast, obraz v obraze, stahování do telefonu",
-   "Společná databáze na NASu pro PC i Android: rozkoukané, knihovna, plakáty a nastavení, obnova po přeinstalaci",
+   "Mimo domov: film se přes pCloud nebo OneDrive přehraje i na cestách, počítač doma ho nahraje sám",
+   "Společná data pro PC i Android (na NASu nebo v cloudu): rozkoukané, knihovna, plakáty, nastavení, obnova po přeinstalaci",
    "Motivy Tmavý / Světlý / Mušle, nastavitelná Domů, plakáty i seznam"
   ],
   "tech": [
@@ -233,7 +234,7 @@ window.APPS = [
   "icon2Path": "",
   "pdfPath": "assets/docs/kinosal-prirucka.pdf",
   "shots": [],
-  "updated": "2026-12-25T14:00:08+01:00",
+  "updated": "2026-12-26T13:25:54+01:00",
   "manual": "manual/kinosal.html"
  },
  {
@@ -406,14 +407,14 @@ window.APPS = [
    {
     "repo": "casovaosa",
     "label": "Linux a Windows",
-    "tag": "v1.2.0",
-    "updated": "2026-12-25T13:57:52+01:00"
+    "tag": "v1.2.2",
+    "updated": "2026-12-26T13:26:01+01:00"
    },
    {
     "repo": "casovaosa-android",
     "label": "Android",
-    "tag": "v1.2.0",
-    "updated": "2026-12-25T13:09:34+01:00"
+    "tag": "v1.2.2",
+    "updated": "2026-12-26T10:11:55+01:00"
    }
   ],
   "features": [
@@ -473,7 +474,7 @@ window.APPS = [
     "caption": "Nastavení"
    }
   ],
-  "updated": "2026-12-25T13:57:52+01:00",
+  "updated": "2026-12-26T13:26:01+01:00",
   "manual": "manual/casovaosa.html"
  },
  {
@@ -1300,7 +1301,7 @@ window.APPS = [
  {
   "id": "mujdoom",
   "name": "MUJDOOM: INVAZE",
-  "tagline": "Verze 3.0 přináší realistické textury, horská panoramata, moderní HUD a čtyři mapy včetně obchodního domu ORBIT. Hraj na PC, Androidu i v prohlížeči.",
+  "tagline": "Verze 3.1 přináší pátou mapu Dům na louce, realistické textury, moderní HUD a obchodní dům ORBIT. Hraj na PC, Androidu i v prohlížeči.",
   "category": "games",
   "platforms": [
    "linux",
@@ -1312,14 +1313,14 @@ window.APPS = [
    {
     "repo": "mujdoom",
     "label": "Linux, Windows, Android, prohlížeč",
-    "tag": "v3.0.0",
-    "updated": "2026-12-23T12:23:18+01:00"
+    "tag": "v3.1.0",
+    "updated": "2026-12-25T14:34:07+01:00"
    }
   ],
   "features": [
    "Moderní HUD: zdraví, vesta, munice, radar a dotyková tlačítka",
    "Realistické textury a modely, skalnaté hřebeny a obloha",
-   "Čtyři mapy: noční park, pouštní město, základna a obchodní dům ORBIT",
+   "Pět map: noční park, pouštní město, základna, obchodní dům ORBIT a Dům na louce",
    "Multiplayer po LAN až pro 8 hráčů – deathmatch, týmy i kooperace",
    "Boti, PC, telefon i prohlížeč dohromady",
    "5 druhů ufounů a boss VLÁDCE každou 5. vlnu",
@@ -1356,7 +1357,52 @@ window.APPS = [
     "caption": "Příjezd k základně"
    }
   ],
-  "updated": "2026-12-23T12:23:18+01:00",
+  "updated": "2026-12-25T14:34:07+01:00",
   "manual": "manual/mujdoom.html"
+ },
+ {
+  "id": "dum-na-louce",
+  "name": "Dům na louce",
+  "tagline": "České RPG s otevřeným světem: dva roky na samotě a ve vesnici za lesem – zahrada, pole s traktorem, zvířata, 35 místních a přes 140 úkolů.",
+  "category": "games",
+  "platforms": [
+   "linux",
+   "windows",
+   "android"
+  ],
+  "color": "#c2410c",
+  "repos": [
+   {
+    "repo": "zahrada",
+    "label": "Windows, Linux a Android",
+    "tag": "v4.1.0",
+    "updated": "2026-12-26T13:17:45+01:00"
+   }
+  ],
+  "features": [
+   "Otevřený svět: dům, chata s dílnou, záhony, pole s traktorem, včely, dvůr se zvířaty, les s hájovnou",
+   "Vesnice Lipová: hospoda, kino, škola, úřad, kostel, sokolovna, obchody",
+   "Přes 35 místních s denním rozvrhem a přes 140 úkolů s volbami a následky",
+   "Temná strana: vloupání, požáry, pytlák – staneš se pomocníkem vyšetřovatele",
+   "Roční období, slavnosti, nečekané události, auto, puška a fotoaparát, vlčák",
+   "Český dabing, automatické ukládání a pět ručních pozic",
+   "Volná prohlídka bez úkolů, funguje bez internetu"
+  ],
+  "tech": [
+   "JavaScript",
+   "three.js",
+   "Electron",
+   "Android"
+  ],
+  "iconPath": "assets/icons/dum-na-louce.png",
+  "icon2Path": "",
+  "shots": [
+   {
+    "src": "assets/shots/dum-na-louce-0.webp",
+    "caption": "Hlavní nabídka"
+   }
+  ],
+  "updated": "2026-12-26T13:17:45+01:00",
+  "manual": "manual/dum-na-louce.html"
  }
 ];

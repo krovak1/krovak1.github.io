@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Manuál – Časová osa · Marek Chromý – aplikace</title>
 <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
-<link rel="stylesheet" href="../assets/style.css?v=20261225140707">
+<link rel="stylesheet" href="../assets/style.css?v=20261226132729">
 <script>try{var t=localStorage.getItem('theme');if(t)document.documentElement.dataset.theme=t;else if(matchMedia('(prefers-color-scheme: light)').matches)document.documentElement.dataset.theme='light'}catch(e){}</script>
 <style>
 .m-wrap{display:grid;grid-template-columns:260px 1fr;gap:36px;max-width:1200px;margin:0 auto;padding:0 clamp(16px,4vw,40px)}
@@ -97,7 +97,7 @@ body{--c:#14b8a6}
   <nav class="m-toc" id="toc"><a class="toc-main" href="#g">Návod krok za krokem</a><a class="toc-sub" href="#g-instalace">Instalace</a><a class="toc-sub" href="#g-jak-vypada-okno">Jak vypadá okno</a><a class="toc-sub" href="#g-krok-1-odkud-vzit-historii">Krok 1: Odkud vzít historii</a><a class="toc-sub" href="#g-krok-2-cloud-spolecna-databaze">Krok 2: Cloud – společná databáze</a><a class="toc-sub" href="#g-domu">Domů</a><a class="toc-sub" href="#g-den-po-dni">Den po dni</a><a class="toc-sub" href="#g-rok-po-roku">Rok po roku</a><a class="toc-sub" href="#g-mista">Místa</a><a class="toc-sub" href="#g-fotky">Fotky</a><a class="toc-sub" href="#g-statistiky">Statistiky</a><a class="toc-sub" href="#g-nastaveni">Nastavení</a><a class="toc-sub" href="#g-soukromi">Soukromí</a><a class="toc-sub" href="#g-caste-otazky">Časté otázky</a><span class="toc-adv">Pro pokročilé</span><a class="toc-sub" href="#s0">README</a><a class="toc-sub" href="#s1">Co je nového</a><a class="toc-sub" href="#s2">Android – změny</a></nav>
   <main style="padding:0;max-width:none;min-width:0">
     <div class="m-head"><img src="../assets/icons/casovaosa.svg" alt="" onerror="this.remove()"><div><h1>Manuál – Časová osa</h1><p>Kde jsem byl den po dni – historie polohy na mapě OpenStreetMap s vlastními fotkami, statistikami a vzpomínkami. Bez služeb Google, pro PC i Android.</p></div><a class="btn primary" href="../index.html#/app/casovaosa/stahnout">Stáhnout</a></div>
-    <section class="doc guide" id="g"><div class="doc-head"><h1>Návod krok za krokem</h1><span class="src-link">aktualizováno 25. 12. 2026</span></div><p>Časová osa ukazuje, <strong>kde jsi byl den po dni</strong>, na mapě OpenStreetMap a s tvými fotkami. Je to náhrada Časové osy Google Map, jenže data máš u sebe. Program je pro <strong>Linux a Windows</strong>, k tomu aplikace pro <strong>Android</strong>. Telefon umí polohu zapisovat sám a počítač i telefon sdílejí jednu databázi ve tvém cloudu.</p>
+    <section class="doc guide" id="g"><div class="doc-head"><h1>Návod krok za krokem</h1><span class="src-link">aktualizováno 26. 12. 2026</span></div><p>Časová osa ukazuje, <strong>kde jsi byl den po dni</strong>, na mapě OpenStreetMap a s tvými fotkami. Je to náhrada Časové osy Google Map, jenže data máš u sebe. Program je pro <strong>Linux a Windows</strong>, k tomu aplikace pro <strong>Android</strong>. Telefon umí polohu zapisovat sám a počítač i telefon sdílejí jednu databázi ve tvém cloudu.</p>
 <ul>
 <li><strong>Domů</strong> – tento den v historii, vzpomínky s přehráním fotek, zajímavosti „Víte, že…“</li>
 <li><strong>Den po dni</strong>, <strong>Rok po roku</strong>, <strong>Místa</strong>, <strong>Fotky</strong>, <strong>Statistiky</strong></li>
@@ -240,6 +240,7 @@ body{--c:#14b8a6}
 <p>U <strong>Tento počítač</strong> můžeš vybrat i složku s fotkami na disku. Fotky z OneDrivu a pCloudu se berou přímo z cloudu; server WebDAV slouží jen pro databázi.</p>
 <h2 id="g-domu">Domů</h2>
 <ul>
+<li><strong>Nyní se nacházíte</strong> – malá mapa s tím, kde jsi právě teď (v telefonu živě ze sledování).</li>
 <li><strong>Tento den v historii</strong> – kde jsi byl dnes před rokem, dvěma…</li>
 <li><strong>Víte, že…</strong> – zajímavosti z tvých statistik (<em>„Celkem jste nachodili 93,6 km…“</em>) a z Wikipedie k místům, kde jsi byl.</li>
 <li><strong>Vzpomínky</strong> – výlety, dny, měsíce a místa s fotkami. Klepnutím se fotky <strong>přehrají přes celé okno</strong>. <strong>Zamíchat</strong> nabídne jiné.</li>
@@ -247,7 +248,7 @@ body{--c:#14b8a6}
 </ul>
 <h2 id="g-den-po-dni">Den po dni</h2>
 <ol>
-<li>V <strong>kalendáři</strong> vyber den (dny se záznamem jsou zvýrazněné). Šipkami ‹ › přejdeš na předchozí nebo další den.</li>
+<li>V <strong>kalendáři</strong> vyber den (dny se záznamem jsou zvýrazněné). Šipkami ‹ › přejdeš na předchozí nebo další den, tlačítko <strong>Dnes</strong> skočí na dnešek. Po zapsání nového dne se sám otevře ten nejnovější.</li>
 <li>Na mapě je <strong>trasa podle dopravy</strong> (auto, tramvaj, kolo, pěšky – každé jinou barvou) a vlevo <strong>seznam pobytů a cest</strong> s časy a kilometry.</li>
 <li>Tlačítko <strong>▶</strong> den <strong>přehraje</strong> – tečka jede po trase podle času, rychlost nastavíš vpravo (třeba <em>30 min/s</em>). Časovou osu nahoře můžeš posouvat myší.</li>
 <li><strong>Fotky na trase</strong> se ukážou přímo na mapě. Fotka bez GPS se umístí tam, kde jsi podle historie v tu chvíli byl.</li>
@@ -286,6 +287,10 @@ body{--c:#14b8a6}
 <tr>
 <td><strong>Sledování polohy</strong> (Android)</td>
 <td><strong>Začít zapisovat polohu</strong>, stav sledování, povolení baterie</td>
+</tr>
+<tr>
+<td><strong>Výchozí cloud</strong></td>
+<td><strong>OneDrive</strong>, <strong>pCloud</strong> nebo <strong>WebDAV</strong> – kam se databáze polohy ukládá sama (stejně jako v AudioForge a Kinosálu)</td>
 </tr>
 <tr>
 <td><strong>Vzhled</strong></td>
@@ -344,6 +349,16 @@ Nemělo by se to stát – další export se sloučí s tím, co už je. Když s
 <p><code>vse.sh</code> (Windows <code>vse.bat</code>) nahraje změny a zveřejní vydání. <code>build.sh</code> vytvoří DEB, RPM a balíček pro Arch, <code>build.bat</code> program a instalátor pro Windows. Testy: <code>python3 tests/test_vse.py</code>.</p>
 <p>Licence GPL-3.0-or-later. Mapa používá Leaflet (BSD-2-Clause), data © přispěvatelé OpenStreetMap.</p></section>
 <section class="doc" id="s1"><div class="doc-head"><h1>Co je nového</h1><a class="src-link" href="https://github.com/krovak1/casovaosa/blob/HEAD/CHANGELOG.md" target="_blank" rel="noopener">casovaosa/CHANGELOG.md ↗</a></div><h1 id="s1-zmeny">Změny</h1>
+<h2 id="s1-1-2-2">1.2.2</h2>
+<ul>
+<li>Android: databáze i fotky z pCloudu fungují, dřív to končilo chybou „Neplatná hodnota“</li>
+</ul>
+<h2 id="s1-1-2-1">1.2.1</h2>
+<ul>
+<li>Domů: karta „Nyní se nacházíte“ s malou mapou, v telefonu živě ze sledování</li>
+<li>Den po dni: tlačítko Dnes</li>
+<li>Nastavení: Výchozí cloud (OneDrive, pCloud, WebDAV), kam se databáze polohy ukládá sama, stejně jako v AudioForge a Kinosálu</li>
+</ul>
 <h2 id="s1-1-2-0">1.2.0</h2>
 <ul>
 <li>Telefon umí polohu zapisovat sám na pozadí: pobyty, cesty i čím jste jeli. GPS se zapíná jen cestou, na místě hlídá pohyb úsporné čidlo</li>
@@ -395,6 +410,16 @@ Nemělo by se to stát – další export se sloučí s tím, co už je. Když s
 <li>První verze</li>
 </ul></section>
 <section class="doc" id="s2"><div class="doc-head"><h1>Android – změny</h1><a class="src-link" href="https://github.com/krovak1/casovaosa-android/blob/HEAD/CHANGELOG.md" target="_blank" rel="noopener">casovaosa-android/CHANGELOG.md ↗</a></div><h1 id="s2-zmeny">Změny</h1>
+<h2 id="s2-1-2-2">1.2.2</h2>
+<ul>
+<li>Android: databáze i fotky z pCloudu fungují, dřív to končilo chybou „Neplatná hodnota“</li>
+</ul>
+<h2 id="s2-1-2-1">1.2.1</h2>
+<ul>
+<li>Domů: karta „Nyní se nacházíte“ s malou mapou, v telefonu živě ze sledování</li>
+<li>Den po dni: tlačítko Dnes</li>
+<li>Nastavení: Výchozí cloud (OneDrive, pCloud, WebDAV), kam se databáze polohy ukládá sama, stejně jako v AudioForge a Kinosálu</li>
+</ul>
 <h2 id="s2-1-2-0">1.2.0</h2>
 <ul>
 <li>Telefon umí polohu zapisovat sám na pozadí: pobyty, cesty i čím jste jeli. GPS se zapíná jen cestou, na místě hlídá pohyb úsporné čidlo</li>
@@ -441,8 +466,8 @@ Nemělo by se to stát – další export se sloučí s tím, co už je. Když s
   </main>
 </div>
 <footer class="footer"><div class="footer-inner"><div>Marek Chromý · 2026</div><a href="../index.html">Všechny aplikace</a></div></footer>
-<script src="../data/apps.js?v=20261225140707"></script>
-<script src="../assets/donate.js?v=20261225140707"></script>
+<script src="../data/apps.js?v=20261226132729"></script>
+<script src="../assets/donate.js?v=20261226132729"></script>
 <script>
 document.querySelectorAll('.doc pre').forEach(function(p){var b=document.createElement('button');b.className='cp';b.textContent='Kopírovat';b.onclick=function(){var t=p.innerText.replace(/Kopírovat$/,'').trim();(navigator.clipboard?navigator.clipboard.writeText(t):Promise.reject()).then(function(){b.textContent='Zkopírováno';setTimeout(function(){b.textContent='Kopírovat'},1500)},function(){})};p.appendChild(b)});
 var links=[].slice.call(document.querySelectorAll('#toc a'));
