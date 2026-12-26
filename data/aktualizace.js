@@ -196,7 +196,7 @@ window.RELEASES = {
     "name": "Cistic-1.6.1-setup.exe",
     "url": "https://github.com/krovak1/cistic/releases/download/v1.6.1/Cistic-1.6.1-setup.exe",
     "size": 20138558,
-    "n": 1
+    "n": 2
    },
    {
     "name": "cistic-1.6.1.tar.gz",
@@ -234,7 +234,7 @@ window.RELEASES = {
     "name": "DiskForge-2.3.5-setup.exe",
     "url": "https://github.com/krovak1/diskforge/releases/download/v2.3.5/DiskForge-2.3.5-setup.exe",
     "size": 126965406,
-    "n": 1
+    "n": 2
    },
    {
     "name": "diskforge-2.3.5.tar.gz",
@@ -498,6 +498,38 @@ window.RELEASES = {
    }
   ]
  },
+ "lomnice": {
+  "tag": "v1.2.0",
+  "name": "Lomnice 3D 1.2.0",
+  "date": "2026-12-26T19:06:42Z",
+  "url": "https://github.com/krovak1/lomnice/releases/tag/v1.2.0",
+  "assets": [
+   {
+    "name": "lomnice-3d-1.2.0-amd64.deb",
+    "url": "https://github.com/krovak1/lomnice/releases/download/v1.2.0/lomnice-3d-1.2.0-amd64.deb",
+    "size": 261199760,
+    "n": 1
+   },
+   {
+    "name": "lomnice-3d-1.2.0-setup.exe",
+    "url": "https://github.com/krovak1/lomnice/releases/download/v1.2.0/lomnice-3d-1.2.0-setup.exe",
+    "size": 272316447,
+    "n": 1
+   },
+   {
+    "name": "lomnice-3d-1.2.0-x86_64.rpm",
+    "url": "https://github.com/krovak1/lomnice/releases/download/v1.2.0/lomnice-3d-1.2.0-x86_64.rpm",
+    "size": 247161381,
+    "n": 2
+   },
+   {
+    "name": "lomnice-3d-1.2.0.apk",
+    "url": "https://github.com/krovak1/lomnice/releases/download/v1.2.0/lomnice-3d-1.2.0.apk",
+    "size": 199641066,
+    "n": 1
+   }
+  ]
+ },
  "matematikanek": {
   "tag": "v4.0.0",
   "name": "Matematikánek 4.0.0",
@@ -542,7 +574,7 @@ window.RELEASES = {
     "name": "MediaForge-Setup-2.5.2.exe",
     "url": "https://github.com/krovak1/mediaforge/releases/download/v2.5.2/MediaForge-Setup-2.5.2.exe",
     "size": 172716228,
-    "n": 1
+    "n": 2
    },
    {
     "name": "mediaforge_2.5.2_all.deb",
@@ -618,7 +650,7 @@ window.RELEASES = {
     "name": "mujdoom-3.1.0-setup.exe",
     "url": "https://github.com/krovak1/mujdoom/releases/download/v3.1.0/mujdoom-3.1.0-setup.exe",
     "size": 87458443,
-    "n": 1
+    "n": 2
    },
    {
     "name": "mujdoom-3.1.0-x86_64.AppImage",
@@ -914,7 +946,7 @@ window.RELEASES = {
     "name": "Stahovac-Setup-3.9.2.exe",
     "url": "https://github.com/krovak1/stahovac/releases/download/v3.9.2/Stahovac-Setup-3.9.2.exe",
     "size": 177010361,
-    "n": 1
+    "n": 2
    },
    {
     "name": "stahovac_3.9.2-1_all.deb",
@@ -952,6 +984,44 @@ window.RELEASES = {
     "name": "strazce_2.1.0_all.deb",
     "url": "https://github.com/krovak1/strazce/releases/download/v2.1.0/strazce_2.1.0_all.deb",
     "size": 115938,
+    "n": 1
+   }
+  ]
+ },
+ "tagforce": {
+  "tag": "v1.0.1",
+  "name": "TagForge 1.0.1",
+  "date": "2026-12-26T19:16:58Z",
+  "url": "https://github.com/krovak1/tagforce/releases/tag/v1.0.1",
+  "assets": [
+   {
+    "name": "tagforge-1.0.1-1.noarch.rpm",
+    "url": "https://github.com/krovak1/tagforce/releases/download/v1.0.1/tagforge-1.0.1-1.noarch.rpm",
+    "size": 49378,
+    "n": 1
+   },
+   {
+    "name": "TagForge-1.0.1-portable.zip",
+    "url": "https://github.com/krovak1/tagforce/releases/download/v1.0.1/TagForge-1.0.1-portable.zip",
+    "size": 27061127,
+    "n": 1
+   },
+   {
+    "name": "TagForge-1.0.1-setup.exe",
+    "url": "https://github.com/krovak1/tagforce/releases/download/v1.0.1/TagForge-1.0.1-setup.exe",
+    "size": 19388443,
+    "n": 1
+   },
+   {
+    "name": "tagforge-1.0.1.tar.gz",
+    "url": "https://github.com/krovak1/tagforce/releases/download/v1.0.1/tagforge-1.0.1.tar.gz",
+    "size": 93200,
+    "n": 1
+   },
+   {
+    "name": "tagforge_1.0.1_all.deb",
+    "url": "https://github.com/krovak1/tagforce/releases/download/v1.0.1/tagforge_1.0.1_all.deb",
+    "size": 37456,
     "n": 1
    }
   ]
@@ -1029,34 +1099,34 @@ window.RELEASES = {
   ]
  },
  "zahrada": {
-  "tag": "v4.1.0",
-  "name": "Dům na louce 4.1.0",
-  "date": "2026-12-26T12:24:28Z",
-  "url": "https://github.com/krovak1/zahrada/releases/tag/v4.1.0",
+  "tag": "v4.1.3",
+  "name": "Dům na louce 4.1.3",
+  "date": "2026-12-26T17:01:16Z",
+  "url": "https://github.com/krovak1/zahrada/releases/tag/v4.1.3",
   "assets": [
    {
-    "name": "dum-na-louce-4.1.0-amd64.deb",
-    "url": "https://github.com/krovak1/zahrada/releases/download/v4.1.0/dum-na-louce-4.1.0-amd64.deb",
-    "size": 273688860,
-    "n": 0
+    "name": "dum-na-louce-4.1.3-amd64.deb",
+    "url": "https://github.com/krovak1/zahrada/releases/download/v4.1.3/dum-na-louce-4.1.3-amd64.deb",
+    "size": 273689776,
+    "n": 1
    },
    {
-    "name": "dum-na-louce-4.1.0-setup.exe",
-    "url": "https://github.com/krovak1/zahrada/releases/download/v4.1.0/dum-na-louce-4.1.0-setup.exe",
-    "size": 283152334,
-    "n": 0
+    "name": "dum-na-louce-4.1.3-setup.exe",
+    "url": "https://github.com/krovak1/zahrada/releases/download/v4.1.3/dum-na-louce-4.1.3-setup.exe",
+    "size": 283154031,
+    "n": 1
    },
    {
-    "name": "dum-na-louce-4.1.0-x86_64.rpm",
-    "url": "https://github.com/krovak1/zahrada/releases/download/v4.1.0/dum-na-louce-4.1.0-x86_64.rpm",
-    "size": 250161187,
-    "n": 0
+    "name": "dum-na-louce-4.1.3-x86_64.rpm",
+    "url": "https://github.com/krovak1/zahrada/releases/download/v4.1.3/dum-na-louce-4.1.3-x86_64.rpm",
+    "size": 250163195,
+    "n": 2
    },
    {
-    "name": "dum-na-louce-4.1.0.apk",
-    "url": "https://github.com/krovak1/zahrada/releases/download/v4.1.0/dum-na-louce-4.1.0.apk",
-    "size": 215435170,
-    "n": 0
+    "name": "dum-na-louce-4.1.3.apk",
+    "url": "https://github.com/krovak1/zahrada/releases/download/v4.1.3/dum-na-louce-4.1.3.apk",
+    "size": 215435490,
+    "n": 2
    }
   ]
  }

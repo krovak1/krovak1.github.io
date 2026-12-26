@@ -1,4 +1,4 @@
-window.SITE = {"owner": "krovak1", "author": "Marek Chromý", "site_title": "Marek Chromý – aplikace", "contact_email": "marekchromy@seznam.cz", "categories": {"media": "Multimédia", "cloud": "Cloud a synchronizace", "system": "Linux a systém", "work": "Práce a firma", "games": "Hry"}, "donate": {"account": "1945649073/0800", "bank": "Česká spořitelna", "iban": "CZ2408000000001945649073", "bic": "GIBACZPX", "message": "Podpora aplikací", "qr": "assets/qr-platba.svg"}, "generated": "2026-12-26T13:27"};
+window.SITE = {"owner": "krovak1", "author": "Marek Chromý", "site_title": "Marek Chromý – aplikace", "contact_email": "marekchromy@seznam.cz", "categories": {"media": "Multimédia", "cloud": "Cloud a synchronizace", "system": "Linux a systém", "work": "Práce a firma", "games": "Hry"}, "donate": {"account": "1945649073/0800", "bank": "Česká spořitelna", "iban": "CZ2408000000001945649073", "bic": "GIBACZPX", "message": "Podpora aplikací", "qr": "assets/qr-platba.svg"}, "generated": "2026-12-26T20:35"};
 window.APPS = [
  {
   "id": "audioforge",
@@ -126,6 +126,58 @@ window.APPS = [
   ],
   "updated": "2026-12-23T07:16:05+01:00",
   "manual": "manual/linamp.html"
+ },
+ {
+  "id": "tagforge",
+  "name": "TagForge",
+  "tagline": "Rozpozná hudbu podle zvuku i textu a opraví ID3 tagy – interpreta, název, album, obal. Nic nezapíše bez potvrzení a každou opravu jde vrátit.",
+  "category": "media",
+  "platforms": [
+   "linux",
+   "windows"
+  ],
+  "color": "#14b8a6",
+  "repos": [
+   {
+    "repo": "tagforce",
+    "label": "Linux a Windows",
+    "tag": "v1.0.1",
+    "updated": "2026-12-26T20:33:56+01:00"
+   }
+  ],
+  "features": [
+   "Rozpoznání podle zvuku (AcoustID) – i u souborů „No Title / No Artist“",
+   "Hledání podle textu v MusicBrainz a Deezeru, i s překlepy a prohozeným pořadím",
+   "Oprava rozbité češtiny a odstranění „Official Video“ a reklam webů",
+   "Změny barevně v tabulce, filtry Rozpoznané / Ke kontrole / Nenalezené",
+   "Doplnění obalu, přejmenování souborů, jen doplnit chybějící",
+   "Vrácení opravy i po restartu, nabídka v Dolphinu a Průzkumníku"
+  ],
+  "tech": [
+   "Python",
+   "PyQt6",
+   "mutagen",
+   "Chromaprint"
+  ],
+  "pdf": {
+   "repo": "tagforce",
+   "path": "docs/TagForge-prirucka.pdf"
+  },
+  "iconPath": "assets/icons/tagforge.svg",
+  "icon2Path": "",
+  "pdfPath": "assets/docs/tagforge-prirucka.pdf",
+  "shots": [
+   {
+    "src": "assets/shots/tagforge-0.webp",
+    "caption": "Návrhy oprav v tabulce"
+   },
+   {
+    "src": "assets/shots/tagforge-1.webp",
+    "caption": "Prázdné okno – přetáhni hudbu"
+   }
+  ],
+  "updated": "2026-12-26T20:33:56+01:00",
+  "manual": "manual/tagforge.html"
  },
  {
   "id": "tvwatch",
@@ -1375,8 +1427,8 @@ window.APPS = [
    {
     "repo": "zahrada",
     "label": "Windows, Linux a Android",
-    "tag": "v4.1.0",
-    "updated": "2026-12-26T13:17:45+01:00"
+    "tag": "v4.1.3",
+    "updated": "2026-12-26T17:41:37+01:00"
    }
   ],
   "features": [
@@ -1402,7 +1454,51 @@ window.APPS = [
     "caption": "Hlavní nabídka"
    }
   ],
-  "updated": "2026-12-26T13:17:45+01:00",
+  "updated": "2026-12-26T17:41:37+01:00",
   "manual": "manual/dum-na-louce.html"
+ },
+ {
+  "id": "lomnice",
+  "name": "Lomnice 3D",
+  "tagline": "Lomnice u Tišnova, Veselí a Veselský chlum ve 3D podle skutečných map – s detektivním RPG Poslední představení a volnou prohlídkou.",
+  "category": "games",
+  "platforms": [
+   "linux",
+   "windows",
+   "android"
+  ],
+  "color": "#7c3aed",
+  "repos": [
+   {
+    "repo": "lomnice",
+    "label": "Windows, Linux a Android",
+    "tag": "v1.2.0",
+    "updated": "2026-12-26T20:00:38+01:00"
+   }
+  ],
+  "features": [
+   "Celý městys podle map ČÚZK: budovy, čísla domů, terén, cesty, rybníky a stromy",
+   "Detektivní RPG Poslední představení: šest kapitol, přes 250 úkolů",
+   "120 obyvatel s prací a denním režimem, auta a okružní autobus",
+   "Výslechy s důkazy, detektivní instinkt, policejní dron, schopnosti a vybavení",
+   "Oko v hostinci, box, fotbálek, paintball, plavání, zahrada a skleník",
+   "Volná prohlídka s dronem, kvalita až Ultra, funguje bez internetu"
+  ],
+  "tech": [
+   "JavaScript",
+   "three.js",
+   "Electron",
+   "Android"
+  ],
+  "iconPath": "assets/icons/lomnice.png",
+  "icon2Path": "",
+  "shots": [
+   {
+    "src": "assets/shots/lomnice-0.webp",
+    "caption": "Úvodní menu – Nová hra, Volná prohlídka, Letět dronem"
+   }
+  ],
+  "updated": "2026-12-26T20:00:38+01:00",
+  "manual": "manual/lomnice.html"
  }
 ];
