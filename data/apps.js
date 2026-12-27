@@ -1,4 +1,4 @@
-window.SITE = {"owner": "krovak1", "author": "Marek Chromý", "site_title": "Marek Chromý – aplikace", "contact_email": "marekchromy@seznam.cz", "categories": {"media": "Multimédia", "cloud": "Cloud a synchronizace", "system": "Linux a systém", "work": "Práce a firma", "games": "Hry"}, "donate": {"account": "1945649073/0800", "bank": "Česká spořitelna", "iban": "CZ2408000000001945649073", "bic": "GIBACZPX", "message": "Podpora aplikací", "qr": "assets/qr-platba.svg"}, "generated": "2026-12-26T20:35"};
+window.SITE = {"owner": "krovak1", "author": "Marek Chromý", "site_title": "Marek Chromý – aplikace", "contact_email": "marekchromy@seznam.cz", "categories": {"media": "Multimédia", "cloud": "Cloud a synchronizace", "system": "Linux a systém", "work": "Práce a firma", "games": "Hry"}, "donate": {"account": "1945649073/0800", "bank": "Česká spořitelna", "iban": "CZ2408000000001945649073", "bic": "GIBACZPX", "message": "Podpora aplikací", "qr": "assets/qr-platba.svg"}, "generated": "2026-12-27T09:31"};
 window.APPS = [
  {
   "id": "audioforge",
@@ -15,8 +15,8 @@ window.APPS = [
    {
     "repo": "audioforge",
     "label": "Linux a Windows",
-    "tag": "v1.8.1",
-    "updated": "2026-12-26T13:25:57+01:00"
+    "tag": "v1.8.2",
+    "updated": "2026-12-27T08:22:48+01:00"
    },
    {
     "repo": "audioforge-android",
@@ -75,7 +75,7 @@ window.APPS = [
     "caption": "DJ pult"
    }
   ],
-  "updated": "2026-12-26T13:25:57+01:00",
+  "updated": "2026-12-27T08:22:48+01:00",
   "manual": "manual/audioforge.html"
  },
  {
@@ -141,8 +141,8 @@ window.APPS = [
    {
     "repo": "tagforce",
     "label": "Linux a Windows",
-    "tag": "v1.0.1",
-    "updated": "2026-12-26T20:33:56+01:00"
+    "tag": "v1.1.0",
+    "updated": "2026-12-27T09:30:59+01:00"
    }
   ],
   "features": [
@@ -176,7 +176,7 @@ window.APPS = [
     "caption": "Prázdné okno – přetáhni hudbu"
    }
   ],
-  "updated": "2026-12-26T20:33:56+01:00",
+  "updated": "2026-12-27T09:30:59+01:00",
   "manual": "manual/tagforge.html"
  },
  {
@@ -1032,22 +1032,23 @@ window.APPS = [
    {
     "repo": "pruvodka-generic",
     "label": "Desktop (Linux, Windows)",
-    "tag": "v3.2.1",
-    "updated": "2026-12-21T07:22:24+01:00"
+    "tag": "v3.22",
+    "updated": "2026-12-27T09:30:55+01:00"
    },
    {
     "repo": "pruvodka-android",
     "label": "Android",
-    "tag": "1.0.9",
-    "updated": "2026-12-20T15:00:29+01:00"
+    "tag": "1.2.2",
+    "updated": "2026-12-27T08:00:15+01:00"
    }
   ],
   "features": [
-   "Průvodky pro překližky, OSB, DTD, LDTD s ABS hranou, parapety a pracovní desky",
-   "Editovatelná databáze materiálů, hran a produktů",
-   "Vlastní název firmy, barva a logo přes config.json",
-   "Databáze vedle EXE – ideální pro sdílení po síti",
-   "Android: tisk přes IPP / RAW TCP, import a export JSON kompatibilní s desktopem"
+   "Průvodky pro překližky, OSB, DTD, LDTD s ABS hranou, parapety, pracovní desky a celé kusy",
+   "QR kódy pro pokladnu, služby (řez, lepení, frézování, panty…) s kódy v databázi",
+   "Hlídání maximálního rozměru desky a směru let u dekorových desek",
+   "Archiv průvodek se zákazníkem, hledáním a opětovným otevřením",
+   "Databáze na síťovém disku – volba složky při prvním spuštění, sedm motivů vzhledu",
+   "Android: seznam průvodek s hledáním, kopírováním a vrácením smazání, tisk přes IPP / RAW TCP"
   ],
   "tech": [
    "Electron",
@@ -1063,7 +1064,7 @@ window.APPS = [
   "icon2Path": "",
   "pdfPath": "assets/docs/pruvodka-prirucka.pdf",
   "shots": [],
-  "updated": "2026-12-21T07:22:24+01:00",
+  "updated": "2026-12-27T09:30:55+01:00",
   "manual": "manual/pruvodka.html"
  },
  {
@@ -1472,17 +1473,18 @@ window.APPS = [
    {
     "repo": "lomnice",
     "label": "Windows, Linux a Android",
-    "tag": "v1.2.0",
-    "updated": "2026-12-26T20:00:38+01:00"
+    "tag": "v1.3.0",
+    "updated": "2026-12-27T09:21:43+01:00"
    }
   ],
   "features": [
    "Celý městys podle map ČÚZK: budovy, čísla domů, terén, cesty, rybníky a stromy",
    "Detektivní RPG Poslední představení: šest kapitol, přes 250 úkolů",
-   "120 obyvatel s prací a denním režimem, auta a okružní autobus",
+   "120 realistických obyvatel – mluví, mrkají, stárnou, mají práci a denní režim",
    "Výslechy s důkazy, detektivní instinkt, policejní dron, schopnosti a vybavení",
+   "Dům služeb s ordinací, lékárnou a masážemi, květinářství, nová auta a autobusy",
    "Oko v hostinci, box, fotbálek, paintball, plavání, zahrada a skleník",
-   "Volná prohlídka s dronem, kvalita až Ultra, funguje bez internetu"
+   "Pauza na Esc, nastavitelná délka dne, volná prohlídka s dronem, bez internetu"
   ],
   "tech": [
    "JavaScript",
@@ -1495,10 +1497,10 @@ window.APPS = [
   "shots": [
    {
     "src": "assets/shots/lomnice-0.webp",
-    "caption": "Úvodní menu – Nová hra, Volná prohlídka, Letět dronem"
+    "caption": "Titulka – Nová hra, Načíst hru, Volná prohlídka, Letět dronem"
    }
   ],
-  "updated": "2026-12-26T20:00:38+01:00",
+  "updated": "2026-12-27T09:21:43+01:00",
   "manual": "manual/lomnice.html"
  }
 ];

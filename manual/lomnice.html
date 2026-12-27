@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Manuál – Lomnice 3D · Marek Chromý – aplikace</title>
 <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
-<link rel="stylesheet" href="../assets/style.css?v=20261226203542">
+<link rel="stylesheet" href="../assets/style.css?v=20261227093144">
 <script>try{var t=localStorage.getItem('theme');if(t)document.documentElement.dataset.theme=t;else if(matchMedia('(prefers-color-scheme: light)').matches)document.documentElement.dataset.theme='light'}catch(e){}</script>
 <style>
 .m-wrap{display:grid;grid-template-columns:260px 1fr;gap:36px;max-width:1200px;margin:0 auto;padding:0 clamp(16px,4vw,40px)}
@@ -94,10 +94,10 @@ body{--c:#7c3aed}
   </nav>
 </header>
 <div class="m-wrap">
-  <nav class="m-toc" id="toc"><a class="toc-main" href="#g">Návod krok za krokem</a><a class="toc-sub" href="#g-instalace">Instalace</a><a class="toc-sub" href="#g-ovladani-pocitac">Ovládání (počítač)</a><a class="toc-sub" href="#g-pribeh-a-rpg">Příběh a RPG</a><a class="toc-sub" href="#g-co-se-da-ve-meste-delat">Co se dá ve městě dělat</a><a class="toc-sub" href="#g-volna-prohlidka">Volná prohlídka</a><a class="toc-sub" href="#g-kvalita-obrazu">Kvalita obrazu</a><span class="toc-adv">Pro pokročilé</span><a class="toc-sub" href="#s0">README</a></nav>
+  <nav class="m-toc" id="toc"><a class="toc-main" href="#g">Návod krok za krokem</a><a class="toc-sub" href="#g-instalace">Instalace</a><a class="toc-sub" href="#g-ovladani-pocitac">Ovládání (počítač)</a><a class="toc-sub" href="#g-pribeh-a-rpg">Příběh a RPG</a><a class="toc-sub" href="#g-co-se-da-ve-meste-delat">Co se dá ve městě dělat</a><a class="toc-sub" href="#g-obyvatele">Obyvatelé</a><a class="toc-sub" href="#g-delka-herniho-dne">Délka herního dne</a><a class="toc-sub" href="#g-volna-prohlidka">Volná prohlídka</a><a class="toc-sub" href="#g-kvalita-obrazu">Kvalita obrazu</a><span class="toc-adv">Pro pokročilé</span><a class="toc-sub" href="#s0">README</a></nav>
   <main style="padding:0;max-width:none;min-width:0">
     <div class="m-head"><img src="../assets/icons/lomnice.png" alt="" onerror="this.remove()"><div><h1>Manuál – Lomnice 3D</h1><p>Lomnice u Tišnova, Veselí a Veselský chlum ve 3D podle skutečných map – s detektivním RPG Poslední představení a volnou prohlídkou.</p></div><a class="btn primary" href="../index.html#/app/lomnice/stahnout">Stáhnout</a></div>
-    <section class="doc guide" id="g"><div class="doc-head"><h1>Návod krok za krokem</h1><span class="src-link">aktualizováno 26. 12. 2026</span></div><p>Lomnice 3D je <strong>celý městys Lomnice u Tišnova, osada Veselí a Veselský chlum ve 3D</strong> podle skutečných mapových podkladů. Odehrává se v něm detektivní RPG <strong>Poslední představení</strong>: šest kapitol, přes 250 úkolů a 120 obyvatel, kteří mají jméno, práci a denní režim. K tomu <strong>volná prohlídka</strong> bez úkolů. Postavy i události jsou vymyšlené.</p>
+    <section class="doc guide" id="g"><div class="doc-head"><h1>Návod krok za krokem</h1><span class="src-link">aktualizováno 27. 12. 2026</span></div><p>Lomnice 3D je <strong>celý městys Lomnice u Tišnova, osada Veselí a Veselský chlum ve 3D</strong> podle skutečných mapových podkladů. Odehrává se v něm detektivní RPG <strong>Poslední představení</strong>: šest kapitol, přes 250 úkolů a 120 obyvatel, kteří mají jméno, práci a denní režim. K tomu <strong>volná prohlídka</strong> bez úkolů. Postavy i události jsou vymyšlené. Verze 1.3 přidala realistické obyvatele, kteří mluví a stárnou, Dům služeb, květinářství a deset nových úkolů.</p>
 <ul>
 <li><strong>Skutečné</strong>: poloha a půdorysy budov, čísla domů, střechy, terén, silnice, turistické trasy, potoky, rybníky a stromy. Náměstí, kostel, radnice, zámek, škola, morový sloup, Sokolovna a sýpka podle fotek.</li>
 <li><strong>Živé město</strong>: auta a autobusy jezdí, lidé chodí do práce, na trh a do hostince.</li>
@@ -218,7 +218,7 @@ body{--c:#7c3aed}
 </tr>
 <tr>
 <td><kbd>Esc</kbd></td>
-<td>menu: úkoly, inventář, schopnosti, spis, lidé, odpočinek, ukládání</td>
+<td><strong>pauza</strong> – titulka s pokračováním, úkoly, mapou, uložením a nastavením; druhé <kbd>Esc</kbd> vrátí do hry</td>
 </tr>
 <tr>
 <td><kbd>J</kbd> <kbd>I</kbd> <kbd>K</kbd> <kbd>L</kbd> <kbd>N</kbd></td>
@@ -267,8 +267,13 @@ body{--c:#7c3aed}
 <li>V rybnících i ve školním bazénu se plave, <kbd>C</kbd> se potápí.</li>
 <li><strong>Zahrada a skleník</strong> za domovem: <kbd>E</kbd> zasadí, zalije a sklidí, <kbd>Q</kbd> změní plodinu, voda je v modrém sudu. Úroda roste i po vypnutí hry.</li>
 <li>Hajný Beneš vydává <strong>lovecký lístek</strong> – bez něj je lov pytláctví.</li>
-<li>Hledání nevěsty začíná u paní Vintrové.</li>
+<li>Hledání nevěsty začíná u paní Vintrové. Jednou denně jde zalichotit a dát květinu – každá má ráda jinou. Chodit jde jen s jednou.</li>
+<li><strong>Dům služeb</strong> má ordinaci, lékárnu a masáže, nově je i <strong>květinářství</strong>.</li>
 </ul>
+<h2 id="g-obyvatele">Obyvatelé</h2>
+<p>Od verze 1.3 jsou obyvatelé <strong>realističtí</strong>: mluví (repliky jsou namluvené českými hlasy), mrkají a během hry <strong>stárnou</strong>. Po městě jezdí nová auta a autobusy.</p>
+<h2 id="g-delka-herniho-dne">Délka herního dne</h2>
+<p>V <strong>Menu → Hra → Nastavení</strong> se nastaví, jak dlouho trvá herní den: <strong>20 minut až 1 hodina</strong> skutečného času, výchozí je 40 minut.</p>
 <h2 id="g-volna-prohlidka">Volná prohlídka</h2>
 <table>
 <thead>
@@ -383,6 +388,8 @@ body{--c:#7c3aed}
 <li>Parta v kuklách: kdo dostane zásah, vzdá se a čeká na pouta. Hajný Beneš vydává lovecký lístek, bez něj je lov pytláctví. Paintball se hraje tři na tři.</li>
 <li>Hledání nevěsty začíná u paní Vintrové. Jednou denně jde zalichotit a dát květinu, každá má ráda jinou. Chodit jde jen s jednou.</li>
 <li>Lidé si povídají mezi sebou. Když jdeš kolem, slyšíš je. Rozhovory jsou v <code>js/rpg/hovory.js</code>, povídání každého obyvatele v <code>js/rpg/povidani.js</code>.</li>
+<li>Esc zastaví hru a ukáže titulku s pokračováním, úkoly, mapou, uložením a nastavením. Druhé Esc vrátí do hry.</li>
+<li>Délka herního dne se nastavuje v Menu, Hra, Nastavení: 20 minut až 1 hodina, výchozí je 40 minut.</li>
 <li>Hra se ukládá sama, k tomu jsou tři ruční pozice.</li>
 <li>Soubory <code>js/rpg/kap*.js</code> prozrazují, kdo je vrah.</li>
 </ul>
@@ -424,12 +431,12 @@ body{--c:#7c3aed}
 <p><code>./vse.sh</code> nahraje změny na GitHub a vydá verzi. GitHub sestaví deb, rpm, exe a apk do Releases.</p>
 <p>Sestavení u sebe: <code>electron/sestav.sh</code> (deb, rpm), <code>electron\sestav.bat</code> (exe).</p>
 <h2 id="s0-zdroje">Zdroje</h2>
-<p>Mapové podklady © ČÚZK (RÚIAN, ZABAGED, DMR 5G, DMP, Ortofoto ČR), CC BY 4.0, upraveno. Textury a modely stromů a nábytku Poly Haven, CC0. Postavy obyvatel jsou odvozené z projektu MakeHuman (CC0, balíček ara3d-data) a skládá je <code>nastroje/lide.py</code>; všichni jsou smyšlení. three.js, MIT.</p></section>
+<p>Mapové podklady © ČÚZK (RÚIAN, ZABAGED, DMR 5G, DMP, Ortofoto ČR), CC BY 4.0, upraveno. Textury a modely stromů a nábytku Poly Haven, CC0. Modely aut a autobusů <a target="_blank" rel="noopener" href="https://github.com/mvb78/3dcity-assets">3dcity.live</a>, Michael van Bonn, <a target="_blank" rel="noopener" href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>, upraveno (převod <code>nastroje/auta.mjs</code>, barvy, měřítko). Postavy obyvatel <a target="_blank" rel="noopener" href="https://github.com/microsoft/Microsoft-Rocketbox">Microsoft Rocketbox</a>, © 2020 Microsoft, licence MIT (<code>data/lide/LICENSE</code>), upraveno; převod je v <code>nastroje/lide</code>; všichni jsou smyšlení. three.js, MIT.</p></section>
   </main>
 </div>
 <footer class="footer"><div class="footer-inner"><div>Marek Chromý · 2026</div><a href="../index.html">Všechny aplikace</a></div></footer>
-<script src="../data/apps.js?v=20261226203542"></script>
-<script src="../assets/donate.js?v=20261226203542"></script>
+<script src="../data/apps.js?v=20261227093144"></script>
+<script src="../assets/donate.js?v=20261227093144"></script>
 <script>
 document.querySelectorAll('.doc pre').forEach(function(p){var b=document.createElement('button');b.className='cp';b.textContent='Kopírovat';b.onclick=function(){var t=p.innerText.replace(/Kopírovat$/,'').trim();(navigator.clipboard?navigator.clipboard.writeText(t):Promise.reject()).then(function(){b.textContent='Zkopírováno';setTimeout(function(){b.textContent='Kopírovat'},1500)},function(){})};p.appendChild(b)});
 var links=[].slice.call(document.querySelectorAll('#toc a'));

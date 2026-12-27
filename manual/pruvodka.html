@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Manuál – Průvodka zboží · Marek Chromý – aplikace</title>
 <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
-<link rel="stylesheet" href="../assets/style.css?v=20261226203542">
+<link rel="stylesheet" href="../assets/style.css?v=20261227093144">
 <script>try{var t=localStorage.getItem('theme');if(t)document.documentElement.dataset.theme=t;else if(matchMedia('(prefers-color-scheme: light)').matches)document.documentElement.dataset.theme='light'}catch(e){}</script>
 <style>
 .m-wrap{display:grid;grid-template-columns:260px 1fr;gap:36px;max-width:1200px;margin:0 auto;padding:0 clamp(16px,4vw,40px)}
@@ -97,11 +97,11 @@ body{--c:#2563eb}
   <nav class="m-toc" id="toc"><a class="toc-main" href="#g">Návod krok za krokem</a><a class="toc-sub" href="#g-instalace">Instalace</a><a class="toc-sub" href="#g-verze-pro-pocitac">Verze pro počítač</a><a class="toc-sub" href="#g-verze-pro-android">Verze pro Android</a><a class="toc-sub" href="#g-caste-otazky-a-potize">Časté otázky a potíže</a><a class="toc-sub" href="#g-odinstalace">Odinstalace</a><span class="toc-adv">Pro pokročilé</span><a class="toc-sub" href="#s0">README – desktop verze</a><a class="toc-sub" href="#s1">Sestavení pro Windows</a><a class="toc-sub" href="#s2">README – Android verze</a></nav>
   <main style="padding:0;max-width:none;min-width:0">
     <div class="m-head"><img src="../assets/icons/pruvodka.png" alt="" onerror="this.remove()"><div><h1>Manuál – Průvodka zboží</h1><p>Průvodky řezaného materiálu – desky, hrany, parapety. Desktop i Android, tisk po síti.</p></div><a class="btn primary" href="../index.html#/app/pruvodka/stahnout">Stáhnout</a></div>
-    <section class="doc guide" id="g"><div class="doc-head"><h1>Návod krok za krokem</h1><span class="src-link">aktualizováno 26. 12. 2026</span></div><p>Průvodka zboží je program pro <strong>prodejny a dílny, které řežou deskový materiál</strong> (překližky, OSB, DTD, LDTD, HDF), olepují hrany a prodávají pracovní desky, parapety nebo lišty. Prodavač do průvodky zapíše, co zákazník chce nařezat – program spočítá <strong>plochu (m²)</strong>, <strong>metry hrany</strong>, připíše řezy a lepení a vytiskne průvodku s <strong>QR kódy pro pokladnu</strong>.</p>
+    <section class="doc guide" id="g"><div class="doc-head"><h1>Návod krok za krokem</h1><span class="src-link">aktualizováno 27. 12. 2026</span></div><p>Průvodka zboží je program pro <strong>prodejny a dílny, které řežou deskový materiál</strong> (překližky, OSB, DTD, LDTD, HDF), olepují hrany a prodávají pracovní desky, parapety nebo lišty. Prodavač do průvodky zapíše, co zákazník chce nařezat – program spočítá <strong>plochu (m²)</strong>, <strong>metry hrany</strong>, připíše řezy a lepení a vytiskne průvodku s <strong>QR kódy pro pokladnu</strong>.</p>
 <p>Existuje verze pro <strong>počítač</strong> (Windows, Linux) a pro <strong>Android</strong> (telefon, tablet) s tiskem přes Wi-Fi.</p>
 <div class="admonition tip">
 <p class="admonition-title">Kompletní příručka v PDF</p>
-<p>Podrobná <strong><a href="../assets/docs/pruvodka-prirucka.pdf">uživatelská příručka v PDF (31 stran, s obrázky)</a></strong> popisuje verzi pro počítač i pro Android – hodí se k vytištění.</p>
+<p>Podrobná <strong><a href="../assets/docs/pruvodka-prirucka.pdf">uživatelská příručka v PDF (s obrázky)</a></strong> popisuje verzi pro počítač i pro Android – hodí se k vytištění.</p>
 </div>
 <h2 id="g-instalace">Instalace</h2>
 <h3 id="g-kde-aplikaci-stahnout">Kde aplikaci stáhnout</h3>
@@ -201,7 +201,31 @@ body{--c:#2563eb}
 <hr />
 <h2 id="g-verze-pro-pocitac">Verze pro počítač</h2>
 <h3 id="g-jak-vypada-okno">Jak vypadá okno</h3>
-<p>Nahoře jsou záložky – každá je jeden druh průvodky, plus databáze a nastavení:</p>
+<p>Úplně nahoře je lišta průvodky:</p>
+<table>
+<thead>
+<tr>
+<th>Prvek</th>
+<th>Na co</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>🆕 Nová průvodka</strong></td>
+<td>vymaže všechny listy a začne s dalším zákazníkem (neuloženou průvodku nabídne uložit)</td>
+</tr>
+<tr>
+<td><strong>💾 Uložit průvodku</strong></td>
+<td>uloží průvodku do <strong>archivu</strong></td>
+</tr>
+<tr>
+<td><strong>👤 Zákazník / č. průvodky</strong></td>
+<td>jméno nebo číslo – vytiskne se na průvodku a podle něj ji v archivu najdeš</td>
+</tr>
+</tbody>
+</table>
+<p>Vedle je stav: <em>● neuloženo</em>, <em>✓ uloženo v archivu</em> nebo <em>● změněno (z archivu)</em>.</p>
+<p>Pod lištou jsou záložky – každá je jeden druh průvodky, poslední je nastavení:</p>
 <table>
 <thead>
 <tr>
@@ -220,19 +244,15 @@ body{--c:#2563eb}
 </tr>
 <tr>
 <td><strong>🪵 Pracovní Desky &amp; Parapety</strong></td>
-<td>prodej na <strong>běžné metry</strong> (desky, parapety, zástěny, lišty) + ABS hrany na metry</td>
+<td>prodej na <strong>běžné metry</strong> (desky, parapety, zástěny, lišty) + ABS hrany a služby</td>
 </tr>
 <tr>
 <td><strong>📋 Celé Kusy</strong></td>
 <td>celé desky bez řezání – jen počet kusů</td>
 </tr>
 <tr>
-<td><strong>💾 Zdroje Dat (Editovatelné)</strong></td>
-<td>seznam materiálů, hran a výrobků s kódy</td>
-</tr>
-<tr>
 <td><strong>⚙️ Nastavení</strong></td>
-<td>název firmy, logo, barva, umístění databáze</td>
+<td>podnabídka <strong>⚙️ Nastavení aplikace</strong>, <strong>💾 Databáze</strong> a <strong>🗄️ Archiv</strong></td>
 </tr>
 </tbody>
 </table>
@@ -243,38 +263,56 @@ body{--c:#2563eb}
 <li>Vyplň <strong>ks</strong> (počet kusů), <strong>Rozměr A (mm)</strong> a <strong>Rozměr B (mm)</strong>. Plocha v <strong>M²</strong> se spočítá sama.</li>
 <li>Další díl přidáš tlačítkem <strong>➕ Přidat artikl</strong>. Dole vidíš <strong>CELKEM</strong> m².</li>
 <li>Účtuješ zákazníkovi řezání? Zapni přepínač <strong>✂️ Účtovat řezy</strong>.</li>
+<li>Frézování, panty, šikmý řez a podobné služby přidáš v části <strong>➕ Kusové položky</strong> tlačítkem <strong>➕ Přidat kusovou položku</strong> (služba a počet kusů).</li>
 <li>Klikni na <strong>🖨️ Tisk</strong>.</li>
 </ol>
+<div class="admonition warning">
+<p class="admonition-title">Hlídání maximálního rozměru</p>
+<p>Když je díl větší než celá deska, políčka s rozměry zčervenají a průvodka se nevytiskne. Platí: LDTD a DTD 2650 × 1032 mm, OSB a překližka 2500 × 1250, sololit a akulit 2750 × 1220. <strong>HDF v dekoru dřeva</strong> má léta po 1420 mm: rozměr A max. 1420, B max. 2070. Jednobarevné a surové desky jde otočit, dekorové ne. Hlídání se vypíná v <strong>Nastavení aplikace</strong>.</p>
+</div>
 <h3 id="g-pruvodka-ldtd-s-abs-hranou">Průvodka LDTD s ABS hranou</h3>
 <ol>
 <li>Záložka <strong>🎨 LDTD s ABS</strong>.</li>
 <li>Vyber <strong>Materiál LDTD</strong>, vyplň kusy a rozměry.</li>
 <li>Vyber <strong>Dekor Hrany</strong> (ABS hrana – stejně jako materiál: psaním nebo šipkou ▼).</li>
-<li>V <strong>Olepení ABCD</strong> zaškrtni, které strany se olepují. Strany jsou na obrázku: <strong>A</strong> dole, <strong>C</strong> nahoře, <strong>B</strong> vpravo, <strong>D</strong> vlevo. Program sám spočítá <strong>Metry Hrany</strong>.</li>
-<li>Zapni <strong>✂️ Účtovat řezy</strong> a/nebo <strong>🔧 Účtovat lepení</strong> podle toho, co se zákazníkovi účtuje.</li>
+<li>V <strong>Olepení ABCD</strong> zaškrtni, které strany se olepují. Strany jsou na obrázku: <strong>A</strong> dole, <strong>C</strong> nahoře, <strong>B</strong> vpravo, <strong>D</strong> vlevo. Obrázek se natáčí podle poměru rozměrů a <strong>čáry ukazují směr let</strong> – léta jdou vždy po délce, tedy po rozměru <strong>A</strong>. Program sám spočítá <strong>Metry Hrany</strong>.</li>
+<li>Zapni <strong>✂️ Účtovat řezy</strong> a/nebo <strong>🔧 Účtovat lepení</strong> podle toho, co se zákazníkovi účtuje. Další služby přidej do <strong>➕ Kusových položek</strong>.</li>
 <li><strong>🖨️ Tisk</strong>.</li>
 </ol>
+<div class="admonition tip">
+<p class="admonition-title">Dekorové LDTD a léta</p>
+<p>U dekorových desek (dřevo, kámen) musí rozměr A jít po létech: max. 2650 × 1032 mm a díl nejde otočit. Jednobarevné (bílá, šedá, antracit…) otočit jde.</p>
+</div>
 <h3 id="g-pracovni-desky-parapety-listy">Pracovní desky, parapety, lišty</h3>
 <ol>
 <li>Záložka <strong>🪵 Pracovní Desky &amp; Parapety</strong>.</li>
 <li>Vyber <strong>Výrobek</strong>, zadej <strong>Délka v Metrech / ks</strong> (např. <code>3,62</code>) a počet kusů, případně <strong>Poznámku</strong> (např. <em>uříznout na 2,40</em>).</li>
-<li>ABS hranu na metry, lišty i služby (řez rovný, otvor pro dřez…) přidáš jako další řádek – ABS hrany najdeš ve výrobcích pod názvem začínajícím <code>ABS HRANA</code>.</li>
+<li>ABS hranu na metry, lišty i <strong>služby</strong> (řez rovný, rohový spoj, výřez pro dřez…) přidáš jako další řádek tlačítkem <strong>➕ Přidat artikl</strong> – služby jsou přímo v nabídce výrobků, ABS hrany pod názvem začínajícím <code>ABS HRANA</code>.</li>
 <li><strong>🖨️ Tisk</strong>.</li>
 </ol>
 <h3 id="g-cele-kusy">Celé kusy</h3>
-<p>Záložka <strong>📋 Celé Kusy</strong> – vyber výrobek, napiš <strong>Počet Kusů</strong> a <strong>🖨️ Tisk</strong>. Pro celé desky bez řezání.</p>
+<p>Záložka <strong>📋 Celé Kusy</strong> – vyber výrobek, napiš <strong>Počet Kusů</strong> a <strong>🖨️ Tisk</strong>. Pro celé desky bez řezání. Služby přidáš stejně jako výrobek dalším řádkem.</p>
 <h3 id="g-co-se-vytiskne">Co se vytiskne</h3>
 <p>Po kliknutí na <strong>🖨️ Tisk</strong> vznikne PDF, uloží se do složky <strong>Stažené soubory</strong> a hned se otevře. Vytiskni ho (<kbd>Ctrl</kbd>+<kbd>P</kbd>). Na průvodce je:</p>
 <ul>
-<li>logo nebo název firmy, datum a čas,</li>
+<li>logo nebo název firmy, <strong>zákazník / číslo průvodky</strong>, datum a čas,</li>
 <li>tabulka dílů s rozměry, plochou, olepením (piktogram stran) a metry hrany,</li>
 <li>část <strong>PRO POKLADNU</strong> – součty s <strong>QR kódy</strong> materiálů, hran, řezů a lepení. Pokladní je načte čtečkou a nemusí nic opisovat,</li>
 <li>řádek pro <strong>podpis</strong>.</li>
 </ul>
+<p>Každé vytvořené PDF se samo zapíše do <strong>archivu</strong> i s odkazem na soubor.</p>
+<h3 id="g-archiv-pruvodek">Archiv průvodek</h3>
+<p><strong>⚙️ Nastavení → 🗄️ Archiv</strong> ukazuje uložené průvodky jako přehledný seznam po dnech.</p>
+<ul>
+<li><strong>🔍 Hledat podle zákazníka</strong> – filtruje seznam.</li>
+<li><strong>📂 Otevřít</strong> načte průvodku zpět do formuláře (můžeš ji upravit a znovu vytisknout), <strong>📄 PDF</strong> otevře vytištěné PDF, <strong>🗑️</strong> záznam smaže.</li>
+<li><strong>Automaticky mazat záznamy starší než 14 dní</strong> – výchozí zapnuto; PDF ve Stažených souborech zůstanou.</li>
+</ul>
+<p>Archiv je v souboru <code>archive.json</code> vedle databáze – na síťovém disku ho sdílí všechny počítače.</p>
 <h3 id="g-databaze-materialu-zdroje-dat">Databáze materiálů (Zdroje Dat)</h3>
 <p>Tady nastavíš, jaké materiály, hrany a výrobky se nabízejí, a jejich <strong>kódy</strong> (kódy z pokladního systému – z nich vznikají QR kódy).</p>
 <ol>
-<li>Záložka <strong>💾 Zdroje Dat (Editovatelné)</strong>.</li>
+<li><strong>⚙️ Nastavení → 💾 Databáze</strong>.</li>
 <li>Klikni na <strong>📂 Otevřít DB soubor</strong> (načte se uložená databáze; jinak se použije výchozí).</li>
 <li>V každé části (<strong>📦 Materiály</strong>, <strong>🎨 ABS Hrany</strong>, <strong>🪵 Pracovní Desky, Parapety, Zástěny</strong>):<ul>
 <li><strong>➕ Přidat materiál / hranu / produkt</strong> – nový řádek, vyplň <strong>Název</strong> a <strong>Kód</strong>,</li>
@@ -283,6 +321,7 @@ body{--c:#2563eb}
 <li><strong>🔤 Seřadit A–Z</strong> seřadí podle abecedy.</li>
 </ul>
 </li>
+<li>Nahoře v části <strong>🛠️ Služby – kódy pro pokladnu</strong> jsou lepení, řezání, frézování, panty a další služby s kódy; <strong>➕ Přidat službu</strong> přidá další.</li>
 <li>Klikni na <strong>💾 Uložit Všechny Změny</strong>.</li>
 </ol>
 <div class="admonition tip">
@@ -290,15 +329,21 @@ body{--c:#2563eb}
 <p><strong>📥 Export do JSON</strong> uloží celou databázi do souboru – tím ji přeneseš i do Android verze. <strong>📤 Import zálohy</strong> ji načte zpět. <strong>🔄 Obnovit z původních dat</strong> vrátí výchozí databázi.</p>
 </div>
 <h3 id="g-nastaveni">Nastavení</h3>
-<p>Záložka <strong>⚙️ Nastavení</strong>:</p>
+<p><strong>⚙️ Nastavení → ⚙️ Nastavení aplikace</strong>:</p>
 <ol>
+<li><strong>🎨 Vzhled aplikace</strong> – Tmavý, Světlý, Mušle, Jantar, Neon, Retro, HORNBACH nebo podle systému.</li>
 <li><strong>🏢 Název firmy</strong> – zobrazí se na průvodce.</li>
 <li><strong>🪟 Titulek okna</strong> – nápis v liště okna.</li>
 <li><strong>🎨 Primární barva</strong> – barva tlačítek a záhlaví (např. <code>#2563eb</code>).</li>
 <li><strong>🖼️ Logo</strong> – cesta k obrázku loga (např. <code>logo.png</code> vedle programu). Prázdné = místo loga se ukáže název firmy.</li>
-<li><strong>🗄️ Složka pro databázi</strong> (jen Linux) – <strong>📂 Vybrat</strong>; projeví se po restartu.</li>
+<li><strong>📐 Hlídat maximální rozměr desky</strong> – zapnuto hlídá, aby díl nebyl větší než deska.</li>
+<li><strong>🗄️ Umístění databáze</strong> – <strong>📂 Změnit složku…</strong> (třeba na síťový disk) nebo <strong>↩️ Výchozí</strong>. Do prázdné složky se zkopírují současná data; když tam <code>database.json</code> už je, použije se ten. Aplikace se pak znovu načte.</li>
 <li>Klikni na <strong>💾 Uložit nastavení</strong>.</li>
 </ol>
+<div class="admonition note">
+<p class="admonition-title">Umístění databáze při prvním spuštění</p>
+<p>Při prvním spuštění se program zeptá <strong>Kde má být uložená databáze?</strong> – <strong>Vybrat složku…</strong> nebo <strong>Ponechat výchozí</strong>. Když složka s databází později není dostupná (odpojený síťový disk), nabídne vybrat jinou nebo <strong>Tentokrát výchozí</strong>.</p>
+</div>
 <p>Nastavení se ukládá do souboru <code>config.json</code> vedle programu – jde upravit i v Poznámkovém bloku.</p>
 <hr />
 <h2 id="g-verze-pro-android">Verze pro Android</h2>
@@ -308,6 +353,7 @@ body{--c:#2563eb}
 <li>V telefonu otevři Průvodku a dole klepni na <strong>Databáze</strong>.</li>
 <li>V části <strong>📥 Import</strong> vyber soubor. Materiály, hrany a výrobky se načtou.</li>
 </ol>
+<p>Na počítači je export v <strong>⚙️ Nastavení → 💾 Databáze</strong>.</p>
 <p>Bez importu můžeš položky přidávat ručně v Databázi (<strong>📦 Materiály</strong>, <strong>📏 ABS hrany</strong>, <strong>🛒 Ostatní</strong>).</p>
 <h3 id="g-nastaveni-tiskarny">Nastavení tiskárny</h3>
 <ol>
@@ -318,6 +364,7 @@ body{--c:#2563eb}
 <li><strong>🌐 Přímo na IP</strong> – přímo na síťovou tiskárnu. Klepni na <strong>🔍 Najít tiskárnu v síti</strong>; nejlepší se vybere sama (★). Nebo zadej <strong>IP adresu tiskárny</strong> a port ručně (<strong>IPP 631</strong> pro běžné tiskárny, <strong>RAW 9100</strong> pro pokladní/termální).</li>
 </ul>
 </li>
+<li>V části <strong>🎨 Vzhled</strong> vyber motiv (Tmavý, Světlý, Mušle, Jantar, Neon, Retro nebo podle systému), v části <strong>📐 Rozměry</strong> zapni nebo vypni <strong>Hlídat maximální rozměr desky</strong>.</li>
 <li>Klepni na <strong>💾 Uložit nastavení</strong>.</li>
 </ol>
 <div class="admonition note">
@@ -335,19 +382,26 @@ body{--c:#2563eb}
 <li><strong>📋 Celé kusy</strong>.</li>
 </ul>
 </li>
-<li>Vyplň materiál (psaním nebo výběrem), počet kusů a rozměry. Plocha a metry hrany se spočítají.</li>
-<li>Řezy a další služby přidej jako samostatný artikl ze skupiny <strong>🪵 Desky, parapety, zástěny, lišty</strong> (např. <em>ŘEZ ROVNÝ</em>).</li>
+<li>Vyplň materiál (psaním nebo výběrem), počet kusů a rozměry. Plocha a metry hrany se spočítají. U LDTD obrázek hran ukazuje i <strong>směr let</strong> (po délce). Je-li díl větší než deska, objeví se <em>⚠️ Větší než deska</em>.</li>
+<li>Řezy a další služby přidej jako samostatný artikl (<strong>➕ Přidat artikl</strong>) – u desek i u celých kusů (např. <em>ŘEZ ROVNÝ</em>, <em>FRÉZOVÁNÍ ROHOVÉHO SPOJE</em>).</li>
 <li>Klepni na <strong>💾 Uložit</strong> a pak na <strong>🖨️ Tisk</strong> (nebo <strong>📄 PDF</strong> pro sdílení).</li>
 </ol>
-<p>Uložené průvodky najdeš na stránce <strong>Průvodky</strong> – klepnutím je otevřeš a upravíš, ikonou 🗑 smažeš.</p>
+<p>Na stránce <strong>Průvodky</strong> je seznam uložených průvodek:</p>
+<ul>
+<li><strong>🔍 Hledat číslo nebo zákazníka</strong> a filtry <strong>Vše / OSB/DTD / LDTD / Desky / Kusy</strong>,</li>
+<li>klepnutím průvodku otevřeš a upravíš, <strong>⧉</strong> ji zkopíruje (duplikát se hned otevře),</li>
+<li><strong>🗑</strong> smaže – dole se na chvíli ukáže <strong>VRÁTIT</strong>, kdyby to byl omyl.</li>
+</ul>
 <hr />
 <h2 id="g-caste-otazky-a-potize">Časté otázky a potíže</h2>
 <p><strong>V seznamu materiálů chybí položka.</strong>
-Přidej ji v <strong>💾 Zdroje Dat</strong> a ulož. V Androidu v <strong>Databáze</strong>.</p>
+Přidej ji v <strong>⚙️ Nastavení → 💾 Databáze</strong> a ulož. V Androidu v <strong>Databáze</strong>.</p>
 <p><strong>PDF se neotevře.</strong>
 Najdeš ho ve složce <strong>Stažené soubory</strong>. Pokud nemáš program na PDF, nainstaluj třeba Adobe Reader nebo otevři PDF v prohlížeči.</p>
 <p><strong>Android: tisk se nezdařil.</strong>
 Zkontroluj, že je telefon na stejné Wi-Fi jako tiskárna, a v Nastavení zkus <strong>🔍 Najít tiskárnu v síti</strong>. Když přímý tisk nejde, přepni na <strong>📱 Systém Androidu</strong>.</p>
+<p><strong>Průvodka nejde vytisknout – rozměr je větší než deska.</strong>
+Díl je větší než celá deska (nebo u dekoru jde proti létům). Oprav rozměr, nebo hlídání vypni v Nastavení.</p>
 <p><strong>Jak dostanu změny z PC do mobilu?</strong>
 Na PC <strong>📥 Export do JSON</strong>, v telefonu <strong>Databáze → Import</strong>. Import přepíše databázi v telefonu.</p>
 <h2 id="g-odinstalace">Odinstalace</h2>
@@ -467,8 +521,8 @@ cd android &amp;&amp; ./gradlew assembleRelease
   </main>
 </div>
 <footer class="footer"><div class="footer-inner"><div>Marek Chromý · 2026</div><a href="../index.html">Všechny aplikace</a></div></footer>
-<script src="../data/apps.js?v=20261226203542"></script>
-<script src="../assets/donate.js?v=20261226203542"></script>
+<script src="../data/apps.js?v=20261227093144"></script>
+<script src="../assets/donate.js?v=20261227093144"></script>
 <script>
 document.querySelectorAll('.doc pre').forEach(function(p){var b=document.createElement('button');b.className='cp';b.textContent='Kopírovat';b.onclick=function(){var t=p.innerText.replace(/Kopírovat$/,'').trim();(navigator.clipboard?navigator.clipboard.writeText(t):Promise.reject()).then(function(){b.textContent='Zkopírováno';setTimeout(function(){b.textContent='Kopírovat'},1500)},function(){})};p.appendChild(b)});
 var links=[].slice.call(document.querySelectorAll('#toc a'));

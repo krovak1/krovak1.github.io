@@ -47,51 +47,51 @@ window.RELEASES = {
   ]
  },
  "audioforge": {
-  "tag": "v1.8.1",
-  "name": "AudioForge 1.8.1",
-  "date": "2026-12-26T09:54:29Z",
-  "url": "https://github.com/krovak1/audioforge/releases/tag/v1.8.1",
+  "tag": "v1.8.2",
+  "name": "AudioForge 1.8.2",
+  "date": "2026-12-27T07:38:12Z",
+  "url": "https://github.com/krovak1/audioforge/releases/tag/v1.8.2",
   "assets": [
    {
-    "name": "audioforge-1.8.1-1-any.pkg.tar.zst",
-    "url": "https://github.com/krovak1/audioforge/releases/download/v1.8.1/audioforge-1.8.1-1-any.pkg.tar.zst",
-    "size": 241641,
+    "name": "audioforge-1.8.2-1-any.pkg.tar.zst",
+    "url": "https://github.com/krovak1/audioforge/releases/download/v1.8.2/audioforge-1.8.2-1-any.pkg.tar.zst",
+    "size": 243220,
     "n": 1
    },
    {
-    "name": "audioforge-1.8.1-1.fc44.noarch.rpm",
-    "url": "https://github.com/krovak1/audioforge/releases/download/v1.8.1/audioforge-1.8.1-1.fc44.noarch.rpm",
-    "size": 208147,
+    "name": "audioforge-1.8.2-1.fc44.noarch.rpm",
+    "url": "https://github.com/krovak1/audioforge/releases/download/v1.8.2/audioforge-1.8.2-1.fc44.noarch.rpm",
+    "size": 209567,
     "n": 2
    },
    {
-    "name": "AudioForge-1.8.1-portable.exe",
-    "url": "https://github.com/krovak1/audioforge/releases/download/v1.8.1/AudioForge-1.8.1-portable.exe",
-    "size": 101911078,
+    "name": "AudioForge-1.8.2-portable.exe",
+    "url": "https://github.com/krovak1/audioforge/releases/download/v1.8.2/AudioForge-1.8.2-portable.exe",
+    "size": 101914330,
     "n": 1
    },
    {
-    "name": "AudioForge-1.8.1-portable.zip",
-    "url": "https://github.com/krovak1/audioforge/releases/download/v1.8.1/AudioForge-1.8.1-portable.zip",
-    "size": 102162883,
+    "name": "AudioForge-1.8.2-portable.zip",
+    "url": "https://github.com/krovak1/audioforge/releases/download/v1.8.2/AudioForge-1.8.2-portable.zip",
+    "size": 102166652,
     "n": 1
    },
    {
-    "name": "AudioForge-1.8.1-setup.exe",
-    "url": "https://github.com/krovak1/audioforge/releases/download/v1.8.1/AudioForge-1.8.1-setup.exe",
-    "size": 75668483,
+    "name": "AudioForge-1.8.2-setup.exe",
+    "url": "https://github.com/krovak1/audioforge/releases/download/v1.8.2/AudioForge-1.8.2-setup.exe",
+    "size": 75702329,
     "n": 1
    },
    {
-    "name": "audioforge-1.8.1.tar.gz",
-    "url": "https://github.com/krovak1/audioforge/releases/download/v1.8.1/audioforge-1.8.1.tar.gz",
-    "size": 309529,
+    "name": "audioforge-1.8.2.tar.gz",
+    "url": "https://github.com/krovak1/audioforge/releases/download/v1.8.2/audioforge-1.8.2.tar.gz",
+    "size": 311433,
     "n": 1
    },
    {
-    "name": "audioforge_1.8.1_all.deb",
-    "url": "https://github.com/krovak1/audioforge/releases/download/v1.8.1/audioforge_1.8.1_all.deb",
-    "size": 190668,
+    "name": "audioforge_1.8.2_all.deb",
+    "url": "https://github.com/krovak1/audioforge/releases/download/v1.8.2/audioforge_1.8.2_all.deb",
+    "size": 192028,
     "n": 1
    }
   ]
@@ -499,34 +499,34 @@ window.RELEASES = {
   ]
  },
  "lomnice": {
-  "tag": "v1.2.0",
-  "name": "Lomnice 3D 1.2.0",
-  "date": "2026-12-26T19:06:42Z",
-  "url": "https://github.com/krovak1/lomnice/releases/tag/v1.2.0",
+  "tag": "v1.3.0",
+  "name": "Lomnice 3D 1.3.0",
+  "date": "2026-12-27T08:26:56Z",
+  "url": "https://github.com/krovak1/lomnice/releases/tag/v1.3.0",
   "assets": [
    {
-    "name": "lomnice-3d-1.2.0-amd64.deb",
-    "url": "https://github.com/krovak1/lomnice/releases/download/v1.2.0/lomnice-3d-1.2.0-amd64.deb",
-    "size": 261199760,
-    "n": 1
+    "name": "lomnice-3d-1.3.0-amd64.deb",
+    "url": "https://github.com/krovak1/lomnice/releases/download/v1.3.0/lomnice-3d-1.3.0-amd64.deb",
+    "size": 278730172,
+    "n": 0
    },
    {
-    "name": "lomnice-3d-1.2.0-setup.exe",
-    "url": "https://github.com/krovak1/lomnice/releases/download/v1.2.0/lomnice-3d-1.2.0-setup.exe",
-    "size": 272316447,
-    "n": 1
+    "name": "lomnice-3d-1.3.0-setup.exe",
+    "url": "https://github.com/krovak1/lomnice/releases/download/v1.3.0/lomnice-3d-1.3.0-setup.exe",
+    "size": 289335131,
+    "n": 0
    },
    {
-    "name": "lomnice-3d-1.2.0-x86_64.rpm",
-    "url": "https://github.com/krovak1/lomnice/releases/download/v1.2.0/lomnice-3d-1.2.0-x86_64.rpm",
-    "size": 247161381,
-    "n": 2
+    "name": "lomnice-3d-1.3.0-x86_64.rpm",
+    "url": "https://github.com/krovak1/lomnice/releases/download/v1.3.0/lomnice-3d-1.3.0-x86_64.rpm",
+    "size": 263718305,
+    "n": 0
    },
    {
-    "name": "lomnice-3d-1.2.0.apk",
-    "url": "https://github.com/krovak1/lomnice/releases/download/v1.2.0/lomnice-3d-1.2.0.apk",
-    "size": 199641066,
-    "n": 1
+    "name": "lomnice-3d-1.3.0.apk",
+    "url": "https://github.com/krovak1/lomnice/releases/download/v1.3.0/lomnice-3d-1.3.0.apk",
+    "size": 220388198,
+    "n": 0
    }
   ]
  },
@@ -785,47 +785,47 @@ window.RELEASES = {
   ]
  },
  "pruvodka-android": {
-  "tag": "1.0.9",
-  "name": "1.0.9",
-  "date": "2026-12-20T14:11:03Z",
-  "url": "https://github.com/krovak1/pruvodka-android/releases/tag/1.0.9",
+  "tag": "1.2.2",
+  "name": "1.2.2",
+  "date": "2026-12-27T07:10:57Z",
+  "url": "https://github.com/krovak1/pruvodka-android/releases/tag/1.2.2",
   "assets": [
    {
-    "name": "Pruvodka-zbozi-1.0.9.apk",
-    "url": "https://github.com/krovak1/pruvodka-android/releases/download/1.0.9/Pruvodka-zbozi-1.0.9.apk",
-    "size": 85299067,
+    "name": "Pruvodka-zbozi-1.2.2.apk",
+    "url": "https://github.com/krovak1/pruvodka-android/releases/download/1.2.2/Pruvodka-zbozi-1.2.2.apk",
+    "size": 85325555,
     "n": 2
    }
   ]
  },
  "pruvodka-generic": {
-  "tag": "v3.2.1",
-  "name": "Průvodka zboží v3.2.1",
-  "date": "2026-12-20T14:05:00Z",
-  "url": "https://github.com/krovak1/pruvodka-generic/releases/tag/v3.2.1",
+  "tag": "v3.22",
+  "name": "Průvodka zboží v3.22",
+  "date": "2026-12-27T07:05:29Z",
+  "url": "https://github.com/krovak1/pruvodka-generic/releases/tag/v3.22",
   "assets": [
    {
     "name": "pruvodka-zbozi.deb",
-    "url": "https://github.com/krovak1/pruvodka-generic/releases/download/v3.2.1/pruvodka-zbozi.deb",
-    "size": 75763832,
+    "url": "https://github.com/krovak1/pruvodka-generic/releases/download/v3.22/pruvodka-zbozi.deb",
+    "size": 75786908,
     "n": 1
    },
    {
     "name": "pruvodka-zbozi.rpm",
-    "url": "https://github.com/krovak1/pruvodka-generic/releases/download/v3.2.1/pruvodka-zbozi.rpm",
-    "size": 75843473,
+    "url": "https://github.com/krovak1/pruvodka-generic/releases/download/v3.22/pruvodka-zbozi.rpm",
+    "size": 75855301,
     "n": 1
    },
    {
     "name": "Pruvodka_Zbozi.exe",
-    "url": "https://github.com/krovak1/pruvodka-generic/releases/download/v3.2.1/Pruvodka_Zbozi.exe",
-    "size": 86955511,
+    "url": "https://github.com/krovak1/pruvodka-generic/releases/download/v3.22/Pruvodka_Zbozi.exe",
+    "size": 87007738,
     "n": 1
    },
    {
     "name": "Pruvodka_Zbozi_setup.exe",
-    "url": "https://github.com/krovak1/pruvodka-generic/releases/download/v3.2.1/Pruvodka_Zbozi_setup.exe",
-    "size": 87185593,
+    "url": "https://github.com/krovak1/pruvodka-generic/releases/download/v3.22/Pruvodka_Zbozi_setup.exe",
+    "size": 87237820,
     "n": 1
    }
   ]
@@ -989,39 +989,39 @@ window.RELEASES = {
   ]
  },
  "tagforce": {
-  "tag": "v1.0.1",
-  "name": "TagForge 1.0.1",
-  "date": "2026-12-26T19:16:58Z",
-  "url": "https://github.com/krovak1/tagforce/releases/tag/v1.0.1",
+  "tag": "v1.1.0",
+  "name": "TagForge 1.1.0",
+  "date": "2026-12-27T06:45:58Z",
+  "url": "https://github.com/krovak1/tagforce/releases/tag/v1.1.0",
   "assets": [
    {
-    "name": "tagforge-1.0.1-1.noarch.rpm",
-    "url": "https://github.com/krovak1/tagforce/releases/download/v1.0.1/tagforge-1.0.1-1.noarch.rpm",
-    "size": 49378,
+    "name": "tagforge-1.1.0-1.noarch.rpm",
+    "url": "https://github.com/krovak1/tagforce/releases/download/v1.1.0/tagforge-1.1.0-1.noarch.rpm",
+    "size": 51284,
+    "n": 2
+   },
+   {
+    "name": "TagForge-1.1.0-portable.zip",
+    "url": "https://github.com/krovak1/tagforce/releases/download/v1.1.0/TagForge-1.1.0-portable.zip",
+    "size": 27062775,
     "n": 1
    },
    {
-    "name": "TagForge-1.0.1-portable.zip",
-    "url": "https://github.com/krovak1/tagforce/releases/download/v1.0.1/TagForge-1.0.1-portable.zip",
-    "size": 27061127,
+    "name": "TagForge-1.1.0-setup.exe",
+    "url": "https://github.com/krovak1/tagforce/releases/download/v1.1.0/TagForge-1.1.0-setup.exe",
+    "size": 19389755,
     "n": 1
    },
    {
-    "name": "TagForge-1.0.1-setup.exe",
-    "url": "https://github.com/krovak1/tagforce/releases/download/v1.0.1/TagForge-1.0.1-setup.exe",
-    "size": 19388443,
+    "name": "tagforge-1.1.0.tar.gz",
+    "url": "https://github.com/krovak1/tagforce/releases/download/v1.1.0/tagforge-1.1.0.tar.gz",
+    "size": 96299,
     "n": 1
    },
    {
-    "name": "tagforge-1.0.1.tar.gz",
-    "url": "https://github.com/krovak1/tagforce/releases/download/v1.0.1/tagforge-1.0.1.tar.gz",
-    "size": 93200,
-    "n": 1
-   },
-   {
-    "name": "tagforge_1.0.1_all.deb",
-    "url": "https://github.com/krovak1/tagforce/releases/download/v1.0.1/tagforge_1.0.1_all.deb",
-    "size": 37456,
+    "name": "tagforge_1.1.0_all.deb",
+    "url": "https://github.com/krovak1/tagforce/releases/download/v1.1.0/tagforge_1.1.0_all.deb",
+    "size": 38994,
     "n": 1
    }
   ]
