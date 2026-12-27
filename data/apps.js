@@ -1,4 +1,4 @@
-window.SITE = {"owner": "krovak1", "author": "Marek Chromý", "site_title": "Marek Chromý – aplikace", "contact_email": "marekchromy@seznam.cz", "categories": {"media": "Multimédia", "cloud": "Cloud a synchronizace", "system": "Linux a systém", "work": "Práce a firma", "games": "Hry"}, "donate": {"account": "1945649073/0800", "bank": "Česká spořitelna", "iban": "CZ2408000000001945649073", "bic": "GIBACZPX", "message": "Podpora aplikací", "qr": "assets/qr-platba.svg"}, "generated": "2026-12-27T09:31"};
+window.SITE = {"owner": "krovak1", "author": "Marek Chromý", "site_title": "Marek Chromý – aplikace", "contact_email": "marekchromy@seznam.cz", "categories": {"media": "Multimédia", "cloud": "Cloud a synchronizace", "system": "Linux a systém", "work": "Práce a firma", "games": "Hry"}, "donate": {"account": "1945649073/0800", "bank": "Česká spořitelna", "iban": "CZ2408000000001945649073", "bic": "GIBACZPX", "message": "Podpora aplikací", "qr": "assets/qr-platba.svg"}, "generated": "2026-12-27T17:59"};
 window.APPS = [
  {
   "id": "audioforge",
@@ -178,6 +178,71 @@ window.APPS = [
   ],
   "updated": "2026-12-27T09:30:59+01:00",
   "manual": "manual/tagforge.html"
+ },
+ {
+  "id": "newsforge",
+  "name": "NewsForge",
+  "tagline": "České a slovenské zprávy, sport a počasí s radarem na jednom místě – 93 zdrojů s hodnocením, bez reklam a sledování, společné s mobilem.",
+  "category": "media",
+  "platforms": [
+   "linux",
+   "windows",
+   "android"
+  ],
+  "color": "#0ea5e9",
+  "repos": [
+   {
+    "repo": "newsforge",
+    "label": "Linux, Windows a Android",
+    "tag": "v1.2.1",
+    "updated": "2026-12-27T17:58:31+01:00"
+   }
+  ],
+  "features": [
+   "93 českých a slovenských zdrojů, vlastní podle adresy webu nebo RSS",
+   "Stejné zprávy z různých médií v jedné kartě – kdo o tom píše",
+   "Domů se svátkem, počasím, kurzy ČNB, výběrem Pro vás a zprávami z okolí",
+   "Počasí: radar a výstrahy ČHMÚ, srovnání pěti předpovědí, vítr, ovzduší, pyl",
+   "Hvězdičky zdrojů podle MediaRatingu NFNZ, filtry, skrytá slova, uložené zprávy",
+   "Společné s mobilem přes OneDrive / pCloud, na Androidu 22 widgetů"
+  ],
+  "tech": [
+   "Python",
+   "PyQt6",
+   "Kotlin",
+   "Android"
+  ],
+  "pdf": {
+   "repo": "newsforge",
+   "path": "docs/NewsForge-prirucka.pdf"
+  },
+  "iconPath": "assets/icons/newsforge.svg",
+  "icon2Path": "",
+  "pdfPath": "assets/docs/newsforge-prirucka.pdf",
+  "shots": [
+   {
+    "src": "assets/shots/newsforge-0.webp",
+    "caption": "Domů – hlavní zprávy dne"
+   },
+   {
+    "src": "assets/shots/newsforge-1.webp",
+    "caption": "Počasí s výstrahami a grafem po hodinách"
+   },
+   {
+    "src": "assets/shots/newsforge-2.webp",
+    "caption": "Zdroje s hvězdičkami"
+   },
+   {
+    "src": "assets/shots/newsforge-3.webp",
+    "caption": "Widgety se zprávami na Androidu"
+   },
+   {
+    "src": "assets/shots/newsforge-4.webp",
+    "caption": "Widgety s počasím"
+   }
+  ],
+  "updated": "2026-12-27T17:58:31+01:00",
+  "manual": "manual/newsforge.html"
  },
  {
   "id": "tvwatch",
@@ -816,8 +881,8 @@ window.APPS = [
    {
     "repo": "diskforge",
     "label": "Linux, Windows",
-    "tag": "v2.3.5",
-    "updated": "2026-12-23T22:04:36+01:00"
+    "tag": "v2.3.6",
+    "updated": "2026-12-27T10:42:44+01:00"
    }
   ],
   "features": [
@@ -843,7 +908,7 @@ window.APPS = [
   "icon2Path": "",
   "pdfPath": "assets/docs/diskforge-prirucka.pdf",
   "shots": [],
-  "updated": "2026-12-23T22:04:36+01:00",
+  "updated": "2026-12-27T10:42:44+01:00",
   "manual": "manual/diskforge.html"
  },
  {
@@ -1473,8 +1538,8 @@ window.APPS = [
    {
     "repo": "lomnice",
     "label": "Windows, Linux a Android",
-    "tag": "v1.3.0",
-    "updated": "2026-12-27T09:21:43+01:00"
+    "tag": "v1.4.1",
+    "updated": "2026-12-27T13:00:08+01:00"
    }
   ],
   "features": [
@@ -1482,9 +1547,9 @@ window.APPS = [
    "Detektivní RPG Poslední představení: šest kapitol, přes 250 úkolů",
    "120 realistických obyvatel – mluví, mrkají, stárnou, mají práci a denní režim",
    "Výslechy s důkazy, detektivní instinkt, policejní dron, schopnosti a vybavení",
-   "Dům služeb s ordinací, lékárnou a masážemi, květinářství, nová auta a autobusy",
+   "Zámek, kostel s kůrem, škola, Orlovna, Dům služeb, pošta, Flop, cukrárna a vyhlídka na Chlumu",
    "Oko v hostinci, box, fotbálek, paintball, plavání, zahrada a skleník",
-   "Pauza na Esc, nastavitelná délka dne, volná prohlídka s dronem, bez internetu"
+   "Hra i v prohlížeči, pauza na Esc, nastavitelná délka dne, volná prohlídka s dronem"
   ],
   "tech": [
    "JavaScript",
@@ -1500,7 +1565,7 @@ window.APPS = [
     "caption": "Titulka – Nová hra, Načíst hru, Volná prohlídka, Letět dronem"
    }
   ],
-  "updated": "2026-12-27T09:21:43+01:00",
+  "updated": "2026-12-27T13:00:08+01:00",
   "manual": "manual/lomnice.html"
  }
 ];

@@ -106,7 +106,7 @@ window.RELEASES = {
     "name": "AudioForge-1.6.1.apk",
     "url": "https://github.com/krovak1/audioforge-android/releases/download/v1.6.1/AudioForge-1.6.1.apk",
     "size": 14680294,
-    "n": 2
+    "n": 3
    }
   ]
  },
@@ -213,39 +213,39 @@ window.RELEASES = {
   ]
  },
  "diskforge": {
-  "tag": "v2.3.5",
-  "name": "DiskForge 2.3.5",
-  "date": "2026-12-23T21:04:04Z",
-  "url": "https://github.com/krovak1/diskforge/releases/tag/v2.3.5",
+  "tag": "v2.3.6",
+  "name": "DiskForge 2.3.6",
+  "date": "2026-12-27T10:00:40Z",
+  "url": "https://github.com/krovak1/diskforge/releases/tag/v2.3.6",
   "assets": [
    {
-    "name": "diskforge-2.3.5-1-any.pkg.tar.zst",
-    "url": "https://github.com/krovak1/diskforge/releases/download/v2.3.5/diskforge-2.3.5-1-any.pkg.tar.zst",
-    "size": 115367,
+    "name": "diskforge-2.3.6-1-any.pkg.tar.zst",
+    "url": "https://github.com/krovak1/diskforge/releases/download/v2.3.6/diskforge-2.3.6-1-any.pkg.tar.zst",
+    "size": 115584,
     "n": 1
    },
    {
-    "name": "diskforge-2.3.5-1.noarch.rpm",
-    "url": "https://github.com/krovak1/diskforge/releases/download/v2.3.5/diskforge-2.3.5-1.noarch.rpm",
-    "size": 104782,
+    "name": "diskforge-2.3.6-1.noarch.rpm",
+    "url": "https://github.com/krovak1/diskforge/releases/download/v2.3.6/diskforge-2.3.6-1.noarch.rpm",
+    "size": 104921,
     "n": 2
    },
    {
-    "name": "DiskForge-2.3.5-setup.exe",
-    "url": "https://github.com/krovak1/diskforge/releases/download/v2.3.5/DiskForge-2.3.5-setup.exe",
-    "size": 126965406,
-    "n": 2
-   },
-   {
-    "name": "diskforge-2.3.5.tar.gz",
-    "url": "https://github.com/krovak1/diskforge/releases/download/v2.3.5/diskforge-2.3.5.tar.gz",
-    "size": 137286,
+    "name": "DiskForge-2.3.6-setup.exe",
+    "url": "https://github.com/krovak1/diskforge/releases/download/v2.3.6/DiskForge-2.3.6-setup.exe",
+    "size": 127926615,
     "n": 1
    },
    {
-    "name": "diskforge_2.3.5_all.deb",
-    "url": "https://github.com/krovak1/diskforge/releases/download/v2.3.5/diskforge_2.3.5_all.deb",
-    "size": 104006,
+    "name": "diskforge-2.3.6.tar.gz",
+    "url": "https://github.com/krovak1/diskforge/releases/download/v2.3.6/diskforge-2.3.6.tar.gz",
+    "size": 137660,
+    "n": 1
+   },
+   {
+    "name": "diskforge_2.3.6_all.deb",
+    "url": "https://github.com/krovak1/diskforge/releases/download/v2.3.6/diskforge_2.3.6_all.deb",
+    "size": 104140,
     "n": 1
    }
   ]
@@ -499,34 +499,34 @@ window.RELEASES = {
   ]
  },
  "lomnice": {
-  "tag": "v1.3.0",
-  "name": "Lomnice 3D 1.3.0",
-  "date": "2026-12-27T08:26:56Z",
-  "url": "https://github.com/krovak1/lomnice/releases/tag/v1.3.0",
+  "tag": "v1.4.1",
+  "name": "Lomnice 3D 1.4.1",
+  "date": "2026-12-27T12:16:56Z",
+  "url": "https://github.com/krovak1/lomnice/releases/tag/v1.4.1",
   "assets": [
    {
-    "name": "lomnice-3d-1.3.0-amd64.deb",
-    "url": "https://github.com/krovak1/lomnice/releases/download/v1.3.0/lomnice-3d-1.3.0-amd64.deb",
-    "size": 278730172,
-    "n": 0
+    "name": "lomnice-3d-1.4.1-amd64.deb",
+    "url": "https://github.com/krovak1/lomnice/releases/download/v1.4.1/lomnice-3d-1.4.1-amd64.deb",
+    "size": 302817964,
+    "n": 1
    },
    {
-    "name": "lomnice-3d-1.3.0-setup.exe",
-    "url": "https://github.com/krovak1/lomnice/releases/download/v1.3.0/lomnice-3d-1.3.0-setup.exe",
-    "size": 289335131,
-    "n": 0
+    "name": "lomnice-3d-1.4.1-setup.exe",
+    "url": "https://github.com/krovak1/lomnice/releases/download/v1.4.1/lomnice-3d-1.4.1-setup.exe",
+    "size": 313073302,
+    "n": 1
    },
    {
-    "name": "lomnice-3d-1.3.0-x86_64.rpm",
-    "url": "https://github.com/krovak1/lomnice/releases/download/v1.3.0/lomnice-3d-1.3.0-x86_64.rpm",
-    "size": 263718305,
-    "n": 0
+    "name": "lomnice-3d-1.4.1-x86_64.rpm",
+    "url": "https://github.com/krovak1/lomnice/releases/download/v1.4.1/lomnice-3d-1.4.1-x86_64.rpm",
+    "size": 287268257,
+    "n": 2
    },
    {
-    "name": "lomnice-3d-1.3.0.apk",
-    "url": "https://github.com/krovak1/lomnice/releases/download/v1.3.0/lomnice-3d-1.3.0.apk",
-    "size": 220388198,
-    "n": 0
+    "name": "lomnice-3d-1.4.1.apk",
+    "url": "https://github.com/krovak1/lomnice/releases/download/v1.4.1/lomnice-3d-1.4.1.apk",
+    "size": 251628976,
+    "n": 4
    }
   ]
  },
@@ -695,6 +695,62 @@ window.RELEASES = {
     "url": "https://github.com/krovak1/netpanel/releases/download/v2.0.0/netpanel_2.0.0_all.deb",
     "size": 99782,
     "n": 1
+   }
+  ]
+ },
+ "newsforge": {
+  "tag": "v1.2.1",
+  "name": "NewsForge 1.2.1",
+  "date": "2026-12-27T16:57:42Z",
+  "url": "https://github.com/krovak1/newsforge/releases/tag/v1.2.1",
+  "assets": [
+   {
+    "name": "newsforge-1.2.1-1-any.pkg.tar.zst",
+    "url": "https://github.com/krovak1/newsforge/releases/download/v1.2.1/newsforge-1.2.1-1-any.pkg.tar.zst",
+    "size": 204643,
+    "n": 0
+   },
+   {
+    "name": "newsforge-1.2.1-1.fc44.noarch.rpm",
+    "url": "https://github.com/krovak1/newsforge/releases/download/v1.2.1/newsforge-1.2.1-1.fc44.noarch.rpm",
+    "size": 177197,
+    "n": 0
+   },
+   {
+    "name": "NewsForge-1.2.1-android.apk",
+    "url": "https://github.com/krovak1/newsforge/releases/download/v1.2.1/NewsForge-1.2.1-android.apk",
+    "size": 13494488,
+    "n": 0
+   },
+   {
+    "name": "NewsForge-1.2.1-portable.exe",
+    "url": "https://github.com/krovak1/newsforge/releases/download/v1.2.1/NewsForge-1.2.1-portable.exe",
+    "size": 30914825,
+    "n": 0
+   },
+   {
+    "name": "NewsForge-1.2.1-portable.zip",
+    "url": "https://github.com/krovak1/newsforge/releases/download/v1.2.1/NewsForge-1.2.1-portable.zip",
+    "size": 30913816,
+    "n": 0
+   },
+   {
+    "name": "NewsForge-1.2.1-setup.exe",
+    "url": "https://github.com/krovak1/newsforge/releases/download/v1.2.1/NewsForge-1.2.1-setup.exe",
+    "size": 21906176,
+    "n": 0
+   },
+   {
+    "name": "newsforge-1.2.1.tar.gz",
+    "url": "https://github.com/krovak1/newsforge/releases/download/v1.2.1/newsforge-1.2.1.tar.gz",
+    "size": 238934,
+    "n": 0
+   },
+   {
+    "name": "newsforge_1.2.1_all.deb",
+    "url": "https://github.com/krovak1/newsforge/releases/download/v1.2.1/newsforge_1.2.1_all.deb",
+    "size": 166118,
+    "n": 0
    }
   ]
  },
