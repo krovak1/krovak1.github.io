@@ -1,4 +1,4 @@
-window.SITE = {"owner": "krovak1", "author": "Marek Chromý", "site_title": "Marek Chromý – aplikace", "contact_email": "marekchromy@seznam.cz", "categories": {"media": "Multimédia", "cloud": "Cloud a synchronizace", "system": "Linux a systém", "work": "Práce a firma", "games": "Hry"}, "donate": {"account": "1945649073/0800", "bank": "Česká spořitelna", "iban": "CZ2408000000001945649073", "bic": "GIBACZPX", "message": "Podpora aplikací", "qr": "assets/qr-platba.svg"}, "generated": "2026-12-27T17:59"};
+window.SITE = {"owner": "krovak1", "author": "Marek Chromý", "site_title": "Marek Chromý – aplikace", "contact_email": "marekchromy@seznam.cz", "categories": {"media": "Multimédia", "cloud": "Cloud a synchronizace", "system": "Linux a systém", "work": "Práce a firma", "games": "Hry"}, "donate": {"account": "1945649073/0800", "bank": "Česká spořitelna", "iban": "CZ2408000000001945649073", "bic": "GIBACZPX", "message": "Podpora aplikací", "qr": "assets/qr-platba.svg"}, "generated": "2026-12-28T13:44"};
 window.APPS = [
  {
   "id": "audioforge",
@@ -1567,5 +1567,41 @@ window.APPS = [
   ],
   "updated": "2026-12-27T13:00:08+01:00",
   "manual": "manual/lomnice.html"
+ },
+ {
+  "id": "mloci",
+  "name": "Mloci: Válka po sto letech",
+  "tagline": "Česká realtimová strategie na motivy Čapkovy Války s mloky. V roce 2036 se moře znovu hýbe – tři národy, příběhová kampaň a síťové bitvy.",
+  "category": "games",
+  "platforms": [
+   "linux",
+   "windows"
+  ],
+  "color": "#0891b2",
+  "repos": [
+   {
+    "repo": "mloci",
+    "label": "Linux a Windows",
+    "tag": "",
+    "updated": "2026-12-28T13:44:00+01:00"
+   }
+  ],
+  "features": [
+   "Příběhová kampaň: 18 misí ve třech dějstvích a tři obtížnosti",
+   "Aliance, Mloci a Zahradníci: 36 jednotek, 30 budov a speciální zbraně",
+   "Bitvy proti počítači na 21 místech skutečného světa s generovanými mapami",
+   "Čtyři velikosti map a čtyři obtížnosti volných bitev",
+   "Síťový multiplayer s možností připojení přes prohlížeč",
+   "Český dabing a titulky, rychlé ukládání a nastavení kvality obrazu"
+  ],
+  "tech": [
+   "JavaScript",
+   "Node.js",
+   "Electron"
+  ],
+  "iconPath": "",
+  "icon2Path": "",
+  "shots": [],
+  "updated": "2026-12-28T13:44:00+01:00"
  }
 ];
