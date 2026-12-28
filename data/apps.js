@@ -1602,6 +1602,7 @@ window.APPS = [
   "iconPath": "",
   "icon2Path": "",
   "shots": [],
-  "updated": "2026-12-28T13:44:00+01:00"
+  "updated": "2026-12-28T13:44:00+01:00",
+  "manual": "manual/mloci.html"
  }
 ];
