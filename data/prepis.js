@@ -40,6 +40,21 @@
       A('mujdoom', 'v3.1.0', 'mujdoom-3.1.0-x86_64.rpm', 81115649, 2),
       A('mujdoom', 'v3.1.0', 'mujdoom-web-v3.1.0.zip', 7522570, 1)] }
   };
+  var repo = 'android-obchod', tag = 'v1.1.1', date = '2026-12-28T12:23:50Z';
+  P[repo] = { tag: tag, name: 'Android 1.1.1', date: date, url: U + repo + '/releases/tag/' + tag, assets: [
+    A(repo, tag, 'AppForge-1.1.1.apk', 91181, 4),
+    A(repo, tag, 'SHA256SUMS.txt', 85, 1)] };
+  if (Array.isArray(window.APPS) && !window.APPS.some(function (a) {
+    return a.id === 'appforge' || a.name === 'AppForge' || (a.repos || []).some(function (r) { return r.repo === repo; });
+  })) {
+    window.APPS.push({
+      id: 'appforge', name: 'AppForge', tagline: 'Obchod pro Android, který instaluje aplikace z GitHubu a hlídá jejich aktualizace.',
+      category: 'system', platforms: ['android'], color: '#14b8a6',
+      repos: [{ repo: repo, label: 'Android', tag: tag, updated: date }],
+      features: ['Vyhledá nové aplikace i aktualizace v GitHub Releases', 'Podporuje vlastní repozitáře a volitelné zdroje F-Droid a IzzyOnDroid', 'AppForge se umí aktualizovat sám', 'Pro Android 8 a novější'],
+      tech: ['Java', 'Android'], shots: [], updated: date
+    });
+  }
   window.RELEASES = window.RELEASES || {};
   Object.keys(P).forEach(function (k) { window.RELEASES[k] = P[k]; });
   (window.APPS || []).forEach(function (a) {
