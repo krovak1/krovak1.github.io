@@ -218,6 +218,9 @@
       '<section class="detail-hero fade-in" style="--c:' + a.color + '">' + icons +
       '<div><div class="cat">' + esc(SITE.categories[a.category]) + '</div><h1>' + esc(a.name) + '</h1><p>' + esc(a.tagline) + '</p>' +
       '<div class="row"><a class="btn primary" href="#stahnout" id="go-dl">' + ICONS.down + 'Stáhnout' + (MY_OS && a.platforms.indexOf(MY_OS) >= 0 ? ' pro ' + PLAT_NAME[MY_OS] : '') + '</a>' +
+      (a.play ? '<a class="btn" href="' + esc(a.play) + '">Hrát online</a>' : '') +
+      (a.website ? '<a class="btn" href="' + esc(a.website) + '">Web hry</a>' : '') +
+      (a.news ? '<a class="btn" href="' + esc(a.news) + '">Lomnická lucerna</a>' : '') +
       (a.manual ? '<a class="btn" href="' + a.manual + '">' + ICONS.book + 'Návod</a>' : '') + (a.pdfPath ? '<a class="btn" href="' + a.pdfPath + '" target="_blank" rel="noopener">' + ICONS.book + 'Příručka PDF</a>' : '') + platsHTML(a) + '</div></div></section>' +
       '<div class="layout"><div>' +
       '<section class="panel fade-in" style="--c:' + a.color + '"><h2>Co umí</h2><ul class="feat">' + a.features.map(function (f) { return '<li>' + esc(f) + '</li>'; }).join('') + '</ul></section>' +

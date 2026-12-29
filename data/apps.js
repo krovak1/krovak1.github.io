@@ -1,4 +1,4 @@
-window.SITE = {"owner": "krovak1", "author": "Marek Chromý", "site_title": "Marek Chromý – aplikace", "contact_email": "marekchromy@seznam.cz", "categories": {"media": "Multimédia", "cloud": "Cloud a synchronizace", "system": "Linux a systém", "work": "Práce a firma", "games": "Hry"}, "donate": {"account": "1945649073/0800", "bank": "Česká spořitelna", "iban": "CZ2408000000001945649073", "bic": "GIBACZPX", "message": "Podpora aplikací", "qr": "assets/qr-platba.svg"}, "generated": "2026-12-28T13:44"};
+window.SITE = {"owner": "krovak1", "author": "Marek Chromý", "site_title": "Marek Chromý – aplikace", "contact_email": "marekchromy@seznam.cz", "categories": {"media": "Multimédia", "cloud": "Cloud a synchronizace", "system": "Linux a systém", "work": "Práce a firma", "games": "Hry"}, "donate": {"account": "1945649073/0800", "bank": "Česká spořitelna", "iban": "CZ2408000000001945649073", "bic": "GIBACZPX", "message": "Podpora aplikací", "qr": "assets/qr-platba.svg"}, "generated": "2026-12-29T04:23"};
 window.APPS = [
  {
   "id": "audioforge",
@@ -1526,7 +1526,7 @@ window.APPS = [
  {
   "id": "lomnice",
   "name": "Lomnice 3D",
-  "tagline": "Lomnice u Tišnova, Veselí a Veselský chlum ve 3D podle skutečných map – s detektivním RPG Poslední představení a volnou prohlídkou.",
+  "tagline": "Vyšetři případ Poslední představení v Lomnici u Tišnova. Mezi výslechy můžeš usednout do traktoru v Sedlišti a dostat seno pod střechu, než začne pršet.",
   "category": "games",
   "platforms": [
    "linux",
@@ -1538,14 +1538,16 @@ window.APPS = [
    {
     "repo": "lomnice",
     "label": "Windows, Linux a Android",
-    "tag": "v1.4.1",
-    "updated": "2026-12-27T13:00:08+01:00"
+    "tag": "v1.5.1",
+    "updated": "2026-12-29T04:23:32+01:00"
    }
   ],
   "features": [
    "Celý městys podle map ČÚZK: budovy, čísla domů, terén, cesty, rybníky a stromy",
-   "Detektivní RPG Poslední představení: šest kapitol, přes 250 úkolů",
-   "120 realistických obyvatel – mluví, mrkají, stárnou, mají práci a denní režim",
+   "Detektivní příběh v šesti kapitolách, celkem 289 úkolů a sedm dabovaných meziher",
+   "Tři směny v JZD, řízení traktoru, sečení louky a svoz sena se 14 českými replikami",
+   "138 obyvatel s denním režimem. Na ulici si čtou, telefonují a povídají si.",
+   "Nové modely zbraní a 23 druhů nálezů, lepší dohled a dřívější načítání textur",
    "Výslechy s důkazy, detektivní instinkt, policejní dron, schopnosti a vybavení",
    "Zámek, kostel s kůrem, škola, Orlovna, Dům služeb, pošta, Flop, cukrárna a vyhlídka na Chlumu",
    "Oko v hostinci, box, fotbálek, paintball, plavání, zahrada a skleník",
@@ -1561,12 +1563,19 @@ window.APPS = [
   "icon2Path": "",
   "shots": [
    {
+    "src": "assets/shots/lomnice-jzd.webp",
+    "caption": "Zelený traktor na dvoře JZD v Sedlišti"
+   },
+   {
     "src": "assets/shots/lomnice-0.webp",
     "caption": "Titulka – Nová hra, Načíst hru, Volná prohlídka, Letět dronem"
    }
   ],
-  "updated": "2026-12-27T13:00:08+01:00",
-  "manual": "manual/lomnice.html"
+  "updated": "2026-12-29T04:23:32+01:00",
+  "manual": "manual/lomnice.html",
+  "play": "/lomnice/hrat/",
+  "website": "/lomnice/",
+  "news": "/lomnice/noviny.html#verze-1.5.1"
  },
  {
   "id": "mloci",

@@ -499,34 +499,40 @@ window.RELEASES = {
   ]
  },
  "lomnice": {
-  "tag": "v1.4.1",
-  "name": "Lomnice 3D 1.4.1",
-  "date": "2026-12-27T12:16:56Z",
-  "url": "https://github.com/krovak1/lomnice/releases/tag/v1.4.1",
+  "tag": "v1.5.1",
+  "name": "Lomnice 3D 1.5.1",
+  "date": "2026-12-29T03:23:32Z",
+  "url": "https://github.com/krovak1/lomnice/releases/tag/v1.5.1",
   "assets": [
    {
-    "name": "lomnice-3d-1.4.1-amd64.deb",
-    "url": "https://github.com/krovak1/lomnice/releases/download/v1.4.1/lomnice-3d-1.4.1-amd64.deb",
-    "size": 302817964,
-    "n": 1
+    "name": "lomnice-3d-1.5.1-amd64.deb",
+    "url": "https://github.com/krovak1/lomnice/releases/download/v1.5.1/lomnice-3d-1.5.1-amd64.deb",
+    "size": 303648944,
+    "n": 0
    },
    {
-    "name": "lomnice-3d-1.4.1-setup.exe",
-    "url": "https://github.com/krovak1/lomnice/releases/download/v1.4.1/lomnice-3d-1.4.1-setup.exe",
-    "size": 313073302,
-    "n": 1
+    "name": "lomnice-3d-1.5.1-setup.exe",
+    "url": "https://github.com/krovak1/lomnice/releases/download/v1.5.1/lomnice-3d-1.5.1-setup.exe",
+    "size": 313945208,
+    "n": 0
    },
    {
-    "name": "lomnice-3d-1.4.1-x86_64.rpm",
-    "url": "https://github.com/krovak1/lomnice/releases/download/v1.4.1/lomnice-3d-1.4.1-x86_64.rpm",
-    "size": 287268257,
-    "n": 2
+    "name": "lomnice-3d-1.5.1-x86_64.rpm",
+    "url": "https://github.com/krovak1/lomnice/releases/download/v1.5.1/lomnice-3d-1.5.1-x86_64.rpm",
+    "size": 288074745,
+    "n": 0
    },
    {
-    "name": "lomnice-3d-1.4.1.apk",
-    "url": "https://github.com/krovak1/lomnice/releases/download/v1.4.1/lomnice-3d-1.4.1.apk",
-    "size": 251628976,
-    "n": 4
+    "name": "lomnice-3d-1.5.1.apk",
+    "url": "https://github.com/krovak1/lomnice/releases/download/v1.5.1/lomnice-3d-1.5.1.apk",
+    "size": 252479878,
+    "n": 0
+   },
+   {
+    "name": "SHA256SUMS.txt",
+    "url": "https://github.com/krovak1/lomnice/releases/download/v1.5.1/SHA256SUMS.txt",
+    "size": 367,
+    "n": 0
    }
   ]
  },
