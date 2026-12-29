@@ -498,6 +498,32 @@ window.RELEASES = {
    }
   ]
  },
+ "mloci": {
+  "tag": "v1.0.1",
+  "name": "Mloci 1.0.1",
+  "date": "2026-12-28T12:40:47Z",
+  "url": "https://github.com/krovak1/mloci/releases/tag/v1.0.1",
+  "assets": [
+   {
+    "name": "mloci-1.0.1-amd64.deb",
+    "url": "https://github.com/krovak1/mloci/releases/download/v1.0.1/mloci-1.0.1-amd64.deb",
+    "size": 173827184,
+    "n": 1
+   },
+   {
+    "name": "mloci-1.0.1-setup.exe",
+    "url": "https://github.com/krovak1/mloci/releases/download/v1.0.1/mloci-1.0.1-setup.exe",
+    "size": 186437612,
+    "n": 1
+   },
+   {
+    "name": "mloci-1.0.1-x86_64.rpm",
+    "url": "https://github.com/krovak1/mloci/releases/download/v1.0.1/mloci-1.0.1-x86_64.rpm",
+    "size": 162127848,
+    "n": 1
+   }
+  ]
+ },
  "lomnice": {
   "tag": "v1.5.1",
   "name": "Lomnice 3D 1.5.1",
