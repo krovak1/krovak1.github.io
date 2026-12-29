@@ -8,6 +8,15 @@
     'kinosal-android': { tag: 'v2.6.4', name: 'Android 2.6.4', date: '2026-12-28T12:26:12Z', url: U + 'kinosal-android/releases/tag/v2.6.4', assets: [A('kinosal-android', 'v2.6.4', 'Kinosal-2.6.4.apk', 83429595, 2)] },
     'casovaosa-android': { tag: 'v1.2.3', name: 'Android 1.2.3', date: '2026-12-28T12:23:34Z', url: U + 'casovaosa-android/releases/tag/v1.2.3', assets: [A('casovaosa-android', 'v1.2.3', 'CasovaOsa-1.2.3.apk', 222787, 2)] },
     'matematikanek': { tag: 'v4.0.1', name: 'Android 4.0.1', date: '2026-12-28T12:23:12Z', url: U + 'matematikanek/releases/tag/v4.0.1', assets: [A('matematikanek', 'v4.0.1', 'Matematikanek-4.0.1.apk', 22899924, 3)] },
+    'lomnice': { tag: 'v1.6.0', name: 'Lomnice 3D 1.6.0', date: '2026-12-29T04:03:04Z', url: U + 'lomnice/releases/tag/v1.6.0', assets: [
+      A('lomnice', 'v1.6.0', 'lomnice-3d-1.6.0-amd64.deb', 308648168, 1),
+      A('lomnice', 'v1.6.0', 'lomnice-3d-1.6.0-setup.exe', 318940537, 1),
+      A('lomnice', 'v1.6.0', 'lomnice-3d-1.6.0-x86_64.rpm', 293097845, 2),
+      A('lomnice', 'v1.6.0', 'lomnice-3d-1.6.0.apk', 257729304, 3),
+      A('lomnice', 'v1.6.0', 'SHA256SUMS.txt', 367, 1)] },
+    'tiskanek': { tag: 'v4.0.1', name: 'Android 4.0.1', date: '2026-12-28T12:22:47Z', url: U + 'tiskanek/releases/tag/v4.0.1', assets: [
+      A('tiskanek', 'v4.0.1', 'Tiskanek-4.0.1.apk', 66397115, 3),
+      A('tiskanek', 'v4.0.1', 'SHA256SUMS.txt', 85, 1)] },
     'newsforge': { tag: 'v1.4.0', name: 'NewsForge 1.4.0', date: '2026-12-27T20:12:57Z', url: U + 'newsforge/releases/tag/v1.4.0', assets: [
       A('newsforge', 'v1.4.0', 'newsforge-1.4.0-1-any.pkg.tar.zst', 234271, 1),
       A('newsforge', 'v1.4.0', 'newsforge-1.4.0-1.fc44.noarch.rpm', 201214, 1),
