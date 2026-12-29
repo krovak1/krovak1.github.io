@@ -1,0 +1,45 @@
+(function () {
+  'use strict';
+  var U = 'https://github.com/krovak1/';
+  function A(repo, tag, name, size, n) { return { name: name, url: U + repo + '/releases/download/' + tag + '/' + name, size: size, n: n || 0 }; }
+  var P = {
+    'audioforge-android': { tag: 'v1.6.2', name: 'Android 1.6.2', date: '2026-12-28T12:26:42Z', url: U + 'audioforge-android/releases/tag/v1.6.2', assets: [A('audioforge-android', 'v1.6.2', 'AudioForge-1.6.2.apk', 14643703, 3)] },
+    'tvwatch-android': { tag: 'v6.1.1', name: 'Android 6.1.1', date: '2026-12-28T12:26:05Z', url: U + 'tvwatch-android/releases/tag/v6.1.1', assets: [A('tvwatch-android', 'v6.1.1', 'TVWatch-android.apk', 14303506, 2)] },
+    'kinosal-android': { tag: 'v2.6.4', name: 'Android 2.6.4', date: '2026-12-28T12:26:12Z', url: U + 'kinosal-android/releases/tag/v2.6.4', assets: [A('kinosal-android', 'v2.6.4', 'Kinosal-2.6.4.apk', 83429595, 2)] },
+    'casovaosa-android': { tag: 'v1.2.3', name: 'Android 1.2.3', date: '2026-12-28T12:23:34Z', url: U + 'casovaosa-android/releases/tag/v1.2.3', assets: [A('casovaosa-android', 'v1.2.3', 'CasovaOsa-1.2.3.apk', 222787, 2)] },
+    'matematikanek': { tag: 'v4.0.1', name: 'Android 4.0.1', date: '2026-12-28T12:23:12Z', url: U + 'matematikanek/releases/tag/v4.0.1', assets: [A('matematikanek', 'v4.0.1', 'Matematikanek-4.0.1.apk', 22899924, 3)] },
+    'newsforge': { tag: 'v1.4.0', name: 'NewsForge 1.4.0', date: '2026-12-27T20:12:57Z', url: U + 'newsforge/releases/tag/v1.4.0', assets: [
+      A('newsforge', 'v1.4.0', 'newsforge-1.4.0-1-any.pkg.tar.zst', 234271, 1),
+      A('newsforge', 'v1.4.0', 'newsforge-1.4.0-1.fc44.noarch.rpm', 201214, 1),
+      A('newsforge', 'v1.4.0', 'NewsForge-1.4.0-android.apk', 13972758, 4),
+      A('newsforge', 'v1.4.0', 'NewsForge-1.4.0-portable.exe', 30987726, 1),
+      A('newsforge', 'v1.4.0', 'NewsForge-1.4.0-portable.zip', 30986711, 1),
+      A('newsforge', 'v1.4.0', 'NewsForge-1.4.0-setup.exe', 21976039, 1),
+      A('newsforge', 'v1.4.0', 'newsforge-1.4.0.tar.gz', 269986, 1),
+      A('newsforge', 'v1.4.0', 'newsforge_1.4.0_all.deb', 189576, 1)] },
+    'mloci': { tag: 'v1.1.0', name: 'Mloci 1.1.0', date: '2026-12-29T13:56:50Z', url: U + 'mloci/releases/tag/v1.1.0', assets: [
+      A('mloci', 'v1.1.0', 'mloci-1.1.0-amd64.deb', 192933528, 1),
+      A('mloci', 'v1.1.0', 'mloci-1.1.0-portable.exe', 195300461, 1),
+      A('mloci', 'v1.1.0', 'mloci-1.1.0-setup.exe', 205505276, 1),
+      A('mloci', 'v1.1.0', 'mloci-1.1.0-x86_64.rpm', 181178852, 1)] },
+    'mujdoom': { tag: 'android-v3.1.1', name: 'Android 3.1.1', date: '2026-12-28T12:30:59Z', url: U + 'mujdoom/releases/tag/android-v3.1.1', assets: [
+      A('mujdoom', 'v3.1.0', 'mujdoom-3.1.0-amd64.deb', 80588196, 1),
+      A('mujdoom', 'android-v3.1.1', 'mujdoom-3.1.1-android.apk', 10996569, 3),
+      A('mujdoom', 'v3.1.0', 'mujdoom-3.1.0-portable.exe', 87204342, 1),
+      A('mujdoom', 'v3.1.0', 'mujdoom-3.1.0-setup.exe', 87458443, 2),
+      A('mujdoom', 'v3.1.0', 'mujdoom-3.1.0-x86_64.AppImage', 115612052, 1),
+      A('mujdoom', 'v3.1.0', 'mujdoom-3.1.0-x86_64.rpm', 81115649, 2),
+      A('mujdoom', 'v3.1.0', 'mujdoom-web-v3.1.0.zip', 7522570, 1)] }
+  };
+  window.RELEASES = window.RELEASES || {};
+  Object.keys(P).forEach(function (k) { window.RELEASES[k] = P[k]; });
+  (window.APPS || []).forEach(function (a) {
+    var best = 0;
+    (a.repos || []).forEach(function (r) {
+      var p = P[r.repo];
+      if (p) { r.tag = p.tag.replace(/^android-/, ''); r.updated = p.date; }
+      var t = Date.parse(r.updated || 0) || 0; if (t > best) best = t;
+    });
+    if (best) a.updated = new Date(best).toISOString();
+  });
+})();
