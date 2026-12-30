@@ -51,6 +51,21 @@ export const Zvuk = {
     }
     vystup.connect(this.gR);
   },
+  async vypravej(index) {
+    this.ticho();
+    if (!this.c || !this.hl.rec || !this.hl.celk) return;
+    this.hla?.pause();
+    this.hlasStabu?.pause();
+    return new Promise(ok => {
+      const a = new Audio('assets/kronika/' + (english ? 'en' : 'cs') + index + '.mp3');
+      const r = this.rec = { a, ok };
+      const done = () => { if (this.rec === r) this.ticho(); };
+      a.onerror = a.onended = done;
+      this.retez(a);
+      this.ztlum(1);
+      a.play().catch(done);
+    });
+  },
   rekni(h, text, fx) {
     this.ticho();
     this.hla?.pause();

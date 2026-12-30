@@ -65,3 +65,10 @@ Povrchy pro 36 jednotek a 30 budov využívají mapy Diffuse, Normal GL a Rough 
 - Aliance – [Metal Plate 02](https://polyhaven.com/a/metal_plate_02), [Concrete Wall 003](https://polyhaven.com/a/concrete_wall_003)
 - Mloci – [Brown Leather](https://polyhaven.com/a/brown_leather), [Coral Fort Wall 01](https://polyhaven.com/a/coral_fort_wall_01)
 - Zahradníci – [Blue Metal Plate](https://polyhaven.com/a/blue_metal_plate), [Marble 01](https://polyhaven.com/a/marble_01)
+
+## Verze 1.4.0
+
+Prolog a epilog obsahují syntetické vyprávění vytvořené lokálně přes Piper, česky [Jiří / Jirka](https://huggingface.co/rhasspy/piper-voices/tree/main/cs/cs_CZ/jirka/medium) a anglicky [Alan](https://huggingface.co/rhasspy/piper-voices/tree/main/en/en_GB/alan/medium). Hra distribuuje pouze výsledné zvukové soubory.
+QR kódy vytváří [qrcode-generator 2.0.4](https://github.com/kazuhikoarase/qrcode-generator), Copyright (c) 2009 Kazuhiko Arase, MIT.
+
+Webová verze načítá QR z obrázků lokálně pomocí [jsQR 1.4.0](https://github.com/cozmo/jsQR) od Cosmo Wolfe. Zmenšená distribuce, Apache 2.0, viz vendor/jsQR-LICENSE.txt.

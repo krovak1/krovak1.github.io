@@ -13,3 +13,6 @@ body:not(:has(.hlavni)) #tools{display:none}
 .lanbox .exit{float:right}.lanbox label{display:block;margin-top:12px}
 #rotate{display:none}
 @media(orientation:portrait) and (pointer:coarse){#rotate{display:block;position:fixed;bottom:2vh;left:5vw;right:5vw;z-index:10;background:#091921ed;color:#ffd998;text-align:center;padding:16px;font:700 29px As;border-radius:12px;pointer-events:none}}
+.lanbox input[hidden]{display:none}
+#qrOut canvas{display:block;width:min(71vw,460px);margin:8px auto;image-rendering:pixelated}
+.lanbox #share summary{font-weight:bold;font-size:21px;color:#ffd392}

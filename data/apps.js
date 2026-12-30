@@ -1,4 +1,4 @@
-window.SITE = {"owner": "krovak1", "author": "Marek Chromý", "site_title": "Marek Chromý – aplikace", "contact_email": "marekchromy@seznam.cz", "categories": {"media": "Multimédia", "cloud": "Cloud a synchronizace", "system": "Linux a systém", "work": "Práce a firma", "games": "Hry"}, "donate": {"account": "1945649073/0800", "bank": "Česká spořitelna", "iban": "CZ2408000000001945649073", "bic": "GIBACZPX", "message": "Podpora aplikací", "qr": "assets/qr-platba.svg"}, "generated": "2026-12-30T10:03"};
+window.SITE = {"owner": "krovak1", "author": "Marek Chromý", "site_title": "Marek Chromý – aplikace", "contact_email": "marekchromy@seznam.cz", "categories": {"media": "Multimédia", "cloud": "Cloud a synchronizace", "system": "Linux a systém", "work": "Práce a firma", "games": "Hry"}, "donate": {"account": "1945649073/0800", "bank": "Česká spořitelna", "iban": "CZ2408000000001945649073", "bic": "GIBACZPX", "message": "Podpora aplikací", "qr": "assets/qr-platba.svg"}, "generated": "2026-12-30T14:05:50Z"};
 window.APPS = [
  {
   "id": "audioforge",
@@ -1592,16 +1592,16 @@ window.APPS = [
    {
     "repo": "mloci",
     "label": "Linux, Windows a Android",
-    "tag": "v1.3.0",
-    "updated": "2026-12-30T09:06:56Z"
+    "tag": "v1.4.0",
+    "updated": "2026-12-30T14:05:50Z"
    }
   ],
   "features": [
-   "Nový prolog a epilog v enginu hry, 18 misí ve třech dějstvích a tři obtížnosti",
+   "Česky i anglicky namluvený prolog a epilog, 18 misí ve třech dějstvích a tři obtížnosti",
    "Aliance, Mloci a Zahradníci: 36 jednotek, 30 budov a speciální zbraně",
    "Bitvy proti počítači na 21 místech skutečného světa s generovanými mapami",
    "Čtyři velikosti map a čtyři obtížnosti volných bitev",
-   "LAN v prohlížeči i na počítači, dotykové ovládání a 3D galerie",
+   "LAN s QR pozvánkami v prohlížeči i na počítači, dotykové ovládání a 3D galerie",
    "Český a anglický dabing a titulky, rychlé ukládání a nastavení kvality obrazu"
   ],
   "tech": [
@@ -1619,7 +1619,7 @@ window.APPS = [
   "play": "/mloci/hrat/",
   "website": "/mloci/",
   "news": "/mloci/#novinky",
-  "updated": "2026-12-30T03:56:25Z",
+  "updated": "2026-12-30T14:05:50Z",
   "manual": "manual/mloci.html"
  }
 ];

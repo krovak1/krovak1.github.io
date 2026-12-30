@@ -26,12 +26,12 @@
       A('newsforge', 'v1.4.0', 'NewsForge-1.4.0-setup.exe', 21976039, 1),
       A('newsforge', 'v1.4.0', 'newsforge-1.4.0.tar.gz', 269986, 1),
       A('newsforge', 'v1.4.0', 'newsforge_1.4.0_all.deb', 189576, 1)] },
-    'mloci': { tag: 'v1.3.0', name: "Mloci 1.3.0", date: '2026-12-30T09:06:56Z', url: U + 'mloci/releases/tag/v1.3.0', assets: [
-      A('mloci', 'v1.3.0', 'mloci-1.3.0-amd64.deb', 198613584, 0),
-      A('mloci', 'v1.3.0', 'mloci-1.3.0-portable.exe', 200970889, 0),
-      A('mloci', 'v1.3.0', 'mloci-1.3.0-setup.exe', 211180715, 0),
-      A('mloci', 'v1.3.0', 'mloci-1.3.0-x86_64.rpm', 186849468, 0),
-      A('mloci', 'v1.3.0', 'Mloci-1.3.0.apk', 101746762, 0)] },
+    'mloci': { tag: 'v1.4.0', name: "Mloci 1.4.0", date: '2026-12-30T14:05:50Z', url: U + 'mloci/releases/tag/v1.4.0', assets: [
+      A('mloci', 'v1.4.0', 'mloci-1.4.0-amd64.deb', 201130000, 0),
+      A('mloci', 'v1.4.0', 'mloci-1.4.0-portable.exe', 203473542, 0),
+      A('mloci', 'v1.4.0', 'mloci-1.4.0-setup.exe', 213664416, 0),
+      A('mloci', 'v1.4.0', 'mloci-1.4.0-x86_64.rpm', 189350676, 0),
+      A('mloci', 'v1.4.0', 'Mloci-1.4.0.apk', 104416007, 0)] },
     'mujdoom': { tag: 'android-v3.1.1', name: 'Android 3.1.1', date: '2026-12-28T12:30:59Z', url: U + 'mujdoom/releases/tag/android-v3.1.1', assets: [
       A('mujdoom', 'v3.1.0', 'mujdoom-3.1.0-amd64.deb', 80588196, 1),
       A('mujdoom', 'android-v3.1.1', 'mujdoom-3.1.1-android.apk', 10996569, 3),

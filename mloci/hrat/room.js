@@ -1,4 +1,4 @@
-// Browser host for Mloci 1.3.0. Same two simulation ticks per turn as server/lan.js.
+// Browser host for Mloci 1.4.0. Same two simulation ticks per turn as server/lan.js.
 const step=133;
 export class Room {
   constructor(lobby,name,version,receive){

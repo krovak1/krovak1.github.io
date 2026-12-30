@@ -186,7 +186,7 @@
         var r=a.repos.find(function(r){return r.updated===a.updated;}) || a.repos[0];
         return '<a href="#/app/'+a.id+'" style="--c:'+a.color+'">'+iconHTML(a)+'<span><b>'+esc(a.name)+'</b><small>'+esc(r.tag)+' · '+esc(fmtDate(r.updated))+'</small></span></a>';
       }).join('')+'</div></section>' +
-      '<section class="mloci-premiere"><div><small>Mloci &nbsp; / &nbsp; 1.3.0</small><h2>Válka po sto letech</h2><p>Hlídka na Tana Mase se už tři dny neozvala. Vydej se po jejích stopách v nové úvodní scéně nebo vyzvi přátele na stejné Wi-Fi.</p><a href="/mloci/hrat/">Hrát online</a><a href="/mloci/">Web hry →</a></div></section>' +
+      '<section class="mloci-premiere"><div><small>Mloci &nbsp; / &nbsp; 1.4.0</small><h2>Válka po sto letech</h2><p>Hlídka na Tana Mase se už tři dny neozvala. Poslechni si nový český nebo anglický prolog. Přátele na stejné Wi-Fi můžeš pozvat do bitvy pomocí QR kódu.</p><a href="/mloci/hrat/">Hrát online</a><a href="/mloci/">Web hry →</a></div></section>' +
       '<div class="toolbar" id="aplikace">' +
       '<label class="search">' + ICONS.search + '<input id="q" type="search" placeholder="Hledat aplikaci, funkci, technologii…" value="' + esc(state.q) + '" autocomplete="off"><kbd>/</kbd></label>' +
       '<div class="chips"><button class="chip" data-cat="all">Vše</button>' + cats.map(function (c) { return '<button class="chip" data-cat="' + c + '">' + esc(SITE.categories[c]) + '</button>'; }).join('') +

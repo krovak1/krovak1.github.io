@@ -1,3 +1,4 @@
+import { display,scan } from './pozvanka.js';
 import { Room } from './room.js';
 import { Sit } from './js/sit.js';
 import { Hra, N } from './js/hlavni.js';
@@ -76,9 +77,12 @@ function invite(host,name){
   const ask=host?tr('Odpověď od spoluhráče','Other player’s answer'):tr('Pozvánka od hostitele','Host invitation');
   const give=host?tr('Pošli spoluhráči pozvánku','Send the invitation to the other player'):tr('Pošli odpověď hostiteli','Send your answer to the host');
   const input=`<label>${ask}<textarea id="codeIn" maxlength="32000" spellcheck="false" placeholder="MLOCI-…"></textarea></label>
+    <button type="button" class="tl" id="scanQR">${tr('Načíst QR z fotky','Read QR from photo')}</button>
+    <input id="fromQR" type="file" accept="image/*" hidden>
     <button class="tl hl" id="accept">${host?tr('Spojit','Connect'):tr('Vytvořit odpověď','Create answer')}</button>`;
   const output=`<div id="share" hidden><label>${give}<textarea id="codeOut" readonly></textarea></label>
-    <button class="tl" id="copy">${tr('Kopírovat kód','Copy code')}</button></div>`;
+    <button class="tl" id="copy">${tr('Kopírovat kód','Copy code')}</button>
+    <details><summary>${tr('Zobrazit QR kód','Show QR code')}</summary><div id="qrOut"></div></details></div>`;
   dlg.innerHTML=`<button class="tl exit">${tr('Zavřít','Close')}</button><h2>${host?tr('Pozvat hráče','Invite player'):tr('Přijmout pozvánku','Accept invitation')}</h2>
   <p>${tr('Kódy sdílej jen se spoluhráčem. Mohou obsahovat místní síťové adresy. Toto okno nech otevřené do spojení.','Share codes only with your teammate. They may include local network addresses. Leave this window open until connected.')}</p>
   ${host?output+input:input+output}<output aria-live="polite"></output>`;
@@ -94,7 +98,11 @@ function invite(host,name){
     end(pc);
   }};
   const box=$('#codeOut'),accept=$('#accept');
+  const file=dlg.querySelector('#fromQR');
+  $('#scanQR').onclick=()=>file.click();
+  file.onchange=()=>{scan(file.files[0],dlg.querySelector('#codeIn'),status);file.value=''};
   function share(code){
+    display(dlg.querySelector('#qrOut'),code);
     box.value=code;dlg.querySelector('#share').hidden=false;
     status(host?'':tr('Čekám na potvrzení hostitelem…','Waiting for host…'));
   }

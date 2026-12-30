@@ -73,6 +73,7 @@ export function strih(h, repliky, uvod, poEpilogu = null) {
   function dalsi() {
     if (h.film !== film) return;
     ztis();
+    Zvuk.ticho();
     i++;
     if (i < 0) {
       const n = kniha.length + i;
@@ -90,7 +91,15 @@ export function strih(h, repliky, uvod, poEpilogu = null) {
       if ((poEpilogu && n === 2) || (!poEpilogu && n === 5)) {
         ozveny = [1800,2150,3800].map(t => setTimeout(() => Zvuk.hraj('kov',null,null,.52),t));
       }
-      timer = setTimeout(dalsi, sec * 1000);
+      const clip = n + (poEpilogu ? prolog.length : 0), index = i;
+      const next = () => { if (h.film === film && index === i) dalsi(); };
+      // Keep the full shot on mute, allow slow downloads a bounded grace period.
+      timer = setTimeout(next, (sec + 5) * 1000);
+      Zvuk.vypravej(clip).then(() => {
+        if (h.film !== film || index !== i) return;
+        clearTimeout(timer);
+        timer = setTimeout(next, Math.max(420, sec * 1000 - (performance.now() - zacatek)));
+      });
       return;
     }
     if (poEpilogu || i === radky.length) return konec();

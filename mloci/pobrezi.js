@@ -28,3 +28,8 @@ scenes.forEach(b=>b.onclick=()=>{
  $('#scene').src=b.firstElementChild.src;
  $('#scene').alt=b.textContent;
 });
+
+const samples=document.querySelectorAll('.narration audio');
+for(const audio of samples) audio.onplay=()=>{
+ for(const other of samples) if(other!==audio) other.pause();
+};
