@@ -249,3 +249,13 @@ main{flex:1;width:100%;max-width:1200px;margin:0 auto;padding:0 clamp(16px,4vw,4
   .cmd code{flex:1 1 165px}
   .cmd button{margin-left:auto}
 }
+.mloci-premiere{margin:28px 0;border-radius:20px;overflow:hidden;color:#fff4df;background:linear-gradient(90deg,#041117 6%,#041117df 37%,transparent 80%),url(../mloci/foto/priliv.webp) center 36%/cover}
+.mloci-premiere>div{padding:clamp(22px,4vw,48px);max-width:540px}
+.mloci-premiere h2{color:#fff4df;font:normal clamp(30px,4vw,46px) Georgia,serif;margin:12px 0}
+.mloci-premiere small{letter-spacing:.21em;color:#f5cb91;text-transform:uppercase}
+.mloci-premiere p{line-height:1.55;color:#e3e7e8;margin:0 0 20px}
+.mloci-premiere a{display:inline-block;font-weight:650;font-size:15px;color:#ffe8bd;padding:11px 8px}
+.mloci-premiere a:first-of-type{background:#f5cb91;color:#08151b;border-radius:8px;margin-right:8px;padding:11px 16px}
+.mloci-premiere a:hover{text-decoration:underline}
+@media(max-width:720px){.mloci-premiere{background:linear-gradient(0deg,#041117 43%,transparent 95%),url(../mloci/foto/priliv.webp) 74% top/auto 65% no-repeat,#041117}.mloci-premiere>div{padding-top:155px}}
+.toolbar .search,.toolbar .chips{min-width:0;max-width:100%}

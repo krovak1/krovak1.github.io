@@ -33,16 +33,22 @@ window.RELEASES = {
   ]
  },
  "alchymie": {
-  "tag": "v1.0.3",
-  "name": "Alchymie v1.0.3",
-  "date": "2026-12-04T16:32:21Z",
-  "url": "https://github.com/krovak1/alchymie/releases/tag/v1.0.3",
+  "tag": "v1.1.6",
+  "name": "Android 1.1.6",
+  "date": "2026-12-28T12:23:43Z",
+  "url": "https://github.com/krovak1/alchymie/releases/tag/v1.1.6",
   "assets": [
    {
     "name": "Alchymie.apk",
-    "url": "https://github.com/krovak1/alchymie/releases/download/v1.0.3/Alchymie.apk",
-    "size": 19983,
+    "url": "https://github.com/krovak1/alchymie/releases/download/v1.1.6/Alchymie.apk",
+    "size": 144610,
     "n": 3
+   },
+   {
+    "name": "SHA256SUMS.txt",
+    "url": "https://github.com/krovak1/alchymie/releases/download/v1.1.6/SHA256SUMS.txt",
+    "size": 79,
+    "n": 1
    }
   ]
  },
@@ -499,66 +505,78 @@ window.RELEASES = {
   ]
  },
  "mloci": {
-  "tag": "v1.0.1",
-  "name": "Mloci 1.0.1",
-  "date": "2026-12-28T12:40:47Z",
-  "url": "https://github.com/krovak1/mloci/releases/tag/v1.0.1",
+  "tag": "v1.3.0",
+  "name": "Mloci 1.3.0",
+  "date": "2026-12-30T09:06:56Z",
+  "url": "https://github.com/krovak1/mloci/releases/tag/v1.3.0",
   "assets": [
    {
-    "name": "mloci-1.0.1-amd64.deb",
-    "url": "https://github.com/krovak1/mloci/releases/download/v1.0.1/mloci-1.0.1-amd64.deb",
-    "size": 173827184,
-    "n": 1
+    "name": "mloci-1.3.0-amd64.deb",
+    "url": "https://github.com/krovak1/mloci/releases/download/v1.3.0/mloci-1.3.0-amd64.deb",
+    "size": 198613584,
+    "n": 0
    },
    {
-    "name": "mloci-1.0.1-setup.exe",
-    "url": "https://github.com/krovak1/mloci/releases/download/v1.0.1/mloci-1.0.1-setup.exe",
-    "size": 186437612,
-    "n": 1
+    "name": "mloci-1.3.0-portable.exe",
+    "url": "https://github.com/krovak1/mloci/releases/download/v1.3.0/mloci-1.3.0-portable.exe",
+    "size": 200970889,
+    "n": 0
    },
    {
-    "name": "mloci-1.0.1-x86_64.rpm",
-    "url": "https://github.com/krovak1/mloci/releases/download/v1.0.1/mloci-1.0.1-x86_64.rpm",
-    "size": 162127848,
-    "n": 1
+    "name": "mloci-1.3.0-setup.exe",
+    "url": "https://github.com/krovak1/mloci/releases/download/v1.3.0/mloci-1.3.0-setup.exe",
+    "size": 211180715,
+    "n": 0
+   },
+   {
+    "name": "mloci-1.3.0-x86_64.rpm",
+    "url": "https://github.com/krovak1/mloci/releases/download/v1.3.0/mloci-1.3.0-x86_64.rpm",
+    "size": 186849468,
+    "n": 0
+   },
+   {
+    "name": "Mloci-1.3.0.apk",
+    "url": "https://github.com/krovak1/mloci/releases/download/v1.3.0/Mloci-1.3.0.apk",
+    "size": 101746762,
+    "n": 0
    }
   ]
  },
  "lomnice": {
-  "tag": "v1.5.1",
-  "name": "Lomnice 3D 1.5.1",
-  "date": "2026-12-29T03:23:32Z",
-  "url": "https://github.com/krovak1/lomnice/releases/tag/v1.5.1",
+  "tag": "v1.7.0",
+  "name": "Lomnice 3D 1.7.0",
+  "date": "2026-12-29T19:07:36Z",
+  "url": "https://github.com/krovak1/lomnice/releases/tag/v1.7.0",
   "assets": [
    {
-    "name": "lomnice-3d-1.5.1-amd64.deb",
-    "url": "https://github.com/krovak1/lomnice/releases/download/v1.5.1/lomnice-3d-1.5.1-amd64.deb",
-    "size": 303648944,
-    "n": 0
+    "name": "lomnice-3d-1.7.0-amd64.deb",
+    "url": "https://github.com/krovak1/lomnice/releases/download/v1.7.0/lomnice-3d-1.7.0-amd64.deb",
+    "size": 310205660,
+    "n": 1
    },
    {
-    "name": "lomnice-3d-1.5.1-setup.exe",
-    "url": "https://github.com/krovak1/lomnice/releases/download/v1.5.1/lomnice-3d-1.5.1-setup.exe",
-    "size": 313945208,
-    "n": 0
+    "name": "lomnice-3d-1.7.0-setup.exe",
+    "url": "https://github.com/krovak1/lomnice/releases/download/v1.7.0/lomnice-3d-1.7.0-setup.exe",
+    "size": 320716782,
+    "n": 2
    },
    {
-    "name": "lomnice-3d-1.5.1-x86_64.rpm",
-    "url": "https://github.com/krovak1/lomnice/releases/download/v1.5.1/lomnice-3d-1.5.1-x86_64.rpm",
-    "size": 288074745,
-    "n": 0
+    "name": "lomnice-3d-1.7.0-x86_64.rpm",
+    "url": "https://github.com/krovak1/lomnice/releases/download/v1.7.0/lomnice-3d-1.7.0-x86_64.rpm",
+    "size": 294900789,
+    "n": 2
    },
    {
-    "name": "lomnice-3d-1.5.1.apk",
-    "url": "https://github.com/krovak1/lomnice/releases/download/v1.5.1/lomnice-3d-1.5.1.apk",
-    "size": 252479878,
-    "n": 0
+    "name": "lomnice-3d-1.7.0.apk",
+    "url": "https://github.com/krovak1/lomnice/releases/download/v1.7.0/lomnice-3d-1.7.0.apk",
+    "size": 259545527,
+    "n": 6
    },
    {
     "name": "SHA256SUMS.txt",
-    "url": "https://github.com/krovak1/lomnice/releases/download/v1.5.1/SHA256SUMS.txt",
+    "url": "https://github.com/krovak1/lomnice/releases/download/v1.7.0/SHA256SUMS.txt",
     "size": 367,
-    "n": 0
+    "n": 1
    }
   ]
  },
@@ -577,16 +595,22 @@ window.RELEASES = {
   ]
  },
  "mazlicek": {
-  "tag": "v2.0.1",
-  "name": "Mazlíček v2.0.1",
-  "date": "2026-12-20T05:37:13Z",
-  "url": "https://github.com/krovak1/mazlicek/releases/tag/v2.0.1",
+  "tag": "v2.0.2",
+  "name": "Android 2.0.2",
+  "date": "2026-12-28T12:22:58Z",
+  "url": "https://github.com/krovak1/mazlicek/releases/tag/v2.0.2",
   "assets": [
    {
     "name": "Mazlicek.apk",
-    "url": "https://github.com/krovak1/mazlicek/releases/download/v2.0.1/Mazlicek.apk",
-    "size": 4516230,
-    "n": 4
+    "url": "https://github.com/krovak1/mazlicek/releases/download/v2.0.2/Mazlicek.apk",
+    "size": 4521787,
+    "n": 3
+   },
+   {
+    "name": "SHA256SUMS.txt",
+    "url": "https://github.com/krovak1/mazlicek/releases/download/v2.0.2/SHA256SUMS.txt",
+    "size": 79,
+    "n": 1
    }
   ]
  },
@@ -873,16 +897,22 @@ window.RELEASES = {
   ]
  },
  "pruvodka-android": {
-  "tag": "1.2.2",
-  "name": "1.2.2",
-  "date": "2026-12-27T07:10:57Z",
-  "url": "https://github.com/krovak1/pruvodka-android/releases/tag/1.2.2",
+  "tag": "v1.2.3",
+  "name": "Android 1.2.3",
+  "date": "2026-12-28T12:42:36Z",
+  "url": "https://github.com/krovak1/pruvodka-android/releases/tag/v1.2.3",
   "assets": [
    {
-    "name": "Pruvodka-zbozi-1.2.2.apk",
-    "url": "https://github.com/krovak1/pruvodka-android/releases/download/1.2.2/Pruvodka-zbozi-1.2.2.apk",
-    "size": 85325555,
+    "name": "Pruvodka-zbozi-1.2.3.apk",
+    "url": "https://github.com/krovak1/pruvodka-android/releases/download/v1.2.3/Pruvodka-zbozi-1.2.3.apk",
+    "size": 85402540,
     "n": 2
+   },
+   {
+    "name": "SHA256SUMS.txt",
+    "url": "https://github.com/krovak1/pruvodka-android/releases/download/v1.2.3/SHA256SUMS.txt",
+    "size": 91,
+    "n": 1
    }
   ]
  },
@@ -1155,33 +1185,33 @@ window.RELEASES = {
   ]
  },
  "tvwatch-desktop": {
-  "tag": "v4.0",
-  "name": "v4.0",
-  "date": "2026-12-19T13:59:32Z",
-  "url": "https://github.com/krovak1/tvwatch-desktop/releases/tag/v4.0",
+  "tag": "v6.1",
+  "name": "v6.1",
+  "date": "2026-12-27T22:10:26Z",
+  "url": "https://github.com/krovak1/tvwatch-desktop/releases/tag/v6.1",
   "assets": [
    {
-    "name": "tvwatch-4.0-1.noarch.rpm",
-    "url": "https://github.com/krovak1/tvwatch-desktop/releases/download/v4.0/tvwatch-4.0-1.noarch.rpm",
-    "size": 156491,
-    "n": 2
-   },
-   {
-    "name": "TVWatch-4.0-portable.zip",
-    "url": "https://github.com/krovak1/tvwatch-desktop/releases/download/v4.0/TVWatch-4.0-portable.zip",
-    "size": 92127240,
+    "name": "tvwatch-6.1-1.noarch.rpm",
+    "url": "https://github.com/krovak1/tvwatch-desktop/releases/download/v6.1/tvwatch-6.1-1.noarch.rpm",
+    "size": 165826,
     "n": 1
    },
    {
-    "name": "TVWatch-4.0-setup.exe",
-    "url": "https://github.com/krovak1/tvwatch-desktop/releases/download/v4.0/TVWatch-4.0-setup.exe",
-    "size": 56436832,
-    "n": 4
+    "name": "TVWatch-6.1-portable.zip",
+    "url": "https://github.com/krovak1/tvwatch-desktop/releases/download/v6.1/TVWatch-6.1-portable.zip",
+    "size": 92487060,
+    "n": 1
    },
    {
-    "name": "tvwatch_4.0_all.deb",
-    "url": "https://github.com/krovak1/tvwatch-desktop/releases/download/v4.0/tvwatch_4.0_all.deb",
-    "size": 145088,
+    "name": "TVWatch-6.1-setup.exe",
+    "url": "https://github.com/krovak1/tvwatch-desktop/releases/download/v6.1/TVWatch-6.1-setup.exe",
+    "size": 56529520,
+    "n": 1
+   },
+   {
+    "name": "tvwatch_6.1_all.deb",
+    "url": "https://github.com/krovak1/tvwatch-desktop/releases/download/v6.1/tvwatch_6.1_all.deb",
+    "size": 152668,
     "n": 1
    }
   ]

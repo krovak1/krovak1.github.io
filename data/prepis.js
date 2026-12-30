@@ -8,12 +8,12 @@
     'kinosal-android': { tag: 'v2.6.4', name: 'Android 2.6.4', date: '2026-12-28T12:26:12Z', url: U + 'kinosal-android/releases/tag/v2.6.4', assets: [A('kinosal-android', 'v2.6.4', 'Kinosal-2.6.4.apk', 83429595, 2)] },
     'casovaosa-android': { tag: 'v1.2.3', name: 'Android 1.2.3', date: '2026-12-28T12:23:34Z', url: U + 'casovaosa-android/releases/tag/v1.2.3', assets: [A('casovaosa-android', 'v1.2.3', 'CasovaOsa-1.2.3.apk', 222787, 2)] },
     'matematikanek': { tag: 'v4.0.1', name: 'Android 4.0.1', date: '2026-12-28T12:23:12Z', url: U + 'matematikanek/releases/tag/v4.0.1', assets: [A('matematikanek', 'v4.0.1', 'Matematikanek-4.0.1.apk', 22899924, 3)] },
-    'lomnice': { tag: 'v1.6.0', name: 'Lomnice 3D 1.6.0', date: '2026-12-29T04:03:04Z', url: U + 'lomnice/releases/tag/v1.6.0', assets: [
-      A('lomnice', 'v1.6.0', 'lomnice-3d-1.6.0-amd64.deb', 308648168, 1),
-      A('lomnice', 'v1.6.0', 'lomnice-3d-1.6.0-setup.exe', 318940537, 1),
-      A('lomnice', 'v1.6.0', 'lomnice-3d-1.6.0-x86_64.rpm', 293097845, 2),
-      A('lomnice', 'v1.6.0', 'lomnice-3d-1.6.0.apk', 257729304, 3),
-      A('lomnice', 'v1.6.0', 'SHA256SUMS.txt', 367, 1)] },
+    'lomnice': { tag: 'v1.7.0', name: "Lomnice 3D 1.7.0", date: '2026-12-29T19:07:36Z', url: U + 'lomnice/releases/tag/v1.7.0', assets: [
+      A('lomnice', 'v1.7.0', 'lomnice-3d-1.7.0-amd64.deb', 310205660, 1),
+      A('lomnice', 'v1.7.0', 'lomnice-3d-1.7.0-setup.exe', 320716782, 2),
+      A('lomnice', 'v1.7.0', 'lomnice-3d-1.7.0-x86_64.rpm', 294900789, 2),
+      A('lomnice', 'v1.7.0', 'lomnice-3d-1.7.0.apk', 259545527, 6),
+      A('lomnice', 'v1.7.0', 'SHA256SUMS.txt', 367, 1)] },
     'tiskanek': { tag: 'v4.0.1', name: 'Android 4.0.1', date: '2026-12-28T12:22:47Z', url: U + 'tiskanek/releases/tag/v4.0.1', assets: [
       A('tiskanek', 'v4.0.1', 'Tiskanek-4.0.1.apk', 66397115, 3),
       A('tiskanek', 'v4.0.1', 'SHA256SUMS.txt', 85, 1)] },
@@ -26,11 +26,12 @@
       A('newsforge', 'v1.4.0', 'NewsForge-1.4.0-setup.exe', 21976039, 1),
       A('newsforge', 'v1.4.0', 'newsforge-1.4.0.tar.gz', 269986, 1),
       A('newsforge', 'v1.4.0', 'newsforge_1.4.0_all.deb', 189576, 1)] },
-    'mloci': { tag: 'v1.1.0', name: 'Mloci 1.1.0', date: '2026-12-29T13:56:50Z', url: U + 'mloci/releases/tag/v1.1.0', assets: [
-      A('mloci', 'v1.1.0', 'mloci-1.1.0-amd64.deb', 192933528, 1),
-      A('mloci', 'v1.1.0', 'mloci-1.1.0-portable.exe', 195300461, 1),
-      A('mloci', 'v1.1.0', 'mloci-1.1.0-setup.exe', 205505276, 1),
-      A('mloci', 'v1.1.0', 'mloci-1.1.0-x86_64.rpm', 181178852, 1)] },
+    'mloci': { tag: 'v1.3.0', name: "Mloci 1.3.0", date: '2026-12-30T09:06:56Z', url: U + 'mloci/releases/tag/v1.3.0', assets: [
+      A('mloci', 'v1.3.0', 'mloci-1.3.0-amd64.deb', 198613584, 0),
+      A('mloci', 'v1.3.0', 'mloci-1.3.0-portable.exe', 200970889, 0),
+      A('mloci', 'v1.3.0', 'mloci-1.3.0-setup.exe', 211180715, 0),
+      A('mloci', 'v1.3.0', 'mloci-1.3.0-x86_64.rpm', 186849468, 0),
+      A('mloci', 'v1.3.0', 'Mloci-1.3.0.apk', 101746762, 0)] },
     'mujdoom': { tag: 'android-v3.1.1', name: 'Android 3.1.1', date: '2026-12-28T12:30:59Z', url: U + 'mujdoom/releases/tag/android-v3.1.1', assets: [
       A('mujdoom', 'v3.1.0', 'mujdoom-3.1.0-amd64.deb', 80588196, 1),
       A('mujdoom', 'android-v3.1.1', 'mujdoom-3.1.1-android.apk', 10996569, 3),

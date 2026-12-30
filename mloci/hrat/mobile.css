@@ -1,0 +1,16 @@
+#platno {touch-action:none}
+#menu {overflow:auto}
+html:not(.desktopInput) #tip, #touch {display:none!important}
+.hlavni h1 {font-size:64px}
+.hlavni .podt {margin:4px 0 10px}
+.hlavni nav button {padding:8px 18px;font-size:21px}
+.hlavni footer {margin-top:8px}
+#pult {zoom:.82}
+html:not(.desktopInput) body:has(#hud:not([hidden])):has(#menu:empty):not(:has(#film)) #touch {
+  display:flex!important;position:fixed;right:10px;top:56px;gap:6px
+}
+#touch button {background:#13262dee;border:1px solid #76929a;color:#ffdc94;border-radius:8px;font:bold 18px As;padding:10px 15px}
+#touch button:active {background:#48605e}
+#touch button[aria-pressed=true]{background:#eeb05c;color:#142630;border-color:#ffe2ab}
+.desktopInput #platno {cursor:crosshair}
+.desktopInput #tip {max-height:42vh;bottom:176px;overflow:hidden}

@@ -1,0 +1,15 @@
+@media(min-height:660px){.hlavni h1{font-size:clamp(72px,9vw,132px)}.hlavni nav button{padding:10px 0;font-size:24px}.hlavni .podt{margin:10px 0 24px}#pult{zoom:1}}
+#tools{position:fixed;left:2vw;top:14px;display:flex;gap:12px;z-index:7}
+#tools a,#tools button{background:#0b141bd9;border:1px solid #ffffff3b;padding:7px 14px;border-radius:7px;text-decoration:none;color:#f8eaca;font:700 17px As}
+body:not(:has(.hlavni)) #tools{display:none}
+@media(max-height:540px){#tools{top:8px;left:auto;right:170px}.hlavni nav button{padding:7px 0}}
+.lanbox {max-width:860px;max-height:92dvh;overflow:auto;color:#f7ecd9;background:#112128;border:1px solid #50616a;border-radius:15px;margin:auto;padding:22px 28px;font:19px/1.35 As}
+.lanbox::backdrop{background:#02090dd9}
+.lanbox h2{font:700 34px Al;color:#ffd392}.lanbox h3{margin:16px 0 6px}
+.lanbox textarea,.lanbox input{user-select:text;display:block;width:100%;margin:7px 0 12px;padding:9px 12px;border:1px solid #52646b;background:#08151c;border-radius:6px;color:white;font:18px As}
+.lanbox textarea{height:64px;resize:vertical;word-break:break-all;font:14px monospace}
+.lanbox p,.lanbox summary{margin:10px 0}.lanbox summary{cursor:pointer;color:#addddd}
+.lanbox .tl{margin:5px 8px 4px 0}.lanbox output{display:block;color:#ffca79}
+.lanbox .exit{float:right}.lanbox label{display:block;margin-top:12px}
+#rotate{display:none}
+@media(orientation:portrait) and (pointer:coarse){#rotate{display:block;position:fixed;bottom:2vh;left:5vw;right:5vw;z-index:10;background:#091921ed;color:#ffd998;text-align:center;padding:16px;font:700 29px As;border-radius:12px;pointer-events:none}}

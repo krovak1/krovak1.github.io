@@ -186,6 +186,7 @@
         var r=a.repos.find(function(r){return r.updated===a.updated;}) || a.repos[0];
         return '<a href="#/app/'+a.id+'" style="--c:'+a.color+'">'+iconHTML(a)+'<span><b>'+esc(a.name)+'</b><small>'+esc(r.tag)+' · '+esc(fmtDate(r.updated))+'</small></span></a>';
       }).join('')+'</div></section>' +
+      '<section class="mloci-premiere"><div><small>Mloci &nbsp; / &nbsp; 1.3.0</small><h2>Válka po sto letech</h2><p>Hlídka na Tana Mase se už tři dny neozvala. Vydej se po jejích stopách v nové úvodní scéně nebo vyzvi přátele na stejné Wi-Fi.</p><a href="/mloci/hrat/">Hrát online</a><a href="/mloci/">Web hry →</a></div></section>' +
       '<div class="toolbar" id="aplikace">' +
       '<label class="search">' + ICONS.search + '<input id="q" type="search" placeholder="Hledat aplikaci, funkci, technologii…" value="' + esc(state.q) + '" autocomplete="off"><kbd>/</kbd></label>' +
       '<div class="chips"><button class="chip" data-cat="all">Vše</button>' + cats.map(function (c) { return '<button class="chip" data-cat="' + c + '">' + esc(SITE.categories[c]) + '</button>'; }).join('') +
@@ -220,7 +221,7 @@
       '<div class="row"><a class="btn primary" href="#stahnout" id="go-dl">' + ICONS.down + 'Stáhnout' + (MY_OS && a.platforms.indexOf(MY_OS) >= 0 ? ' pro ' + PLAT_NAME[MY_OS] : '') + '</a>' +
       (a.play ? '<a class="btn" href="' + esc(a.play) + '">Hrát online</a>' : '') +
       (a.website ? '<a class="btn" href="' + esc(a.website) + '">Web hry</a>' : '') +
-      (a.news ? '<a class="btn" href="' + esc(a.news) + '">Lomnická lucerna</a>' : '') +
+      (a.news ? '<a class="btn" href="' + esc(a.news) + '">'+(a.id === 'lomnice' ? 'Lomnická lucerna' : 'Novinky')+'</a>' : '') +
       (a.manual ? '<a class="btn" href="' + a.manual + '">' + ICONS.book + 'Návod</a>' : '') + (a.pdfPath ? '<a class="btn" href="' + a.pdfPath + '" target="_blank" rel="noopener">' + ICONS.book + 'Příručka PDF</a>' : '') + platsHTML(a) + '</div></div></section>' +
       '<div class="layout"><div>' +
       '<section class="panel fade-in" style="--c:' + a.color + '"><h2>Co umí</h2><ul class="feat">' + a.features.map(function (f) { return '<li>' + esc(f) + '</li>'; }).join('') + '</ul></section>' +

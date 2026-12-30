@@ -1,4 +1,4 @@
-window.SITE = {"owner": "krovak1", "author": "Marek Chromý", "site_title": "Marek Chromý – aplikace", "contact_email": "marekchromy@seznam.cz", "categories": {"media": "Multimédia", "cloud": "Cloud a synchronizace", "system": "Linux a systém", "work": "Práce a firma", "games": "Hry"}, "donate": {"account": "1945649073/0800", "bank": "Česká spořitelna", "iban": "CZ2408000000001945649073", "bic": "GIBACZPX", "message": "Podpora aplikací", "qr": "assets/qr-platba.svg"}, "generated": "2026-12-29T04:23"};
+window.SITE = {"owner": "krovak1", "author": "Marek Chromý", "site_title": "Marek Chromý – aplikace", "contact_email": "marekchromy@seznam.cz", "categories": {"media": "Multimédia", "cloud": "Cloud a synchronizace", "system": "Linux a systém", "work": "Práce a firma", "games": "Hry"}, "donate": {"account": "1945649073/0800", "bank": "Česká spořitelna", "iban": "CZ2408000000001945649073", "bic": "GIBACZPX", "message": "Podpora aplikací", "qr": "assets/qr-platba.svg"}, "generated": "2026-12-30T10:03"};
 window.APPS = [
  {
   "id": "audioforge",
@@ -259,8 +259,8 @@ window.APPS = [
    {
     "repo": "tvwatch-desktop",
     "label": "Desktop (Linux, Windows)",
-    "tag": "v4.0",
-    "updated": "2026-12-21T07:21:24+01:00"
+    "tag": "v6.1",
+    "updated": "2026-12-27T22:10:26Z"
    },
    {
     "repo": "tvwatch-android",
@@ -1103,8 +1103,8 @@ window.APPS = [
    {
     "repo": "pruvodka-android",
     "label": "Android",
-    "tag": "1.2.2",
-    "updated": "2026-12-27T08:00:15+01:00"
+    "tag": "v1.2.3",
+    "updated": "2026-12-28T12:42:36Z"
    }
   ],
   "features": [
@@ -1189,8 +1189,8 @@ window.APPS = [
    {
     "repo": "alchymie",
     "label": "Android",
-    "tag": "v1.0.3",
-    "updated": "2026-12-04T17:30:59+01:00"
+    "tag": "v1.1.6",
+    "updated": "2026-12-28T12:23:43Z"
    }
   ],
   "features": [
@@ -1356,8 +1356,8 @@ window.APPS = [
    {
     "repo": "mazlicek",
     "label": "Android",
-    "tag": "v2.0.1",
-    "updated": "2026-12-20T06:26:29+01:00"
+    "tag": "v2.0.2",
+    "updated": "2026-12-28T12:22:58Z"
    }
   ],
   "features": [
@@ -1538,8 +1538,8 @@ window.APPS = [
    {
     "repo": "lomnice",
     "label": "Windows, Linux a Android",
-    "tag": "v1.5.1",
-    "updated": "2026-12-29T04:23:32+01:00"
+    "tag": "v1.7.0",
+    "updated": "2026-12-29T19:07:36Z"
    }
   ],
   "features": [
@@ -1584,34 +1584,42 @@ window.APPS = [
   "category": "games",
   "platforms": [
    "linux",
-   "windows"
+   "windows",
+   "android"
   ],
   "color": "#0891b2",
   "repos": [
    {
     "repo": "mloci",
-    "label": "Linux a Windows",
-    "tag": "",
-    "updated": "2026-12-28T13:44:00+01:00"
+    "label": "Linux, Windows a Android",
+    "tag": "v1.3.0",
+    "updated": "2026-12-30T09:06:56Z"
    }
   ],
   "features": [
-   "Příběhová kampaň: 18 misí ve třech dějstvích a tři obtížnosti",
+   "Nový prolog a epilog v enginu hry, 18 misí ve třech dějstvích a tři obtížnosti",
    "Aliance, Mloci a Zahradníci: 36 jednotek, 30 budov a speciální zbraně",
    "Bitvy proti počítači na 21 místech skutečného světa s generovanými mapami",
    "Čtyři velikosti map a čtyři obtížnosti volných bitev",
-   "Síťový multiplayer s možností připojení přes prohlížeč",
-   "Český dabing a titulky, rychlé ukládání a nastavení kvality obrazu"
+   "LAN v prohlížeči i na počítači, dotykové ovládání a 3D galerie",
+   "Český a anglický dabing a titulky, rychlé ukládání a nastavení kvality obrazu"
   ],
   "tech": [
    "JavaScript",
    "Node.js",
    "Electron"
   ],
-  "iconPath": "",
+  "iconPath": "mloci/hrat/assets/ikona.png",
   "icon2Path": "",
-  "shots": [],
-  "updated": "2026-12-28T13:44:00+01:00",
+  "shots": [
+   {"src": "mloci/foto/praha.jpg", "caption": "Aliance v Praze"},
+   {"src": "mloci/foto/sumatra.jpg", "caption": "Mloci na Sumatře"},
+   {"src": "mloci/foto/giza.jpg", "caption": "Zahradníci u Gízy"}
+  ],
+  "play": "/mloci/hrat/",
+  "website": "/mloci/",
+  "news": "/mloci/#novinky",
+  "updated": "2026-12-30T03:56:25Z",
   "manual": "manual/mloci.html"
  }
 ];

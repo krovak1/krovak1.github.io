@@ -1,0 +1,7 @@
+// Nastavení a postup v localStorage, uložené hry v IndexedDB.
+export const cti = (k, v) => { try { return { ...v, ...JSON.parse(localStorage.getItem('mloci-' + k) || '{}') }; } catch { return v; } }, pis = (k, v) => { try { localStorage.setItem('mloci-' + k, JSON.stringify(v)); } catch { } };
+const db = () => new Promise((ok, zle) => { const r = indexedDB.open('mloci', 1); r.onupgradeneeded = () => r.result.createObjectStore('hry'); r.onsuccess = () => ok(r.result); r.onerror = () => zle(r.error); }), op = async (m, f) => { const d = await db(); try { return await new Promise((ok, zle) => { const t = d.transaction('hry', m), r = f(t.objectStore('hry')); t.oncomplete = () => ok(r.result); t.onerror = t.onabort = () => zle(t.error || new Error('úložiště')); }); } finally { d.close(); } };
+export const uloz = (k, v) => op('readwrite', s => s.put(v, k)), nacti = k => op('readonly', s => s.get(k)), smaz = k => op('readwrite', s => s.delete(k));
+const KLICE = ['auto', 'rychle', '1', '2', '3', '4', '5'];
+// celý seznam jedním čtením, ať nabídka nečeká na snímky hry
+export const seznam = async () => { const V = {}; try { await op('readonly', s => { let r; for (const k of KLICE) { r = s.get(k); const q = r; q.onsuccess = () => { V[k] = q.result; }; } return r; }); } catch { } return KLICE.map(k => { const u = V[k]; return { k, u: u && { n: u.n, kdy: u.kdy, cas: u.cas, rasa: u.stav.hr[u.ja].rasa } }; }); };
