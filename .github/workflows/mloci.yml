@@ -1,0 +1,30 @@
+name: Připravit webovou hru Mloci
+on:
+  push:
+    branches: [mloci-web-1.2.1]
+    paths: ['.github/workflows/mloci.yml']
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  pripravit:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/checkout@v4
+        with:
+          repository: krovak1/mloci
+          ref: bb4668e0a96683370306663d03e71ca2b0103cc7
+          path: zdroj
+          persist-credentials: false
+      - name: Zkopírovat pouze veřejné herní soubory do pracovní větve
+        run: |
+          set -eu
+          mkdir -p mloci/hrat
+          cp -R zdroj/{assets,js,vendor,styl.css,ZDROJE.md} zdroj/android/mobile.{css,js} mloci/hrat/
+          git add -f mloci/hrat
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git diff --cached --quiet && exit 0
+          git commit -m "Podklady webové verze Mloci 1.2.1"
+          git push origin HEAD:refs/heads/mloci-web-1.2.1
