@@ -71,4 +71,8 @@ Povrchy pro 36 jednotek a 30 budov využívají mapy Diffuse, Normal GL a Rough 
 Prolog a epilog obsahují syntetické vyprávění vytvořené lokálně přes Piper, česky [Jiří / Jirka](https://huggingface.co/rhasspy/piper-voices/tree/main/cs/cs_CZ/jirka/medium) a anglicky [Alan](https://huggingface.co/rhasspy/piper-voices/tree/main/en/en_GB/alan/medium). Hra distribuuje pouze výsledné zvukové soubory.
 QR kódy vytváří [qrcode-generator 2.0.4](https://github.com/kazuhikoarase/qrcode-generator), Copyright (c) 2009 Kazuhiko Arase, MIT.
 
-Webová verze načítá QR z obrázků lokálně pomocí [jsQR 1.4.0](https://github.com/cozmo/jsQR) od Cosmo Wolfe. Zmenšená distribuce, Apache 2.0, viz vendor/jsQR-LICENSE.txt.
+## Zkušební mix hlasů
+V českých replikách Sadaře, krále Atlantidy a části jednotek je nově použit Piper Jiří (stejný model jako v prologu). Jména v texty.json jsou původní klíče pro vyhledání zvuku. České i anglické hlasy jsou zpracované offline pomocí FFmpeg s filtrem Rubber Band. Zvuk už je v balíčku připravený.
+
+Pro zopakování mixu začni s čistými assets verze 1.4.0. Z kořene balíčku s modelem cs_CZ-jirka-medium.onnx a jeho JSON v adresáři voices a s nainstalovaným piper_tts vytvoř adresář nove a spusť python nastroje/jiri.py. Potom spusť python nastroje/studio.py CESTA_K_PUVODNIM_ASSETS assets nove. Nakonec spusť python nastroje/general.py CESTA_K_PUVODNIM_ASSETS pro 16 replik generála Rybáře (Antonín). Výstupní adresář musí obsahovat kopii původních assets.
+Po místním zpracování českých MP3 spusť python nastroje/banka.py pack. Pro rozbalení použij python nastroje/banka.py unpack.
