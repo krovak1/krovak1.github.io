@@ -1,4 +1,4 @@
-window.SITE = {"owner": "krovak1", "author": "Marek Chromý", "site_title": "Marek Chromý – aplikace", "contact_email": "marekchromy@seznam.cz", "categories": {"media": "Multimédia", "cloud": "Cloud a synchronizace", "system": "Linux a systém", "work": "Práce a firma", "games": "Hry"}, "donate": {"account": "1945649073/0800", "bank": "Česká spořitelna", "iban": "CZ2408000000001945649073", "bic": "GIBACZPX", "message": "Podpora aplikací", "qr": "assets/qr-platba.svg"}, "generated": "2026-12-31T00:28:21Z"};
+window.SITE = {"owner": "krovak1", "author": "Marek Chromý", "site_title": "Marek Chromý – aplikace", "contact_email": "marekchromy@seznam.cz", "categories": {"media": "Multimédia", "cloud": "Cloud a synchronizace", "system": "Linux a systém", "work": "Práce a firma", "games": "Hry"}, "donate": {"account": "1945649073/0800", "bank": "Česká spořitelna", "iban": "CZ2408000000001945649073", "bic": "GIBACZPX", "message": "Podpora aplikací", "qr": "assets/qr-platba.svg"}, "generated": "2026-12-31T00:37:48Z"};
 window.APPS = [
  {
   "id": "audioforge",
@@ -1592,8 +1592,8 @@ window.APPS = [
    {
     "repo": "mloci",
     "label": "Linux, Windows a Android",
-    "tag": "v1.5.0",
-    "updated": "2026-12-31T00:28:21Z"
+    "tag": "v1.5.1",
+    "updated": "2026-12-31T00:37:48Z"
    }
   ],
   "features": [
@@ -1619,7 +1619,7 @@ window.APPS = [
   "play": "/mloci/hrat/",
   "website": "/mloci/",
   "news": "/mloci/#novinky",
-  "updated": "2026-12-31T00:28:21Z",
+  "updated": "2026-12-31T00:37:48Z",
   "manual": "manual/mloci.html"
  }
 ];

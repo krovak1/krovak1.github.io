@@ -1,1 +1,1 @@
-export const VERZE = '1.5.0';
+export const VERZE = '1.5.1';

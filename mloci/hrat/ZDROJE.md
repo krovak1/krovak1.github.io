@@ -77,5 +77,5 @@ V českých replikách Sadaře, krále Atlantidy a části jednotek je nově pou
 Pro zopakování mixu začni s čistými assets verze 1.4.0. Z kořene balíčku s modelem cs_CZ-jirka-medium.onnx a jeho JSON v adresáři voices a s nainstalovaným piper_tts vytvoř adresář nove a spusť python nastroje/jiri.py. Potom spusť python nastroje/studio.py CESTA_K_PUVODNIM_ASSETS assets nove. Nakonec spusť python nastroje/general.py CESTA_K_PUVODNIM_ASSETS pro 16 replik generála Rybáře (Antonín). Výstupní adresář musí obsahovat kopii původních assets.
 Po místním zpracování českých MP3 spusť python nastroje/banka.py pack. Pro rozbalení použij python nastroje/banka.py unpack.
 
-## České hlasy 1.5.0
-Všech 16 českých vypravěčských nahrávek prologu a epilogu a dvě ukázkové repliky (generál Rybář a Hana Povondrová) pocházejí z HeyGen Voice (Václav a Judita). Tempo 95 % bez změny výšky. Zbytek českých a anglických replik je převzat z předchozí verze.
+## České hlasy 1.5.1
+Nový hlas z HeyGen Voice (Václav) zní pouze v 16 českých nahrávkách prologu a epilogu. Tempo je 95 % se zachovanou výškou hlasu. Veškeré herní repliky včetně generála Rybáře a kapitánky Hany Povondrové jsou původní nahrávky z verze 1.4.2.

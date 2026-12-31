@@ -505,39 +505,39 @@ window.RELEASES = {
   ]
  },
  "mloci": {
-  "tag": "v1.5.0",
-  "name": "Mloci 1.5.0",
-  "date": "2026-12-31T00:28:21Z",
-  "url": "https://github.com/krovak1/mloci/releases/tag/v1.5.0",
+  "tag": "v1.5.1",
+  "name": "Mloci 1.5.1",
+  "date": "2026-12-31T00:37:48Z",
+  "url": "https://github.com/krovak1/mloci/releases/tag/v1.5.1",
   "assets": [
    {
-    "name": "mloci-1.5.0-amd64.deb",
-    "url": "https://github.com/krovak1/mloci/releases/download/v1.5.0/mloci-1.5.0-amd64.deb",
-    "size": 206075792,
+    "name": "mloci-1.5.1-amd64.deb",
+    "url": "https://github.com/krovak1/mloci/releases/download/v1.5.1/mloci-1.5.1-amd64.deb",
+    "size": 206077836,
     "n": 0
    },
    {
-    "name": "mloci-1.5.0-portable.exe",
-    "url": "https://github.com/krovak1/mloci/releases/download/v1.5.0/mloci-1.5.0-portable.exe",
-    "size": 208437448,
+    "name": "mloci-1.5.1-portable.exe",
+    "url": "https://github.com/krovak1/mloci/releases/download/v1.5.1/mloci-1.5.1-portable.exe",
+    "size": 208440200,
     "n": 0
    },
    {
-    "name": "mloci-1.5.0-setup.exe",
-    "url": "https://github.com/krovak1/mloci/releases/download/v1.5.0/mloci-1.5.0-setup.exe",
-    "size": 218615577,
+    "name": "mloci-1.5.1-setup.exe",
+    "url": "https://github.com/krovak1/mloci/releases/download/v1.5.1/mloci-1.5.1-setup.exe",
+    "size": 218620810,
     "n": 0
    },
    {
-    "name": "mloci-1.5.0-x86_64.rpm",
-    "url": "https://github.com/krovak1/mloci/releases/download/v1.5.0/mloci-1.5.0-x86_64.rpm",
-    "size": 194307064,
+    "name": "mloci-1.5.1-x86_64.rpm",
+    "url": "https://github.com/krovak1/mloci/releases/download/v1.5.1/mloci-1.5.1-x86_64.rpm",
+    "size": 194309776,
     "n": 0
    },
    {
-    "name": "Mloci-1.5.0.apk",
-    "url": "https://github.com/krovak1/mloci/releases/download/v1.5.0/Mloci-1.5.0.apk",
-    "size": 107388882,
+    "name": "Mloci-1.5.1.apk",
+    "url": "https://github.com/krovak1/mloci/releases/download/v1.5.1/Mloci-1.5.1.apk",
+    "size": 110002130,
     "n": 0
    }
   ]
