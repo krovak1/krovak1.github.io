@@ -1,4 +1,4 @@
-window.SITE = {"owner": "krovak1", "author": "Marek Chromý", "site_title": "Marek Chromý – aplikace", "contact_email": "marekchromy@seznam.cz", "categories": {"media": "Multimédia", "cloud": "Cloud a synchronizace", "system": "Linux a systém", "work": "Práce a firma", "games": "Hry"}, "donate": {"account": "1945649073/0800", "bank": "Česká spořitelna", "iban": "CZ2408000000001945649073", "bic": "GIBACZPX", "message": "Podpora aplikací", "qr": "assets/qr-platba.svg"}, "generated": "2026-12-30T14:05:50Z"};
+window.SITE = {"owner": "krovak1", "author": "Marek Chromý", "site_title": "Marek Chromý – aplikace", "contact_email": "marekchromy@seznam.cz", "categories": {"media": "Multimédia", "cloud": "Cloud a synchronizace", "system": "Linux a systém", "work": "Práce a firma", "games": "Hry"}, "donate": {"account": "1945649073/0800", "bank": "Česká spořitelna", "iban": "CZ2408000000001945649073", "bic": "GIBACZPX", "message": "Podpora aplikací", "qr": "assets/qr-platba.svg"}, "generated": "2026-12-31T00:28:21Z"};
 window.APPS = [
  {
   "id": "audioforge",
@@ -1592,8 +1592,8 @@ window.APPS = [
    {
     "repo": "mloci",
     "label": "Linux, Windows a Android",
-    "tag": "v1.4.0",
-    "updated": "2026-12-30T14:05:50Z"
+    "tag": "v1.5.0",
+    "updated": "2026-12-31T00:28:21Z"
    }
   ],
   "features": [
@@ -1602,7 +1602,7 @@ window.APPS = [
    "Bitvy proti počítači na 21 místech skutečného světa s generovanými mapami",
    "Čtyři velikosti map a čtyři obtížnosti volných bitev",
    "LAN s QR pozvánkami v prohlížeči i na počítači, dotykové ovládání a 3D galerie",
-   "Český a anglický dabing a titulky, rychlé ukládání a nastavení kvality obrazu"
+   "Animované portréty všech jednotek, nové modely pěchoty a Hana Povondrová v exoskeletu"
   ],
   "tech": [
    "JavaScript",
@@ -1619,7 +1619,7 @@ window.APPS = [
   "play": "/mloci/hrat/",
   "website": "/mloci/",
   "news": "/mloci/#novinky",
-  "updated": "2026-12-30T14:05:50Z",
+  "updated": "2026-12-31T00:28:21Z",
   "manual": "manual/mloci.html"
  }
 ];

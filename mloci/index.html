@@ -8,7 +8,7 @@
 <meta property="og:title" content="Mloci – Válka po sto letech">
 <meta property="og:description" content="Tři národy, osmnáct misí a jedno klepání pod podlahou. Hraj zdarma v prohlížeči.">
 <meta property="og:image" content="https://krovak1.github.io/mloci/foto/priliv.webp">
-<link rel="icon" href="hrat/assets/ikona.png"><link rel="stylesheet" href="pobrezi.css"><script defer src="pobrezi.js"></script>
+<link rel="icon" href="hrat/assets/ikona.png"><link rel="stylesheet" href="pobrezi.css"><script defer src="pobrezi.js?v=150"></script>
 </head><body>
 <a class="skip" href="#pribeh">Přeskočit na obsah</a>
 <header id="nahoru">
@@ -23,7 +23,7 @@
   <p class="intro">Rok 2036. Z ostrova Tana Masa už tři dny nepřišlo hlášení. Na břeh právě vystupuje tvoje jednotka.</p>
   <div class="actions"><a class="btn" href="hrat/"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 2v16l13-8Z" fill="currentColor"/></svg>Hrát v prohlížeči</a>
   <a class="btn line" href="#stahnout"><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M10 1v12m-5-5 5 5 5-5M2 13v5h16v-5"/></svg>Stáhnout zdarma</a></div>
-  <p class="meta">Online 1.4.2 &nbsp; · &nbsp; Český a anglický dabing</p>
+  <p class="meta">Online 1.5.0 &nbsp; · &nbsp; Český a anglický dabing</p>
  </div>
  <div class="wrap strip" role="group" aria-label="Změnit úvodní scénu">
   <button aria-pressed="true"><img src="foto/priliv.webp" alt=""><span>Pobřeží</span></button>
@@ -65,17 +65,18 @@
 </section>
 <section class="wrap split" id="lan"><div><p class="eyebrow">LAN &nbsp; / &nbsp; místní síť</p><h2>Na jedné Wi-Fi</h2><p>Otevřete hru každý na svém zařízení. Začít můžete rovnou v prohlížeči. Když někdo odejde z rozehrané bitvy, jeho armádu převezme počítač.</p><a class="btn" href="hrat/#lan">Otevřít síťovou hru</a><p><a class="arrow" href="pruvodce.html#lan">Připojení přes IP a řešení potíží →</a></p></div>
  <ol><li>Hostitel zvolí <b>Založit hru</b> a v předsálí <b>Pozvat hráče</b>. Rozbalí <b>Zobrazit QR kód</b>.</li><li>Spoluhráč vybere <b>Přijmout pozvánku</b>, načte fotku QR nebo vloží kód a zvolí <b>Vytvořit odpověď</b>.</li><li>Hostitel načte QR odpovědi nebo vloží její text a stiskne <b>Spojit</b>. Jakmile jsou všichni připravení, spustí bitvu.</li></ol></section>
-<section class="wrap" id="stahnout"><p class="eyebrow">Ke stažení · 1.4.0</p><h2>Hraj, kde chceš</h2>
+<section class="wrap" id="stahnout"><p class="eyebrow">Ke stažení · 1.5.0</p><h2>Hraj, kde chceš</h2>
  <div class="downloads">
  <a href="hrat/"><small>Bez instalace</small>Hrát online ↗</a>
- <a href="https://github.com/krovak1/mloci/releases/download/v1.4.0/Mloci-1.4.0.apk"><small>Android · APK</small>Telefon a tablet ↓</a>
- <a href="https://github.com/krovak1/mloci/releases/download/v1.4.0/mloci-1.4.0-setup.exe"><small>Windows · EXE</small>Instalátor ↓</a>
- <a href="https://github.com/krovak1/mloci/releases/download/v1.4.0/mloci-1.4.0-portable.exe"><small>Windows · EXE</small>Přenosná verze ↓</a>
- <a href="https://github.com/krovak1/mloci/releases/download/v1.4.0/mloci-1.4.0-x86_64.rpm"><small>Linux · RPM</small>Fedora ↓</a>
- <a href="https://github.com/krovak1/mloci/releases/download/v1.4.0/mloci-1.4.0-amd64.deb"><small>Linux · DEB</small>Debian a Ubuntu ↓</a>
+ <a href="https://github.com/krovak1/mloci/releases/download/v1.5.0/Mloci-1.5.0.apk"><small>Android · APK</small>Telefon a tablet ↓</a>
+ <a href="https://github.com/krovak1/mloci/releases/download/v1.5.0/mloci-1.5.0-setup.exe"><small>Windows · EXE</small>Instalátor ↓</a>
+ <a href="https://github.com/krovak1/mloci/releases/download/v1.5.0/mloci-1.5.0-portable.exe"><small>Windows · EXE</small>Přenosná verze ↓</a>
+ <a href="https://github.com/krovak1/mloci/releases/download/v1.5.0/mloci-1.5.0-x86_64.rpm"><small>Linux · RPM</small>Fedora ↓</a>
+ <a href="https://github.com/krovak1/mloci/releases/download/v1.5.0/mloci-1.5.0-amd64.deb"><small>Linux · DEB</small>Debian a Ubuntu ↓</a>
  </div><p>Pro hraní v prohlížeči potřebuješ WebGL 2. Pozice se ukládají do tohoto prohlížeče. Android APK je určené pro hraní jednoho hráče. Pro LAN na telefonu otevři webovou verzi.</p>
 </section>
 <section class="wrap" id="novinky"><p class="eyebrow">Vývoj hry</p><h2>Novinky</h2>
+ <article class="news"><small>1.5.0</small><div><h3>Tváře Aliance</h3><p>Hana Povondrová vyráží do boje v novém exoskeletu. Pěšáci drží zbraně přirozeněji a u všech 36 typů jednotek uvidíš po výběru pohyblivý portrét. Českým úvodem a závěrem tě provede nový vypravěč. Hlášení o chybějících skladech zazní nejvýš jednou za minutu.</p><img loading="lazy" src="postavy-150.png" alt="Nové modely pěchoty Aliance a Hany Povondrové" style="width:100%;height:auto;margin-top:1rem"></div></article>
  <article class="news"><small>1.4.2</small><div><h3>Hlasy tří národů</h3><p>Aliance hlásí rozkazy přes vysílačku, Mloci odpovídají hrdelním chrapotem a Zahradníci kovovým dvojhlasem. Poslechni si generála Rybáře a další postavy z kampaně.</p>
  <audio controls preload="none" style="width:100%;max-width:28rem;margin-top:12px" aria-label="Český dabing všech tří národů" src="hlasy-1.4.2.mp3"></audio></div></article>
  <article class="news"><small>1.4.0</small><div><h3>Hlas z hlubiny</h3><p>Prolog i epilog má teď českého a anglického vypravěče. Na pobřeží se láme příboj, letouny se naklánějí do zatáček a z trosek stoupá kouř. Na telefonu jsme snížili nároky středního nastavení. Do síťové bitvy se můžeš připojit přes QR kód.</p><a class="arrow" href="#pribeh">Poslechnout ukázku →</a></div></article>

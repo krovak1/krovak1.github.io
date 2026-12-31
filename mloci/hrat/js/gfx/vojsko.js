@@ -89,7 +89,7 @@ export class Vojsko {
       s.lastH = o.h;
       s.bank = (s.bank || 0) + (Math.max(-.32,Math.min(.32,turn/Math.max(.016,dt)*.07))-(s.bank || 0))*Math.min(1,dt*6);
       const air = druh.kl === 'vzduch' || druh.kl === 'hover';
-      const walk = !air && (druh.r0 < 1 || m.nohy);
+      const walk = !air && (o.typ==='hana' || druh.r0 < 1 || m.nohy);
       const phase = s.f*2.1;
       const breath = Math.sin(T*2.45+o.id);
       krok = air ? .105*breath : walk ? (.07*Math.abs(Math.sin(phase))*rychlost+.017*breath*(1-rychlost)) : 0;
@@ -99,7 +99,7 @@ export class Vojsko {
     }
     let by = o.y + krok + m.vzn + Math.sin(T * 1.9 + o.id) * m.zvih * (m.nohy ? .5 + Math.min(1, s.ry * .3) : 1); if (m.nohy && !(o.rez < 900)) by += this.nohy(m, s, o, ux, uz, dt); const Bm = this._B ||= new M4(); Bm.compose(A.set(o.x, by, o.z), Q, B.setScalar(m.k)); const pohyb = Math.min(1, s.ry * .45);
     for (const d of m.dily) { if (d.an == 'kost') continue; const M = d.M ||= new M4(), R = d.rod ? d.rod.M : Bm, st = d.stred || [0, 0, 0]; let ox = 0, oy = 0, oz = 0; e1.set(0, 0, 0); switch (d.an) {
-      case 'vez': case 'trup': e1.y = s.vv; break; case 'noha': e1.x = -Math.sin(s.f * 2.1 + d.f) * d.a * pohyb; oy = Math.max(0, Math.cos(s.f * 2.1 + d.f)) * .1 * pohyb; break; case 'kolo': e1.x = s.f * m.k / d.r; break;
+      case 'vez': case 'trup': e1.y = s.vv; break; case 'koleno': e1.x = Math.max(0,Math.cos(s.f*2.1+d.f))*.68*pohyb; break; case 'noha': e1.x = -Math.sin(s.f * 2.1 + d.f) * d.a * pohyb; oy = Math.max(0, Math.cos(s.f * 2.1 + d.f)) * .1 * pohyb; break; case 'kolo': e1.x = s.f * m.k / d.r; break;
       case 'zpet': case 'hlava': { const t = T - s.str[d.i || 0], k = t < 2 ? Math.exp(-t * 6) * Math.min(1, t * 30) : 0; oz = -(d.sila || 0) * k * (d.an == 'hlava' ? -2 : 1); if (d.an == 'hlava') e1.y = s.vv * .5; else if (!d.rod && d.sila < 0) e1.y = Math.sin(t * 9) * k * .8; break; } case 'klepeto': { const t = T - s.str[0], k = t < .6 ? Math.sin(Math.min(1, t / .5) * Math.PI) : 0; e1.y = d.s * (.15 * Math.sin(T * 1.4 + o.id + d.s) - k * .6); oz = k * .4; break; }
       case 'rotor': { const r = T * d.v * (d.strelba ? (T - s.str[1] < .6 ? 1 : 0) : 1) * (o.duch || o.rez < 900 ? 0 : 1) + o.id; if (d.os == 'x') e1.x = r; else if (d.os == 'z') e1.z = r; else e1.y = r; break; } case 'kyv': { const k = Math.sin(T * d.v + (d.f || 0) + o.id) * d.a; if (d.os == 'y') e1.y = k; else if (d.os == 'posun') oy = k; else { e1.x = k; e1.z = k * .6; } break; }
       case 'ocas': e1.y = Math.sin(T*d.v*.48+s.f*.85+o.id)*d.a*(.46+.76*pohyb) - (s.bank||0)*.62; break; case 'kridlo': e1.z = Math.sin(T * d.v + (d.f || 0) + o.id) * d.a * d.s; break; }

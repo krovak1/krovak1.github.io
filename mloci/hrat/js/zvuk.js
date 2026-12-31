@@ -112,6 +112,6 @@ export const Zvuk = {
   },
   ztlum(on) { if (!this.c) return; const t = this.c.currentTime; this.gH.gain.setTargetAtTime(this.hl.hudba * .75 * (on ? .42 : 1), t, .15); this.gZ.gain.setTargetAtTime(this.hl.zvuky * (on ? .6 : 1), t, .15); },
   ticho() { const r = this.rec; this.rec = null; if (r) { clearTimeout(r.timer); r.a?.pause(); if (r.u) speechSynthesis.cancel(); this.ztlum(0); r.ok(); } },
-  hlaska(r, ro, text) { if (this.rec || !this.c || !this.sez?.size) return; const h = hlasJ(r, ro), id = klic(h, text); if (!this.sez.has(id)) return; if (this.hla && !this.hla.ended && !this.hla.paused) return; const a = this.hla = new Audio(nahravka(id)); this.retez(a, { mloci: 'voda', zahr: 'stroj' }[r]); a.play().catch(() => { }); },
+  hlaska(r, ro, text, typ) { if (this.rec || !this.c || !this.sez?.size) return; const h = hlasJ(r, ro), id = klic(h, text); if (!this.sez.has(id)) return; if (this.hla && !this.hla.ended && !this.hla.paused) return; const a = this.hla = new Audio(nahravka(id)); a.typ=typ; this.retez(a, { mloci: 'voda', zahr: 'stroj' }[r]); a.play().catch(() => { }); },
   stab(r, text) { const t = performance.now(); if (this.rec || !this.c || t - (this.tS || 0) < 1800) return; this.tS = t; const h = HLAS_ST[r], id = klic(h, text); if (this.sez?.has(id)) { this.hlasStabu?.pause(); const a = this.hlasStabu = new Audio(nahravka(id)); this.retez(a, { mloci: 'voda', zahr: 'stroj', lide: 'radio' }[r]); a.play().catch(() => { }); } },
 };

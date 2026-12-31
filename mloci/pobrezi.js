@@ -33,17 +33,3 @@ const samples=document.querySelectorAll('.narration audio, .news audio');
 for(const audio of samples) audio.onplay=()=>{
  for(const other of samples) if(other!==audio) other.pause();
 };
-
-// Switch all five links together once GitHub has published the complete release.
-async function vydani() {
- const response = await fetch('https://api.github.com/repos/krovak1/mloci/releases/tags/v1.4.2');
- if (!response.ok) return;
- const r = await response.json();
- if (r.draft || r.prerelease || r.tag_name !== 'v1.4.2') return;
- const links = [...document.querySelectorAll('#stahnout a[href*="/download/v1.4.0/"]')];
- const urls = links.map(a=>a.href.replaceAll('1.4.0','1.4.2'));
- if (urls.length !== 5 || !urls.every(url=>r.assets.some(a=>a.state==='uploaded' && a.browser_download_url===url))) return;
- links.forEach((a,i)=>a.href=urls[i]);
- document.querySelector('#stahnout .eyebrow').textContent='Ke stažení · 1.4.2';
-}
-vydani().catch(()=>{});

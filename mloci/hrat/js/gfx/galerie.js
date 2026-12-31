@@ -88,7 +88,7 @@ export function galerie(el,back){
     bounds.getCenter(center);
     const size=bounds.getSize(new T.Vector3());
     dist=Math.max(size.y,Math.hypot(size.x,size.z)*.82)*2.65;
-    az=.64;alt=d.bud?.51:.31;zoom=1;draw();
+    az=.64;alt=d.bud?.51:.31;zoom=['hana','medik','raketnik','strelec','zenista'].includes(id) ? .82 : 1;draw();
   }
   function race(r){
     $('.mini').replaceChildren();

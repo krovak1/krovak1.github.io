@@ -251,6 +251,7 @@ function sanctuary(t,id,r){
 }
 export function remaster(id,parts){
   const t=parts.find(p=>p.an==='telo'),[race,kind]=id.split('_');
+  if (t?.pesak) return;
   if(kind) return ({lide:outpost,mloci:reef,zahr:sanctuary})[race](t,kind,size[kind]);
   if(['zenista','strelec','medik','raketnik','vlk','zizka','krahujec','vitkov','kane','orel','golem','hana'].includes(id)) alliance(t,id,parts);
   else if(['kopac','bojovnik','harpunar','jikernacka','andrias','krab','uhor','bahnik','trubac','rejnok','meduza','leviatan'].includes(id)) newt(t,id,parts);
