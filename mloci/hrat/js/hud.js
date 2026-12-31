@@ -1,4 +1,4 @@
-import { Portret } from './gfx/portret.js';
+import { Portret, still } from './gfx/portret.js';
 // Pult hráče: zdroje, mapka, výběr, karta povelů, speciální zbraně, rozhovory a úkoly.
 import { D, JED, BUD, VYL, STUPEN, MOC, role, TPS, POLE as C } from './sim/data.js';
 import { KDO, HLASKY, STAB } from './kampan.js';
@@ -34,7 +34,7 @@ export class Hud {
   rec(R) { this.fr.push(...R); if (!this.mluvi) this.dalsiRec(); }
   dalsiRec() { const r = this.fr.shift(), el = $('#rec'); const c = this.mluvi = r ? {} : null; if (!r) { el.hidden = true; Zvuk.ticho(); return; } const k = KDO[r[0]]; el.hidden = false; el.innerHTML = `${ik(k.foto)}<div><b>${esc(k.n)}</b><p>${esc(r[1])}</p></div>`; Zvuk.rekni(k.h, r[1], k.fx).then(() => { if (this.mluvi === c) setTimeout(() => { if (this.mluvi === c) this.dalsiRec(); }, odmlka(r[1])); }); }
   pokec(od, text, barva) { const p = document.createElement('p'); const b = document.createElement('b'); b.textContent = od + ': '; b.style.color = barva || ''; p.append(b, text); $('#pokec').append(p); setTimeout(() => p.remove(), 12000); }
-  ramecek(id) { return '<div class="por spoj"><img alt="" src="assets/ikony/'+id+'.webp"></div>'; }
+  ramecek(id) { return still(id); }
   spojeni(){
     const slot=this.e.querySelector('#info:not([hidden]) .spoj');
     if(!slot || !slot.offsetWidth || this.bezPortretu)return;
@@ -46,8 +46,8 @@ export class Hud {
       this.portret.slot=slot;
       cancelAnimationFrame(this.porFrame);
       const animate=()=>{
-        if(!slot.isConnected || slot.closest('[hidden]'))return;
-        this.portret.draw(slot,typ,H.W.s.hr[e.vl].barva,Zvuk.hla?.typ===typ && !Zvuk.hla.paused,H.povelCas??-1);
+        if(!slot.isConnected || slot.closest('[hidden]')){this.portret.slot=null;return;}
+        this.portret.draw(slot,typ,H.W.s.hr[e.vl].barva,Zvuk.hla?.typ===typ ? Zvuk.hla : null,H.povelCas??-1);
         this.porFrame=requestAnimationFrame(animate);
       };
       animate();

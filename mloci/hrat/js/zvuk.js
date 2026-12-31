@@ -28,7 +28,12 @@ export const Zvuk = {
     const filtr = c.createBiquadFilter();
     filtr.type = 'highpass';
     filtr.frequency.value = fx === 'radio' ? 270 : 75;
-    s.connect(filtr);
+    if(a.typ){
+      a.meter=c.createAnalyser();
+      a.meter.fftSize=1024;
+      a.samples=new Float32Array(a.meter.fftSize);
+      s.connect(a.meter).connect(filtr);
+    }else s.connect(filtr);
     const barva = c.createBiquadFilter();
     barva.type = 'peaking';
     barva.frequency.value = 2900;

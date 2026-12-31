@@ -79,3 +79,6 @@ Po místním zpracování českých MP3 spusť python nastroje/banka.py pack. Pr
 
 ## České hlasy 1.5.1
 Nový hlas z HeyGen Voice (Václav) zní pouze v 16 českých nahrávkách prologu a epilogu. Tempo je 95 % se zachovanou výškou hlasu. Veškeré herní repliky včetně generála Rybáře a kapitánky Hany Povondrové jsou původní nahrávky z verze 1.4.2.
+
+## Portréty jednotek 1.6.0
+Tři obrazové atlasy ve složce assets/portrety vznikly pro Mloky pomocí generování obrázků v ChatGPT. Zobrazují fiktivní postavy. Herní kód v js/gfx/portret.js používá souřadnice očí a čelistí pro jednotlivé tváře a vykresluje je v reálném čase. Pohyb při vysílání řídí hlasitost již přehrávané repliky.

@@ -1,4 +1,4 @@
-window.SITE = {"owner": "krovak1", "author": "Marek Chromý", "site_title": "Marek Chromý – aplikace", "contact_email": "marekchromy@seznam.cz", "categories": {"media": "Multimédia", "cloud": "Cloud a synchronizace", "system": "Linux a systém", "work": "Práce a firma", "games": "Hry"}, "donate": {"account": "1945649073/0800", "bank": "Česká spořitelna", "iban": "CZ2408000000001945649073", "bic": "GIBACZPX", "message": "Podpora aplikací", "qr": "assets/qr-platba.svg"}, "premiere": {"app": "mloci", "kicker": "Mloci", "title": "Válka po sto letech", "text": "Hlídka na Tana Mase se už tři dny neozvala. Poslechni si český nebo anglický prolog. Přátele na stejné Wi-Fi můžeš pozvat do bitvy pomocí QR kódu.", "links": [{"url": "/mloci/hrat/", "label": "Hrát online"}, {"url": "/mloci/", "label": "Web hry →"}], "version": "1.5.1"}, "generated": "2026-12-31T01:57"};
+window.SITE = {"owner": "krovak1", "author": "Marek Chromý", "site_title": "Marek Chromý – aplikace", "contact_email": "marekchromy@seznam.cz", "categories": {"media": "Multimédia", "cloud": "Cloud a synchronizace", "system": "Linux a systém", "work": "Práce a firma", "games": "Hry"}, "donate": {"account": "1945649073/0800", "bank": "Česká spořitelna", "iban": "CZ2408000000001945649073", "bic": "GIBACZPX", "message": "Podpora aplikací", "qr": "assets/qr-platba.svg"}, "premiere": {"app": "mloci", "kicker": "Mloci", "title": "Válka po sto letech", "text": "Hlídka na Tana Mase se už tři dny neozvala. Poslechni si český nebo anglický prolog. Přátele na stejné Wi-Fi můžeš pozvat do bitvy pomocí QR kódu.", "links": [{"url": "/mloci/hrat/", "label": "Hrát online"}, {"url": "/mloci/", "label": "Web hry →"}], "version": "1.6.0"}, "generated": "2026-12-31T07:47:22Z"};
 window.APPS = [
  {
   "id": "audioforge",
@@ -1688,7 +1688,7 @@ window.APPS = [
    "Bitvy proti počítači na 21 místech skutečného světa s generovanými mapami",
    "Čtyři velikosti map a čtyři obtížnosti volných bitev",
    "LAN s QR pozvánkami v prohlížeči i na počítači, dotykové ovládání a 3D galerie",
-   "Animované portréty všech jednotek, nové modely pěchoty a Hana Povondrová v exoskeletu"
+   "36 fotorealistických portrétů reagujících na hlas a rozkazy, nové modely pěchoty a Hana Povondrová v exoskeletu"
   ],
   "tech": [
    "JavaScript",
@@ -1702,8 +1702,8 @@ window.APPS = [
    {
     "repo": "mloci",
     "label": "Linux, Windows a Android",
-    "tag": "v1.5.1",
-    "updated": "2026-12-31T00:37:48Z"
+    "tag": "v1.6.0",
+    "updated": "2026-12-31T07:47:22Z"
    }
   ],
   "iconPath": "mloci/hrat/assets/ikona.png",
@@ -1722,7 +1722,7 @@ window.APPS = [
     "caption": "Zahradníci u Gízy"
    }
   ],
-  "updated": "2026-12-31T00:37:48Z",
+  "updated": "2026-12-31T07:47:22Z",
   "manual": "manual/mloci.html"
  }
 ];
