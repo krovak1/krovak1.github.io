@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Manuál – Mloci: Válka po sto letech · Marek Chromý – aplikace</title>
 <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
-<link rel="stylesheet" href="../assets/style.css?v=20261227175902">
+<link rel="stylesheet" href="../assets/style.css?v=20261231015744">
 <script>try{var t=localStorage.getItem('theme');if(t)document.documentElement.dataset.theme=t;else if(matchMedia('(prefers-color-scheme: light)').matches)document.documentElement.dataset.theme='light'}catch(e){}</script>
 <style>
 .m-wrap{display:grid;grid-template-columns:260px 1fr;gap:36px;max-width:1200px;margin:0 auto;padding:0 clamp(16px,4vw,40px)}
@@ -93,4 +93,297 @@ body{--c:#0891b2}
     <button class="icon-btn" onclick="print()" title="Vytisknout / uložit jako PDF" aria-label="Tisk"><svg viewBox="0 0 24 24" width="18" height="18"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" d="M6 9V3h12v6M6 18H4v-7h16v7h-2M7 14h10v7H7z"/></svg></button>
   </nav>
 </header>
-<div class="m-wrap"><nav class="m-toc"><a class="toc-main" href="#g">Návod krok za krokem</a><a class="toc-sub" href="#g-pribeh">Příběh</a><a class="toc-sub" href="#g-instalace">Instalace</a><a class="toc-sub" href="#g-kampan">Kampaň</a><a class="toc-sub" href="#g-narody">Tři národy</a><a class="toc-sub" href="#g-bitvy">Volné bitvy</a><a class="toc-sub" href="#g-sit">Hra po síti</a><a class="toc-sub" href="#g-ovladani">Ovládání</a><a class="toc-sub" href="#g-dabing">Dabing a výkon</a></nav><main style="padding:0;max-width:none;min-width:0"><div class="m-head"><div><h1>Mloci: Válka po sto letech</h1><p>Česká realtimová strategie · Linux a Windows</p></div><a class="btn primary" href="https://github.com/krovak1/mloci/releases">Stáhnout</a></div><section class="doc guide" id="g"><div class="doc-head"><h1>Návod krok za krokem</h1></div><h2 id="g-pribeh">Příběh</h2><p>Rok 2036. Sto let po první válce se moře znovu hýbe. Česká realtimová strategie navazuje na motivy románu Karla Čapka Válka s mloky.</p><h2 id="g-instalace">Instalace</h2><ol><li>Otevři <a href='https://github.com/krovak1/mloci/releases'>vydání na GitHubu</a>.</li><li>Vyber dostupný balíček pro svůj systém: RPM pro Fedoru, DEB pro Debian a Ubuntu, EXE pro Windows nebo APK pro Android.</li><li>Nebo stáhni zdrojový kód a spusť <code>./spustit.sh</code> na Linuxu či <code>spustit.bat</code> ve Windows.</li></ol><h2 id="g-kampan">Kampaň</h2><p><a href="../mloci/hrat/#kampan">Otevřít kampaň</a> · 18 misí ve třech dějstvích, postupně za všechny tři národy. Vyber si jednu ze tří obtížností. Před první misí se přehraje dvouminutový prolog. Obě filmové části mají od verze 1.4.0 české i anglické vyprávění. Epilog uvidíš po vítězství v poslední misi. Mezerníkem posuneš scénu, klávesou Esc ji přeskočíš. Na telefonu použij tlačítka v obraze.</p><h2 id="g-narody">Tři národy</h2><ul><li>Aliance</li><li>Mloci</li><li>Zahradníci</li></ul><p>Celkem 36 jednotek a 30 budov. Každý národ má tři speciální zbraně.</p><h2 id="g-bitvy">Volné bitvy</h2><p>21 míst skutečného světa, procedurálně generované mapy, čtyři velikosti a čtyři obtížnosti.</p><h2 id="g-sit">Hra po síti</h2><p>V <a href="../mloci/hrat/#lan">online verzi</a> si na stejné Wi-Fi vyměňte pozvánku a odpověď podle <a href="../mloci/pruvodce.html#lan">návodu</a>. Android APK nabízí hru pro jednoho hráče.</p><h3>Hostování na počítači</h3><ol><li>Hostitel založí hru a rozbalí QR kód u místní adresy. Na telefonu ho otevři fotoaparátem a v prohlížeči zvol Připojit.</li><li>Ostatní vyberou hru ze seznamu nebo zadají adresu hostitele.</li><li>Připojit se lze také prohlížečem na adresu hostitele a port 27960.</li></ol><p>Hostitel potřebuje povolit TCP 27960 a UDP 27961. Při odchodu hráče převezme jeho roli počítač.</p><h2 id="g-ovladani">Ovládání</h2><table><tr><th>Akce</th><th>Ovládání</th></tr><tr><td>Výběr jednotek</td><td>Levé tlačítko</td></tr><tr><td>Povel</td><td>Pravé tlačítko</td></tr><tr><td>Řetězení povelů</td><td>Shift</td></tr><tr><td>Skupiny</td><td>Ctrl+1 / 1</td></tr><tr><td>Speciální zbraně</td><td>F5–F7</td></tr><tr><td>Dělník, armáda, hrdina</td><td>F1–F3</td></tr><tr><td>Kamera</td><td>WASD, okraje obrazovky, Insert, Delete, kolečko</td></tr><tr><td>Pauza a rychlost</td><td>P, +, −</td></tr><tr><td>Rychlé uložení</td><td>F9</td></tr></table><h2 id="g-dabing">Dabing a výkon</h2><p>V hlavní nabídce přepneš české nebo anglické rozhraní včetně dabingu. Při nízkém výkonu sniž kvalitu obrazu v nastavení.</p><h2>Zdrojový kód a podpora</h2><p><a href="https://github.com/krovak1/mloci">GitHub projektu</a> · <a href="https://github.com/krovak1/mloci/issues">Hlášení chyb</a></p></section></main></div></body></html>
+<div class="m-wrap">
+  <nav class="m-toc" id="toc"><a class="toc-main" href="#g">Návod krok za krokem</a><a class="toc-sub" href="#g-instalace">Instalace</a><a class="toc-sub" href="#g-jak-se-hraje">Jak se hraje</a><a class="toc-sub" href="#g-ovladani-pocitac">Ovládání (počítač)</a><a class="toc-sub" href="#g-hra-po-siti">Hra po síti</a><span class="toc-adv">Pro pokročilé</span><a class="toc-sub" href="#s0">README</a></nav>
+  <main style="padding:0;max-width:none;min-width:0">
+    <div class="m-head"><img src="../mloci/hrat/assets/ikona.png" alt="" onerror="this.remove()"><div><h1>Manuál – Mloci: Válka po sto letech</h1><p>Česká realtimová strategie na motivy Čapkovy Války s mloky. V roce 2036 se moře znovu hýbe – tři národy, příběhová kampaň a síťové bitvy.</p></div><a class="btn primary" href="../index.html#/app/mloci/stahnout">Stáhnout</a></div>
+    <section class="doc guide" id="g"><div class="doc-head"><h1>Návod krok za krokem</h1><span class="src-link">aktualizováno 31. 12. 2026</span></div><p><strong>Rok 2036.</strong> Sto let po první válce se moře znovu hýbe. Mloci je <strong>česká realtimová strategie</strong> na motivy románu Karla Čapka <em>Válka s mloky</em> se třemi národy: <strong>Aliance</strong>, <strong>Mloci</strong> a <strong>Zahradníci</strong> (36 jednotek, 30 budov).</p>
+<p>Nechceš nic instalovat? <strong><a target="_blank" rel="noopener" href="https://krovak1.github.io/mloci/hrat/">Hraj online</a></strong>. Obrázky, příběh a novinky najdeš na <strong><a target="_blank" rel="noopener" href="https://krovak1.github.io/mloci/">webu hry</a></strong>.</p>
+<h2 id="g-instalace">Instalace</h2>
+<h3 id="g-kde-aplikaci-stahnout">Kde aplikaci stáhnout</h3>
+<ol>
+<li>Na webu otevři stránku aplikace <strong>Mloci: Válka po sto letech</strong> a klikni na zelené tlačítko <strong>Stáhnout</strong>.</li>
+<li>Web sám pozná tvůj systém a soubor, který se pro tebe hodí, zvýrazní zeleně s nápisem <strong>pro váš systém</strong>.</li>
+<li>Klikni na něj – soubor se uloží do složky <strong>Stažené soubory</strong> (Windows) nebo <strong>Stažené</strong> (Linux, Android).</li>
+</ol>
+<div class="admonition tip">
+<p class="admonition-title">Který soubor vybrat?</p>
+<ul>
+<li><strong>Windows:</strong> <em>Instalátor</em> (soubor <code>…setup.exe</code>). Kdo nechce nic instalovat, vezme <em>Portable</em> (spustí se rovnou).</li>
+<li><strong>Fedora, openSUSE:</strong> soubor končící na <code>.rpm</code>.</li>
+<li><strong>Ubuntu, Mint, Debian, Kubuntu:</strong> soubor končící na <code>.deb</code>.</li>
+<li><strong>Android:</strong> soubor končící na <code>.apk</code>.</li>
+</ul>
+</div>
+<h3 id="g-instalace-ve-windows">Instalace ve Windows</h3>
+<ol>
+<li>Otevři složku <strong>Stažené soubory</strong> a dvakrát klikni na stažený instalátor (<code>…setup.exe</code>).</li>
+<li>Pokud se objeví modré okno <strong>„Systém Windows ochránil váš počítač“</strong>, klikni na odkaz <strong>Další informace</strong> a pak na tlačítko <strong>Přesto spustit</strong>. Hláška se objevuje u všech programů, které nemají drahý podpisový certifikát – neznamená, že je v programu něco špatně.</li>
+<li>Projdi průvodce instalací: vyber jazyk, nech výchozí složku a klikni na <strong>Další</strong> až do konce. Na závěr klikni na <strong>Dokončit</strong>.</li>
+<li>Aplikaci <strong>Mloci: Válka po sto letech</strong> pak najdeš v nabídce <strong>Start</strong> (stačí začít psát její název) a obvykle i jako ikonu na ploše.</li>
+</ol>
+<div class="admonition note">
+<p class="admonition-title">Portable verze (bez instalace)</p>
+<p>Stáhl jsi <em>Portable</em> soubor? Pokud je to <code>.zip</code>, klikni na něj pravým tlačítkem → <strong>Extrahovat vše…</strong> → <strong>Extrahovat</strong>. Pak v rozbalené složce dvakrát klikni na soubor <code>.exe</code>. Pokud je to rovnou <code>.exe</code>, stačí na něj dvakrát kliknout. Nic se neinstaluje – program můžeš mít třeba na flashce.</p>
+</div>
+<h3 id="g-antivirus">Antivirus hlásí hrozbu? Jde o falešný poplach</h3>
+<div class="admonition warning">
+<p class="admonition-title">Antivirus může aplikaci Mloci: Válka po sto letech označit jako nebezpečnou</p>
+<p>Windows Defender, SmartScreen, Avast, AVG, ESET, Norton a další antiviry občas soubor <code>.exe</code> zablokují, přesunou do karantény nebo napíšou, že jde o virus nebo <em>„neznámou hrozbu“</em> (např. <code>Trojan:Win32/Wacatac</code>, <code>Win32:Malware-gen</code>, <code>Gen:Variant…</code>). Jde o <strong>falešný poplach</strong> – antivirus soubor nezná, a tak ho preventivně označí za podezřelý.</p>
+</div>
+<p><strong>Proč to antivirus dělá:</strong></p>
+<ul>
+<li><strong>Program není podepsaný drahým certifikátem.</strong> Firmy platí za podpisový certifikát stovky eur ročně. U aplikací od nezávislých autorů zdarma podpis chybí, a Windows proto ukáže varování <em>„Neznámý vydavatel“</em>.</li>
+<li><strong>Program je nový a málo stahovaný.</strong> Antiviry hodnotí soubory i podle toho, kolik lidí je už použilo. Novou verzi zatím nikdo „neschválil“.</li>
+<li><strong>Program je zabalený do jednoho souboru nebo instalátoru.</strong> Aplikace jsou zabalené nástroji PyInstaller, NSIS, Electron nebo Godot a rozbalí se až při spuštění. Stejné nástroje občas používají i škodlivé programy, a antiviry proto někdy podezírají vše, co je takto zabalené.</li>
+</ul>
+<p><strong>Proč je aplikace bezpečná:</strong></p>
+<ul>
+<li><strong>Celý zdrojový kód je veřejný na GitHubu</strong> – kdokoli si může přečíst, co program dělá. Nic se neskrývá.</li>
+<li><strong>Instalátor sestavuje automaticky GitHub</strong> (GitHub Actions) přímo z veřejného kódu. Do souboru nemůže nic „přimíchat“ ani autor – co je ke stažení, odpovídá kódu, který vidíš.</li>
+<li><strong>Bez reklam, sledování a sběru dat.</strong> Aplikace nic neposílá autorovi. Připojuje se jen tam, kam má (např. k tvému cloudu nebo filmové databázi).</li>
+<li><strong>Stahuj jen z tohoto webu nebo ze stránky Releases na GitHubu</strong> (<code>github.com/krovak1</code>). Kopie z jiných webů mohou být upravené.</li>
+</ul>
+<p><strong>Chceš si to ověřit sám?</strong> Otevři <strong>virustotal.com</strong>, přetáhni tam stažený soubor a uvidíš výsledek desítek antivirů najednou. U falešného poplachu soubor označí jen pár méně známých antivirů s obecným názvem typu <em>Generic</em>, <em>ML</em> nebo <em>Heur</em> (= „podezřelé podle odhadu“), velká většina žádnou hrozbu nenajde.</p>
+<p><strong>Co dělat, když antivirus soubor zablokuje:</strong></p>
+<ol>
+<li><strong>Modré okno „Systém Windows ochránil váš počítač“</strong> (SmartScreen): klikni na <strong>Další informace</strong> → <strong>Přesto spustit</strong>.</li>
+<li><strong>Windows Defender soubor smazal / dal do karantény:</strong> otevři <strong>Start → Zabezpečení Windows → Ochrana před viry a hrozbami → Historie ochrany</strong>, klikni na záznam se souborem a vyber <strong>Akce → Obnovit</strong> (nebo <strong>Povolit na zařízení</strong>).</li>
+<li><strong>Jiný antivirus</strong> (Avast, AVG, ESET…): otevři antivirus → <strong>Karanténa</strong> (Virová truhla) → vyber soubor → <strong>Obnovit a přidat výjimku</strong>.</li>
+<li>Pokud se to opakuje u každé aktualizace, přidej výjimku pro složku programu: <strong>Zabezpečení Windows → Ochrana před viry a hrozbami → Spravovat nastavení → Vyloučení → Přidat vyloučení → Složka</strong> (složka, kam se aplikace nainstalovala, obvykle v <code>C:\Program Files</code> nebo <code>C:\Users\Jméno\AppData\Local\Programs</code>).</li>
+</ol>
+<div class="admonition tip">
+<p class="admonition-title">Pomoz ostatním</p>
+<p>Falešný poplach můžeš nahlásit Microsoftu na stránce <strong>microsoft.com/wdsi/filesubmission</strong> (<em>Submit a file → Incorrectly detected</em>). Po kontrole soubor do pár dní odblokují pro všechny. Stejný formulář mají i Avast, AVG a ESET.</p>
+</div>
+<p>Pokud si nejsi jistý, nic nespouštěj a napiš autorovi (kontakt je dole na webu) – rád to vysvětlí.</p>
+<h3 id="g-instalace-v-linuxu">Instalace v Linuxu</h3>
+<p><strong>Nejjednodušší cesta – dvojklikem:</strong></p>
+<ol>
+<li>Otevři správce souborů (Dolphin, Soubory, Nemo…) a jdi do složky <strong>Stažené</strong>.</li>
+<li>Dvakrát klikni na stažený balíček (<code>.rpm</code> nebo <code>.deb</code>). Otevře se Discover, Software nebo <a href="linuxstore.html">Linux Store</a> a nabídne tlačítko <strong>Instalovat</strong>.</li>
+<li>Zadej heslo, kterým se přihlašuješ do počítače, a počkej na dokončení.</li>
+<li>Aplikaci <strong>Mloci: Válka po sto letech</strong> najdeš v nabídce aplikací (stačí začít psát její název).</li>
+</ol>
+<p><strong>Spolehlivější cesta – přes terminál</strong> (doinstaluje i vše, co aplikace potřebuje):</p>
+<ol>
+<li>Ve složce <strong>Stažené</strong> klikni pravým tlačítkem do prázdného místa a vyber <strong>Otevřít terminál</strong> (nebo terminál otevři a napiš <code>cd ~/Stažené</code>).</li>
+<li>Na webu u staženého souboru klikni na <strong>Kopírovat</strong> u příkazu – například <code>sudo dnf install ./nazev.rpm</code> (Fedora) nebo <code>sudo apt install ./nazev.deb</code> (Ubuntu, Mint).</li>
+<li>Do terminálu příkaz vlož (<kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>V</kbd>) a stiskni <kbd>Enter</kbd>.</li>
+<li>Zadej heslo (při psaní se nic nezobrazuje, to je v pořádku), stiskni <kbd>Enter</kbd> a na dotaz odpověz <strong>y</strong> (yes / ano).</li>
+</ol>
+<div class="admonition tip">
+<p class="admonition-title">Aktualizace</p>
+<p>Novou verzi nainstaluješ úplně stejně – stáhneš nový balíček a nainstaluješ ho přes starý. Nastavení zůstane.</p>
+</div>
+<h3 id="g-instalace-v-androidu">Instalace v Androidu</h3>
+<p>Aplikace se neinstaluje z Obchodu Play, ale přímo ze souboru <code>.apk</code>. Je to jednoduché:</p>
+<ol>
+<li>Na telefonu otevři tento web v prohlížeči (Chrome, Firefox…), jdi na stránku <strong>Mloci: Válka po sto letech</strong> a klepni na soubor <strong>APK pro Android</strong>.</li>
+<li>Prohlížeč se může zeptat, jestli soubor opravdu stáhnout – klepni na <strong>Stáhnout</strong> / <strong>Přesto stáhnout</strong>.</li>
+<li>Po stažení klepni v oznámení na <strong>Otevřít</strong> (nebo soubor najdi v aplikaci <strong>Soubory</strong> → <strong>Stažené</strong>).</li>
+<li>Android napíše, že instalace z tohoto zdroje není povolená. Klepni na <strong>Nastavení</strong>, zapni přepínač <strong>Povolit z tohoto zdroje</strong> a vrať se šipkou zpět.</li>
+<li>Klepni na <strong>Instalovat</strong>. Pokud se ozve <strong>Play Protect</strong> s varováním, klepni na <strong>Další podrobnosti</strong> → <strong>Přesto nainstalovat</strong>.</li>
+<li>Hotovo – ikona <strong>Mloci: Válka po sto letech</strong> je mezi aplikacemi.</li>
+</ol>
+<div class="admonition tip">
+<p class="admonition-title">Aktualizace</p>
+<p>Novější verzi nainstaluješ stejným postupem přes tu starou. Tvoje data a nastavení zůstanou.</p>
+</div>
+<div class="admonition note">
+<p class="admonition-title">Android</p>
+<p>Verze pro Android má kampaň a bitvy proti počítači. Hra po síti se hraje na počítači nebo v prohlížeči.</p>
+</div>
+<hr />
+<h2 id="g-jak-se-hraje">Jak se hraje</h2>
+<ol>
+<li>V hlavní nabídce vyber <strong>Kampaň</strong> (18 misí ve třech dějstvích, postupně za všechny národy) nebo <strong>volnou bitvu</strong> (21 míst skutečného světa, čtyři velikosti map, čtyři obtížnosti).</li>
+<li>Před první misí se přehraje prolog. <kbd>Mezerník</kbd> posune scénu, <kbd>Esc</kbd> ji přeskočí.</li>
+<li>Jazyk (čeština / angličtina včetně dabingu) přepneš tlačítkem vpravo nahoře.</li>
+</ol>
+<h2 id="g-ovladani-pocitac">Ovládání (počítač)</h2>
+<table>
+<thead>
+<tr>
+<th>Akce</th>
+<th>Ovládání</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Výběr jednotek / povel</td>
+<td>levé / pravé tlačítko myši</td>
+</tr>
+<tr>
+<td>Řetězení povelů</td>
+<td><kbd>Shift</kbd></td>
+</tr>
+<tr>
+<td>Uložit skupinu / vyvolat</td>
+<td><kbd>Ctrl</kbd>+<kbd>1</kbd> / <kbd>1</kbd></td>
+</tr>
+<tr>
+<td>Speciální zbraně</td>
+<td><kbd>F5</kbd>, <kbd>F6</kbd>, <kbd>F7</kbd></td>
+</tr>
+<tr>
+<td>Nečinný dělník, armáda, hrdina</td>
+<td><kbd>F1</kbd>, <kbd>F2</kbd>, <kbd>F3</kbd></td>
+</tr>
+<tr>
+<td>Kamera</td>
+<td><kbd>W</kbd><kbd>A</kbd><kbd>S</kbd><kbd>D</kbd> nebo kurzor u okraje, <kbd>Insert</kbd> a <kbd>Delete</kbd>, kolečko</td>
+</tr>
+<tr>
+<td>Pauza, rychlost</td>
+<td><kbd>P</kbd>, <kbd>+</kbd> a <kbd>−</kbd></td>
+</tr>
+<tr>
+<td>Rychlé uložení</td>
+<td><kbd>F9</kbd></td>
+</tr>
+</tbody>
+</table>
+<p><strong>Na telefonu:</strong> klepnutím vybereš jednotku, dalším klepnutím vydáš rozkaz (na vlastní budovu podrž prst). Tažením posouváš kameru, dvěma prsty přibližuješ, <strong>×</strong> ruší výběr.</p>
+<h2 id="g-hra-po-siti">Hra po síti</h2>
+<ol>
+<li>Obě zařízení musí být na stejné Wi-Fi.</li>
+<li>Hostitel založí hru a rozbalí <strong>QR kód</strong> u místní adresy. Druhý hráč ho naskenuje telefonem a v prohlížeči zvolí <strong>Připojit</strong>, nebo zadá adresu hostitele a port 27960.</li>
+<li>Hostitel musí ve firewallu povolit <strong>TCP 27960 a UDP 27961</strong>. Když hráč odejde, převezme jeho roli počítač.</li>
+</ol>
+<div class="admonition tip">
+<p class="admonition-title">Seká se to?</p>
+<p>V Nastavení sniž kvalitu obrazu.</p>
+</div></section>
+<div class="adv-sep"><span>Pro pokročilé – technické informace z GitHubu</span></div>
+<section class="doc" id="s0"><div class="doc-head"><h1>README</h1><a class="src-link" href="https://github.com/krovak1/mloci/blob/HEAD/README.md" target="_blank" rel="noopener">mloci/README.md ↗</a></div><h1 id="s0-mloci-valka-po-sto-letech">Mloci: Válka po sto letech</h1>
+<p>Realtimová strategie na motivy Čapkovy Války s mloky. Rok 2036, sto let po první válce, se moře znovu hýbe.</p>
+<p><a target="_blank" rel="noopener" href="https://krovak1.github.io/mloci/hrat/">Hrát v prohlížeči</a> · <a target="_blank" rel="noopener" href="https://krovak1.github.io/mloci/pruvodce.html">Průvodce a LAN</a> · <a target="_blank" rel="noopener" href="https://krovak1.github.io/mloci/atlas.html">Atlas</a></p>
+<p>Kampaň otevírá dvouminutový prolog. Od verze 1.4.0 mají prolog i epilog českého a anglického vypravěče. Epilog následuje po vítězství na Tana Mase v poslední misi. Scény lze přeskočit klávesou Esc nebo tlačítkem na obrazovce.</p>
+<ul>
+<li><strong>Kampaň:</strong> 18 misí ve třech dějstvích, postupně za všechny tři národy, tři obtížnosti.</li>
+<li><strong>Bitva proti počítači:</strong> 21 míst ze skutečného světa, mapa se pokaždé vygeneruje jinak. Čtyři velikosti, čtyři obtížnosti.</li>
+<li><strong>Hra po síti:</strong> hostitel založí hru, ostatní vyberou hru v seznamu nebo zadají adresu. Na telefonu lze načíst QR kód vedle adresy v předsálí hostitele a připojit se v prohlížeči.</li>
+<li><strong>Tři národy:</strong> Aliance, Mloci, Zahradníci. Dohromady 36 jednotek a 30 budov, každý národ má tři speciální zbraně.</li>
+</ul>
+<h2 id="s0-spusteni">Spuštění</h2>
+<table>
+<thead>
+<tr>
+<th></th>
+<th>Fedora, Linux</th>
+<th>Windows</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Hrát hned v prohlížeči</td>
+<td><code>./spustit.sh</code></td>
+<td><code>spustit.bat</code></td>
+</tr>
+<tr>
+<td>Namluvit dabing</td>
+<td><code>./dabing.sh</code></td>
+<td><code>dabing.bat</code></td>
+</tr>
+<tr>
+<td>Sestavit balíčky</td>
+<td><code>./electron/sestav.sh</code> (rpm, deb)</td>
+<td><code>electron\sestav.bat</code> (exe)</td>
+</tr>
+<tr>
+<td>Nahrát na GitHub a vydat verzi</td>
+<td><code>./nahraj-na-git.sh</code></td>
+<td><code>nahraj-na-git.bat</code></td>
+</tr>
+</tbody>
+</table>
+<p>Hra po síti potřebuje <a target="_blank" rel="noopener" href="https://nodejs.org">Node.js</a>, nebo nainstalovaný balíček, který má server v sobě.</p>
+<p>Dabing se namlouvá jednou, potřebuje internet a Python 3. Bez něj mluví český hlas systému, a když žádný není, zůstanou titulky. Balíčky z GitHubu si dabing namluví samy.</p>
+<h2 id="s0-hra-po-siti">Hra po síti</h2>
+<p>Hostitel musí mít ve firewallu otevřený port 27960 (TCP) a 27961 (UDP). Na Fedoře:</p>
+<pre><code>sudo firewall-cmd --add-port=27960/tcp --add-port=27961/udp
+</code></pre>
+<p>Kdo hru nemá, může se připojit i prohlížečem na adresu hostitele, například <code>http://192.168.1.10:27960</code>. Když někdo odejde, dohraje za něj počítač.</p>
+<h2 id="s0-ovladani">Ovládání</h2>
+<table>
+<thead>
+<tr>
+<th>Co</th>
+<th>Jak</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Vybrat, rámeček</td>
+<td>levé tlačítko</td>
+</tr>
+<tr>
+<td>Povel podle cíle</td>
+<td>pravé tlačítko</td>
+</tr>
+<tr>
+<td>Více povelů za sebou</td>
+<td>Shift</td>
+</tr>
+<tr>
+<td>Povely a stavby</td>
+<td>Podle kláves na kartě vpravo dole</td>
+</tr>
+<tr>
+<td>Uložit skupinu, vyvolat</td>
+<td>Ctrl+1, 1</td>
+</tr>
+<tr>
+<td>Speciální zbraně</td>
+<td>F5, F6, F7</td>
+</tr>
+<tr>
+<td>Nečinný dělník, armáda, hrdina</td>
+<td>F1, F2, F3</td>
+</tr>
+<tr>
+<td>Posun kamery</td>
+<td>WASD nebo kurzor u okraje obrazovky</td>
+</tr>
+<tr>
+<td>Otočení a přiblížení</td>
+<td>Insert a Delete, kolečko</td>
+</tr>
+<tr>
+<td>Pauza, rychlost</td>
+<td>P, plus a mínus</td>
+</tr>
+<tr>
+<td>Rychlé uložení</td>
+<td>F9</td>
+</tr>
+</tbody>
+</table>
+<p>Když se hra seká, sniž v Nastavení kvalitu obrazu.</p>
+<p>Zdroje hudby, zvuků a textur jsou v <a target="_blank" rel="noopener" href="https://github.com/krovak1/mloci/blob/HEAD/ZDROJE.md">ZDROJE.md</a>.</p>
+<h2 id="s0-filmove-predely">Filmové předěly</h2>
+<p>Na začátku každé mise se objeví krátký zápis z deníku. Poté zazní rozhovor s titulky. Při důležitých událostech se kamera znovu přiblíží k jednotkám. Během scény stojí boj i odpočty. Mezerník posune scénu o repliku, Esc ji přeskočí celou. V Nastavení lze předěly vypnout a nechat rozhovory v běžném herním panelu.</p>
+<p>Režim <strong>Ultra · 2K krajina</strong> používá detailnější povrchy pláží, skal, trávy a džungle i pobřežní skaliska. Podklady fungují offline. Na pomalejší grafice zvol Vysokou nebo nižší kvalitu.</p>
+<p>Kontrolu úvodů kampaně a dostupnosti souborů dabingu spustíš příkazem <code>node test/film.mjs</code>.</p>
+<h2 id="s0-cestina-english">Čeština / English</h2>
+<p>V hlavní nabídce přepneš jazyk tlačítkem <strong>English</strong> nebo <strong>Čeština</strong> vpravo nahoře. Hra si volbu zapamatuje. Uložené pozice i postup kampaní jsou pro oba jazyky společné.</p>
+<p>Select <strong>English</strong> at the top right of the main menu for English menus, objectives, subtitles and voices. Both voice packs are included for offline play. Use WASD or move the pointer to the screen edges to pan. Press Space for the next line or Esc to skip a cinematic.</p>
+<h2 id="s0-android-a-google-play">Android a Google Play</h2>
+<p>Android verze obsahuje offline kampaň a bitvy proti počítači, české i anglické hlasy. Vyžaduje aktuální Android System WebView s WebGL 2. Síťová hra je dostupná na počítači.</p>
+<p>Klepnutím vybereš vlastní jednotku, dalším klepnutím na mapu nebo nepřítele vydáš rozkaz. Pro rozkaz na vlastní budovu podrž prst alespoň 0,45 sekundy. Tažením posouváš kameru, dvěma prsty měníš přiblížení. Tlačítko × ruší rozkaz nebo výběr.</p>
+<p>Pro sestavení na Linuxu použij JDK 17, Android SDK 36, Build Tools 36.0.0, zip a unzip. Nastav ANDROID_HOME a spusť <code>./android/build.sh</code>. Pro podepsané výstupy nastav KEYSTORE na absolutní cestu k souboru PKCS12 s aliasem mloci a PASSFILE na absolutní cestu k souboru s heslem. Oba soubory uchovávej mimo repozitář. V adresáři android/build vznikne AAB pro Play Console a univerzální APK pro přímou instalaci.</p>
+<p>V GitHub Actions lze použít tajné hodnoty PODPIS_P12 (base64) a PODPIS_HESLO. Bez nich se spustí jen kontrolní sestavení. Při další aktualizaci zvyš versionCode v android/AndroidManifest.xml a sjednoť versionName s js/verze.js.</p></section>
+  </main>
+</div>
+<footer class="footer"><div class="footer-inner"><div>Marek Chromý · 2026</div><a href="../index.html">Všechny aplikace</a></div></footer>
+<script src="../data/apps.js?v=20261231015744"></script>
+<script src="../assets/donate.js?v=20261231015744"></script>
+<script>
+document.querySelectorAll('.doc pre').forEach(function(p){var b=document.createElement('button');b.className='cp';b.textContent='Kopírovat';b.onclick=function(){var t=p.innerText.replace(/Kopírovat$/,'').trim();(navigator.clipboard?navigator.clipboard.writeText(t):Promise.reject()).then(function(){b.textContent='Zkopírováno';setTimeout(function(){b.textContent='Kopírovat'},1500)},function(){})};p.appendChild(b)});
+var links=[].slice.call(document.querySelectorAll('#toc a'));
+var obs=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){links.forEach(function(l){l.classList.toggle('on',l.getAttribute('href')==='#'+e.target.id)})}})},{rootMargin:'-80px 0px -70% 0px'});
+links.forEach(function(l){var t=document.getElementById(l.getAttribute('href').slice(1));if(t)obs.observe(t)});
+</script>
+</body>
+</html>

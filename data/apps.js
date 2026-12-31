@@ -1,4 +1,4 @@
-window.SITE = {"owner": "krovak1", "author": "Marek Chromý", "site_title": "Marek Chromý – aplikace", "contact_email": "marekchromy@seznam.cz", "categories": {"media": "Multimédia", "cloud": "Cloud a synchronizace", "system": "Linux a systém", "work": "Práce a firma", "games": "Hry"}, "donate": {"account": "1945649073/0800", "bank": "Česká spořitelna", "iban": "CZ2408000000001945649073", "bic": "GIBACZPX", "message": "Podpora aplikací", "qr": "assets/qr-platba.svg"}, "generated": "2026-12-31T00:37:48Z"};
+window.SITE = {"owner": "krovak1", "author": "Marek Chromý", "site_title": "Marek Chromý – aplikace", "contact_email": "marekchromy@seznam.cz", "categories": {"media": "Multimédia", "cloud": "Cloud a synchronizace", "system": "Linux a systém", "work": "Práce a firma", "games": "Hry"}, "donate": {"account": "1945649073/0800", "bank": "Česká spořitelna", "iban": "CZ2408000000001945649073", "bic": "GIBACZPX", "message": "Podpora aplikací", "qr": "assets/qr-platba.svg"}, "premiere": {"app": "mloci", "kicker": "Mloci", "title": "Válka po sto letech", "text": "Hlídka na Tana Mase se už tři dny neozvala. Poslechni si český nebo anglický prolog. Přátele na stejné Wi-Fi můžeš pozvat do bitvy pomocí QR kódu.", "links": [{"url": "/mloci/hrat/", "label": "Hrát online"}, {"url": "/mloci/", "label": "Web hry →"}], "version": "1.5.1"}, "generated": "2026-12-31T01:57"};
 window.APPS = [
  {
   "id": "audioforge",
@@ -16,13 +16,13 @@ window.APPS = [
     "repo": "audioforge",
     "label": "Linux a Windows",
     "tag": "v1.8.2",
-    "updated": "2026-12-27T08:22:48+01:00"
+    "updated": "2026-12-27T07:38:12Z"
    },
    {
     "repo": "audioforge-android",
     "label": "Android",
-    "tag": "v1.6.1",
-    "updated": "2026-12-26T10:22:54+01:00"
+    "tag": "v1.6.2",
+    "updated": "2026-12-28T12:26:42Z"
    }
   ],
   "features": [
@@ -75,7 +75,7 @@ window.APPS = [
     "caption": "DJ pult"
    }
   ],
-  "updated": "2026-12-27T08:22:48+01:00",
+  "updated": "2026-12-28T12:26:42Z",
   "manual": "manual/audioforge.html"
  },
  {
@@ -93,7 +93,7 @@ window.APPS = [
     "repo": "LinAmp",
     "label": "Linux a Windows",
     "tag": "v2.0.0",
-    "updated": "2026-12-23T07:16:05+01:00"
+    "updated": "2026-12-23T06:30:15Z"
    }
   ],
   "features": [
@@ -124,7 +124,7 @@ window.APPS = [
     "caption": "Knihovna médií"
    }
   ],
-  "updated": "2026-12-23T07:16:05+01:00",
+  "updated": "2026-12-23T06:30:15Z",
   "manual": "manual/linamp.html"
  },
  {
@@ -142,7 +142,7 @@ window.APPS = [
     "repo": "tagforce",
     "label": "Linux a Windows",
     "tag": "v1.1.0",
-    "updated": "2026-12-27T09:30:59+01:00"
+    "updated": "2026-12-27T06:45:58Z"
    }
   ],
   "features": [
@@ -176,7 +176,7 @@ window.APPS = [
     "caption": "Prázdné okno – přetáhni hudbu"
    }
   ],
-  "updated": "2026-12-27T09:30:59+01:00",
+  "updated": "2026-12-27T06:45:58Z",
   "manual": "manual/tagforge.html"
  },
  {
@@ -194,8 +194,8 @@ window.APPS = [
    {
     "repo": "newsforge",
     "label": "Linux, Windows a Android",
-    "tag": "v1.2.1",
-    "updated": "2026-12-27T17:58:31+01:00"
+    "tag": "v1.4.1",
+    "updated": "2026-12-28T12:25:49Z"
    }
   ],
   "features": [
@@ -204,7 +204,8 @@ window.APPS = [
    "Domů se svátkem, počasím, kurzy ČNB, výběrem Pro vás a zprávami z okolí",
    "Počasí: radar a výstrahy ČHMÚ, srovnání pěti předpovědí, vítr, ovzduší, pyl",
    "Hvězdičky zdrojů podle MediaRatingu NFNZ, filtry, skrytá slova, uložené zprávy",
-   "Společné s mobilem přes OneDrive / pCloud, na Androidu 22 widgetů"
+   "Společné s mobilem přes OneDrive / pCloud, na Androidu 22 widgetů",
+   "Finance: kurzy, burza, zprávy o firmách a jejich výsledky"
   ],
   "tech": [
    "Python",
@@ -241,7 +242,7 @@ window.APPS = [
     "caption": "Widgety s počasím"
    }
   ],
-  "updated": "2026-12-27T17:58:31+01:00",
+  "updated": "2026-12-28T12:25:49Z",
   "manual": "manual/newsforge.html"
  },
  {
@@ -265,11 +266,13 @@ window.APPS = [
    {
     "repo": "tvwatch-android",
     "label": "Android, Android TV",
-    "tag": "v4.0",
-    "updated": "2026-12-19T14:54:58+01:00"
+    "tag": "v6.1.1",
+    "updated": "2026-12-28T12:26:05Z"
    }
   ],
   "features": [
+   "Domů s řadami jako Právě běží, Večer v televizi nebo Pro děti",
+   "Synchronizace oblíbených a nahrávek přes pCloud nebo OneDrive, nahrávací server",
    "Tisíce volných kanálů (Free-TV, iptv-org) i vlastní M3U playlisty",
    "Program (EPG) jako časová osa, hledání pořadů, nahrání celé série",
    "Nahrávání s GPU (VAAPI, NVENC, AMF, QSV), H.265/H.264, plánovač",
@@ -293,7 +296,7 @@ window.APPS = [
   "icon2Path": "",
   "pdfPath": "assets/docs/tvwatch-prirucka.pdf",
   "shots": [],
-  "updated": "2026-12-21T07:21:24+01:00",
+  "updated": "2026-12-28T12:26:05Z",
   "manual": "manual/tvwatch.html"
  },
  {
@@ -312,13 +315,13 @@ window.APPS = [
     "repo": "kinosal",
     "label": "Desktop (Linux, Windows)",
     "tag": "v2.7.5",
-    "updated": "2026-12-26T13:25:54+01:00"
+    "updated": "2026-12-26T11:46:12Z"
    },
    {
     "repo": "kinosal-android",
     "label": "Android, Android TV",
-    "tag": "v2.6.3",
-    "updated": "2026-12-26T12:24:38+01:00"
+    "tag": "v2.6.4",
+    "updated": "2026-12-28T12:26:12Z"
    }
   ],
   "features": [
@@ -351,7 +354,7 @@ window.APPS = [
   "icon2Path": "",
   "pdfPath": "assets/docs/kinosal-prirucka.pdf",
   "shots": [],
-  "updated": "2026-12-26T13:25:54+01:00",
+  "updated": "2026-12-28T12:26:12Z",
   "manual": "manual/kinosal.html"
  },
  {
@@ -369,7 +372,7 @@ window.APPS = [
     "repo": "mediaforge",
     "label": "Linux, Windows",
     "tag": "v2.5.2",
-    "updated": "2026-12-25T14:03:23+01:00"
+    "updated": "2026-12-25T13:06:30Z"
    }
   ],
   "features": [
@@ -420,7 +423,7 @@ window.APPS = [
     "caption": "Ořez a spojení"
    }
   ],
-  "updated": "2026-12-25T14:03:23+01:00",
+  "updated": "2026-12-25T13:06:30Z",
   "manual": "manual/mediaforge.html"
  },
  {
@@ -438,7 +441,7 @@ window.APPS = [
     "repo": "fototisk",
     "label": "Linux, Windows",
     "tag": "v1.3.0",
-    "updated": "2026-12-21T07:21:33+01:00"
+    "updated": "2026-12-20T16:06:22Z"
    }
   ],
   "features": [
@@ -463,7 +466,7 @@ window.APPS = [
   "icon2Path": "",
   "pdfPath": "assets/docs/fototisk-prirucka.pdf",
   "shots": [],
-  "updated": "2026-12-21T07:21:33+01:00",
+  "updated": "2026-12-20T16:06:22Z",
   "manual": "manual/fototisk.html"
  },
  {
@@ -481,7 +484,7 @@ window.APPS = [
     "repo": "mrviewer",
     "label": "Linux, Windows",
     "tag": "v1.3.0",
-    "updated": "2026-12-21T07:21:37+01:00"
+    "updated": "2026-12-14T09:15:17Z"
    }
   ],
   "features": [
@@ -506,7 +509,7 @@ window.APPS = [
   "icon2Path": "",
   "pdfPath": "assets/docs/mrviewer-prirucka.pdf",
   "shots": [],
-  "updated": "2026-12-21T07:21:37+01:00",
+  "updated": "2026-12-14T09:15:17Z",
   "manual": "manual/mrviewer.html"
  },
  {
@@ -525,13 +528,13 @@ window.APPS = [
     "repo": "casovaosa",
     "label": "Linux a Windows",
     "tag": "v1.2.2",
-    "updated": "2026-12-26T13:26:01+01:00"
+    "updated": "2026-12-26T09:34:33Z"
    },
    {
     "repo": "casovaosa-android",
     "label": "Android",
-    "tag": "v1.2.2",
-    "updated": "2026-12-26T10:11:55+01:00"
+    "tag": "v1.2.3",
+    "updated": "2026-12-28T12:23:34Z"
    }
   ],
   "features": [
@@ -591,7 +594,7 @@ window.APPS = [
     "caption": "Nastavení"
    }
   ],
-  "updated": "2026-12-26T13:26:01+01:00",
+  "updated": "2026-12-28T12:23:34Z",
   "manual": "manual/casovaosa.html"
  },
  {
@@ -609,7 +612,7 @@ window.APPS = [
     "repo": "stahovac",
     "label": "Linux, Windows",
     "tag": "v3.9.2",
-    "updated": "2026-12-25T14:04:06+01:00"
+    "updated": "2026-12-24T11:12:28Z"
    }
   ],
   "features": [
@@ -637,7 +640,7 @@ window.APPS = [
   "icon2Path": "",
   "pdfPath": "assets/docs/stahovac-prirucka.pdf",
   "shots": [],
-  "updated": "2026-12-25T14:04:06+01:00",
+  "updated": "2026-12-24T11:12:28Z",
   "manual": "manual/stahovac.html"
  },
  {
@@ -656,7 +659,7 @@ window.APPS = [
     "label": "Linux, Windows",
     "match": "^onedrive-klient",
     "tag": "v4.1.6",
-    "updated": "2026-12-21T07:27:31+01:00"
+    "updated": "2026-12-03T22:14:25Z"
    }
   ],
   "features": [
@@ -681,7 +684,7 @@ window.APPS = [
   "icon2Path": "",
   "pdfPath": "assets/docs/onedrive-klient-prirucka.pdf",
   "shots": [],
-  "updated": "2026-12-21T07:27:31+01:00",
+  "updated": "2026-12-03T22:14:25Z",
   "manual": "manual/onedrive-klient.html"
  },
  {
@@ -700,7 +703,7 @@ window.APPS = [
     "label": "Linux, Windows",
     "match": "^pcloud-klient",
     "tag": "v4.1.6",
-    "updated": "2026-12-21T07:27:31+01:00"
+    "updated": "2026-12-03T22:14:25Z"
    }
   ],
   "features": [
@@ -724,7 +727,7 @@ window.APPS = [
   "icon2Path": "",
   "pdfPath": "assets/docs/pcloud-klient-prirucka.pdf",
   "shots": [],
-  "updated": "2026-12-21T07:27:31+01:00",
+  "updated": "2026-12-03T22:14:25Z",
   "manual": "manual/pcloud-klient.html"
  },
  {
@@ -742,7 +745,7 @@ window.APPS = [
     "repo": "rclone-klient",
     "label": "Linux, Windows",
     "tag": "v1.2.2",
-    "updated": "2026-12-21T07:21:46+01:00"
+    "updated": "2026-12-02T16:44:47Z"
    }
   ],
   "features": [
@@ -775,7 +778,7 @@ window.APPS = [
     "caption": "Nastavení složky"
    }
   ],
-  "updated": "2026-12-21T07:21:46+01:00",
+  "updated": "2026-12-02T16:44:47Z",
   "manual": "manual/rclone-klient.html"
  },
  {
@@ -793,7 +796,7 @@ window.APPS = [
     "repo": "linuxstore",
     "label": "Linux Store + WinStore",
     "tag": "v2.0.1",
-    "updated": "2026-12-21T07:21:49+01:00"
+    "updated": "2026-12-20T16:29:27Z"
    }
   ],
   "features": [
@@ -822,8 +825,43 @@ window.APPS = [
   "icon2Path": "",
   "pdfPath": "assets/docs/linuxstore-prirucka.pdf",
   "shots": [],
-  "updated": "2026-12-21T07:21:49+01:00",
+  "updated": "2026-12-20T16:29:27Z",
   "manual": "manual/linuxstore.html"
+ },
+ {
+  "id": "appforge",
+  "name": "AppForge",
+  "tagline": "Vlastní obchod pro Android: instaluje aplikace z GitHubu, hlídá aktualizace a sám najde nové.",
+  "category": "system",
+  "platforms": [
+   "android"
+  ],
+  "color": "#14b8a6",
+  "repos": [
+   {
+    "repo": "android-obchod",
+    "label": "Android 8 a novější",
+    "tag": "v1.1.1",
+    "updated": "2026-12-28T12:23:50Z"
+   }
+  ],
+  "features": [
+   "Všechny moje Android aplikace na jednom místě, nové přibývají samy",
+   "Aktualizace jedním klepnutím, všechny najednou nebo samy přes Wi-Fi",
+   "Další GitHub účty a repozitáře, volitelně F-Droid a IzzyOnDroid",
+   "Před instalací kontroluje otisk souboru, podpis a místo v telefonu",
+   "Hodnocení, hledání, řazení a šest motivů",
+   "Sám se aktualizuje"
+  ],
+  "tech": [
+   "Java",
+   "Android"
+  ],
+  "iconPath": "assets/icons/appforge.svg",
+  "icon2Path": "",
+  "shots": [],
+  "updated": "2026-12-28T12:23:50Z",
+  "manual": "manual/appforge.html"
  },
  {
   "id": "netpanel",
@@ -839,7 +877,7 @@ window.APPS = [
     "repo": "netpanel",
     "label": "Linux",
     "tag": "v2.0.0",
-    "updated": "2026-12-21T07:21:53+01:00"
+    "updated": "2026-12-20T16:53:35Z"
    }
   ],
   "features": [
@@ -864,7 +902,7 @@ window.APPS = [
   "icon2Path": "",
   "pdfPath": "assets/docs/netpanel-prirucka.pdf",
   "shots": [],
-  "updated": "2026-12-21T07:21:53+01:00",
+  "updated": "2026-12-20T16:53:35Z",
   "manual": "manual/netpanel.html"
  },
  {
@@ -882,7 +920,7 @@ window.APPS = [
     "repo": "diskforge",
     "label": "Linux, Windows",
     "tag": "v2.3.6",
-    "updated": "2026-12-27T10:42:44+01:00"
+    "updated": "2026-12-27T10:00:40Z"
    }
   ],
   "features": [
@@ -908,7 +946,7 @@ window.APPS = [
   "icon2Path": "",
   "pdfPath": "assets/docs/diskforge-prirucka.pdf",
   "shots": [],
-  "updated": "2026-12-27T10:42:44+01:00",
+  "updated": "2026-12-27T10:00:40Z",
   "manual": "manual/diskforge.html"
  },
  {
@@ -925,7 +963,7 @@ window.APPS = [
     "repo": "strazce",
     "label": "Linux",
     "tag": "v2.1.0",
-    "updated": "2026-12-13T14:37:45+01:00"
+    "updated": "2026-12-13T13:34:21Z"
    }
   ],
   "features": [
@@ -952,7 +990,7 @@ window.APPS = [
   "icon2Path": "",
   "pdfPath": "assets/docs/strazce-prirucka.pdf",
   "shots": [],
-  "updated": "2026-12-13T14:37:45+01:00",
+  "updated": "2026-12-13T13:34:21Z",
   "manual": "manual/strazce.html"
  },
  {
@@ -970,7 +1008,7 @@ window.APPS = [
     "repo": "cistic",
     "label": "Linux, Windows",
     "tag": "v1.6.1",
-    "updated": "2026-12-21T07:22:01+01:00"
+    "updated": "2026-12-19T07:36:59Z"
    }
   ],
   "features": [
@@ -994,7 +1032,7 @@ window.APPS = [
   "icon2Path": "",
   "pdfPath": "assets/docs/cistic-prirucka.pdf",
   "shots": [],
-  "updated": "2026-12-21T07:22:01+01:00",
+  "updated": "2026-12-19T07:36:59Z",
   "manual": "manual/cistic.html"
  },
  {
@@ -1012,7 +1050,7 @@ window.APPS = [
     "repo": "dochazka-app",
     "label": "Linux, Windows",
     "tag": "v2.2.3",
-    "updated": "2026-12-20T12:27:48+01:00"
+    "updated": "2026-12-04T10:50:17Z"
    }
   ],
   "features": [
@@ -1036,7 +1074,7 @@ window.APPS = [
   "icon2Path": "",
   "pdfPath": "assets/docs/dochazka-prirucka.pdf",
   "shots": [],
-  "updated": "2026-12-20T12:27:48+01:00",
+  "updated": "2026-12-04T10:50:17Z",
   "manual": "manual/dochazka.html"
  },
  {
@@ -1054,7 +1092,7 @@ window.APPS = [
     "repo": "rozpocet",
     "label": "Linux, Windows",
     "tag": "v1.0.1",
-    "updated": "2026-12-21T07:22:04+01:00"
+    "updated": "2026-12-19T07:02:09Z"
    }
   ],
   "features": [
@@ -1079,7 +1117,7 @@ window.APPS = [
   "icon2Path": "",
   "pdfPath": "assets/docs/rozpocet-prirucka.pdf",
   "shots": [],
-  "updated": "2026-12-21T07:22:04+01:00",
+  "updated": "2026-12-19T07:02:09Z",
   "manual": "manual/rozpocet.html"
  },
  {
@@ -1098,7 +1136,7 @@ window.APPS = [
     "repo": "pruvodka-generic",
     "label": "Desktop (Linux, Windows)",
     "tag": "v3.22",
-    "updated": "2026-12-27T09:30:55+01:00"
+    "updated": "2026-12-27T07:05:29Z"
    },
    {
     "repo": "pruvodka-android",
@@ -1129,7 +1167,7 @@ window.APPS = [
   "icon2Path": "",
   "pdfPath": "assets/docs/pruvodka-prirucka.pdf",
   "shots": [],
-  "updated": "2026-12-27T09:30:55+01:00",
+  "updated": "2026-12-28T12:42:36Z",
   "manual": "manual/pruvodka.html"
  },
  {
@@ -1146,7 +1184,7 @@ window.APPS = [
     "repo": "herna",
     "label": "Linux (Fedora, Kubuntu, Arch)",
     "tag": "v1.4.1",
-    "updated": "2026-12-21T07:22:07+01:00"
+    "updated": "2026-12-12T05:18:58Z"
    }
   ],
   "features": [
@@ -1173,7 +1211,7 @@ window.APPS = [
   "icon2Path": "",
   "pdfPath": "assets/docs/herna-prirucka.pdf",
   "shots": [],
-  "updated": "2026-12-21T07:22:07+01:00",
+  "updated": "2026-12-12T05:18:58Z",
   "manual": "manual/herna.html"
  },
  {
@@ -1207,7 +1245,7 @@ window.APPS = [
   "iconPath": "assets/icons/alchymie.svg",
   "icon2Path": "",
   "shots": [],
-  "updated": "2026-12-04T17:30:59+01:00",
+  "updated": "2026-12-28T12:23:43Z",
   "manual": "manual/alchymie.html"
  },
  {
@@ -1223,8 +1261,8 @@ window.APPS = [
    {
     "repo": "tiskanek",
     "label": "Android",
-    "tag": "v4.0",
-    "updated": "2026-12-23T21:27:07+01:00"
+    "tag": "v4.0.1",
+    "updated": "2026-12-28T12:22:47Z"
    }
   ],
   "features": [
@@ -1273,7 +1311,7 @@ window.APPS = [
     "caption": "Herní svět"
    }
   ],
-  "updated": "2026-12-23T21:27:07+01:00",
+  "updated": "2026-12-28T12:22:47Z",
   "manual": "manual/tiskanek.html"
  },
  {
@@ -1289,8 +1327,8 @@ window.APPS = [
    {
     "repo": "matematikanek",
     "label": "Android",
-    "tag": "v4.0.0",
-    "updated": "2026-12-23T21:27:10+01:00"
+    "tag": "v4.0.1",
+    "updated": "2026-12-28T12:23:12Z"
    }
   ],
   "features": [
@@ -1340,8 +1378,65 @@ window.APPS = [
     "caption": "Číselná klávesnice"
    }
   ],
-  "updated": "2026-12-23T21:27:10+01:00",
+  "updated": "2026-12-28T12:23:12Z",
   "manual": "manual/matematikanek.html"
+ },
+ {
+  "id": "anglictinek",
+  "name": "Angličtínek",
+  "tagline": "Český trenažér angličtiny pro školáky s pandou Pip – 48 témat, hry, příběhy a poslech. Bez účtu a reklam.",
+  "category": "games",
+  "platforms": [
+   "android"
+  ],
+  "color": "#f59e0b",
+  "repos": [
+   {
+    "repo": "anglictinek",
+    "label": "Android 7 a novější",
+    "tag": "v1.0.0",
+    "updated": "2026-12-30T23:24:04Z"
+   }
+  ],
+  "features": [
+   "48 témat od pozdravů po úlohy B1, každé s výkladem a lekcemi",
+   "Učebna po ročnících: slovíčka a diktáty",
+   "Gramatika, čítárna, mluvení a maturitní trénink",
+   "Sedm her, mapa světů, hvězdy a odměny",
+   "Více dětí, rodičovská sekce s PINem, záloha pokroku",
+   "Bez účtu, síťových oprávnění, plateb a reklam"
+  ],
+  "tech": [
+   "JavaScript",
+   "Android"
+  ],
+  "pdf": {
+   "repo": "anglictinek",
+   "path": "docs/Anglictinek-prirucka.pdf"
+  },
+  "iconPath": "assets/icons/anglictinek.png",
+  "icon2Path": "",
+  "pdfPath": "assets/docs/anglictinek-prirucka.pdf",
+  "shots": [
+   {
+    "src": "assets/shots/anglictinek-0.webp",
+    "caption": "Úvod"
+   },
+   {
+    "src": "assets/shots/anglictinek-1.webp",
+    "caption": "Cesta"
+   },
+   {
+    "src": "assets/shots/anglictinek-2.webp",
+    "caption": "Lekce"
+   },
+   {
+    "src": "assets/shots/anglictinek-3.webp",
+    "caption": "Hry"
+   }
+  ],
+  "updated": "2026-12-30T23:24:04Z",
+  "manual": "manual/anglictinek.html"
  },
  {
   "id": "mazlicek",
@@ -1375,7 +1470,7 @@ window.APPS = [
   "iconPath": "assets/icons/mazlicek.png",
   "icon2Path": "",
   "shots": [],
-  "updated": "2026-12-20T06:26:29+01:00",
+  "updated": "2026-12-28T12:22:58Z",
   "manual": "manual/mazlicek.html"
  },
  {
@@ -1393,8 +1488,8 @@ window.APPS = [
    {
     "repo": "farma-zvirat",
     "label": "Windows, Linux, Android",
-    "tag": "v2.0.0",
-    "updated": "2026-12-14T05:49:57+01:00"
+    "tag": "v2.0.1",
+    "updated": "2026-12-28T12:33:01Z"
    }
   ],
   "features": [
@@ -1413,13 +1508,13 @@ window.APPS = [
   "iconPath": "assets/icons/farma-zvirat.png",
   "icon2Path": "",
   "shots": [],
-  "updated": "2026-12-14T05:49:57+01:00",
+  "updated": "2026-12-28T12:33:01Z",
   "manual": "manual/farma-zvirat.html"
  },
  {
   "id": "mujdoom",
   "name": "MUJDOOM: INVAZE",
-  "tagline": "Verze 3.1 přináší pátou mapu Dům na louce, realistické textury, moderní HUD a obchodní dům ORBIT. Hraj na PC, Androidu i v prohlížeči.",
+  "tagline": "Verze 3.2 má nové zbraně i ruce a hru po síti přímo v prohlížeči. Hraj na PC, Androidu i ve webu.",
   "category": "games",
   "platforms": [
    "linux",
@@ -1431,15 +1526,15 @@ window.APPS = [
    {
     "repo": "mujdoom",
     "label": "Linux, Windows, Android, prohlížeč",
-    "tag": "v3.1.0",
-    "updated": "2026-12-25T14:34:07+01:00"
+    "tag": "v3.2.0",
+    "updated": "2026-12-31T00:32:04Z"
    }
   ],
   "features": [
    "Moderní HUD: zdraví, vesta, munice, radar a dotyková tlačítka",
    "Realistické textury a modely, skalnaté hřebeny a obloha",
    "Pět map: noční park, pouštní město, základna, obchodní dům ORBIT a Dům na louce",
-   "Multiplayer po LAN až pro 8 hráčů – deathmatch, týmy i kooperace",
+   "Multiplayer po LAN i přímo v prohlížeči bez serveru (pozvánka kódem nebo QR)",
    "Boti, PC, telefon i prohlížeč dohromady",
    "5 druhů ufounů a boss VLÁDCE každou 5. vlnu",
    "Pistole, M4A1, brokovnice, plazma, raketomet, granáty a nůž",
@@ -1475,7 +1570,7 @@ window.APPS = [
     "caption": "Příjezd k základně"
    }
   ],
-  "updated": "2026-12-25T14:34:07+01:00",
+  "updated": "2026-12-31T00:32:04Z",
   "manual": "manual/mujdoom.html"
  },
  {
@@ -1493,8 +1588,8 @@ window.APPS = [
    {
     "repo": "zahrada",
     "label": "Windows, Linux a Android",
-    "tag": "v4.1.3",
-    "updated": "2026-12-26T17:41:37+01:00"
+    "tag": "v4.1.4",
+    "updated": "2026-12-28T12:31:57Z"
    }
   ],
   "features": [
@@ -1520,13 +1615,13 @@ window.APPS = [
     "caption": "Hlavní nabídka"
    }
   ],
-  "updated": "2026-12-26T17:41:37+01:00",
+  "updated": "2026-12-28T12:31:57Z",
   "manual": "manual/dum-na-louce.html"
  },
  {
   "id": "lomnice",
   "name": "Lomnice 3D",
-  "tagline": "Vyšetři případ Poslední představení v Lomnici u Tišnova. Mezi výslechy můžeš usednout do traktoru v Sedlišti a dostat seno pod střechu, než začne pršet.",
+  "tagline": "Lomnice u Tišnova, Veselí a Veselský chlum ve 3D podle skutečných map – detektivní RPG, školní rozhlas, fotbal, pivovar i směny v JZD.",
   "category": "games",
   "platforms": [
    "linux",
@@ -1544,14 +1639,12 @@ window.APPS = [
   ],
   "features": [
    "Celý městys podle map ČÚZK: budovy, čísla domů, terén, cesty, rybníky a stromy",
-   "Detektivní příběh v šesti kapitolách, celkem 289 úkolů a sedm dabovaných meziher",
-   "Tři směny v JZD, řízení traktoru, sečení louky a svoz sena se 14 českými replikami",
-   "138 obyvatel s denním režimem. Na ulici si čtou, telefonují a povídají si.",
-   "Nové modely zbraní a 23 druhů nálezů, lepší dohled a dřívější načítání textur",
+   "Detektivní příběh v šesti kapitolách, celkem 293 úkolů a dabované mezihry",
+   "Školní rozhlas, fotbal na hřištích, pivovar, hudba a směny v JZD v Sedlišti",
+   "Auta, autobus, kolo a motorka",
+   "141 obyvatel s denním režimem",
    "Výslechy s důkazy, detektivní instinkt, policejní dron, schopnosti a vybavení",
-   "Zámek, kostel s kůrem, škola, Orlovna, Dům služeb, pošta, Flop, cukrárna a vyhlídka na Chlumu",
-   "Oko v hostinci, box, fotbálek, paintball, plavání, zahrada a skleník",
-   "Hra i v prohlížeči, pauza na Esc, nastavitelná délka dne, volná prohlídka s dronem"
+   "Hra i v prohlížeči a online, rychlé uložení F5/F9, volná prohlídka s dronem"
   ],
   "tech": [
    "JavaScript",
@@ -1559,6 +1652,10 @@ window.APPS = [
    "Electron",
    "Android"
   ],
+  "play": "/lomnice/hrat/",
+  "website": "/lomnice/",
+  "news": "/lomnice/#novinky",
+  "newsLabel": "Novinky",
   "iconPath": "assets/icons/lomnice.png",
   "icon2Path": "",
   "shots": [
@@ -1571,11 +1668,8 @@ window.APPS = [
     "caption": "Titulka – Nová hra, Načíst hru, Volná prohlídka, Letět dronem"
    }
   ],
-  "updated": "2026-12-29T04:23:32+01:00",
-  "manual": "manual/lomnice.html",
-  "play": "/lomnice/hrat/",
-  "website": "/lomnice/",
-  "news": "/lomnice/noviny.html#verze-1.5.1"
+  "updated": "2026-12-29T19:07:36Z",
+  "manual": "manual/lomnice.html"
  },
  {
   "id": "mloci",
@@ -1588,14 +1682,6 @@ window.APPS = [
    "android"
   ],
   "color": "#0891b2",
-  "repos": [
-   {
-    "repo": "mloci",
-    "label": "Linux, Windows a Android",
-    "tag": "v1.5.1",
-    "updated": "2026-12-31T00:37:48Z"
-   }
-  ],
   "features": [
    "Česky i anglicky namluvený prolog a epilog, 18 misí ve třech dějstvích a tři obtížnosti",
    "Aliance, Mloci a Zahradníci: 36 jednotek, 30 budov a speciální zbraně",
@@ -1609,16 +1695,33 @@ window.APPS = [
    "Node.js",
    "Electron"
   ],
-  "iconPath": "mloci/hrat/assets/ikona.png",
-  "icon2Path": "",
-  "shots": [
-   {"src": "mloci/foto/praha.jpg", "caption": "Aliance v Praze"},
-   {"src": "mloci/foto/sumatra.jpg", "caption": "Mloci na Sumatře"},
-   {"src": "mloci/foto/giza.jpg", "caption": "Zahradníci u Gízy"}
-  ],
   "play": "/mloci/hrat/",
   "website": "/mloci/",
   "news": "/mloci/#novinky",
+  "repos": [
+   {
+    "repo": "mloci",
+    "label": "Linux, Windows a Android",
+    "tag": "v1.5.1",
+    "updated": "2026-12-31T00:37:48Z"
+   }
+  ],
+  "iconPath": "mloci/hrat/assets/ikona.png",
+  "icon2Path": "",
+  "shots": [
+   {
+    "src": "mloci/foto/praha.jpg",
+    "caption": "Aliance v Praze"
+   },
+   {
+    "src": "mloci/foto/sumatra.jpg",
+    "caption": "Mloci na Sumatře"
+   },
+   {
+    "src": "mloci/foto/giza.jpg",
+    "caption": "Zahradníci u Gízy"
+   }
+  ],
   "updated": "2026-12-31T00:37:48Z",
   "manual": "manual/mloci.html"
  }

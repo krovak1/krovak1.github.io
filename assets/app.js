@@ -43,6 +43,12 @@
   }
   var MY_OS = visitorOS();
 
+  function premiereHTML() {
+    var p = SITE.premiere;
+    if (!p) return '';
+    return '<section class="mloci-premiere"><div><small>' + esc(p.kicker) + (p.version ? ' &nbsp;/&nbsp; ' + esc(p.version) : '') + '</small><h2>' + esc(p.title) + '</h2><p>' + esc(p.text) + '</p>' +
+      p.links.map(function (l) { return '<a href="' + esc(l.url) + '">' + esc(l.label) + '</a>'; }).join('') + '</div></section>';
+  }
   function iconHTML(app, cls) {
     if (app.iconPath) return '<img class="app-icon ' + (cls || '') + '" src="' + esc(app.iconPath) + '" alt="" loading="lazy">';
     return '<span class="app-icon ph ' + (cls || '') + '">' + esc(app.name.charAt(0)) + '</span>';
@@ -56,16 +62,42 @@
   function getRelease(repo) {
     if (relCache[repo]) return relCache[repo];
     // mezipaměť platí 10 min a jen pro aktuální sestavení webu (po každém nahrání webu se zahodí)
-    var key = 'rel2:' + (SITE.generated || '') + ':' + OWNER + '/' + repo, c = store(key);
+    var key = 'rel3:' + (SITE.generated || '') + ':' + OWNER + '/' + repo, c = store(key);
     if (c && Date.now() - c.t < 600e3) return (relCache[repo] = Promise.resolve(c.d));
-    relCache[repo] = fetch('https://api.github.com/repos/' + OWNER + '/' + repo + '/releases/latest', { headers: { Accept: 'application/vnd.github+json' } })
+    relCache[repo] = fetch('https://api.github.com/repos/' + OWNER + '/' + repo + '/releases?per_page=40', { headers: { Accept: 'application/vnd.github+json' } })
       .then(function (r) { if (!r.ok) throw new Error(r.status); return r.json(); })
-      .then(function (j) {
+      .then(function (list) {
+        var j = mergeReleases(list);
         var d = j ? { tag: j.tag_name, name: j.name, date: j.published_at, url: j.html_url, assets: (j.assets || []).map(function (a) { return { name: a.name, url: a.browser_download_url, size: a.size, n: a.download_count }; }) } : null;
         store(key, { t: Date.now(), d: d }); return d;
       })
       .catch(function () { return (c && c.d) || snapshot[repo]; });
     return relCache[repo];
+  }
+
+  // zkušební sestavení se nenabízí; vydání pro počítač (v…) a Android (android-v…) se sloučí
+  function mergeReleases(list) {
+    var dev = /(^|[-_.])(dev|devel|rc|rtm|beta|alpha|pre|snapshot)/i;
+    function fam(t) { return t.replace(/v?\d.*$/, '').replace(/^[-_]+|[-_]+$/g, '').toLowerCase(); }
+    function apk(a) { return /\.apk$/i.test(a.name); }
+    var rel = list.filter(function (r) { return !r.draft && !r.prerelease && !dev.test(r.tag_name); })
+      .sort(function (a, b) { return Date.parse(b.published_at) - Date.parse(a.published_at); });
+    if (!rel.length) return null;
+    var out = Object.assign({}, rel[0]), assets = (rel[0].assets || []).slice(), seen = {};
+    seen[fam(rel[0].tag_name)] = 1;
+    rel.slice(1).forEach(function (r) {
+      var f = fam(r.tag_name);
+      if (seen[f] || (f !== '' && f !== 'android')) return;
+      seen[f] = 1;
+      var hasApk = assets.some(apk);
+      (r.assets || []).forEach(function (a) {
+        if (/^sha256sums/i.test(a.name) || (hasApk && apk(a)) || assets.some(function (x) { return x.name === a.name; })) return;
+        assets.push(a);
+      });
+    });
+    out.assets = assets;
+    out.tag_name = out.tag_name.replace(/^android-/, '');
+    return out;
   }
 
   function vnum(t) { return String(t || '').replace(/^[^\d]*/, '').split(/[^\d]+/).map(Number); }
@@ -186,7 +218,7 @@
         var r=a.repos.find(function(r){return r.updated===a.updated;}) || a.repos[0];
         return '<a href="#/app/'+a.id+'" style="--c:'+a.color+'">'+iconHTML(a)+'<span><b>'+esc(a.name)+'</b><small>'+esc(r.tag)+' · '+esc(fmtDate(r.updated))+'</small></span></a>';
       }).join('')+'</div></section>' +
-      '<section class="mloci-premiere"><div><small>Mloci &nbsp; / &nbsp; 1.4.0</small><h2>Válka po sto letech</h2><p>Hlídka na Tana Mase se už tři dny neozvala. Poslechni si nový český nebo anglický prolog. Přátele na stejné Wi-Fi můžeš pozvat do bitvy pomocí QR kódu.</p><a href="/mloci/hrat/">Hrát online</a><a href="/mloci/">Web hry →</a></div></section>' +
+      premiereHTML() +
       '<div class="toolbar" id="aplikace">' +
       '<label class="search">' + ICONS.search + '<input id="q" type="search" placeholder="Hledat aplikaci, funkci, technologii…" value="' + esc(state.q) + '" autocomplete="off"><kbd>/</kbd></label>' +
       '<div class="chips"><button class="chip" data-cat="all">Vše</button>' + cats.map(function (c) { return '<button class="chip" data-cat="' + c + '">' + esc(SITE.categories[c]) + '</button>'; }).join('') +
@@ -221,7 +253,7 @@
       '<div class="row"><a class="btn primary" href="#stahnout" id="go-dl">' + ICONS.down + 'Stáhnout' + (MY_OS && a.platforms.indexOf(MY_OS) >= 0 ? ' pro ' + PLAT_NAME[MY_OS] : '') + '</a>' +
       (a.play ? '<a class="btn" href="' + esc(a.play) + '">Hrát online</a>' : '') +
       (a.website ? '<a class="btn" href="' + esc(a.website) + '">Web hry</a>' : '') +
-      (a.news ? '<a class="btn" href="' + esc(a.news) + '">'+(a.id === 'lomnice' ? 'Lomnická lucerna' : 'Novinky')+'</a>' : '') +
+      (a.news ? '<a class="btn" href="' + esc(a.news) + '">' + esc(a.newsLabel || 'Novinky') + '</a>' : '') +
       (a.manual ? '<a class="btn" href="' + a.manual + '">' + ICONS.book + 'Návod</a>' : '') + (a.pdfPath ? '<a class="btn" href="' + a.pdfPath + '" target="_blank" rel="noopener">' + ICONS.book + 'Příručka PDF</a>' : '') + platsHTML(a) + '</div></div></section>' +
       '<div class="layout"><div>' +
       '<section class="panel fade-in" style="--c:' + a.color + '"><h2>Co umí</h2><ul class="feat">' + a.features.map(function (f) { return '<li>' + esc(f) + '</li>'; }).join('') + '</ul></section>' +

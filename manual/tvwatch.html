@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Manuál – TV Watch · Marek Chromý – aplikace</title>
 <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
-<link rel="stylesheet" href="../assets/style.css?v=20261227175902">
+<link rel="stylesheet" href="../assets/style.css?v=20261231015744">
 <script>try{var t=localStorage.getItem('theme');if(t)document.documentElement.dataset.theme=t;else if(matchMedia('(prefers-color-scheme: light)').matches)document.documentElement.dataset.theme='light'}catch(e){}</script>
 <style>
 .m-wrap{display:grid;grid-template-columns:260px 1fr;gap:36px;max-width:1200px;margin:0 auto;padding:0 clamp(16px,4vw,40px)}
@@ -97,14 +97,23 @@ body{--c:#ff5a5f}
   <nav class="m-toc" id="toc"><a class="toc-main" href="#g">Návod krok za krokem</a><a class="toc-sub" href="#g-instalace">Instalace</a><a class="toc-sub" href="#g-verze-pro-pocitac">Verze pro počítač</a><a class="toc-sub" href="#g-verze-pro-android">Verze pro Android</a><a class="toc-sub" href="#g-caste-otazky-a-potize">Časté otázky a potíže</a><a class="toc-sub" href="#g-odinstalace">Odinstalace</a><span class="toc-adv">Pro pokročilé</span><a class="toc-sub" href="#s0">README – desktop verze</a><a class="toc-sub" href="#s1">README – Android verze</a></nav>
   <main style="padding:0;max-width:none;min-width:0">
     <div class="m-head"><img src="../assets/icons/tvwatch.png" alt="" onerror="this.remove()"><div><h1>Manuál – TV Watch</h1><p>IPTV přehrávač s programem, nahráváním a ovládáním z mobilu.</p></div><a class="btn primary" href="../index.html#/app/tvwatch/stahnout">Stáhnout</a></div>
-    <section class="doc guide" id="g"><div class="doc-head"><h1>Návod krok za krokem</h1><span class="src-link">aktualizováno 27. 12. 2026</span></div><p>TV Watch je přehrávač internetové televize (IPTV). Sám od sebe najde tisíce volně dostupných televizních kanálů z celého světa, ukáže k nim televizní program, umí pořady nahrávat a dá se ovládat z mobilu. Existuje verze pro <strong>počítač</strong> (Windows, Linux) a pro <strong>Android</strong> (telefon, tablet, Android TV).</p>
+    <section class="doc guide" id="g"><div class="doc-head"><h1>Návod krok za krokem</h1><span class="src-link">aktualizováno 31. 12. 2026</span></div><p>TV Watch je přehrávač internetové televize (IPTV). Sám od sebe najde tisíce volně dostupných televizních kanálů z celého světa, ukáže k nim televizní program, umí pořady nahrávat a dá se ovládat z mobilu. Existuje verze pro <strong>počítač</strong> (Windows, Linux) a pro <strong>Android</strong> (telefon, tablet, Android TV).</p>
 <div class="admonition note">
 <p class="admonition-title">Odkud jsou kanály?</p>
 <p>TV Watch sám žádné kanály neobsahuje. Načítá veřejné seznamy volně šířených kanálů (Free-TV, iptv-org) nebo tvůj vlastní seznam (soubor M3U, který ti dal poskytovatel IPTV). Placené programy české TV v nich obvykle nejsou.</p>
 </div>
 <div class="admonition tip">
+<p class="admonition-title">Novinky ve verzích 5 a 6</p>
+<ul>
+<li><strong>Domů:</strong> velká karta s kanálem a řady <em>Právě běží, Oblíbené, Večer v televizi, Filmy, Sport, Pro děti, Zprávy, Hudba…</em> Tužkou nahoře je přeskládáš nebo vypneš. Na Domů jsou jen kanály, které opravdu hrají.</li>
+<li><strong>Synchronizace přes pCloud nebo OneDrive</strong> (složka <code>Databáze/tvwatch</code>): oblíbené, seznamy, zdroje, historie, rozložení Domů a nahrávky jsou společné pro počítače i mobil.</li>
+<li><strong>Server pro nahrávání:</strong> v <em>Nastavení → Cloud a server</em> označ jeden počítač jako server. Pořady vybrané v mobilu nebo na jiném počítači nahraje za tebe.</li>
+<li><strong>Nový vzhled a šest motivů:</strong> Tmavý, Světlý, Mušle, Retro, Jantar a Neon (<em>Nastavení → Vzhled</em>).</li>
+</ul>
+</div>
+<div class="admonition tip">
 <p class="admonition-title">Kompletní příručka v PDF</p>
-<p>Podrobná <strong><a href="../assets/docs/tvwatch-prirucka.pdf">uživatelská příručka v PDF (15 stran, s obrázky)</a></strong> – hodí se k vytištění nebo do tabletu.</p>
+<p>Podrobná <strong><a href="../assets/docs/tvwatch-prirucka.pdf">uživatelská příručka v PDF (s obrázky)</a></strong> – hodí se k vytištění nebo do tabletu.</p>
 </div>
 <h2 id="g-instalace">Instalace</h2>
 <h3 id="g-kde-aplikaci-stahnout">Kde aplikaci stáhnout</h3>
@@ -209,7 +218,7 @@ body{--c:#ff5a5f}
 <h2 id="g-verze-pro-pocitac">Verze pro počítač</h2>
 <h3 id="g-jak-vypada-okno">Jak vypadá okno</h3>
 <ul>
-<li><strong>Úplně vlevo</strong> je navigace (od verze 4.0 stejná jako ve Stahovači, Strážci a Čističi): stránky <strong>Přehrávač</strong>, <strong>Program</strong> a <strong>Nahrávky</strong>, pod nadpisem <em>NÁSTROJE</em> <strong>Zdroje a země</strong>, <strong>Plánované nahrávání</strong> a <strong>Nastavení</strong>. Dole je přepínač motivu (<strong>Tmavý / Světlý / Mušle</strong>) a <strong>⋯ Další možnosti</strong>.</li>
+<li><strong>Úplně vlevo</strong> je navigace (vzhled jako AudioForge a NewsForge): stránky <strong>Domů</strong>, <strong>Televize</strong>, <strong>Program</strong>, <strong>Nahrávky</strong> a <strong>Zdroje</strong>, dole <strong>Nastavení</strong>. </li>
 <li><strong>Vedle</strong> je seznam kanálů. Nad ním je vyhledávání, záložky <strong>Všechny / ★ Oblíbené / Seznamy / 🕘 Nedávné</strong> a tlačítka <strong>Země</strong> a <strong>Filtry</strong>.</li>
 <li><strong>Uprostřed</strong> je obraz. Ovládání (pauza, hlasitost, nahrávání…) se objeví, když pohneš myší nad obrazem, a samo se zase schová.</li>
 <li><strong>Dole</strong> je stavový řádek – píše, co aplikace právě dělá (načítání kanálů, kontrola funkčnosti…).</li>
@@ -375,7 +384,7 @@ body{--c:#ff5a5f}
 <tbody>
 <tr>
 <td><strong>Vzhled</strong></td>
-<td>motiv <strong>Tmavý / Světlý / Mušle</strong>, barva zvýraznění (podle motivu nebo vlastní), jazyk</td>
+<td>motiv (šest na výběr), barva zvýraznění (podle motivu nebo vlastní), jazyk</td>
 </tr>
 <tr>
 <td><strong>Přehrávání</strong></td>
@@ -509,8 +518,42 @@ Na stránce <strong>Nahrávky</strong> klikni u hotové nahrávky na <strong>Ote
 <li><strong>Android:</strong> podrž prst na ikoně → <strong>Odinstalovat</strong>.</li>
 </ul></section>
 <div class="adv-sep"><span>Pro pokročilé – technické informace z GitHubu</span></div>
-<section class="doc" id="s0"><div class="doc-head"><h1>README – desktop verze</h1><a class="src-link" href="https://github.com/krovak1/tvwatch-desktop/blob/HEAD/README.md" target="_blank" rel="noopener">tvwatch-desktop/README.md ↗</a></div><h1 id="s0-tv-watch-4-0">TV Watch 4.0</h1>
+<section class="doc" id="s0"><div class="doc-head"><h1>README – desktop verze</h1><a class="src-link" href="https://github.com/krovak1/tvwatch-desktop/blob/HEAD/README.md" target="_blank" rel="noopener">tvwatch-desktop/README.md ↗</a></div><h1 id="s0-tv-watch-6-1">TV Watch 6.1</h1>
 <p>IPTV přehrávač s programem (EPG), nahráváním a plánováním (PyQt6).</p>
+<h2 id="s0-novinky-v-6-1">Novinky v 6.1</h2>
+<ul>
+<li><strong>Kontrola kanálů</strong> zkusí stáhnout i kousek videa. Dřív stačilo, že adresa vrátila playlist, takže prošly i kanály bez obrazu.</li>
+<li><strong>Domů ukazuje jen ověřené kanály.</strong> Kanál, který nejde pustit nebo se během deseti minut třikrát přeruší, se tři dny nenabízí.
+  Když mezitím pět minut hraje bez výpadku, vrátí se dřív.</li>
+<li><strong>Nové řady na Domů:</strong> Pozdě večer, Seriály, Pro děti, Dokumenty, Zprávy, Hudba a Naplánované nahrávky.
+  Když program neuvádí žánr, určí se podle zaměření kanálu.</li>
+</ul>
+<h2 id="s0-novinky-v-6-0">Novinky v 6.0</h2>
+<ul>
+<li><strong>Domů:</strong> velká karta s kanálem a řady Právě běží, Oblíbené, Večer v televizi, Filmy, Sport, Začíná za chvíli, Naposledy sledované
+  a Nahrávky ze serveru. Tužkou nahoře jde řady přeskládat nebo vypnout.</li>
+<li><strong>Synchronizace přes pCloud nebo OneDrive</strong> (složka <code>Databáze/tvwatch</code>): oblíbené, seznamy, země, zdroje, naposledy sledované,
+  rozložení Domů a nahrávky jsou společné pro počítače i mobil. Volba „Sdílet jen nahrávky“ je pro další členy rodiny.</li>
+<li><strong>Server pro nahrávání:</strong> jeden počítač se v Nastavení → Cloud a server označí jako server. Pořady vybrané v mobilu nebo na jiném
+  počítači nahraje do své složky a s parametry ze svého nastavení. Když vysílání vypadne, naváže dalším souborem.</li>
+<li><strong>Přehrání nahrávek:</strong> ve stejné síti přímo ze serveru, jinde z cloudu. Do cloudu se nahrávka pošle, jen když si o to řeknete,
+  a po 14 dnech se odtamtud smaže (jde změnit). Místo, kde jste skončili, si pamatují všechna zařízení.</li>
+</ul>
+<p>Zkouška synchronizace a serveru: <code>python3 tests/test_sync.py [adresa streamu]</code></p>
+<h2 id="s0-novinky-v-5-0">Novinky v 5.0</h2>
+<ul>
+<li><strong>Vzhled jako AudioForge a NewsForge:</strong> levé menu s barevnými dlaždicemi, horní lišta s hledáním, kanály jako karty,
+  panel přehrávače pod videem, barevné ikony a nová ikona aplikace.</li>
+<li><strong>Šest motivů:</strong> Tmavý, Světlý, Mušle, Retro, Jantar a Neon (Nastavení → Vzhled, změna je vidět hned).</li>
+<li><strong>Zdroje a Nastavení</strong> jsou stránky okna, změny se uloží i při odchodu na jinou stránku. Ctrl+1 až Ctrl+5 přepíná stránky.</li>
+</ul>
+<h2 id="s0-novinky-v-4-1">Novinky v 4.1</h2>
+<ul>
+<li><strong>Záseky:</strong> zastavený nebo přerušený stream se sám obnoví, případně přejde na záložní adresu.</li>
+<li><strong>Okno nezamrzá:</strong> párování programu, loga, ukončení nahrávání a timeshiftu běží na pozadí.</li>
+<li><strong>Program česky, jinak slovensky:</strong> nové párování kanálů, stanice s podobným názvem se nepletou.</li>
+<li><strong>Pády:</strong> záznam v <code>crash.log</code> (vedle <code>log.txt</code>), v Nastavení → Přehrávání jde vypnout dekódování grafickou kartou.</li>
+</ul>
 <h2 id="s0-novinky-ve-4-0">Novinky ve 4.0</h2>
 <ul>
 <li><strong>Nový vzhled</strong> stejný jako Stahovač, Strážce a Čistič: levá navigace s akcentovým proužkem, karty se zaoblenými rohy,
@@ -554,9 +597,9 @@ Na stránce <strong>Nahrávky</strong> klikni u hotové nahrávky na <strong>Ote
 G program • I statistiky • W mini • T vždy nahoře • Ctrl+↑/↓ hlasitost</p>
 <h2 id="s0-windows-instalator-nsis">Windows instalátor (NSIS)</h2>
 <p><code>windows\build-windows.bat</code> sestaví EXE, přibalí ffmpeg a (je-li nainstalován NSIS, <code>winget install NSIS.NSIS</code>)
-vyrobí <code>installer\TVWatch-4.0-setup.exe</code>. Průvodce: jazyk (CZ/SK/EN), instalace pro všechny / jen pro mě,
+vyrobí <code>installer\TVWatch-6.1-setup.exe</code>. Průvodce: jazyk (CZ/SK/EN), instalace pro všechny / jen pro mě,
 komponenty (aplikace, ffmpeg, Start menu, plocha, spouštění při přihlášení), složka, odinstalace s dotazem na nastavení.
-Tichá instalace: <code>TVWatch-4.0-setup.exe /S /D=C:\\TVWatch</code> (komponenty podle výchozího výběru).</p>
+Tichá instalace: <code>TVWatch-6.1-setup.exe /S /D=C:\\TVWatch</code> (komponenty podle výchozího výběru).</p>
 <h2 id="s0-vzdalene-ovladani-z-mobilu">Vzdálené ovládání z mobilu</h2>
 <p>Nastavení → Vzdálené ovládání: PIN a adresa PC. Mobilní aplikace TV Watch (Android) PC najde v téže Wi-Fi, ovládá přehrávání a umí na PC poslat kanál. Porty: 47801/TCP (API), 47800/UDP (vyhledání). Spojení je nešifrované – jen domácí síť.</p></section>
 <section class="doc" id="s1"><div class="doc-head"><h1>README – Android verze</h1><a class="src-link" href="https://github.com/krovak1/tvwatch-android/blob/HEAD/README.md" target="_blank" rel="noopener">tvwatch-android/README.md ↗</a></div><h1 id="s1-tv-watch-pro-android-telefon-tablet">TV Watch pro Android (telefon + tablet)</h1>
@@ -597,12 +640,41 @@ Desktop verze (Linux/Windows): repozitář <code>tvwatch-desktop</code>. Licence
 </ul>
 <h2 id="s1-vzhled-4-0">Vzhled (4.0)</h2>
 <p>Stejný designový jazyk jako Stahovač, Strážce, Čistič a TV Watch pro PC: motivy <strong>Tmavý, Světlý, Mušle</strong>
-(tlačítko palety v horní liště seznamu, nebo Nastavení → Vzhled), zaoblené karty kanálů, tyrkysový akcent.</p></section>
+(tlačítko palety v horní liště seznamu, nebo Nastavení → Vzhled), zaoblené karty kanálů, tyrkysový akcent.</p>
+<h2 id="s1-novinky-v-4-1">Novinky v 4.1</h2>
+<ul>
+<li><strong>Pády a záseky:</strong> aplikace už nestahuje EPG celého světa z hlavičky Free-TV, nezůstávají v paměti staré přehrávače,
+  kontrola kanálů se při sledování omezí a na pozadí zastaví. Zaseknutý stream se sám obnoví nebo přejde na záložní adresu.</li>
+<li><strong>Program česky:</strong> přednost má český program, potom slovenský. Přesné párování názvů, stanice se nemíchají.</li>
+<li>Po pádu jde v Nastavení zkopírovat záznam chyby.</li>
+</ul>
+<h2 id="s1-novinky-v-5-0">Novinky v 5.0</h2>
+<ul>
+<li>Vzhled jako AudioForge a NewsForge: společná horní lišta, kanály a program jako karty s průběhem pořadu, barevné dlaždice
+  místo chybějících log, Nastavení jako samostatná obrazovka a nová ikona.</li>
+<li>Motivy Tmavý, Světlý, Mušle, Retro, Jantar, Neon nebo podle telefonu.</li>
+</ul>
+<h2 id="s1-novinky-v-6-0">Novinky v 6.0</h2>
+<ul>
+<li><strong>Domů</strong> s řadami Právě běží, Oblíbené, Večer v televizi, Filmy, Sport, Začíná za chvíli, Naposledy sledované a Nahrávky ze serveru.</li>
+<li><strong>Nahrávky:</strong> v programu klepni na pořad a „Nahrát na serveru“. Nahraje ho počítač s TV Watch označený jako server.
+  Doma se přehrává přímo ze serveru, jinde z cloudu, kam nahrávku pošleš klepnutím.</li>
+<li><strong>Synchronizace</strong> s PC verzí přes pCloud nebo OneDrive (Nastavení → Cloud a server).</li>
+</ul>
+<h2 id="s1-novinky-v-6-1">Novinky v 6.1</h2>
+<ul>
+<li>Kontrola kanálů zkouší i samotné video, Domů ukazuje jen ověřené kanály a kanál, který se seká, tři dny nenabízí.</li>
+<li>Nové řady na Domů: Pozdě večer, Seriály, Pro děti, Dokumenty, Zprávy, Hudba a Naplánované nahrávky.</li>
+<li>APK má trvalý podpis, další verze se nainstalují přes starou.</li>
+</ul>
+<h2 id="s1-podpisovy-klic">Podpisový klíč</h2>
+<p>Android nainstaluje novou verzi přes starou, jen když mají stejný podpis. Trvalý klíč vytvoří <code>KLIC-ANDROID.sh</code> z balíčku,
+uloží ho do <code>~/.config/tvwatch-klic</code> a na GitHub jako tajnou proměnnou <code>TVWATCH_KLIC</code>. Složku si zálohujte, do repozitáře nepatří.</p></section>
   </main>
 </div>
 <footer class="footer"><div class="footer-inner"><div>Marek Chromý · 2026</div><a href="../index.html">Všechny aplikace</a></div></footer>
-<script src="../data/apps.js?v=20261227175902"></script>
-<script src="../assets/donate.js?v=20261227175902"></script>
+<script src="../data/apps.js?v=20261231015744"></script>
+<script src="../assets/donate.js?v=20261231015744"></script>
 <script>
 document.querySelectorAll('.doc pre').forEach(function(p){var b=document.createElement('button');b.className='cp';b.textContent='Kopírovat';b.onclick=function(){var t=p.innerText.replace(/Kopírovat$/,'').trim();(navigator.clipboard?navigator.clipboard.writeText(t):Promise.reject()).then(function(){b.textContent='Zkopírováno';setTimeout(function(){b.textContent='Kopírovat'},1500)},function(){})};p.appendChild(b)});
 var links=[].slice.call(document.querySelectorAll('#toc a'));

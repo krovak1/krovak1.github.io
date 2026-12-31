@@ -52,6 +52,52 @@ window.RELEASES = {
    }
   ]
  },
+ "android-obchod": {
+  "tag": "v1.1.1",
+  "name": "Android 1.1.1",
+  "date": "2026-12-28T12:23:50Z",
+  "url": "https://github.com/krovak1/android-obchod/releases/tag/v1.1.1",
+  "assets": [
+   {
+    "name": "AppForge-1.1.1.apk",
+    "url": "https://github.com/krovak1/android-obchod/releases/download/v1.1.1/AppForge-1.1.1.apk",
+    "size": 91181,
+    "n": 10
+   },
+   {
+    "name": "SHA256SUMS.txt",
+    "url": "https://github.com/krovak1/android-obchod/releases/download/v1.1.1/SHA256SUMS.txt",
+    "size": 85,
+    "n": 2
+   }
+  ]
+ },
+ "anglictinek": {
+  "tag": "v1.0.0",
+  "name": "Angličtínek 1.0.0",
+  "date": "2026-12-30T23:24:04Z",
+  "url": "https://github.com/krovak1/anglictinek/releases/tag/v1.0.0",
+  "assets": [
+   {
+    "name": "Anglictinek-1.0.0-instalace.zip",
+    "url": "https://github.com/krovak1/anglictinek/releases/download/v1.0.0/Anglictinek-1.0.0-instalace.zip",
+    "size": 971954,
+    "n": 1
+   },
+   {
+    "name": "Anglictinek-1.0.0.apk",
+    "url": "https://github.com/krovak1/anglictinek/releases/download/v1.0.0/Anglictinek-1.0.0.apk",
+    "size": 981025,
+    "n": 3
+   },
+   {
+    "name": "SHA256SUMS.txt",
+    "url": "https://github.com/krovak1/anglictinek/releases/download/v1.0.0/SHA256SUMS.txt",
+    "size": 186,
+    "n": 1
+   }
+  ]
+ },
  "audioforge": {
   "tag": "v1.8.2",
   "name": "AudioForge 1.8.2",
@@ -103,16 +149,22 @@ window.RELEASES = {
   ]
  },
  "audioforge-android": {
-  "tag": "v1.6.1",
-  "name": "AudioForge 1.6.1 pro Android",
-  "date": "2026-12-26T09:50:05Z",
-  "url": "https://github.com/krovak1/audioforge-android/releases/tag/v1.6.1",
+  "tag": "v1.6.2",
+  "name": "Android 1.6.2",
+  "date": "2026-12-28T12:26:42Z",
+  "url": "https://github.com/krovak1/audioforge-android/releases/tag/v1.6.2",
   "assets": [
    {
-    "name": "AudioForge-1.6.1.apk",
-    "url": "https://github.com/krovak1/audioforge-android/releases/download/v1.6.1/AudioForge-1.6.1.apk",
-    "size": 14680294,
+    "name": "AudioForge-1.6.2.apk",
+    "url": "https://github.com/krovak1/audioforge-android/releases/download/v1.6.2/AudioForge-1.6.2.apk",
+    "size": 14643703,
     "n": 3
+   },
+   {
+    "name": "SHA256SUMS.txt",
+    "url": "https://github.com/krovak1/audioforge-android/releases/download/v1.6.2/SHA256SUMS.txt",
+    "size": 87,
+    "n": 1
    }
   ]
  },
@@ -161,15 +213,21 @@ window.RELEASES = {
   ]
  },
  "casovaosa-android": {
-  "tag": "v1.2.2",
-  "name": "Časová osa 1.2.2",
-  "date": "2026-12-26T09:44:44Z",
-  "url": "https://github.com/krovak1/casovaosa-android/releases/tag/v1.2.2",
+  "tag": "v1.2.3",
+  "name": "Android 1.2.3",
+  "date": "2026-12-28T12:23:34Z",
+  "url": "https://github.com/krovak1/casovaosa-android/releases/tag/v1.2.3",
   "assets": [
    {
-    "name": "CasovaOsa-1.2.2.apk",
-    "url": "https://github.com/krovak1/casovaosa-android/releases/download/v1.2.2/CasovaOsa-1.2.2.apk",
-    "size": 214268,
+    "name": "CasovaOsa-1.2.3.apk",
+    "url": "https://github.com/krovak1/casovaosa-android/releases/download/v1.2.3/CasovaOsa-1.2.3.apk",
+    "size": 222787,
+    "n": 2
+   },
+   {
+    "name": "SHA256SUMS.txt",
+    "url": "https://github.com/krovak1/casovaosa-android/releases/download/v1.2.3/SHA256SUMS.txt",
+    "size": 86,
     "n": 1
    }
   ]
@@ -228,7 +286,7 @@ window.RELEASES = {
     "name": "diskforge-2.3.6-1-any.pkg.tar.zst",
     "url": "https://github.com/krovak1/diskforge/releases/download/v2.3.6/diskforge-2.3.6-1-any.pkg.tar.zst",
     "size": 115584,
-    "n": 1
+    "n": 2
    },
    {
     "name": "diskforge-2.3.6-1.noarch.rpm",
@@ -301,40 +359,46 @@ window.RELEASES = {
   ]
  },
  "farma-zvirat": {
-  "tag": "v2.0.0",
-  "name": "v2.0.0",
-  "date": "2026-12-09T16:42:56Z",
-  "url": "https://github.com/krovak1/farma-zvirat/releases/tag/v2.0.0",
+  "tag": "v2.0.1",
+  "name": "Android 2.0.1",
+  "date": "2026-12-28T12:33:01Z",
+  "url": "https://github.com/krovak1/farma-zvirat/releases/tag/android-v2.0.1",
   "assets": [
+   {
+    "name": "farma-zvirat_2.0.1_android.apk",
+    "url": "https://github.com/krovak1/farma-zvirat/releases/download/android-v2.0.1/farma-zvirat_2.0.1_android.apk",
+    "size": 153903697,
+    "n": 2
+   },
+   {
+    "name": "SHA256SUMS.txt",
+    "url": "https://github.com/krovak1/farma-zvirat/releases/download/android-v2.0.1/SHA256SUMS.txt",
+    "size": 97,
+    "n": 1
+   },
    {
     "name": "farma-zvirat-2.0.0-1.x86_64.rpm",
     "url": "https://github.com/krovak1/farma-zvirat/releases/download/v2.0.0/farma-zvirat-2.0.0-1.x86_64.rpm",
     "size": 102328092,
-    "n": 1
+    "n": 2
    },
    {
     "name": "farma-zvirat_2.0.0_amd64.deb",
     "url": "https://github.com/krovak1/farma-zvirat/releases/download/v2.0.0/farma-zvirat_2.0.0_amd64.deb",
     "size": 94655540,
-    "n": 15
-   },
-   {
-    "name": "farma-zvirat_2.0.0_android.apk",
-    "url": "https://github.com/krovak1/farma-zvirat/releases/download/v2.0.0/farma-zvirat_2.0.0_android.apk",
-    "size": 104018947,
-    "n": 5
+    "n": 16
    },
    {
     "name": "farma-zvirat_2.0.0_setup.exe",
     "url": "https://github.com/krovak1/farma-zvirat/releases/download/v2.0.0/farma-zvirat_2.0.0_setup.exe",
     "size": 97715219,
-    "n": 0
+    "n": 1
    },
    {
     "name": "farma-zvirat_2.0.0_windows_x64.zip",
     "url": "https://github.com/krovak1/farma-zvirat/releases/download/v2.0.0/farma-zvirat_2.0.0_windows_x64.zip",
     "size": 108316382,
-    "n": 0
+    "n": 1
    }
   ]
  },
@@ -441,28 +505,22 @@ window.RELEASES = {
   ]
  },
  "kinosal-android": {
-  "tag": "v2.6.3",
-  "name": "Kinosál 2.6.3 (Android)",
-  "date": "2026-12-26T11:46:17Z",
-  "url": "https://github.com/krovak1/kinosal-android/releases/tag/v2.6.3",
+  "tag": "v2.6.4",
+  "name": "Android 2.6.4",
+  "date": "2026-12-28T12:26:12Z",
+  "url": "https://github.com/krovak1/kinosal-android/releases/tag/v2.6.4",
   "assets": [
    {
-    "name": "Kinosal-2.6.3-arm64-v8a.apk",
-    "url": "https://github.com/krovak1/kinosal-android/releases/download/v2.6.3/Kinosal-2.6.3-arm64-v8a.apk",
-    "size": 39792021,
-    "n": 0
+    "name": "Kinosal-2.6.4.apk",
+    "url": "https://github.com/krovak1/kinosal-android/releases/download/v2.6.4/Kinosal-2.6.4.apk",
+    "size": 83429595,
+    "n": 2
    },
    {
-    "name": "Kinosal-2.6.3-armeabi-v7a.apk",
-    "url": "https://github.com/krovak1/kinosal-android/releases/download/v2.6.3/Kinosal-2.6.3-armeabi-v7a.apk",
-    "size": 36955645,
+    "name": "SHA256SUMS.txt",
+    "url": "https://github.com/krovak1/kinosal-android/releases/download/v2.6.4/SHA256SUMS.txt",
+    "size": 84,
     "n": 0
-   },
-   {
-    "name": "Kinosal-2.6.3.apk",
-    "url": "https://github.com/krovak1/kinosal-android/releases/download/v2.6.3/Kinosal-2.6.3.apk",
-    "size": 104161232,
-    "n": 1
    }
   ]
  },
@@ -504,44 +562,6 @@ window.RELEASES = {
    }
   ]
  },
- "mloci": {
-  "tag": "v1.5.1",
-  "name": "Mloci 1.5.1",
-  "date": "2026-12-31T00:37:48Z",
-  "url": "https://github.com/krovak1/mloci/releases/tag/v1.5.1",
-  "assets": [
-   {
-    "name": "mloci-1.5.1-amd64.deb",
-    "url": "https://github.com/krovak1/mloci/releases/download/v1.5.1/mloci-1.5.1-amd64.deb",
-    "size": 206077836,
-    "n": 0
-   },
-   {
-    "name": "mloci-1.5.1-portable.exe",
-    "url": "https://github.com/krovak1/mloci/releases/download/v1.5.1/mloci-1.5.1-portable.exe",
-    "size": 208440200,
-    "n": 0
-   },
-   {
-    "name": "mloci-1.5.1-setup.exe",
-    "url": "https://github.com/krovak1/mloci/releases/download/v1.5.1/mloci-1.5.1-setup.exe",
-    "size": 218620810,
-    "n": 0
-   },
-   {
-    "name": "mloci-1.5.1-x86_64.rpm",
-    "url": "https://github.com/krovak1/mloci/releases/download/v1.5.1/mloci-1.5.1-x86_64.rpm",
-    "size": 194309776,
-    "n": 0
-   },
-   {
-    "name": "Mloci-1.5.1.apk",
-    "url": "https://github.com/krovak1/mloci/releases/download/v1.5.1/Mloci-1.5.1.apk",
-    "size": 110002130,
-    "n": 0
-   }
-  ]
- },
  "lomnice": {
   "tag": "v1.7.0",
   "name": "Lomnice 3D 1.7.0",
@@ -570,7 +590,7 @@ window.RELEASES = {
     "name": "lomnice-3d-1.7.0.apk",
     "url": "https://github.com/krovak1/lomnice/releases/download/v1.7.0/lomnice-3d-1.7.0.apk",
     "size": 259545527,
-    "n": 6
+    "n": 10
    },
    {
     "name": "SHA256SUMS.txt",
@@ -581,16 +601,22 @@ window.RELEASES = {
   ]
  },
  "matematikanek": {
-  "tag": "v4.0.0",
-  "name": "Matematikánek 4.0.0",
-  "date": "2026-12-22T09:15:26Z",
-  "url": "https://github.com/krovak1/matematikanek/releases/tag/v4.0.0",
+  "tag": "v4.0.1",
+  "name": "Android 4.0.1",
+  "date": "2026-12-28T12:23:12Z",
+  "url": "https://github.com/krovak1/matematikanek/releases/tag/v4.0.1",
   "assets": [
    {
-    "name": "Matematikanek-4.0.0.apk",
-    "url": "https://github.com/krovak1/matematikanek/releases/download/v4.0.0/Matematikanek-4.0.0.apk",
-    "size": 22977808,
-    "n": 6
+    "name": "Matematikanek-4.0.1.apk",
+    "url": "https://github.com/krovak1/matematikanek/releases/download/v4.0.1/Matematikanek-4.0.1.apk",
+    "size": 22899924,
+    "n": 3
+   },
+   {
+    "name": "SHA256SUMS.txt",
+    "url": "https://github.com/krovak1/matematikanek/releases/download/v4.0.1/SHA256SUMS.txt",
+    "size": 90,
+    "n": 1
    }
   ]
  },
@@ -640,6 +666,44 @@ window.RELEASES = {
    }
   ]
  },
+ "mloci": {
+  "tag": "v1.5.1",
+  "name": "Mloci 1.5.1",
+  "date": "2026-12-31T00:37:48Z",
+  "url": "https://github.com/krovak1/mloci/releases/tag/v1.5.1",
+  "assets": [
+   {
+    "name": "mloci-1.5.1-amd64.deb",
+    "url": "https://github.com/krovak1/mloci/releases/download/v1.5.1/mloci-1.5.1-amd64.deb",
+    "size": 206077836,
+    "n": 0
+   },
+   {
+    "name": "mloci-1.5.1-portable.exe",
+    "url": "https://github.com/krovak1/mloci/releases/download/v1.5.1/mloci-1.5.1-portable.exe",
+    "size": 208440200,
+    "n": 0
+   },
+   {
+    "name": "mloci-1.5.1-setup.exe",
+    "url": "https://github.com/krovak1/mloci/releases/download/v1.5.1/mloci-1.5.1-setup.exe",
+    "size": 218620810,
+    "n": 0
+   },
+   {
+    "name": "mloci-1.5.1-x86_64.rpm",
+    "url": "https://github.com/krovak1/mloci/releases/download/v1.5.1/mloci-1.5.1-x86_64.rpm",
+    "size": 194309776,
+    "n": 2
+   },
+   {
+    "name": "Mloci-1.5.1.apk",
+    "url": "https://github.com/krovak1/mloci/releases/download/v1.5.1/Mloci-1.5.1.apk",
+    "size": 110002130,
+    "n": 1
+   }
+  ]
+ },
  "mrviewer": {
   "tag": "v1.3.0",
   "name": "MR Viewer 1.3.0",
@@ -679,51 +743,51 @@ window.RELEASES = {
   ]
  },
  "mujdoom": {
-  "tag": "v3.1.0",
-  "name": "MUJDOOM Invaze v3.1.0",
-  "date": "2026-12-25T13:37:24Z",
-  "url": "https://github.com/krovak1/mujdoom/releases/tag/v3.1.0",
+  "tag": "v3.2.0",
+  "name": "MUJDOOM Invaze v3.2.0",
+  "date": "2026-12-31T00:32:04Z",
+  "url": "https://github.com/krovak1/mujdoom/releases/tag/v3.2.0",
   "assets": [
    {
-    "name": "mujdoom-3.1.0-amd64.deb",
-    "url": "https://github.com/krovak1/mujdoom/releases/download/v3.1.0/mujdoom-3.1.0-amd64.deb",
-    "size": 80588196,
+    "name": "mujdoom-3.2.0-amd64.deb",
+    "url": "https://github.com/krovak1/mujdoom/releases/download/v3.2.0/mujdoom-3.2.0-amd64.deb",
+    "size": 89361390,
     "n": 1
    },
    {
-    "name": "mujdoom-3.1.0-android.apk",
-    "url": "https://github.com/krovak1/mujdoom/releases/download/v3.1.0/mujdoom-3.1.0-android.apk",
-    "size": 10946782,
+    "name": "mujdoom-3.2.0-android.apk",
+    "url": "https://github.com/krovak1/mujdoom/releases/download/v3.2.0/mujdoom-3.2.0-android.apk",
+    "size": 20045439,
     "n": 2
    },
    {
-    "name": "mujdoom-3.1.0-portable.exe",
-    "url": "https://github.com/krovak1/mujdoom/releases/download/v3.1.0/mujdoom-3.1.0-portable.exe",
-    "size": 87204342,
+    "name": "mujdoom-3.2.0-portable.exe",
+    "url": "https://github.com/krovak1/mujdoom/releases/download/v3.2.0/mujdoom-3.2.0-portable.exe",
+    "size": 96060388,
     "n": 1
    },
    {
-    "name": "mujdoom-3.1.0-setup.exe",
-    "url": "https://github.com/krovak1/mujdoom/releases/download/v3.1.0/mujdoom-3.1.0-setup.exe",
-    "size": 87458443,
-    "n": 2
-   },
-   {
-    "name": "mujdoom-3.1.0-x86_64.AppImage",
-    "url": "https://github.com/krovak1/mujdoom/releases/download/v3.1.0/mujdoom-3.1.0-x86_64.AppImage",
-    "size": 115612052,
+    "name": "mujdoom-3.2.0-setup.exe",
+    "url": "https://github.com/krovak1/mujdoom/releases/download/v3.2.0/mujdoom-3.2.0-setup.exe",
+    "size": 96314476,
     "n": 1
    },
    {
-    "name": "mujdoom-3.1.0-x86_64.rpm",
-    "url": "https://github.com/krovak1/mujdoom/releases/download/v3.1.0/mujdoom-3.1.0-x86_64.rpm",
-    "size": 81115649,
+    "name": "mujdoom-3.2.0-x86_64.AppImage",
+    "url": "https://github.com/krovak1/mujdoom/releases/download/v3.2.0/mujdoom-3.2.0-x86_64.AppImage",
+    "size": 124715796,
+    "n": 1
+   },
+   {
+    "name": "mujdoom-3.2.0-x86_64.rpm",
+    "url": "https://github.com/krovak1/mujdoom/releases/download/v3.2.0/mujdoom-3.2.0-x86_64.rpm",
+    "size": 89924553,
     "n": 2
    },
    {
-    "name": "mujdoom-web-v3.1.0.zip",
-    "url": "https://github.com/krovak1/mujdoom/releases/download/v3.1.0/mujdoom-web-v3.1.0.zip",
-    "size": 7522570,
+    "name": "mujdoom-web-v3.2.0.zip",
+    "url": "https://github.com/krovak1/mujdoom/releases/download/v3.2.0/mujdoom-web-v3.2.0.zip",
+    "size": 16614468,
     "n": 1
    }
   ]
@@ -755,58 +819,64 @@ window.RELEASES = {
   ]
  },
  "newsforge": {
-  "tag": "v1.2.1",
-  "name": "NewsForge 1.2.1",
-  "date": "2026-12-27T16:57:42Z",
-  "url": "https://github.com/krovak1/newsforge/releases/tag/v1.2.1",
+  "tag": "v1.4.1",
+  "name": "Android 1.4.1",
+  "date": "2026-12-28T12:25:49Z",
+  "url": "https://github.com/krovak1/newsforge/releases/tag/android-v1.4.1",
   "assets": [
    {
-    "name": "newsforge-1.2.1-1-any.pkg.tar.zst",
-    "url": "https://github.com/krovak1/newsforge/releases/download/v1.2.1/newsforge-1.2.1-1-any.pkg.tar.zst",
-    "size": 204643,
-    "n": 0
+    "name": "NewsForge-1.4.1-android.apk",
+    "url": "https://github.com/krovak1/newsforge/releases/download/android-v1.4.1/NewsForge-1.4.1-android.apk",
+    "size": 13926543,
+    "n": 3
    },
    {
-    "name": "newsforge-1.2.1-1.fc44.noarch.rpm",
-    "url": "https://github.com/krovak1/newsforge/releases/download/v1.2.1/newsforge-1.2.1-1.fc44.noarch.rpm",
-    "size": 177197,
-    "n": 0
+    "name": "SHA256SUMS.txt",
+    "url": "https://github.com/krovak1/newsforge/releases/download/android-v1.4.1/SHA256SUMS.txt",
+    "size": 94,
+    "n": 1
    },
    {
-    "name": "NewsForge-1.2.1-android.apk",
-    "url": "https://github.com/krovak1/newsforge/releases/download/v1.2.1/NewsForge-1.2.1-android.apk",
-    "size": 13494488,
-    "n": 0
+    "name": "newsforge-1.4.0-1-any.pkg.tar.zst",
+    "url": "https://github.com/krovak1/newsforge/releases/download/v1.4.0/newsforge-1.4.0-1-any.pkg.tar.zst",
+    "size": 234271,
+    "n": 1
    },
    {
-    "name": "NewsForge-1.2.1-portable.exe",
-    "url": "https://github.com/krovak1/newsforge/releases/download/v1.2.1/NewsForge-1.2.1-portable.exe",
-    "size": 30914825,
-    "n": 0
+    "name": "newsforge-1.4.0-1.fc44.noarch.rpm",
+    "url": "https://github.com/krovak1/newsforge/releases/download/v1.4.0/newsforge-1.4.0-1.fc44.noarch.rpm",
+    "size": 201214,
+    "n": 1
    },
    {
-    "name": "NewsForge-1.2.1-portable.zip",
-    "url": "https://github.com/krovak1/newsforge/releases/download/v1.2.1/NewsForge-1.2.1-portable.zip",
-    "size": 30913816,
-    "n": 0
+    "name": "NewsForge-1.4.0-portable.exe",
+    "url": "https://github.com/krovak1/newsforge/releases/download/v1.4.0/NewsForge-1.4.0-portable.exe",
+    "size": 30987726,
+    "n": 1
    },
    {
-    "name": "NewsForge-1.2.1-setup.exe",
-    "url": "https://github.com/krovak1/newsforge/releases/download/v1.2.1/NewsForge-1.2.1-setup.exe",
-    "size": 21906176,
-    "n": 0
+    "name": "NewsForge-1.4.0-portable.zip",
+    "url": "https://github.com/krovak1/newsforge/releases/download/v1.4.0/NewsForge-1.4.0-portable.zip",
+    "size": 30986711,
+    "n": 1
    },
    {
-    "name": "newsforge-1.2.1.tar.gz",
-    "url": "https://github.com/krovak1/newsforge/releases/download/v1.2.1/newsforge-1.2.1.tar.gz",
-    "size": 238934,
-    "n": 0
+    "name": "NewsForge-1.4.0-setup.exe",
+    "url": "https://github.com/krovak1/newsforge/releases/download/v1.4.0/NewsForge-1.4.0-setup.exe",
+    "size": 21976039,
+    "n": 1
    },
    {
-    "name": "newsforge_1.2.1_all.deb",
-    "url": "https://github.com/krovak1/newsforge/releases/download/v1.2.1/newsforge_1.2.1_all.deb",
-    "size": 166118,
-    "n": 0
+    "name": "newsforge-1.4.0.tar.gz",
+    "url": "https://github.com/krovak1/newsforge/releases/download/v1.4.0/newsforge-1.4.0.tar.gz",
+    "size": 269986,
+    "n": 1
+   },
+   {
+    "name": "newsforge_1.4.0_all.deb",
+    "url": "https://github.com/krovak1/newsforge/releases/download/v1.4.0/newsforge_1.4.0_all.deb",
+    "size": 189576,
+    "n": 1
    }
   ]
  },
@@ -1145,42 +1215,42 @@ window.RELEASES = {
   ]
  },
  "tiskanek": {
-  "tag": "v4.0",
-  "name": "Tiskánek 4.0",
-  "date": "2026-12-22T11:42:39Z",
-  "url": "https://github.com/krovak1/tiskanek/releases/tag/v4.0",
+  "tag": "v4.0.1",
+  "name": "Android 4.0.1",
+  "date": "2026-12-28T12:22:47Z",
+  "url": "https://github.com/krovak1/tiskanek/releases/tag/v4.0.1",
   "assets": [
    {
     "name": "SHA256SUMS.txt",
-    "url": "https://github.com/krovak1/tiskanek/releases/download/v4.0/SHA256SUMS.txt",
-    "size": 166,
+    "url": "https://github.com/krovak1/tiskanek/releases/download/v4.0.1/SHA256SUMS.txt",
+    "size": 85,
     "n": 1
    },
    {
-    "name": "Tiskanek-4.0.apk",
-    "url": "https://github.com/krovak1/tiskanek/releases/download/v4.0/Tiskanek-4.0.apk",
-    "size": 66995077,
-    "n": 9
-   },
-   {
-    "name": "Tiskanek-4.0.zip",
-    "url": "https://github.com/krovak1/tiskanek/releases/download/v4.0/Tiskanek-4.0.zip",
-    "size": 59209067,
-    "n": 1
+    "name": "Tiskanek-4.0.1.apk",
+    "url": "https://github.com/krovak1/tiskanek/releases/download/v4.0.1/Tiskanek-4.0.1.apk",
+    "size": 66397115,
+    "n": 4
    }
   ]
  },
  "tvwatch-android": {
-  "tag": "v4.0",
-  "name": "v4.0",
-  "date": "2026-12-19T13:58:25Z",
-  "url": "https://github.com/krovak1/tvwatch-android/releases/tag/v4.0",
+  "tag": "v6.1.1",
+  "name": "Android 6.1.1",
+  "date": "2026-12-28T12:26:05Z",
+  "url": "https://github.com/krovak1/tvwatch-android/releases/tag/v6.1.1",
   "assets": [
    {
+    "name": "SHA256SUMS.txt",
+    "url": "https://github.com/krovak1/tvwatch-android/releases/download/v6.1.1/SHA256SUMS.txt",
+    "size": 86,
+    "n": 0
+   },
+   {
     "name": "TVWatch-android.apk",
-    "url": "https://github.com/krovak1/tvwatch-android/releases/download/v4.0/TVWatch-android.apk",
-    "size": 14200909,
-    "n": 7
+    "url": "https://github.com/krovak1/tvwatch-android/releases/download/v6.1.1/TVWatch-android.apk",
+    "size": 14303506,
+    "n": 2
    }
   ]
  },
@@ -1217,11 +1287,23 @@ window.RELEASES = {
   ]
  },
  "zahrada": {
-  "tag": "v4.1.3",
-  "name": "Dům na louce 4.1.3",
-  "date": "2026-12-26T17:01:16Z",
-  "url": "https://github.com/krovak1/zahrada/releases/tag/v4.1.3",
+  "tag": "v4.1.4",
+  "name": "Android 4.1.4",
+  "date": "2026-12-28T12:31:57Z",
+  "url": "https://github.com/krovak1/zahrada/releases/tag/android-v4.1.4",
   "assets": [
+   {
+    "name": "dum-na-louce-4.1.4.apk",
+    "url": "https://github.com/krovak1/zahrada/releases/download/android-v4.1.4/dum-na-louce-4.1.4.apk",
+    "size": 216135586,
+    "n": 3
+   },
+   {
+    "name": "SHA256SUMS.txt",
+    "url": "https://github.com/krovak1/zahrada/releases/download/android-v4.1.4/SHA256SUMS.txt",
+    "size": 89,
+    "n": 1
+   },
    {
     "name": "dum-na-louce-4.1.3-amd64.deb",
     "url": "https://github.com/krovak1/zahrada/releases/download/v4.1.3/dum-na-louce-4.1.3-amd64.deb",
@@ -1238,12 +1320,6 @@ window.RELEASES = {
     "name": "dum-na-louce-4.1.3-x86_64.rpm",
     "url": "https://github.com/krovak1/zahrada/releases/download/v4.1.3/dum-na-louce-4.1.3-x86_64.rpm",
     "size": 250163195,
-    "n": 2
-   },
-   {
-    "name": "dum-na-louce-4.1.3.apk",
-    "url": "https://github.com/krovak1/zahrada/releases/download/v4.1.3/dum-na-louce-4.1.3.apk",
-    "size": 215435490,
     "n": 2
    }
   ]

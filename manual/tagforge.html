@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Manuál – TagForge · Marek Chromý – aplikace</title>
 <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
-<link rel="stylesheet" href="../assets/style.css?v=20261227175902">
+<link rel="stylesheet" href="../assets/style.css?v=20261231015744">
 <script>try{var t=localStorage.getItem('theme');if(t)document.documentElement.dataset.theme=t;else if(matchMedia('(prefers-color-scheme: light)').matches)document.documentElement.dataset.theme='light'}catch(e){}</script>
 <style>
 .m-wrap{display:grid;grid-template-columns:260px 1fr;gap:36px;max-width:1200px;margin:0 auto;padding:0 clamp(16px,4vw,40px)}
@@ -97,7 +97,7 @@ body{--c:#14b8a6}
   <nav class="m-toc" id="toc"><a class="toc-main" href="#g">Návod krok za krokem</a><a class="toc-sub" href="#g-instalace">Instalace</a><a class="toc-sub" href="#g-jak-vypada-okno">Jak vypadá okno</a><a class="toc-sub" href="#g-krok-1-pridej-hudbu">Krok 1: Přidej hudbu</a><a class="toc-sub" href="#g-krok-2-zkontroluj-navrhy">Krok 2: Zkontroluj návrhy</a><a class="toc-sub" href="#g-krok-3-oprav">Krok 3: Oprav</a><a class="toc-sub" href="#g-klic-acoustid-rozpoznavani-podle-zvuku">Klíč AcoustID (rozpoznávání podle zvuku)</a><a class="toc-sub" href="#g-caste-otazky">Časté otázky</a><span class="toc-adv">Pro pokročilé</span><a class="toc-sub" href="#s0">README</a></nav>
   <main style="padding:0;max-width:none;min-width:0">
     <div class="m-head"><img src="../assets/icons/tagforge.svg" alt="" onerror="this.remove()"><div><h1>Manuál – TagForge</h1><p>Rozpozná hudbu podle zvuku i textu a opraví ID3 tagy – interpreta, název, album, obal. Nic nezapíše bez potvrzení a každou opravu jde vrátit.</p></div><a class="btn primary" href="../index.html#/app/tagforge/stahnout">Stáhnout</a></div>
-    <section class="doc guide" id="g"><div class="doc-head"><h1>Návod krok za krokem</h1><span class="src-link">aktualizováno 27. 12. 2026</span></div><p>TagForge <strong>rozpozná tvoji hudbu a opraví její ID3 tagy</strong> – interpreta, název, album, rok, číslo skladby, žánr i obal. Hodí se na sbírku, kde jsou skladby jako „Track 02 / No Artist“, rozbitá čeština („Pøíbìh“) nebo názvy s „(Official Video)“ a reklamou webu. Je pro <strong>Linux a Windows</strong> a vypadá stejně jako AudioForge.</p>
+    <section class="doc guide" id="g"><div class="doc-head"><h1>Návod krok za krokem</h1><span class="src-link">aktualizováno 31. 12. 2026</span></div><p>TagForge <strong>rozpozná tvoji hudbu a opraví její ID3 tagy</strong> – interpreta, název, album, rok, číslo skladby, žánr i obal. Hodí se na sbírku, kde jsou skladby jako „Track 02 / No Artist“, rozbitá čeština („Pøíbìh“) nebo názvy s „(Official Video)“ a reklamou webu. Je pro <strong>Linux a Windows</strong> a vypadá stejně jako AudioForge.</p>
 <ul>
 <li><strong>Podle zvuku</strong> – otisk skladby a databáze AcoustID. Funguje i u souborů úplně bez tagů.</li>
 <li><strong>Podle textu</strong> – MusicBrainz a Deezer, i s překlepy nebo prohozeným interpretem a názvem. Bere tagy i název souboru.</li>
@@ -350,8 +350,8 @@ MusicBrainz ani Deezer klíč nepotřebují.</p>
   </main>
 </div>
 <footer class="footer"><div class="footer-inner"><div>Marek Chromý · 2026</div><a href="../index.html">Všechny aplikace</a></div></footer>
-<script src="../data/apps.js?v=20261227175902"></script>
-<script src="../assets/donate.js?v=20261227175902"></script>
+<script src="../data/apps.js?v=20261231015744"></script>
+<script src="../assets/donate.js?v=20261231015744"></script>
 <script>
 document.querySelectorAll('.doc pre').forEach(function(p){var b=document.createElement('button');b.className='cp';b.textContent='Kopírovat';b.onclick=function(){var t=p.innerText.replace(/Kopírovat$/,'').trim();(navigator.clipboard?navigator.clipboard.writeText(t):Promise.reject()).then(function(){b.textContent='Zkopírováno';setTimeout(function(){b.textContent='Kopírovat'},1500)},function(){})};p.appendChild(b)});
 var links=[].slice.call(document.querySelectorAll('#toc a'));
