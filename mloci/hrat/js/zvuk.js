@@ -22,7 +22,7 @@ export const Zvuk = {
   okoli(n) { if (this.ok) { this.ok.pause(); this.ok = null; } if (!n || !this.c) return; const a = this.ok = new Audio(`assets/zvuk/${{ racci: 'more', reka: 'more', noc: 'vitr' }[n] || n}.ogg`); a.loop = true; const s = this.c.createMediaElementSource(a), g = this.c.createGain(); g.gain.value = .22; s.connect(g).connect(this.gZ); a.play().catch(() => { }); },
   hudba(nal) { if (this.nalada == nal) return; this.nalada = nal; if (!this.c) return; const L = HUDBA[nal].filter(x => x != this.skl), n = L[Math.random() * L.length | 0] || HUDBA[nal][0]; this.skl = n; const st = this.hu, t = this.c.currentTime; if (st) { st.g.gain.cancelScheduledValues(t); st.g.gain.setValueAtTime(st.g.gain.value, t); st.g.gain.linearRampToValueAtTime(0, t + 2.6); setTimeout(() => st.a.pause(), 2800); } const a = new Audio(`assets/hudba/${n}.ogg`), s = this.c.createMediaElementSource(a), g = this.c.createGain(); g.gain.setValueAtTime(0, t); g.gain.linearRampToValueAtTime(1, t + (nal == 'boj' ? .8 : 3)); s.connect(g).connect(this.gH); a.onended = () => { if (this.hu?.a == a) { const x = this.nalada; this.nalada = null; this.hudba(x); } }; a.play().catch(() => { }); this.hu = { a, g }; },
   // ---------- hlasy: nahrávky z Edge TTS, bez nich český hlas systému, jinak zůstanou titulky
-  async nactiHlasy() { this.sez = await nactiBanku(); const g = () => { this.sys = speechSynthesis?.getVoices().find(v => (english ? /^en/i : /^cs/i).test(v.lang)); }; try { g(); speechSynthesis.onvoiceschanged = g; } catch { } },
+  async nactiHlasy() { this.sez = new Set(); this.loading = nactiBanku(this.sez); await this.loading; this.loading = null; const g = () => { this.sys = speechSynthesis?.getVoices().find(v => (english ? /^en/i : /^cs/i).test(v.lang)); }; try { g(); speechSynthesis.onvoiceschanged = g; } catch { } },
   retez(a, fx) {
     const c = this.c, s = c.createMediaElementSource(a);
     const filtr = c.createBiquadFilter();
@@ -62,13 +62,35 @@ export const Zvuk = {
     this.hla?.pause();
     this.hlasStabu?.pause();
     return new Promise(ok => {
-      const a = new Audio('assets/kronika/' + (english ? 'en' : 'cs') + index + '.mp3');
-      const r = this.rec = { a, ok };
-      const done = () => { if (this.rec === r) this.ticho(); };
-      a.onerror = a.onended = done;
-      this.retez(a);
+      const url = 'assets/kronika/' + (english ? 'en' : 'cs') + index + '.mp3';
+      const r = this.rec = { ok };
+      // Only give up on a stalled transfer, never on a long but playing line.
+      const play = (retry, offset) => {
+        const a = r.a = new Audio(url);
+        const active = () => this.rec === r && r.a === a;
+        const fail = () => {
+          if (!active()) return;
+          clearTimeout(r.timer);
+          a.pause();
+          if (retry) play(false, Math.max(offset, a.currentTime || 0));
+          else this.ticho();
+        };
+        let progress = -1;
+        a.ontimeupdate = () => {
+          if (!active() || a.currentTime <= progress) return;
+          progress = a.currentTime;
+          clearTimeout(r.timer);
+          r.timer = setTimeout(fail, 8000);
+        };
+        a.onerror = fail;
+        a.onended = () => { if (active()) this.ticho(); };
+        if (offset) a.currentTime = offset;
+        this.retez(a);
+        a.ontimeupdate();
+        a.play().catch(fail);
+      };
       this.ztlum(1);
-      a.play().catch(done);
+      play(true, 0);
     });
   },
   rekni(h, text, fx) {
@@ -104,15 +126,25 @@ export const Zvuk = {
         u.onerror = titulky;
         speechSynthesis.speak(u);
       };
-      if (!this.sez?.has(id) || !this.c) return system();
-      const a = r.a = new Audio(nahravka(id));
-      a.playbackRate = projev(h, text);
-      a.preservesPitch = true;
-      this.retez(a, fx);
-      this.ztlum(1);
-      a.onended = kon;
-      a.onerror = system;
-      a.play().catch(system);
+      const start = () => {
+        if(this.rec !== r) return;
+        if(!this.sez?.has(id) || !this.c) return system();
+        const a = r.a = new Audio(nahravka(id));
+        a.playbackRate = projev(h, text);
+        a.preservesPitch = true;
+        this.retez(a, fx);
+        this.ztlum(1);
+        a.onended = kon;
+        a.onerror = system;
+        a.play().catch(system);
+      };
+      const deadline = performance.now() + 4500;
+      const wait = () => {
+        if(this.rec !== r) return;
+        if(!this.loading || this.sez?.has(id) || performance.now() >= deadline) return start();
+        r.timer = setTimeout(wait, 80);
+      };
+      wait();
     });
   },
   ztlum(on) { if (!this.c) return; const t = this.c.currentTime; this.gH.gain.setTargetAtTime(this.hl.hudba * .75 * (on ? .42 : 1), t, .15); this.gZ.gain.setTargetAtTime(this.hl.zvuky * (on ? .6 : 1), t, .15); },

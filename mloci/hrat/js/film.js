@@ -4,7 +4,7 @@ import { MISE, KDO } from './kampan.js';
 import { MISTA } from './mista.js';
 import { Zvuk, odmlka } from './zvuk.js';
 
-// Němé mezititulky. Trojí klepnutí přechází z lodního deníku do mločí školy a nakonec do paměti stroje.
+// Namluvené úvodní deníky. Trojí klepnutí přechází z lodního deníku do mločí školy a nakonec do paměti stroje.
 export const DENIK = {
   m1: ['Staniční deník', '03.17. Někdo třikrát zaklepal. Došel jsem ke dveřím. Teprve tam mi došlo, že to šlo z podlahy.'],
   m2: ['Úschovna zavazadel', 'V posledním kufru z ostrova tikaly opravené hodinky. Na víčku přibyly tři důlky.'],
@@ -70,6 +70,14 @@ export function strih(h, repliky, uvod, poEpilogu = null) {
     if (!rusim && poEpilogu) return poEpilogu();
     if (!rusim && film.fronta.length) h.hud.rec(film.fronta);
   }
+  function vypraveni(clip, minimum) {
+    const index = i;
+    Zvuk.vypravej(clip).then(() => {
+      if (h.film !== film || i !== index) return;
+      const delay = Math.max(420, minimum - (performance.now() - zacatek));
+      timer = setTimeout(dalsi, delay);
+    });
+  }
   function dalsi() {
     if (h.film !== film) return;
     ztis();
@@ -91,15 +99,7 @@ export function strih(h, repliky, uvod, poEpilogu = null) {
       if ((poEpilogu && n === 2) || (!poEpilogu && n === 5)) {
         ozveny = [1800,2150,3800].map(t => setTimeout(() => Zvuk.hraj('kov',null,null,.52),t));
       }
-      const clip = n + (poEpilogu ? prolog.length : 0), index = i;
-      const next = () => { if (h.film === film && index === i) dalsi(); };
-      // Keep the full shot on mute, allow slow downloads a bounded grace period.
-      timer = setTimeout(next, (sec + 5) * 1000);
-      Zvuk.vypravej(clip).then(() => {
-        if (h.film !== film || index !== i) return;
-        clearTimeout(timer);
-        timer = setTimeout(next, Math.max(420, sec * 1000 - (performance.now() - zacatek)));
-      });
+      vypraveni(n + (poEpilogu ? prolog.length : 0), sec * 1000);
       return;
     }
     if (poEpilogu || i === radky.length) return konec();
@@ -114,6 +114,10 @@ export function strih(h, repliky, uvod, poEpilogu = null) {
     el.querySelector('p').textContent = veta;
     el.querySelector('span').textContent = (i + 1) + ' / ' + radky.length;
     zacatek = performance.now();
+    if (kdo === null && uvod && i === 0) {
+      vypraveni(m.id, 1250 + veta.length * 52);
+      return;
+    }
     if (!osoba) {
       timer = setTimeout(dalsi, 1250 + veta.length * 52);
       return;

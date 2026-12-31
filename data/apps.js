@@ -1,4 +1,4 @@
-window.SITE = {"owner": "krovak1", "author": "Marek Chromý", "site_title": "Marek Chromý – aplikace", "contact_email": "marekchromy@seznam.cz", "categories": {"media": "Multimédia", "cloud": "Cloud a synchronizace", "system": "Linux a systém", "work": "Práce a firma", "games": "Hry"}, "donate": {"account": "1945649073/0800", "bank": "Česká spořitelna", "iban": "CZ2408000000001945649073", "bic": "GIBACZPX", "message": "Podpora aplikací", "qr": "assets/qr-platba.svg"}, "premiere": {"app": "mloci", "kicker": "Mloci", "title": "Válka po sto letech", "text": "Hlídka na Tana Mase se už tři dny neozvala. Poslechni si český nebo anglický prolog. Přátele na stejné Wi-Fi můžeš pozvat do bitvy pomocí QR kódu.", "links": [{"url": "/mloci/hrat/", "label": "Hrát online"}, {"url": "/mloci/", "label": "Web hry →"}], "version": "1.6.0"}, "generated": "2026-12-31T07:47:22Z"};
+window.SITE = {"owner": "krovak1", "author": "Marek Chromý", "site_title": "Marek Chromý – aplikace", "contact_email": "marekchromy@seznam.cz", "categories": {"media": "Multimédia", "cloud": "Cloud a synchronizace", "system": "Linux a systém", "work": "Práce a firma", "games": "Hry"}, "donate": {"account": "1945649073/0800", "bank": "Česká spořitelna", "iban": "CZ2408000000001945649073", "bic": "GIBACZPX", "message": "Podpora aplikací", "qr": "assets/qr-platba.svg"}, "premiere": {"app": "mloci", "kicker": "Mloci", "title": "Válka po sto letech", "text": "Hlídka na Tana Mase se už tři dny neozvala. Poslechni si český nebo anglický prolog. Přátele na stejné Wi-Fi můžeš pozvat do bitvy pomocí QR kódu.", "links": [{"url": "/mloci/hrat/", "label": "Hrát online"}, {"url": "/mloci/", "label": "Web hry →"}], "version": "1.6.1"}, "generated": "2026-12-31T08:35:54Z"};
 window.APPS = [
  {
   "id": "audioforge",
@@ -1683,7 +1683,7 @@ window.APPS = [
   ],
   "color": "#0891b2",
   "features": [
-   "Česky i anglicky namluvený prolog a epilog, 18 misí ve třech dějstvích a tři obtížnosti",
+   "Česky i anglicky namluvený prolog, epilog a deníky všech 18 misí ve třech dějstvích se třemi obtížnostmi",
    "Aliance, Mloci a Zahradníci: 36 jednotek, 30 budov a speciální zbraně",
    "Bitvy proti počítači na 21 místech skutečného světa s generovanými mapami",
    "Čtyři velikosti map a čtyři obtížnosti volných bitev",
@@ -1702,8 +1702,8 @@ window.APPS = [
    {
     "repo": "mloci",
     "label": "Linux, Windows a Android",
-    "tag": "v1.6.0",
-    "updated": "2026-12-31T07:47:22Z"
+    "tag": "v1.6.1",
+    "updated": "2026-12-31T08:35:54Z"
    }
   ],
   "iconPath": "mloci/hrat/assets/ikona.png",
@@ -1722,7 +1722,7 @@ window.APPS = [
     "caption": "Zahradníci u Gízy"
    }
   ],
-  "updated": "2026-12-31T07:47:22Z",
+  "updated": "2026-12-31T08:35:54Z",
   "manual": "manual/mloci.html"
  }
 ];

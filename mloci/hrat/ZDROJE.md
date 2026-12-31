@@ -82,3 +82,6 @@ Nový hlas z HeyGen Voice (Václav) zní pouze v 16 českých nahrávkách prolo
 
 ## Portréty jednotek 1.6.0
 Tři obrazové atlasy ve složce assets/portrety vznikly pro Mloky pomocí generování obrázků v ChatGPT. Zobrazují fiktivní postavy. Herní kód v js/gfx/portret.js používá souřadnice očí a čelistí pro jednotlivé tváře a vykresluje je v reálném čase. Pohyb při vysílání řídí hlasitost již přehrávané repliky.
+
+## Úvodní deníky misí 1.6.1
+Soubory csm1 až csm18 a enm1 až enm18 v assets/kronika jsou samostatné zápisy přehrávané před rozhovory misí. Namluveny lokálně v Piperu českým hlasem [Jiří](https://huggingface.co/rhasspy/piper-voices/tree/main/cs/cs_CZ/jirka/medium) a anglickým hlasem [Alan](https://huggingface.co/rhasspy/piper-voices/tree/main/en/en_GB/alan/medium). Původní prolog, epilog i dialogy jsou beze změny.
