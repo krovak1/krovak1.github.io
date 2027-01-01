@@ -1835,8 +1835,8 @@ window.APPS = [
    {
     "repo": "mloci",
     "label": "Linux, Windows a Android",
-    "tag": "v1.7.0",
-    "updated": "2027-01-01T15:46:49Z"
+    "tag": "v1.8.0",
+    "updated": "2027-01-01T20:59:29Z"
    }
   ],
   "iconPath": "mloci/hrat/assets/ikona.png",
@@ -1855,7 +1855,7 @@ window.APPS = [
     "caption": "Zahradníci u Gízy"
    }
   ],
-  "updated": "2027-01-01T15:46:49Z",
+  "updated": "2027-01-01T20:59:29Z",
   "manual": "manual/mloci.html"
  }
 ];

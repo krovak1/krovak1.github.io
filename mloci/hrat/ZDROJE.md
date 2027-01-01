@@ -88,3 +88,6 @@ Soubory csm1 až csm18 a enm1 až enm18 v assets/kronika jsou samostatné zápis
 
 ## Aliance 1.7.0
 České hlášky posádek Žižky, Krahujce a Vítkova (13 replik) vznikly pomocí HeyGen Voice, hlas Václav. Hlas má pro každou posádku jinou úpravu výšky a barvy ve FFmpeg. Původní klíče v texty.json slouží k vyhledávání.
+
+## Český vypravěč 1.8.0
+34 českých souborů v assets/kronika a 19 promluv vypravěče v assets/dabing nahrazuje starší vyprávění verzí C. Použit [Pocket TTS Czech od vvolhejn](https://huggingface.co/vvolhejn/pocket-tts-czech) a dodané hlasové vzorky cs_m_eybert a cs_m_zenisek z korpusu [ParCzech4Speech, autoři ÚFAL, Univerzita Karlova](https://huggingface.co/datasets/ufal/parczech4speech), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Jde o syntetickou kombinaci hlasových vzorků s novým herním textem, úpravou tempa, filtrací a normalizací hlasitosti. Původní mluvčí se na hře nepodíleli.
