@@ -44,17 +44,49 @@
   var MY_OS = visitorOS();
 
   var stopPromos;
+  // 6 náhodných aplikací do banneru; při další návštěvě jiné, dokud se neprostřídají všechny
+  var bannerPick;
+  function pickSlides() {
+    if (bannerPick) return bannerPick;
+    var custom = {}, seen = [], last = [];
+    (SITE.promos || []).forEach(function(p){ custom[p.app] = p; });
+    var pool = APPS.filter(function(a){ return a.shots && a.shots.length && a.id !== 'widgetforge' && a.id !== 'linamp'; });
+    try {
+      var saved = JSON.parse(localStorage.getItem('banner') || '{}');
+      seen = saved.seen || []; last = saved.last || [];
+    } catch(e) {}
+    function shuffle(list){
+      for (var i = list.length - 1; i > 0; i--) {
+        var j = Math.floor(Math.random() * (i + 1)), t = list[i]; list[i] = list[j]; list[j] = t;
+      }
+      return list;
+    }
+    var chosen = shuffle(pool.filter(function(a){ return seen.indexOf(a.id) < 0; })).slice(0, 6);
+    if (chosen.length < 6) {
+      seen = [];
+      var rest = shuffle(pool.filter(function(a){ return chosen.indexOf(a) < 0 && last.indexOf(a.id) < 0; }));
+      chosen = chosen.concat(rest.slice(0, 6 - chosen.length));
+    }
+    var ids = chosen.map(function(a){ return a.id; });
+    try { localStorage.setItem('banner', JSON.stringify({ seen: seen.concat(ids), last: ids })); } catch(e) {}
+    bannerPick = chosen.map(function(a){
+      return custom[a.id] || { app: a.id, title: a.name, genre: a.education ? 'Výuka' : SITE.categories[a.category], text: a.tagline,
+        image: a.shots[0].src, accent: 'color-mix(in srgb, ' + a.color + ' 55%, white)', format: 'auto' };
+    });
+    return bannerPick;
+  }
+
   function premiereHTML() {
-    var slides = SITE.promos || [];
+    var slides = pickSlides();
     if (!slides.length) return '';
-    return '<section class="promos" aria-label="Hry v prohlížeči a výuka na Androidu">' +
+    return '<section class="promos" aria-label="Vybrané aplikace">' +
       '<div class="promo-track">' + slides.map(function(p,i){
         var app = APPS.find(function(a){return a.id === p.app;});
         var detail = '#/app/'+esc(app.id);
-        var links = app.education
-          ? '<a href="'+detail+'/stahnout">Stáhnout pro Android</a><a href="'+detail+'">O aplikaci →</a>'
-          : '<a href="'+esc(app.play)+'">Hrát online</a><a href="'+esc(app.website)+'">Web hry →</a>';
-        var variant = app.education ? ' lesson '+esc(p.format) : '';
+        var links = app.play
+          ? '<a href="'+esc(app.play)+'">Hrát online</a><a href="'+esc(app.website || detail)+'">Web hry →</a>'
+          : '<a href="'+detail+'/stahnout">Stáhnout' + (app.education ? ' pro Android' : '') + '</a><a href="'+detail+'">O aplikaci →</a>';
+        var variant = p.format ? ' lesson '+esc(p.format) : '';
         return '<article class="promo'+variant+'" style="--accent-game:'+esc(p.accent)+'" '+(i?'inert':'')+'>' +
           '<img alt="" src="'+esc(p.image)+'"><div><small>'+esc(p.genre)+'</small>' +
           '<h2>'+esc(p.title)+'</h2><p>'+esc(p.text)+'</p>'+links+'</div></article>';
@@ -70,6 +102,11 @@
     var track = $('.promo-track', root), cards = Array.from(track.children);
     var dots = $$('.pick', root), pause = $('.pause', root);
     var index = 0, timer, start, hover = false;
+    // snímky z telefonu (na výšku) se ukazují jako telefon
+    $$('.promo.auto img', root).forEach(function(img){
+      function fit(){ if (img.naturalHeight > img.naturalWidth) img.parentNode.classList.add('phone'); }
+      if (img.complete) fit(); else img.addEventListener('load', fit);
+    });
     var paused = matchMedia('(prefers-reduced-motion: reduce)').matches;
     function schedule(){
       clearTimeout(timer);
