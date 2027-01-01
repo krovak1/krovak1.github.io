@@ -1,4 +1,4 @@
-window.SITE = {"owner":"krovak1","author":"Marek Chromý","site_title":"Marek Chromý – aplikace","contact_email":"marekchromy@seznam.cz","categories":{"media":"Multimédia","cloud":"Cloud a synchronizace","system":"Systém a zdraví","work":"Práce a firma","games":"Hry","education":"Výuka"},"donate":{"account":"1945649073/0800","bank":"Česká spořitelna","iban":"CZ2408000000001945649073","bic":"GIBACZPX","message":"Podpora aplikací","qr":"assets/qr-platba.svg"},"generated":"2027-01-01T05:50:26Z","promos":[{"app":"mloci","title":"Mloci","genre":"Strategie v reálném čase","text":"Hlídka na Tana Mase už tři dny mlčí. Vyber si jeden ze tří národů a rozhodni, komu bude patřit pobřeží.","image":"mloci/foto/priliv.webp","accent":"#f5cb91"},{"app":"lomnice","title":"Lomnice 3D","genre":"Detektivní RPG","text":"Projeď se po Lomnici u Tišnova, vyslechni svědky a poskládej stopy. Po službě si můžeš zahrát fotbal nebo vzít směnu v JZD.","image":"assets/shots/lomnice-jzd.webp","accent":"#a8edbe"},{"app":"mujdoom","title":"MujDoom: Invaze","genre":"Akční střílečka","text":"Nad parkem se vznáší mateřská loď. Odraz vlny ufounů sám nebo pozvi kamarády do hry pomocí QR kódu.","image":"assets/shots/mujdoom-2-new-desert.webp","accent":"#ffb18a"},{"app":"tiskanek","title":"Tiskánek","genre":"Android · Čtení a psaní","text":"Vyber si jednu z 50 ilustrovaných pohádek. Poslouchej české předčítání, sleduj zvýrazněná slova a zkus si je přečíst sám.","image":"assets/shots/tiskanek-3.webp","accent":"#ffc09a","format":"tablet"},{"app":"matematikanek","title":"Matematikánek","genre":"Android · Matematika","text":"Vydej se do Hor násobilky nebo si procvič zlomky. Na mapě tě čeká 116 témat od první až po devátou třídu.","image":"assets/shots/matematikanek-1.webp","accent":"#a4f3cd","format":"tablet"},{"app":"anglictinek","title":"Angličtínek","genre":"Android · Angličtina","text":"S pandou Pip se naučíš první anglické pozdravy. Pak si vyzkoušej poslech, přečti si příběh nebo si zahraj jednu ze sedmi her.","image":"assets/shots/anglictinek-0.webp","accent":"#8adfff","format":"phone"},{"app":"vedanek","title":"Vědánek","genre":"Android · Věda a technika","text":"Proč žárovka svítí a jak zapojit obvod? S Otou prozkoumej fyziku, chemii, elektroniku i elektrotechniku v krátkých lekcích.","image":"assets/shots/vedanek-home.png","accent":"#c9b5ff","format":"phone"}]};
+window.SITE = {"owner": "krovak1", "author": "Marek Chromý", "site_title": "Marek Chromý – aplikace", "contact_email": "marekchromy@seznam.cz", "categories": {"media": "Multimédia", "cloud": "Cloud a synchronizace", "system": "Systém a zdraví", "work": "Práce a firma", "games": "Hry", "education": "Výuka"}, "donate": {"account": "1945649073/0800", "bank": "Česká spořitelna", "iban": "CZ2408000000001945649073", "bic": "GIBACZPX", "message": "Podpora aplikací", "qr": "assets/qr-platba.svg"}, "promos": [{"app": "mloci", "title": "Mloci", "genre": "Strategie v reálném čase", "text": "Hlídka na Tana Mase už tři dny mlčí. Vyber si jeden ze tří národů a rozhodni, komu bude patřit pobřeží.", "image": "mloci/foto/priliv.webp", "accent": "#f5cb91"}, {"app": "lomnice", "title": "Lomnice 3D", "genre": "Detektivní RPG", "text": "Projeď se po Lomnici u Tišnova, vyslechni svědky a poskládej stopy. Po službě si můžeš zahrát fotbal nebo vzít směnu v JZD.", "image": "assets/shots/lomnice-jzd.webp", "accent": "#a8edbe"}, {"app": "mujdoom", "title": "MujDoom: Invaze", "genre": "Akční střílečka", "text": "Nad parkem se vznáší mateřská loď. Odraz vlny ufounů sám nebo pozvi kamarády do hry pomocí QR kódu.", "image": "assets/shots/mujdoom-2-new-desert.webp", "accent": "#ffb18a"}, {"app": "tiskanek", "title": "Tiskánek", "genre": "Android · Čtení a psaní", "text": "Vyber si jednu z 50 ilustrovaných pohádek. Poslouchej české předčítání, sleduj zvýrazněná slova a zkus si je přečíst sám.", "image": "assets/shots/tiskanek-3.webp", "accent": "#ffc09a", "format": "tablet"}, {"app": "matematikanek", "title": "Matematikánek", "genre": "Android · Matematika", "text": "Vydej se do Hor násobilky nebo si procvič zlomky. Na mapě tě čeká 116 témat od první až po devátou třídu.", "image": "assets/shots/matematikanek-1.webp", "accent": "#a4f3cd", "format": "tablet"}, {"app": "anglictinek", "title": "Angličtínek", "genre": "Android · Angličtina", "text": "S pandou Pip se naučíš první anglické pozdravy. Pak si vyzkoušej poslech, přečti si příběh nebo si zahraj jednu ze sedmi her.", "image": "assets/shots/anglictinek-0.webp", "accent": "#8adfff", "format": "phone"}, {"app": "vedanek", "title": "Vědánek", "genre": "Android · Věda a technika", "text": "Proč žárovka svítí a jak zapojit obvod? S Otou prozkoumej fyziku, chemii, elektroniku i elektrotechniku v krátkých lekcích.", "image": "assets/shots/vedanek-home.png", "accent": "#c9b5ff", "format": "phone"}], "generated": "2027-01-01T22:10"};
 window.APPS = [
  {
   "id": "audioforge",
@@ -665,8 +665,8 @@ window.APPS = [
    {
     "repo": "onedrive-android",
     "label": "Android",
-    "tag": "v1.0.1",
-    "updated": "2026-12-31T09:08:19Z"
+    "tag": "v1.0.3",
+    "updated": "2027-01-01T10:46:33Z"
    }
   ],
   "features": [
@@ -692,7 +692,7 @@ window.APPS = [
   "icon2Path": "",
   "pdfPath": "assets/docs/onedrive-klient-prirucka.pdf",
   "shots": [],
-  "updated": "2026-12-31T09:08:19Z",
+  "updated": "2027-01-01T10:46:33Z",
   "manual": "manual/onedrive-klient.html"
  },
  {
@@ -717,8 +717,8 @@ window.APPS = [
    {
     "repo": "pcloud-android",
     "label": "Android",
-    "tag": "v1.0.1",
-    "updated": "2026-12-31T09:08:31Z"
+    "tag": "v1.0.3",
+    "updated": "2027-01-01T10:46:38Z"
    }
   ],
   "features": [
@@ -743,8 +743,56 @@ window.APPS = [
   "icon2Path": "",
   "pdfPath": "assets/docs/pcloud-klient-prirucka.pdf",
   "shots": [],
-  "updated": "2026-12-31T09:08:31Z",
+  "updated": "2027-01-01T10:46:38Z",
   "manual": "manual/pcloud-klient.html"
+ },
+ {
+  "id": "gdrive",
+  "name": "GDrive Klient",
+  "tagline": "Český klient Disku Google pro Linux, Windows a Android: synchronizace, správa souborů, galerie a zálohování.",
+  "category": "cloud",
+  "platforms": [
+   "linux",
+   "windows",
+   "android"
+  ],
+  "color": "#1a73e8",
+  "repos": [
+   {
+    "repo": "gdrive",
+    "label": "Linux, Windows a Android",
+    "tag": "v1.0.0",
+    "updated": "2027-01-01T15:45:47Z"
+   }
+  ],
+  "features": [
+   "Obousměrná synchronizace složky Můj disk na počítači",
+   "Android: správce souborů, galerie, offline kopie a záloha fotek",
+   "Sdílení souborů odkazem",
+   "Přihlášení v prohlížeči, údaje zůstávají v zařízení"
+  ],
+  "tech": [
+   "Python",
+   "PyQt6",
+   "Android"
+  ],
+  "website": "/gdrive/",
+  "websiteLabel": "O aplikaci a soukromí",
+  "pdf": {
+   "repo": "gdrive",
+   "path": "docs/GDrive-Klient-prirucka.pdf"
+  },
+  "iconPath": "assets/icons/gdrive.svg",
+  "icon2Path": "",
+  "pdfPath": "assets/docs/gdrive-prirucka.pdf",
+  "shots": [
+   {
+    "src": "assets/shots/gdrive-0.webp",
+    "caption": "Přihlášení"
+   }
+  ],
+  "updated": "2027-01-01T15:45:47Z",
+  "manual": "manual/gdrive.html"
  },
  {
   "id": "rclone-klient",
@@ -888,14 +936,6 @@ window.APPS = [
    "android"
   ],
   "color": "#0cbba1",
-  "repos": [
-   {
-    "repo": "healthforge",
-    "label": "Android 8 a novější",
-    "tag": "v1.2.0",
-    "updated": "2026-12-31T12:46:44Z"
-   }
-  ],
   "features": [
    "Propojení s Health Connect na podporovaných zařízeních",
    "Denní kruhy pro kroky, svižný pohyb a aktivní hodiny",
@@ -908,7 +948,21 @@ window.APPS = [
    "Android",
    "Health Connect"
   ],
+  "repos": [
+   {
+    "repo": "healthforge",
+    "label": "Android 8 a novější",
+    "tag": "v1.2.0",
+    "updated": "2026-12-31T12:46:44Z"
+   }
+  ],
+  "pdf": {
+   "repo": "healthforge",
+   "path": "docs/HealthForge-prirucka.pdf"
+  },
   "iconPath": "assets/icons/healthforge.svg",
+  "icon2Path": "",
+  "pdfPath": "assets/docs/healthforge-prirucka.pdf",
   "shots": [
    {
     "src": "assets/shots/healthforge-obrazovky.png",
@@ -923,7 +977,8 @@ window.APPS = [
     "caption": "Motiv Mušle"
    }
   ],
-  "updated": "2026-12-31T12:46:44Z"
+  "updated": "2026-12-31T12:46:44Z",
+  "manual": "manual/healthforge.html"
  },
  {
   "id": "widgetforge",
@@ -934,14 +989,6 @@ window.APPS = [
    "android"
   ],
   "color": "#4899ef",
-  "repos": [
-   {
-    "repo": "WidgetForge",
-    "label": "Android 14 a novější",
-    "tag": "v2.4",
-    "updated": "2026-12-30T13:54:32Z"
-   }
-  ],
   "features": [
    "21 sestav widgetů pro zdraví a využití telefonu",
    "Vlastní kombinace dvou až osmi údajů",
@@ -952,10 +999,20 @@ window.APPS = [
    "Android",
    "Health Connect"
   ],
+  "repos": [
+   {
+    "repo": "WidgetForge",
+    "label": "Android 14 a novější",
+    "tag": "v2.4",
+    "updated": "2026-12-30T13:54:32Z"
+   }
+  ],
+  "related": "healthforge",
   "iconPath": "assets/icons/widgetforge.svg",
+  "icon2Path": "",
   "shots": [],
   "updated": "2026-12-30T13:54:32Z",
-  "related": "healthforge"
+  "manual": "manual/widgetforge.html"
  },
  {
   "id": "netpanel",
@@ -1215,6 +1272,55 @@ window.APPS = [
   "manual": "manual/rozpocet.html"
  },
  {
+  "id": "vykresy",
+  "name": "Výkres pracovní desky",
+  "tagline": "Technické výkresy kuchyňských pracovních desek a LDTD desek s otvory pro panty, s tiskem do PDF.",
+  "category": "work",
+  "platforms": [
+   "linux",
+   "windows"
+  ],
+  "color": "#b08968",
+  "repos": [
+   {
+    "repo": "vykresy",
+    "label": "Linux a Windows",
+    "tag": "v2.0.2",
+    "updated": "2027-01-01T20:19:08Z"
+   }
+  ],
+  "features": [
+   "Rovná deska, levé a pravé L, tvar U a panty",
+   "Dřezy, baterie, šikmé řezy a zaoblení",
+   "Automatické kóty a výpočet délek dílů s frézováním",
+   "Uloží jednu stranu A4 do PDF a hned ji otevře",
+   "Funguje offline"
+  ],
+  "tech": [
+   "Electron",
+   "JavaScript"
+  ],
+  "pdf": {
+   "repo": "vykresy",
+   "path": "docs/Vykresy-prirucka.pdf"
+  },
+  "iconPath": "assets/icons/vykresy.png",
+  "icon2Path": "",
+  "pdfPath": "assets/docs/vykresy-prirucka.pdf",
+  "shots": [
+   {
+    "src": "assets/shots/vykresy-0.webp",
+    "caption": "Rovná deska"
+   },
+   {
+    "src": "assets/shots/vykresy-1.webp",
+    "caption": "Panty"
+   }
+  ],
+  "updated": "2027-01-01T20:19:08Z",
+  "manual": "manual/vykresy.html"
+ },
+ {
   "id": "pruvodka",
   "name": "Průvodka zboží",
   "tagline": "Průvodky řezaného materiálu – desky, hrany, parapety. Desktop i Android, tisk po síti.",
@@ -1344,7 +1450,6 @@ window.APPS = [
  },
  {
   "id": "tiskanek",
-  "education": true,
   "name": "Tiskánek",
   "tagline": "Psaní, slabikář a 50 ilustrovaných pohádek s českým předčítáním. Pro děti na Android – bez reklam, plateb a internetu.",
   "category": "games",
@@ -1377,6 +1482,7 @@ window.APPS = [
    "repo": "tiskanek",
    "path": "docs/Tiskanek-prirucka.pdf"
   },
+  "education": true,
   "iconPath": "assets/icons/tiskanek.png",
   "icon2Path": "",
   "pdfPath": "assets/docs/tiskanek-prirucka.pdf",
@@ -1411,7 +1517,6 @@ window.APPS = [
  },
  {
   "id": "matematikanek",
-  "education": true,
   "name": "Matematikánek",
   "tagline": "Matematika pro děti jako hra – 1. až 9. třída, 116 témat, mapa s cestami, dětské profily a trénink slabších míst. Bez reklam a internetu.",
   "category": "games",
@@ -1445,6 +1550,7 @@ window.APPS = [
    "repo": "matematikanek",
    "path": "docs/Matematikanek-prirucka.pdf"
   },
+  "education": true,
   "iconPath": "assets/icons/matematikanek.svg",
   "icon2Path": "",
   "pdfPath": "assets/docs/matematikanek-prirucka.pdf",
@@ -1479,7 +1585,6 @@ window.APPS = [
  },
  {
   "id": "anglictinek",
-  "education": true,
   "name": "Angličtínek",
   "tagline": "Český trenažér angličtiny pro školáky s pandou Pip – 48 témat, hry, příběhy a poslech. Bez účtu a reklam.",
   "category": "games",
@@ -1511,6 +1616,7 @@ window.APPS = [
    "repo": "anglictinek",
    "path": "docs/Anglictinek-prirucka.pdf"
   },
+  "education": true,
   "iconPath": "assets/icons/anglictinek.png",
   "icon2Path": "",
   "pdfPath": "assets/docs/anglictinek-prirucka.pdf",
@@ -1537,7 +1643,6 @@ window.APPS = [
  },
  {
   "id": "vedanek",
-  "education": true,
   "name": "Vědánek",
   "tagline": "Fyzika, chemie, elektronika a elektrotechnika v krátkých lekcích pro ZŠ a SŠ. Uč se offline v telefonu i v prohlížeči.",
   "category": "games",
@@ -1545,14 +1650,6 @@ window.APPS = [
    "android"
   ],
   "color": "#8b5cf6",
-  "repos": [
-   {
-    "repo": "vedanek",
-    "label": "Android 7+ a offline HTML",
-    "tag": "v1.0.1",
-    "updated": "2027-01-01T05:30:57Z"
-   }
-  ],
   "features": [
    "Čtyři předměty, každý s 52 tématy po třech lekcích",
    "Kartičky, slovní úlohy a zkoušky",
@@ -1565,9 +1662,80 @@ window.APPS = [
    "JavaScript",
    "Android"
   ],
+  "repos": [
+   {
+    "repo": "vedanek",
+    "label": "Android 7+ a offline HTML",
+    "tag": "v1.1.0",
+    "updated": "2027-01-01T05:50:22Z"
+   }
+  ],
+  "education": true,
+  "pdf": {
+   "repo": "vedanek",
+   "path": "docs/Vedanek-prirucka.pdf"
+  },
   "iconPath": "assets/icons/vedanek.svg",
-  "shots": [{"src":"assets/shots/vedanek-home.png","caption":"Fyzika s Otou"}],
-  "updated": "2027-01-01T05:30:57Z"
+  "icon2Path": "",
+  "pdfPath": "assets/docs/vedanek-prirucka.pdf",
+  "shots": [
+   {
+    "src": "assets/shots/vedanek-home.png",
+    "caption": "Fyzika s Otou"
+   }
+  ],
+  "updated": "2027-01-01T05:50:22Z",
+  "manual": "manual/vedanek.html"
+ },
+ {
+  "id": "cestinanek",
+  "education": true,
+  "name": "Češtinánek",
+  "tagline": "Čeština, sloh a literatura od 2. třídy po maturitu – diktáty, čtenářský deník a český hlas. Offline a bez reklam.",
+  "category": "games",
+  "platforms": [
+   "android"
+  ],
+  "color": "#e8590c",
+  "repos": [
+   {
+    "repo": "cestinanek",
+    "label": "Android 7+ a offline HTML",
+    "tag": "v1.0.0",
+    "updated": "2027-01-01T10:52:17Z"
+   }
+  ],
+  "features": [
+   "54 kapitol, 216 témat a 1 296 lekcí",
+   "Diktáty ve čtyřech obtížnostech",
+   "Sloh s ukázkovou odpovědí a čtenářský deník",
+   "Český hlas zařízení s volitelným automatickým čtením",
+   "Profily a záloha do souboru",
+   "Bez účtu, síťového oprávnění a reklam"
+  ],
+  "tech": [
+   "JavaScript",
+   "Android"
+  ],
+  "pdf": {
+   "repo": "cestinanek",
+   "path": "docs/Cestinanek-prirucka.pdf"
+  },
+  "iconPath": "assets/icons/cestinanek.svg",
+  "icon2Path": "",
+  "pdfPath": "assets/docs/cestinanek-prirucka.pdf",
+  "shots": [
+   {
+    "src": "assets/shots/cestinanek-0.webp",
+    "caption": "Úvod"
+   },
+   {
+    "src": "assets/shots/cestinanek-1.webp",
+    "caption": "Učebna"
+   }
+  ],
+  "updated": "2027-01-01T10:52:17Z",
+  "manual": "manual/cestinanek.html"
  },
  {
   "id": "mazlicek",
@@ -1677,6 +1845,8 @@ window.APPS = [
    "Electron",
    "Capacitor"
   ],
+  "play": "/mujdoom/hrat/",
+  "website": "/mujdoom/",
   "iconPath": "assets/icons/mujdoom.png",
   "icon2Path": "",
   "shots": [
@@ -1702,9 +1872,7 @@ window.APPS = [
    }
   ],
   "updated": "2026-12-31T00:32:04Z",
-  "manual": "manual/mujdoom.html",
-  "play": "/mujdoom/hrat/",
-  "website": "/mujdoom/"
+  "manual": "manual/mujdoom.html"
  },
  {
   "id": "dum-na-louce",

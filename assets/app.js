@@ -331,7 +331,7 @@
       '<div class="row"><a class="btn primary" href="#stahnout" id="go-dl">' + ICONS.down + 'Stáhnout' + (MY_OS && a.platforms.indexOf(MY_OS) >= 0 ? ' pro ' + PLAT_NAME[MY_OS] : '') + '</a>' +
       (a.related ? '<a class="btn" href="#/app/' + esc(a.related) + '">Přejít na HealthForge →</a>' : '') +
       (a.play ? '<a class="btn" href="' + esc(a.play) + '">Hrát online</a>' : '') +
-      (a.website ? '<a class="btn" href="' + esc(a.website) + '">Web hry</a>' : '') +
+      (a.website ? '<a class="btn" href="' + esc(a.website) + '">' + esc(a.websiteLabel || 'Web hry') + '</a>' : '') +
       (a.news ? '<a class="btn" href="' + esc(a.news) + '">' + esc(a.newsLabel || 'Novinky') + '</a>' : '') +
       (a.manual ? '<a class="btn" href="' + a.manual + '">' + ICONS.book + 'Návod</a>' : '') + (a.pdfPath ? '<a class="btn" href="' + a.pdfPath + '" target="_blank" rel="noopener">' + ICONS.book + 'Příručka PDF</a>' : '') + platsHTML(a) + '</div></div></section>' +
       '<div class="layout"><div>' +

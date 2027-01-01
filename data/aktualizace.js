@@ -32,6 +32,20 @@ window.RELEASES = {
    }
   ]
  },
+ "WidgetForge": {
+  "tag": "v2.4",
+  "name": "WidgetForge 2.4",
+  "date": "2026-12-30T13:54:32Z",
+  "url": "https://github.com/krovak1/WidgetForge/releases/tag/v2.4",
+  "assets": [
+   {
+    "name": "WidgetForge-2.4.apk",
+    "url": "https://github.com/krovak1/WidgetForge/releases/download/v2.4/WidgetForge-2.4.apk",
+    "size": 826968,
+    "n": 1
+   }
+  ]
+ },
  "alchymie": {
   "tag": "v1.1.6",
   "name": "Android 1.1.6",
@@ -42,7 +56,7 @@ window.RELEASES = {
     "name": "Alchymie.apk",
     "url": "https://github.com/krovak1/alchymie/releases/download/v1.1.6/Alchymie.apk",
     "size": 144610,
-    "n": 3
+    "n": 4
    },
    {
     "name": "SHA256SUMS.txt",
@@ -62,7 +76,7 @@ window.RELEASES = {
     "name": "AppForge-1.1.1.apk",
     "url": "https://github.com/krovak1/android-obchod/releases/download/v1.1.1/AppForge-1.1.1.apk",
     "size": 91181,
-    "n": 10
+    "n": 11
    },
    {
     "name": "SHA256SUMS.txt",
@@ -82,13 +96,13 @@ window.RELEASES = {
     "name": "Anglictinek-1.0.0-instalace.zip",
     "url": "https://github.com/krovak1/anglictinek/releases/download/v1.0.0/Anglictinek-1.0.0-instalace.zip",
     "size": 971954,
-    "n": 1
+    "n": 2
    },
    {
     "name": "Anglictinek-1.0.0.apk",
     "url": "https://github.com/krovak1/anglictinek/releases/download/v1.0.0/Anglictinek-1.0.0.apk",
     "size": 981025,
-    "n": 3
+    "n": 4
    },
    {
     "name": "SHA256SUMS.txt",
@@ -158,7 +172,7 @@ window.RELEASES = {
     "name": "AudioForge-1.6.2.apk",
     "url": "https://github.com/krovak1/audioforge-android/releases/download/v1.6.2/AudioForge-1.6.2.apk",
     "size": 14643703,
-    "n": 3
+    "n": 4
    },
    {
     "name": "SHA256SUMS.txt",
@@ -228,6 +242,38 @@ window.RELEASES = {
     "name": "SHA256SUMS.txt",
     "url": "https://github.com/krovak1/casovaosa-android/releases/download/v1.2.3/SHA256SUMS.txt",
     "size": 86,
+    "n": 1
+   }
+  ]
+ },
+ "cestinanek": {
+  "tag": "v1.0.0",
+  "name": "Češtinánek 1.0.0",
+  "date": "2027-01-01T10:52:17Z",
+  "url": "https://github.com/krovak1/cestinanek/releases/tag/v1.0.0",
+  "assets": [
+   {
+    "name": "Cestinanek-1.0.0-zdroje.zip",
+    "url": "https://github.com/krovak1/cestinanek/releases/download/v1.0.0/Cestinanek-1.0.0-zdroje.zip",
+    "size": 273444,
+    "n": 1
+   },
+   {
+    "name": "Cestinanek-1.0.0.apk",
+    "url": "https://github.com/krovak1/cestinanek/releases/download/v1.0.0/Cestinanek-1.0.0.apk",
+    "size": 160300,
+    "n": 3
+   },
+   {
+    "name": "Cestinanek-1.0.0.html",
+    "url": "https://github.com/krovak1/cestinanek/releases/download/v1.0.0/Cestinanek-1.0.0.html",
+    "size": 332950,
+    "n": 1
+   },
+   {
+    "name": "SHA256SUMS.txt",
+    "url": "https://github.com/krovak1/cestinanek/releases/download/v1.0.0/SHA256SUMS.txt",
+    "size": 269,
     "n": 1
    }
   ]
@@ -368,7 +414,7 @@ window.RELEASES = {
     "name": "farma-zvirat_2.0.1_android.apk",
     "url": "https://github.com/krovak1/farma-zvirat/releases/download/android-v2.0.1/farma-zvirat_2.0.1_android.apk",
     "size": 153903697,
-    "n": 2
+    "n": 4
    },
    {
     "name": "SHA256SUMS.txt",
@@ -446,6 +492,64 @@ window.RELEASES = {
    }
   ]
  },
+ "gdrive": {
+  "tag": "v1.0.0",
+  "name": "GDrive Klient 1.0.0",
+  "date": "2027-01-01T15:45:47Z",
+  "url": "https://github.com/krovak1/gdrive/releases/tag/v1.0.0",
+  "assets": [
+   {
+    "name": "GDrive-Klient-1.0.0-Windows-x64.zip",
+    "url": "https://github.com/krovak1/gdrive/releases/download/v1.0.0/GDrive-Klient-1.0.0-Windows-x64.zip",
+    "size": 91687035,
+    "n": 1
+   },
+   {
+    "name": "GDrive-Klient-1.0.0.apk",
+    "url": "https://github.com/krovak1/gdrive/releases/download/v1.0.0/GDrive-Klient-1.0.0.apk",
+    "size": 16251553,
+    "n": 3
+   },
+   {
+    "name": "GDrive-Klient-1.0.0.deb",
+    "url": "https://github.com/krovak1/gdrive/releases/download/v1.0.0/GDrive-Klient-1.0.0.deb",
+    "size": 77066,
+    "n": 1
+   },
+   {
+    "name": "GDrive-Klient-1.0.0.rpm",
+    "url": "https://github.com/krovak1/gdrive/releases/download/v1.0.0/GDrive-Klient-1.0.0.rpm",
+    "size": 81007,
+    "n": 2
+   },
+   {
+    "name": "SHA256SUMS",
+    "url": "https://github.com/krovak1/gdrive/releases/download/v1.0.0/SHA256SUMS",
+    "size": 372,
+    "n": 1
+   }
+  ]
+ },
+ "healthforge": {
+  "tag": "v1.2.0",
+  "name": "HealthForge 1.2.0",
+  "date": "2026-12-31T12:46:44Z",
+  "url": "https://github.com/krovak1/healthforge/releases/tag/v1.2.0",
+  "assets": [
+   {
+    "name": "HealthForge-1.2.0-android.apk",
+    "url": "https://github.com/krovak1/healthforge/releases/download/v1.2.0/HealthForge-1.2.0-android.apk",
+    "size": 13541478,
+    "n": 3
+   },
+   {
+    "name": "SHA256SUMS.txt",
+    "url": "https://github.com/krovak1/healthforge/releases/download/v1.2.0/SHA256SUMS.txt",
+    "size": 96,
+    "n": 2
+   }
+  ]
+ },
  "herna": {
   "tag": "v1.4.1",
   "name": "Herna 1.4.1",
@@ -514,7 +618,7 @@ window.RELEASES = {
     "name": "Kinosal-2.6.4.apk",
     "url": "https://github.com/krovak1/kinosal-android/releases/download/v2.6.4/Kinosal-2.6.4.apk",
     "size": 83429595,
-    "n": 2
+    "n": 3
    },
    {
     "name": "SHA256SUMS.txt",
@@ -590,7 +694,7 @@ window.RELEASES = {
     "name": "lomnice-3d-1.7.0.apk",
     "url": "https://github.com/krovak1/lomnice/releases/download/v1.7.0/lomnice-3d-1.7.0.apk",
     "size": 259545527,
-    "n": 10
+    "n": 12
    },
    {
     "name": "SHA256SUMS.txt",
@@ -610,7 +714,7 @@ window.RELEASES = {
     "name": "Matematikanek-4.0.1.apk",
     "url": "https://github.com/krovak1/matematikanek/releases/download/v4.0.1/Matematikanek-4.0.1.apk",
     "size": 22899924,
-    "n": 3
+    "n": 4
    },
    {
     "name": "SHA256SUMS.txt",
@@ -630,7 +734,7 @@ window.RELEASES = {
     "name": "Mazlicek.apk",
     "url": "https://github.com/krovak1/mazlicek/releases/download/v2.0.2/Mazlicek.apk",
     "size": 4521787,
-    "n": 3
+    "n": 4
    },
    {
     "name": "SHA256SUMS.txt",
@@ -676,7 +780,7 @@ window.RELEASES = {
     "name": "mloci-1.8.0-amd64.deb",
     "url": "https://github.com/krovak1/mloci/releases/download/v1.8.0/mloci-1.8.0-amd64.deb",
     "size": 212511692,
-    "n": 0
+    "n": 2
    },
    {
     "name": "mloci-1.8.0-portable.exe",
@@ -694,7 +798,7 @@ window.RELEASES = {
     "name": "mloci-1.8.0-x86_64.rpm",
     "url": "https://github.com/krovak1/mloci/releases/download/v1.8.0/mloci-1.8.0-x86_64.rpm",
     "size": 200539308,
-    "n": 0
+    "n": 2
    },
    {
     "name": "Mloci-1.8.0.apk",
@@ -758,7 +862,7 @@ window.RELEASES = {
     "name": "mujdoom-3.2.0-android.apk",
     "url": "https://github.com/krovak1/mujdoom/releases/download/v3.2.0/mujdoom-3.2.0-android.apk",
     "size": 20045439,
-    "n": 2
+    "n": 3
    },
    {
     "name": "mujdoom-3.2.0-portable.exe",
@@ -782,7 +886,7 @@ window.RELEASES = {
     "name": "mujdoom-3.2.0-x86_64.rpm",
     "url": "https://github.com/krovak1/mujdoom/releases/download/v3.2.0/mujdoom-3.2.0-x86_64.rpm",
     "size": 89924553,
-    "n": 2
+    "n": 3
    },
    {
     "name": "mujdoom-web-v3.2.0.zip",
@@ -880,6 +984,20 @@ window.RELEASES = {
    }
   ]
  },
+ "onedrive-android": {
+  "tag": "v1.0.3",
+  "name": "OneDrive Klient pro Android 1.0.3",
+  "date": "2027-01-01T10:46:33Z",
+  "url": "https://github.com/krovak1/onedrive-android/releases/tag/v1.0.3",
+  "assets": [
+   {
+    "name": "OneDrive-Klient-1.0.3-android.apk",
+    "url": "https://github.com/krovak1/onedrive-android/releases/download/v1.0.3/OneDrive-Klient-1.0.3-android.apk",
+    "size": 16101847,
+    "n": 5
+   }
+  ]
+ },
  "onedrive-pcloud-klient": {
   "tag": "v4.1.6",
   "name": "v4.1.6",
@@ -966,6 +1084,20 @@ window.RELEASES = {
    }
   ]
  },
+ "pcloud-android": {
+  "tag": "v1.0.3",
+  "name": "pCloud Klient pro Android 1.0.3",
+  "date": "2027-01-01T10:46:38Z",
+  "url": "https://github.com/krovak1/pcloud-android/releases/tag/v1.0.3",
+  "assets": [
+   {
+    "name": "pCloud-Klient-1.0.3-android.apk",
+    "url": "https://github.com/krovak1/pcloud-android/releases/download/v1.0.3/pCloud-Klient-1.0.3-android.apk",
+    "size": 16101847,
+    "n": 5
+   }
+  ]
+ },
  "pruvodka-android": {
   "tag": "v1.2.3",
   "name": "Android 1.2.3",
@@ -976,7 +1108,7 @@ window.RELEASES = {
     "name": "Pruvodka-zbozi-1.2.3.apk",
     "url": "https://github.com/krovak1/pruvodka-android/releases/download/v1.2.3/Pruvodka-zbozi-1.2.3.apk",
     "size": 85402540,
-    "n": 2
+    "n": 3
    },
    {
     "name": "SHA256SUMS.txt",
@@ -1230,7 +1362,7 @@ window.RELEASES = {
     "name": "Tiskanek-4.0.1.apk",
     "url": "https://github.com/krovak1/tiskanek/releases/download/v4.0.1/Tiskanek-4.0.1.apk",
     "size": 66397115,
-    "n": 4
+    "n": 5
    }
   ]
  },
@@ -1250,7 +1382,7 @@ window.RELEASES = {
     "name": "TVWatch-android.apk",
     "url": "https://github.com/krovak1/tvwatch-android/releases/download/v6.1.1/TVWatch-android.apk",
     "size": 14303506,
-    "n": 2
+    "n": 3
    }
   ]
  },
@@ -1282,6 +1414,70 @@ window.RELEASES = {
     "name": "tvwatch_6.1_all.deb",
     "url": "https://github.com/krovak1/tvwatch-desktop/releases/download/v6.1/tvwatch_6.1_all.deb",
     "size": 152668,
+    "n": 1
+   }
+  ]
+ },
+ "vedanek": {
+  "tag": "v1.1.0",
+  "name": "Vědánek 1.1.0",
+  "date": "2027-01-01T05:50:22Z",
+  "url": "https://github.com/krovak1/vedanek/releases/tag/v1.1.0",
+  "assets": [
+   {
+    "name": "SHA256SUMS.txt",
+    "url": "https://github.com/krovak1/vedanek/releases/download/v1.1.0/SHA256SUMS.txt",
+    "size": 253,
+    "n": 1
+   },
+   {
+    "name": "Vedanek-1.1.0.apk",
+    "url": "https://github.com/krovak1/vedanek/releases/download/v1.1.0/Vedanek-1.1.0.apk",
+    "size": 299562,
+    "n": 3
+   },
+   {
+    "name": "Vedanek-1.1.0.der",
+    "url": "https://github.com/krovak1/vedanek/releases/download/v1.1.0/Vedanek-1.1.0.der",
+    "size": 738,
+    "n": 0
+   },
+   {
+    "name": "Vedanek-1.1.0.html",
+    "url": "https://github.com/krovak1/vedanek/releases/download/v1.1.0/Vedanek-1.1.0.html",
+    "size": 665439,
+    "n": 2
+   }
+  ]
+ },
+ "vykresy": {
+  "tag": "v2.0.2",
+  "name": "v2.0.2",
+  "date": "2027-01-01T20:19:08Z",
+  "url": "https://github.com/krovak1/vykresy/releases/tag/v2.0.2",
+  "assets": [
+   {
+    "name": "Vykres-desky-2.0.2-portable.exe",
+    "url": "https://github.com/krovak1/vykresy/releases/download/v2.0.2/Vykres-desky-2.0.2-portable.exe",
+    "size": 81482532,
+    "n": 1
+   },
+   {
+    "name": "Vykres-desky-2.0.2-setup.exe",
+    "url": "https://github.com/krovak1/vykresy/releases/download/v2.0.2/Vykres-desky-2.0.2-setup.exe",
+    "size": 81692444,
+    "n": 1
+   },
+   {
+    "name": "vykres-desky-2.0.2.deb",
+    "url": "https://github.com/krovak1/vykresy/releases/download/v2.0.2/vykres-desky-2.0.2.deb",
+    "size": 75152036,
+    "n": 1
+   },
+   {
+    "name": "vykres-desky-2.0.2.rpm",
+    "url": "https://github.com/krovak1/vykresy/releases/download/v2.0.2/vykres-desky-2.0.2.rpm",
+    "size": 75607600,
     "n": 1
    }
   ]
@@ -1321,70 +1517,6 @@ window.RELEASES = {
     "url": "https://github.com/krovak1/zahrada/releases/download/v4.1.3/dum-na-louce-4.1.3-x86_64.rpm",
     "size": 250163195,
     "n": 2
-   }
-  ]
- },
- "onedrive-android": {
-  "tag": "v1.0.1",
-  "name": "OneDrive 1.0.1",
-  "date": "2026-12-31T09:08:19Z",
-  "url": "https://github.com/krovak1/onedrive-android/releases/tag/v1.0.1",
-  "assets": [
-   {
-    "name": "OneDrive-Klient-1.0.1-android.apk",
-    "url": "https://github.com/krovak1/onedrive-android/releases/download/v1.0.1/OneDrive-Klient-1.0.1-android.apk"
-   }
-  ]
- },
- "pcloud-android": {
-  "tag": "v1.0.1",
-  "name": "pCloud 1.0.1",
-  "date": "2026-12-31T09:08:31Z",
-  "url": "https://github.com/krovak1/pcloud-android/releases/tag/v1.0.1",
-  "assets": [
-   {
-    "name": "pCloud-Klient-1.0.1-android.apk",
-    "url": "https://github.com/krovak1/pcloud-android/releases/download/v1.0.1/pCloud-Klient-1.0.1-android.apk"
-   }
-  ]
- },
- "vedanek": {
-  "tag": "v1.0.1",
-  "name": "Vedanek 1.0.1",
-  "date": "2027-01-01T05:30:57Z",
-  "url": "https://github.com/krovak1/vedanek/releases/tag/v1.0.1",
-  "assets": [
-   {
-    "name": "Vedanek-1.0.1.apk",
-    "url": "https://github.com/krovak1/vedanek/releases/download/v1.0.1/Vedanek-1.0.1.apk"
-   },
-   {
-    "name": "Vedanek-1.0.1.html",
-    "url": "https://github.com/krovak1/vedanek/releases/download/v1.0.1/Vedanek-1.0.1.html"
-   }
-  ]
- },
- "healthforge": {
-  "tag": "v1.2.0",
-  "name": "HealthForge 1.2.0",
-  "date": "2026-12-31T12:46:44Z",
-  "url": "https://github.com/krovak1/healthforge/releases/tag/v1.2.0",
-  "assets": [
-   {
-    "name": "HealthForge-1.2.0-android.apk",
-    "url": "https://github.com/krovak1/healthforge/releases/download/v1.2.0/HealthForge-1.2.0-android.apk"
-   }
-  ]
- },
- "WidgetForge": {
-  "tag": "v2.4",
-  "name": "WidgetForge 2.4",
-  "date": "2026-12-30T13:54:32Z",
-  "url": "https://github.com/krovak1/WidgetForge/releases/tag/v2.4",
-  "assets": [
-   {
-    "name": "WidgetForge-2.4.apk",
-    "url": "https://github.com/krovak1/WidgetForge/releases/download/v2.4/WidgetForge-2.4.apk"
    }
   ]
  }
