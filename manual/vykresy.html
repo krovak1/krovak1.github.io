@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Manuál – Výkres pracovní desky · Marek Chromý – aplikace</title>
 <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
-<link rel="stylesheet" href="../assets/style.css?v=20270101221058">
+<link rel="stylesheet" href="../assets/style.css?v=20270101234645">
 <script>try{var t=localStorage.getItem('theme');if(t)document.documentElement.dataset.theme=t;else if(matchMedia('(prefers-color-scheme: light)').matches)document.documentElement.dataset.theme='light'}catch(e){}</script>
 <style>
 .m-wrap{display:grid;grid-template-columns:260px 1fr;gap:36px;max-width:1200px;margin:0 auto;padding:0 clamp(16px,4vw,40px)}
@@ -81,6 +81,10 @@ body{--c:#b08968}
 .toc-adv{display:block;margin:18px 12px 4px;font-size:11.5px;text-transform:uppercase;letter-spacing:.08em;color:var(--dim);font-weight:600}
 @media (max-width:900px){.m-wrap{grid-template-columns:1fr}.m-toc{position:static;max-height:none;display:flex;gap:6px;overflow-x:auto;padding:0}.m-toc a.toc-sub{display:none}.m-toc a{white-space:nowrap;border:1px solid var(--line);margin-top:0!important}.m-head .btn{display:none}}
 @media print{.topbar,.m-toc,.footer,.bg,.m-head .btn{display:none!important}.m-wrap{display:block}.doc{border:0;padding:0;background:none}body{background:#fff;color:#000}}
+
+/* obrázky návodu */
+.doc figure{margin:18px 0;text-align:center}.doc figure img{height:auto;border:1px solid var(--line)}.doc figure.mid img{max-width:min(100%,640px)}.doc figure.small img{max-width:min(100%,360px)}.doc figcaption{font-size:14px;color:var(--muted);margin-top:6px}.figs{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr));gap:0 18px}
+.doc a.btn{text-decoration:none;margin:4px 6px 4px 0}.doc a.btn.primary{color:#fff}
 </style>
 </head>
 <body>
@@ -94,30 +98,60 @@ body{--c:#b08968}
   </nav>
 </header>
 <div class="m-wrap">
-  <nav class="m-toc" id="toc"><a class="toc-main" href="#g">Návod krok za krokem</a><a class="toc-sub" href="#g-instalace">Instalace</a><a class="toc-sub" href="#g-jak-vypada-okno">Jak vypadá okno</a><a class="toc-sub" href="#g-rovna-deska-l-a-u">Rovná deska, L a U</a><a class="toc-sub" href="#g-panty">Panty</a><a class="toc-sub" href="#g-ulozeni">Uložení</a><span class="toc-adv">Pro pokročilé</span><a class="toc-sub" href="#s0">README</a></nav>
+  <nav class="m-toc" id="toc"><a class="toc-main" href="#g">Návod krok za krokem</a><a class="toc-sub" href="#g-uvod">Úvod</a><a class="toc-sub" href="#g-kde-ji-spustit">Kde aplikaci spustit</a><a class="toc-sub" href="#g-jak-vypada-okno">Jak vypadá okno</a><a class="toc-sub" href="#g-tvar-a-rozmery">Tvar a rozměry desky</a><a class="toc-sub" href="#g-dekor">Dekor a deska</a><a class="toc-sub" href="#g-drez">Dřez a varná deska</a><a class="toc-sub" href="#g-dalsi-prvky">Baterie, kulatý dřez a rohy</a><a class="toc-sub" href="#g-spoje">Rohové spoje a frézování</a><a class="toc-sub" href="#g-upozorneni">Upozornění před výrobou</a><a class="toc-sub" href="#g-panty">Panty</a><a class="toc-sub" href="#g-udaje-zakazky">Údaje v průvodce</a><a class="toc-sub" href="#g-ulozeni">Průvodka v PDF a tisk</a><a class="toc-sub" href="#g-zakazky">Zakázky</a><a class="toc-sub" href="#g-zkratky">Klávesové zkratky</a><a class="toc-sub" href="#g-potize">Když něco nejde</a><a class="toc-sub" href="#g-priloha-drezy">Příloha: dřezy v seznamu</a><a class="toc-sub" href="#g-priloha-desky">Příloha: dekory v seznamu</a><a class="toc-sub" href="#g-podpora">Podpora a další informace</a><span class="toc-adv">Pro pokročilé</span><a class="toc-sub" href="#s0">Zdrojový kód</a></nav>
   <main style="padding:0;max-width:none;min-width:0">
-    <div class="m-head"><img src="../assets/icons/vykresy.png" alt="" onerror="this.remove()"><div><h1>Manuál – Výkres pracovní desky</h1><p>Technické výkresy kuchyňských pracovních desek a LDTD desek s otvory pro panty, s tiskem do PDF.</p></div><a class="btn primary" href="../index.html#/app/vykresy/stahnout">Stáhnout</a></div>
-    <section class="doc guide" id="g"><div class="doc-head"><h1>Návod krok za krokem</h1><span class="src-link">aktualizováno 01. 01. 2027</span></div><p>Offline aplikace pro <strong>technické výkresy kuchyňských pracovních desek</strong> a LDTD desek s otvory pro panty.</p>
-<div class="admonition tip">
-<p class="admonition-title">Kompletní příručka v PDF</p>
-<p><strong><a href="../assets/docs/vykresy-prirucka.pdf">Uživatelská příručka v PDF (s obrázky)</a></strong></p>
-</div>
-<h2 id="g-instalace">Instalace</h2>
-<h3 id="g-kde-aplikaci-stahnout">Kde aplikaci stáhnout</h3>
-<ol>
-<li>Na webu otevři stránku aplikace <strong>Výkres pracovní desky</strong> a klikni na zelené tlačítko <strong>Stáhnout</strong>.</li>
-<li>Web sám pozná tvůj systém a soubor, který se pro tebe hodí, zvýrazní zeleně s nápisem <strong>pro váš systém</strong>.</li>
-<li>Klikni na něj – soubor se uloží do složky <strong>Stažené soubory</strong> (Windows) nebo <strong>Stažené</strong> (Linux, Android).</li>
-</ol>
-<div class="admonition tip">
-<p class="admonition-title">Který soubor vybrat?</p>
+    <div class="m-head"><img src="../assets/icons/vykresy.png" alt="" onerror="this.remove()"><div><h1>Manuál – Výkres pracovní desky</h1><p>Podrobný návod k výkresům pracovních desek, dřezů a pantů.</p></div><a class="btn primary" href="../index.html#/app/vykresy/stahnout">Stáhnout</a></div>
+    <section class="doc guide" id="g"><div class="doc-head"><h1>Návod krok za krokem</h1><span class="src-link">verze 1.1.1 · aktualizováno 01. 01. 2027</span></div><p><a class="btn primary" href="../vykresy/">Otevřít webovou verzi</a> <a class="btn" href="../assets/docs/vykresy-prirucka.pdf">Příručka v PDF</a></p><h2 id="g-uvod">Úvod</h2>
+<p><strong>Výkres pracovní desky</strong> nakreslí kuchyňskou pracovní desku s výřezy nebo LDTD desky s otvory pro panty, sám je okótuje, spočítá délky dílů i s frézováním spojů a vytiskne průvodku na A4.</p>
+<h3 id="g-co-umi">Co aplikace umí</h3>
 <ul>
-<li><strong>Windows:</strong> <em>Instalátor</em> (soubor <code>…setup.exe</code>). Kdo nechce nic instalovat, vezme <em>Portable</em> (spustí se rovnou).</li>
-<li><strong>Fedora, openSUSE:</strong> soubor končící na <code>.rpm</code>.</li>
-<li><strong>Ubuntu, Mint, Debian, Kubuntu:</strong> soubor končící na <code>.deb</code>.</li>
-<li><strong>Android:</strong> soubor končící na <code>.apk</code>.</li>
+<li>Rovná deska, levé a pravé L, tvar U a samostatná karta Panty.</li>
+<li>Výřezy pro dřez a varnou desku, kulaté dřezy, otvory pro baterii, šikmé řezy a zaoblené rohy.</li>
+<li>Seznam dřezů a dekorů ze sortimentu prodejny HORNBACH Brno s hledáním podle čísla zboží.</li>
+<li>Automatické kóty, které jde přepsat kliknutím.</li>
+<li>Délky dílů včetně frézování rohových spojů a upozornění na rizikové rozměry.</li>
+<li>Až 8 desek s panty. Co se nevejde čitelně na jeden list, pokračuje na dalším.</li>
+<li>Uložené zakázky, krok zpět a vpřed, automatické ukládání rozdělané práce.</li>
 </ul>
-</div>
+<h3 id="g-rychly-start">Rychlý start: hotová průvodka v pěti krocích</h3>
+<ol>
+<li>Nahoře vyber tvar, třeba <strong>Levé L</strong>.</li>
+<li>Vlevo přepiš délky a šířky dílů v milimetrech.</li>
+<li>Klikni na <strong>Vybrat dřez…</strong>, najdi dřez a klikni na <strong>Vybrat</strong>. Ve výkresu ho myší posuň na místo.</li>
+<li>V části <strong>Zakázka a frézování</strong> doplň číslo zakázky a zákazníka.</li>
+<li>Zkontroluj kóty a klikni na <strong>Uložit průvodku (PDF)</strong>.</li>
+</ol>
+<div class="admonition warning"><p class="admonition-title">Před řezáním vždy ověř rozměry</p><p>Výkres je podklad pro výrobu, ne náhrada za změření. Výřez porovnej s montážní šablonou konkrétního dřezu nebo varné desky.</p></div>
+
+<h2 id="g-kde-ji-spustit">Kde aplikaci spustit</h2>
+<h3 id="g-web-nebo-program">Web, nebo program?</h3>
+<table><thead><tr><th></th><th>Webová verze</th><th>Program v počítači</th></tr></thead><tbody>
+<tr><td><strong>Kde</strong></td><td><a href="https://krovak1.github.io/vykresy/">krovak1.github.io/vykresy</a></td><td>Windows 10/11 a 64bitový Linux</td></tr>
+<tr><td><strong>Instalace</strong></td><td>žádná, stačí prohlížeč</td><td>instalátor, nebo portable verze bez instalace</td></tr>
+<tr><td><strong>Internet</strong></td><td>potřeba k otevření stránky</td><td>není potřeba</td></tr>
+<tr><td><strong>PDF</strong></td><td>přes okno tisku, cíl <em>Uložit jako PDF</em></td><td>jedním kliknutím do složky Stažené, hned se otevře</td></tr>
+<tr><td><strong>Zakázky</strong></td><td>v daném prohlížeči</td><td>v daném počítači</td></tr>
+</tbody></table>
+<p>Funkce výkresu jsou v obou verzích stejné. Zakázku přeneseš mezi nimi souborem <code>.vykres</code> (viz <a href="#g-zakazky">Zakázky</a>).</p>
+<h3 id="g-webova-verze">Webová verze</h3>
+<ol>
+<li>V prohlížeči otevři <a href="https://krovak1.github.io/vykresy/"><strong>krovak1.github.io/vykresy</strong></a>.</li>
+<li>Pracuj stejně jako v programu. Rozdělaný výkres se ukládá sám a po znovuotevření stránky se vrátí.</li>
+<li>Klikni na <strong>Uložit průvodku (PDF)</strong>. Otevře se okno tisku.</li>
+<li>Jako cíl vyber <strong>Uložit jako PDF</strong> nebo rovnou tiskárnu. Papír nech <strong>A4 na šířku</strong> a měřítko <strong>100 %</strong> (výchozí). Volba „přizpůsobit stránce“ změní měřítko výkresu.</li>
+</ol>
+<div class="admonition warning"><p class="admonition-title">Zakázky na cizím nebo sdíleném počítači</p><p>Zakázky včetně jmen zákazníků zůstávají v prohlížeči, ve kterém jsi je uložil, a nikam se neodesílají. Uvidí je ale každý, kdo používá stejný prohlížeč a účet. Na cizím počítači je po práci smaž tlačítkem <strong>Smazat</strong> v okně Zakázky a klikni na <strong>Nová</strong>. Když vymažeš data prohlížeče, zmizí i zakázky.</p></div>
+<h3 id="g-kde-aplikaci-stahnout">Stažení programu</h3>
+<ol>
+<li>Na webu <a href="https://krovak1.github.io/#/app/vykresy">krovak1.github.io</a> otevři stránku <strong>Výkres pracovní desky</strong> a klikni na <strong>Stáhnout</strong>.</li>
+<li>Soubor pro tvůj systém je označený nápisem <strong>pro váš systém</strong>.</li>
+</ol>
+<table><thead><tr><th>Systém</th><th>Soubor</th></tr></thead><tbody>
+<tr><td>Windows, běžná instalace</td><td><code>Vykres-desky-…-setup.exe</code></td></tr>
+<tr><td>Windows bez instalace (třeba z flashky)</td><td><code>Vykres-desky-…-portable.exe</code></td></tr>
+<tr><td>Fedora, openSUSE</td><td><code>vykres-desky-….rpm</code></td></tr>
+<tr><td>Ubuntu, Mint, Debian, Kubuntu</td><td><code>vykres-desky-….deb</code></td></tr>
+</tbody></table>
 <h3 id="g-instalace-ve-windows">Instalace ve Windows</h3>
 <ol>
 <li>Otevři složku <strong>Stažené soubory</strong> a dvakrát klikni na stažený instalátor (<code>…setup.exe</code>).</li>
@@ -138,13 +172,13 @@ body{--c:#b08968}
 <ul>
 <li><strong>Program není podepsaný drahým certifikátem.</strong> Firmy platí za podpisový certifikát stovky eur ročně. U aplikací od nezávislých autorů zdarma podpis chybí, a Windows proto ukáže varování <em>„Neznámý vydavatel“</em>.</li>
 <li><strong>Program je nový a málo stahovaný.</strong> Antiviry hodnotí soubory i podle toho, kolik lidí je už použilo. Novou verzi zatím nikdo „neschválil“.</li>
-<li><strong>Program je zabalený do jednoho souboru nebo instalátoru.</strong> Aplikace jsou zabalené nástroji PyInstaller, NSIS, Electron nebo Godot a rozbalí se až při spuštění. Stejné nástroje občas používají i škodlivé programy, a antiviry proto někdy podezírají vše, co je takto zabalené.</li>
+<li><strong>Program je zabalený do jednoho souboru nebo instalátoru.</strong> Aplikace je zabalená nástroji Electron a NSIS a rozbalí se až při spuštění. Stejné nástroje občas používají i škodlivé programy, a antiviry proto někdy podezírají vše, co je takto zabalené.</li>
 </ul>
 <p><strong>Proč je aplikace bezpečná:</strong></p>
 <ul>
 <li><strong>Celý zdrojový kód je veřejný na GitHubu</strong> – kdokoli si může přečíst, co program dělá. Nic se neskrývá.</li>
 <li><strong>Instalátor sestavuje automaticky GitHub</strong> (GitHub Actions) přímo z veřejného kódu. Do souboru nemůže nic „přimíchat“ ani autor – co je ke stažení, odpovídá kódu, který vidíš.</li>
-<li><strong>Bez reklam, sledování a sběru dat.</strong> Aplikace nic neposílá autorovi. Připojuje se jen tam, kam má (např. k tvému cloudu nebo filmové databázi).</li>
+<li><strong>Bez reklam, sledování a sběru dat.</strong> Aplikace se k internetu vůbec nepřipojuje a nic nikam neposílá.</li>
 <li><strong>Stahuj jen z tohoto webu nebo ze stránky Releases na GitHubu</strong> (<code>github.com/krovak1</code>). Kopie z jiných webů mohou být upravené.</li>
 </ul>
 <p><strong>Chceš si to ověřit sám?</strong> Otevři <strong>virustotal.com</strong>, přetáhni tam stažený soubor a uvidíš výsledek desítek antivirů najednou. U falešného poplachu soubor označí jen pár méně známých antivirů s obecným názvem typu <em>Generic</em>, <em>ML</em> nebo <em>Heur</em> (= „podezřelé podle odhadu“), velká většina žádnou hrozbu nenajde.</p>
@@ -160,6 +194,7 @@ body{--c:#b08968}
 <p>Falešný poplach můžeš nahlásit Microsoftu na stránce <strong>microsoft.com/wdsi/filesubmission</strong> (<em>Submit a file → Incorrectly detected</em>). Po kontrole soubor do pár dní odblokují pro všechny. Stejný formulář mají i Avast, AVG a ESET.</p>
 </div>
 <p>Pokud si nejsi jistý, nic nespouštěj a napiš autorovi (kontakt je dole na webu) – rád to vysvětlí.</p>
+
 <h3 id="g-instalace-v-linuxu">Instalace v Linuxu</h3>
 <p><strong>Nejjednodušší cesta – dvojklikem:</strong></p>
 <ol>
@@ -177,48 +212,236 @@ body{--c:#b08968}
 </ol>
 <div class="admonition tip">
 <p class="admonition-title">Aktualizace</p>
-<p>Novou verzi nainstaluješ úplně stejně – stáhneš nový balíček a nainstaluješ ho přes starý. Nastavení zůstane.</p>
+<p>Novou verzi nainstaluješ úplně stejně – stáhneš nový balíček a nainstaluješ ho přes starý. Nastavení zůstane. Uložené zakázky také.</p>
+<p>Jen verzi 2.0.2 nejdřív odinstaluj. Má vyšší číslo, a systém by proto novější 1.1.x považoval za starší.</p>
 </div>
-<hr />
+
+
 <h2 id="g-jak-vypada-okno">Jak vypadá okno</h2>
-<p>Nahoře je tlačítko <strong>Uložit průvodku (PDF)</strong>, vlevo rozměry a prvky k přetažení, uprostřed volba tvaru a náhled výkresu.</p>
-<h2 id="g-rovna-deska-l-a-u">Rovná deska, L a U</h2>
-<ol>
-<li>Vyber tvar a vlevo zadej délku a šířku (v mm).</li>
-<li>Přetáhni do výkresu <strong>dřez, baterii, kulatý dřez, šikmý řez</strong> nebo <strong>zaoblení</strong>. Jde i kliknout na ikonu a pak do výkresu.</li>
-<li>Kóty se dopočítají samy. Kliknutím na kótu ji upravíš; při neplatném rozměru zůstane poslední platný náhled.</li>
-<li>Pod výkresem jsou celkové délky dílů včetně frézování.</li>
-</ol>
-<h2 id="g-panty">Panty</h2>
-<p>Na jednom výkrese může být až 8 LDTD desek. Nastav průměr otvoru a vzdálenost středu od hrany (norma 22,1 mm) a přetáhni <strong>Otvor pro pant</strong> k hraně.</p>
-<h2 id="g-ulozeni">Uložení</h2>
-<p><strong>Uložit průvodku (PDF)</strong> vytvoří jednu stranu A4 na šířku ve složce Stažené soubory a hned ji otevře.</p></section>
-<div class="adv-sep"><span>Pro pokročilé – technické informace z GitHubu</span></div>
-<section class="doc" id="s0"><div class="doc-head"><h1>README</h1><a class="src-link" href="https://github.com/krovak1/vykresy/blob/HEAD/README.md" target="_blank" rel="noopener">vykresy/README.md ↗</a></div><h1 id="s0-vykres-pracovni-desky">Výkres pracovní desky</h1>
-<p>Offline aplikace (HTML + Electron) pro technické výkresy kuchyňských pracovních desek a LDTD desek s otvory pro panty. Verze 2.0.</p>
+<figure class="wide"><img src="../assets/shots/vykresy/okno.webp" loading="lazy" width="1400" height="881" alt="Hlavní okno s výkresem levého L"><figcaption>Hlavní okno s výkresem levého L</figcaption></figure>
 <ul>
-<li>Karty: rovná deska, levé L, pravé L, U, <strong>Panty</strong> (až 8 LDTD desek na jednom výkrese).</li>
-<li>Dřezy, kulaté dřezy, baterie, šikmé řezy, zaoblení, automatické kóty, výpočet délek dílů s frézováním.</li>
-<li>Tlačítko <strong>Uložit průvodku (PDF)</strong> uloží jednu stranu A4 na šířku do Stažených souborů a hned ji otevře.</li>
+<li><strong>Horní lišta:</strong> zpět a vpřed, Nová, Zakázky, Uložit zakázku, Uložit průvodku (PDF). Vedle názvu se objevují krátké zprávy, co se právě stalo.</li>
+<li><strong>Levý panel:</strong> rozměry dílů, výběr dekoru a dřezu, prvky k přetažení, nastavení vybraného prvku a údaje zakázky. Části se sbalí a rozbalí kliknutím na nadpis.</li>
+<li><strong>Karty tvarů:</strong> Rovná deska, Levé L, Pravé L, U, Panty.</li>
+<li><strong>Výkres:</strong> půdorys shora. Modrá čárkovaná čára je přední hrana desky, oranžový pruh je místo frézování spoje.</li>
+<li><strong>Pod výkresem:</strong> upozornění před výrobou, tabulka celkových délek a popis otvorů.</li>
 </ul>
-<h2 id="s0-stazeni-hotovych-balicku">Stažení hotových balíčků</h2>
-<p>Záložka <strong>Releases</strong>: Windows <code>setup.exe</code> (NSIS) a <code>portable.exe</code>, Linux <code>.deb</code> a <code>.rpm</code>.
-Balíčky se sestaví automaticky na GitHubu po vytvoření tagu <code>v*</code> (nebo ručně v záložce Actions -&gt; Build -&gt; Run workflow).</p>
-<h2 id="s0-spusteni-a-sestaveni-u-sebe">Spuštění a sestavení u sebe</h2>
-<p>Windows: <code>Spustit.bat</code>, Linux/macOS: <code>./Spustit.sh</code> (nainstaluje závislosti a nabídne spuštění nebo sestavení balíčků).
-Ručně: <code>npm install</code>, <code>npm start</code>, <code>npm run dist:win</code> (NSIS + portable), <code>npm run dist:linux</code> (deb + rpm), případně <code>dist:rpm</code>, <code>dist:deb</code>, <code>dist:appimage</code>.</p>
-<h2 id="s0-slozky">Složky</h2>
+<h3 id="g-barvy-kot">Co znamenají barvy kót</h3>
+<table><thead><tr><th>Barva</th><th>Význam</th></tr></thead><tbody>
+<tr><td>tmavě modrá</td><td>vnější rozměry desky a ramen</td></tr>
+<tr><td>zelená</td><td>odstupy dřezu, varné desky a kulatého dřezu</td></tr>
+<tr><td>oranžová</td><td>odstupy otvoru pro baterii</td></tr>
+<tr><td>fialová</td><td>šikmé řezy a zaoblení rohů</td></tr>
+</tbody></table>
+
+<h2 id="g-tvar-a-rozmery">Tvar a rozměry desky</h2>
+<div class="figs"><figure class=""><img src="../assets/shots/vykresy/tvar-I.webp" loading="lazy" width="1374" height="473" alt="Rovná deska"><figcaption>Rovná deska</figcaption></figure><figure class=""><img src="../assets/shots/vykresy/tvar-L.webp" loading="lazy" width="1374" height="969" alt="Levé L"><figcaption>Levé L</figcaption></figure><figure class=""><img src="../assets/shots/vykresy/tvar-R.webp" loading="lazy" width="1374" height="969" alt="Pravé L"><figcaption>Pravé L</figcaption></figure><figure class=""><img src="../assets/shots/vykresy/tvar-U.webp" loading="lazy" width="1374" height="969" alt="U"><figcaption>U</figcaption></figure></div>
+<p>Díly jsou označené písmeny: <strong>A</strong> je hlavní díl u zdi, <strong>B</strong> levé rameno, <strong>C</strong> pravé rameno.</p>
 <ul>
-<li><code>index.html</code> – celá aplikace v jednom souboru (funguje i samostatně v prohlížeči)</li>
-<li><code>main.js</code>, <code>preload.js</code> – Electron (ukládání PDF do Stažených a otevření)</li>
-<li><code>verze/</code> – starší verze 1.00 a 1.1 final</li>
-<li><code>vzorove-pdf/</code> – ukázky průvodek</li>
-</ul></section>
+<li><strong>Délka hlavního dílu</strong> je celková délka sestavy po zdi, včetně rohů.</li>
+<li><strong>Celková délka ramene</strong> se měří od zdi k jeho konci, tedy včetně šířky dílu A.</li>
+<li>Délky a šířky dílů se zadávají v celých milimetrech.</li>
+</ul>
+<h3 id="g-uprava-koty">Přepsání kóty přímo ve výkresu</h3>
+<figure class="wide"><img src="../assets/shots/vykresy/kota.webp" loading="lazy" width="1400" height="486" alt="Po kliknutí na kótu se otevře políčko s hodnotou"><figcaption>Po kliknutí na kótu se otevře políčko s hodnotou</figcaption></figure>
+<ol>
+<li>Klikni na číslo kóty ve výkresu.</li>
+<li>Napiš novou hodnotu a stiskni <kbd>Enter</kbd>. <kbd>Esc</kbd> změnu zruší.</li>
+</ol>
+<p>Nesmyslnou hodnotu aplikace nepřijme: napíše důvod a nechá poslední platný výkres. Když se kvůli menší desce výřez na původní místo nevejde, posune ho a nahoře to oznámí. Tlačítkem <strong>Vrátit změnu</strong> se vrátíš zpět.</p>
+
+<h2 id="g-dekor">Dekor a deska</h2>
+<figure class="mid"><img src="../assets/shots/vykresy/dekory.webp" loading="lazy" width="1140" height="708" alt="Výběr pracovní desky"><figcaption>Výběr pracovní desky</figcaption></figure>
+<ol>
+<li>Klikni na <strong>Vybrat dekor…</strong></li>
+<li>Hledej podle názvu, čísla zboží HORNBACH nebo rozměru, třeba <code>dub zlatý</code>, <code>10445975</code> nebo <code>635</code>.</li>
+<li>Klikni na <strong>Vybrat</strong>. Doplní se dekor, číslo zboží, tloušťka a využitelná délka desky.</li>
+</ol>
+<ul>
+<li>U desek L a U a u rovné desky jsou v seznamu pracovní desky <strong>Polyform</strong> a <strong>Kronospan</strong>, na kartě Panty <strong>LDTD Kronospan</strong>.</li>
+<li>Dekor je nepovinný. Volba <strong>Bez dekoru</strong> pole zase vyprázdní.</li>
+<li>Jiný materiál napiš ručně do pole <strong>Materiál / dekor</strong>.</li>
+</ul>
+<p>Celý seznam je v <a href="#g-priloha-desky">příloze</a>.</p>
+
+<h2 id="g-drez">Dřez a varná deska</h2>
+<h3 id="g-drez-ze-seznamu">Výběr ze seznamu</h3>
+<figure class="mid"><img src="../assets/shots/vykresy/drezy.webp" loading="lazy" width="1140" height="687" alt="Hledání dřezu a přidání vlastního"><figcaption>Hledání dřezu a přidání vlastního</figcaption></figure>
+<ol>
+<li>Klikni na <strong>Vybrat dřez…</strong></li>
+<li>Hledej podle názvu, čísla zboží nebo výřezu, třeba <code>10140199</code>, <code>linea</code> nebo <code>760x460</code>.</li>
+<li>Klikni na <strong>Vybrat</strong>. Výřez se umístí doprostřed volného místa, odkud ho přetáhneš, kam potřebuješ.</li>
+</ol>
+<p>Jiný dřez místo už umístěného zvolíš tlačítkem <strong>Změnit na dřez ze seznamu…</strong> v části <strong>Výřez v mm</strong>.</p>
+<div class="admonition note"><p class="admonition-title">„výřez ověř“ v seznamu</p><p>U těchto dřezů web použitelný rozměr výřezu neuvádí, a proto je nejde rovnou vybrat. Změř výřez podle šablony a přidej dřez jako vlastní.</p></div>
+<h3 id="g-vlastni-drez">Vlastní dřez</h3>
+<ol>
+<li>V okně <strong>Vybrat dřez</strong> dole vyplň název, případně číslo zboží, a délku a šířku výřezu.</li>
+<li>U kulatého dřezu zadej do délky průměr a šířku nech prázdnou.</li>
+<li>Klikni na <strong>Přidat do seznamu</strong>. Dřez zůstane v daném počítači nebo prohlížeči.</li>
+</ol>
+<h3 id="g-bezny-vyrez">Běžný výřez 560 × 490 mm</h3>
+<p>Ikona <strong>Výřez 560 × 490</strong> vloží běžný výřez pro varnou desku. Přetáhni ji do výkresu, nebo na ni klikni a pak klikni do výkresu. Rozměr potom přepiš podle potřeby.</p>
+<h3 id="g-poloha-vyrezu">Poloha výřezu</h3>
+<ul>
+<li><strong>Myší:</strong> chyť výřez a táhni. Jde ho přetáhnout i do jiného dílu, rozměr se otočí podle směru let.</li>
+<li><strong>Přesně:</strong> klikni na zelenou kótu a napiš vzdálenost.</li>
+<li><strong>Kótovat odstup</strong> přepíná, zda se měří k okraji výřezu, nebo k jeho středu.</li>
+</ul>
+<p>Délka výřezu je vždy <strong>po létech</strong>, šířka <strong>napříč</strong>.</p>
+
+<h2 id="g-dalsi-prvky">Baterie, kulatý dřez a rohy</h2>
+<figure class="mid"><img src="../assets/shots/vykresy/prvky.webp" loading="lazy" width="1374" height="1070" alt="Kulatý dřez, otvor pro baterii, zaoblený a šikmo seříznutý roh"><figcaption>Kulatý dřez, otvor pro baterii, zaoblený a šikmo seříznutý roh</figcaption></figure>
+<table><thead><tr><th>Ikona</th><th>Co vloží</th><th>Jak ji použít</th></tr></thead><tbody>
+<tr><td><strong>Baterie</strong></td><td>otvor Ø 35 mm</td><td>přetáhni dovnitř dílu</td></tr>
+<tr><td><strong>Kulatý dřez</strong></td><td>otvor Ø 450 mm</td><td>přetáhni dovnitř dílu, umístí se na střed šířky</td></tr>
+<tr><td><strong>Šikmý řez</strong></td><td>zkosení 80 × 80 mm</td><td>přetáhni k vnějšímu rohu</td></tr>
+<tr><td><strong>Zaoblení</strong></td><td>poloměr 80 mm</td><td>přetáhni k vnějšímu rohu</td></tr>
+</tbody></table>
+<ul>
+<li>Místo přetažení stačí kliknout na ikonu a pak do výkresu. To se hodí na tabletu.</li>
+<li>Otvor od průměru 100 mm bere aplikace jako kulatý dřez.</li>
+<li>Otvorů může být víc. V seznamu <strong>Prvky ve výkresu</strong> vlevo je tlačítky <strong>Upravit</strong> a <strong>Smazat</strong> vybereš nebo odebereš.</li>
+<li>Roh upravíš i ve formuláři <strong>Roh (mm)</strong>: vyber roh, zadej rozměr a klikni na <strong>Použít na tento roh</strong>.</li>
+</ul>
+
+<h2 id="g-spoje">Rohové spoje a frézování</h2>
+<div class="figs"><figure class=""><img src="../assets/shots/vykresy/vykres-L.webp" loading="lazy" width="1374" height="1070" alt="Průběžný je díl A"><figcaption>Průběžný je díl A</figcaption></figure><figure class=""><img src="../assets/shots/vykresy/spoj.webp" loading="lazy" width="1374" height="969" alt="Po přepnutí je průběžné rameno B"><figcaption>Po přepnutí je průběžné rameno B</figcaption></figure></div>
+<p>V rohu je jeden díl <strong>průběžný</strong> a druhý se k němu napojuje. Průběžný díl se v místě spoje zafrézuje, navazující díl se o stejnou hodnotu prodlouží. Výchozí frézování je <strong>32 mm</strong>.</p>
+<ol>
+<li>Orientaci spoje přepneš kliknutím na čáru spoje v rohu. Vnější rozměry sestavy se nezmění.</li>
+<li>Jinou hodnotu frézování (0 až 200 mm) zadej v části <strong>Zakázka a frézování</strong>.</li>
+</ol>
+<p>Když je v cestě výřez, aplikace spoj nepřepne a napíše důvod. Výřez nesmí zasahovat do frézovaného pruhu.</p>
+<h3 id="g-celkove-delky">Celkové délky dílů</h3>
+<figure class="mid"><img src="../assets/shots/vykresy/tabulka.webp" loading="lazy" width="1374" height="177" alt="Tabulka pod výkresem"><figcaption>Tabulka pod výkresem</figcaption></figure>
+<p>Řež podle sloupce <strong>Celková délka</strong>.</p>
+<p><strong>Příklad:</strong> levé L s dílem A 2400 mm, ramenem 2000 mm a šířkou 600 mm. Díl A je průběžný, zůstává 2400 mm a zafrézuje se 32 mm. Rameno B měří podle výkresu 2000 − 600 = 1400 mm a s prodloužením <strong>1432 mm</strong>.</p>
+
+<h2 id="g-upozorneni">Upozornění před výrobou</h2>
+<figure class="mid"><img src="../assets/shots/vykresy/varovani.webp" loading="lazy" width="934" height="92" alt="Upozornění pod výkresem"><figcaption>Upozornění pod výkresem</figcaption></figure>
+<p>Nad výkresem se objeví žlutý štítek <strong>⚠ upozornění pod výkresem</strong>. Kliknutím se přesuneš k podrobnostem. Průvodku uložit jde, ale rozměr nejdřív zkontroluj.</p>
+<table><thead><tr><th>Upozornění</th><th>Kdy se objeví</th></tr></thead><tbody>
+<tr><td>Výřez blízko hrany nebo spoje</td><td>zbývá méně než 50 mm (u otvoru pro baterii 20 mm)</td></tr>
+<tr><td>Díl je delší než deska</td><td>celková délka přesáhne <strong>Využitelnou délku desky</strong></td></tr>
+<tr><td>Díl je širší než deska</td><td>vybraná deska nemá dost na šířku</td></tr>
+<tr><td>Deska s panty se nevejde do formátu</td><td>rozměr přesáhne vybranou LDTD</td></tr>
+</tbody></table>
+<p><strong>Využitelná délka</strong> je předvyplněná 4000 mm, protože ze skladové desky 4100 mm se začišťují konce. Hodnotu 0 použij, když délku hlídat nechceš.</p>
+<div class="admonition note"><p class="admonition-title">Chyba není upozornění</p><p>Červená zpráva znamená neplatný výkres, třeba překrývající se otvory nebo výřez mimo desku. Dokud ji neopravíš, průvodku uložit nejde a na obrazovce zůstává poslední platný náhled.</p></div>
+
+<h2 id="g-panty">Panty</h2>
+<figure class="wide"><img src="../assets/shots/vykresy/panty.webp" loading="lazy" width="1400" height="881" alt="Karta Panty"><figcaption>Karta Panty</figcaption></figure>
+<p>Karta <strong>Panty</strong> je pro LDTD desky, typicky dvířka a boky. Léta vedou vždy po délce desky.</p>
+<h3 id="g-panty-automaticky">Automatické rozmístění</h3>
+<ol>
+<li>Zadej délku a šířku desky.</li>
+<li>V části <strong>Rozmístit panty automaticky</strong> vyber hranu, počet pantů (1 až 10) a vzdálenost krajních pantů od kraje.</li>
+<li>Klikni na <strong>Rozmístit na vybranou desku</strong>. Panty se rozdělí rovnoměrně a nahradí dosavadní otvory na této hraně.</li>
+</ol>
+<h3 id="g-panty-rucne">Ruční umístění</h3>
+<ol>
+<li>Přetáhni <strong>Otvor pro pant</strong> na desku. Sám se přichytí k nejbližší hraně.</li>
+<li>Posuň ho myší podél hrany, nebo klikni na kótu a napiš přesnou vzdálenost.</li>
+<li>Další vlastnosti (průměr, odstup, kótování ke středu nebo k okraji) změníš v části <strong>Vybraný otvor</strong>.</li>
+</ol>
+<h3 id="g-panty-norma">Průměr a odstup od hrany</h3>
+<p>Nové otvory mají <strong>Ø 35 mm</strong> a střed <strong>22,1 mm</strong> od hrany. Jiné hodnoty nastav v části <strong>Výchozí otvor pro pant</strong>. Tlačítko <strong>Použít na všechny otvory</strong> je přepíše i u otvorů, které už ve výkresu jsou. Typ pantu si před vrtáním ověř.</p>
+<h3 id="g-vice-desek">Více desek a více listů</h3>
+<figure class="wide"><img src="../assets/shots/vykresy/panty-vice.webp" loading="lazy" width="1374" height="860" alt="Čtyři desky na jednom výkresu"><figcaption>Čtyři desky na jednom výkresu</figcaption></figure>
+<ul>
+<li><strong>+ Přidat desku</strong> přidá novou, <strong>Kopírovat vybranou desku</strong> zkopíruje i otvory. Nejvíc jich může být 8.</li>
+<li>Při volbě <strong>Desek na jeden list: automaticky</strong> se desky samy rozdělí na další listy, aby měřítko zůstalo čitelné. Počet na list jde zvolit i ručně: 1, 2, 4 nebo 8.</li>
+</ul>
+
+<h2 id="g-udaje-zakazky">Údaje v průvodce</h2>
+<figure class="small"><img src="../assets/shots/vykresy/zakazka.webp" loading="lazy" width="465" height="671" alt="Část Zakázka a frézování"><figcaption>Část Zakázka a frézování</figcaption></figure>
+<table><thead><tr><th>Pole</th><th>K čemu je</th></tr></thead><tbody>
+<tr><td>Zakázka č., Zákazník, Prodavač, Datum</td><td>vytisknou se do rohového razítka, datum je předvyplněné dneškem</td></tr>
+<tr><td>Materiál / dekor, Číslo zboží, Tloušťka</td><td>vyplní se samy při výběru dekoru</td></tr>
+<tr><td>Počet kusů</td><td>kolik stejných sestav vyrobit, násobí kusy v průvodce</td></tr>
+<tr><td>Poznámka do průvodky</td><td>nejvýš 400 znaků, třeba „Otvory řezat až podle dodaného dřezu“</td></tr>
+</tbody></table>
+
+<h2 id="g-ulozeni">Průvodka v PDF a tisk</h2>
+<figure class="wide"><img src="../assets/shots/vykresy/pdf-L-1.webp" loading="lazy" width="1287" height="909" alt="Průvodka pro levé L"><figcaption>Průvodka pro levé L</figcaption></figure>
+<ol>
+<li>Klikni na <strong>Uložit průvodku (PDF)</strong>.</li>
+<li><strong>V programu</strong> se PDF uloží do složky Stažené a hned se otevře. Existující soubor se nikdy nepřepíše.</li>
+<li><strong>Ve webové verzi</strong> se otevře okno tisku. Vyber <strong>Uložit jako PDF</strong>, nebo tiskárnu.</li>
+</ol>
+<p>Název souboru obsahuje číslo zakázky a čas, třeba <code>Pruvodka-2027_015-20270101-234219.pdf</code>.</p>
+<h3 id="g-co-je-v-pruvodce">Co v průvodce najdeš</h3>
+<ul>
+<li>Okótovaný výkres s uvedeným měřítkem.</li>
+<li><strong>Rozpis dílů</strong> s délkami podle výkresu, frézováním a celkovou délkou.</li>
+<li><strong>Průvodku ke zboží:</strong> kusy, číslo zboží a rozměry v metrech.</li>
+<li><strong>Poznámky</strong> ke spojům, výřezům a rohům a tvoji vlastní poznámku.</li>
+<li>Razítko se zakázkou, zákazníkem, dekorem, datem a místem pro podpis.</li>
+</ul>
+<div class="admonition tip"><p class="admonition-title">Tisk ve správném měřítku</p><p>V okně tisku nech <strong>A4 na šířku</strong> a měřítko <strong>100 %</strong> neboli „Skutečná velikost“. I tak ber rozměry z kót, neměř je pravítkem z papíru.</p></div>
+<figure class="wide"><img src="../assets/shots/vykresy/pdf-Panty-1.webp" loading="lazy" width="1287" height="909" alt="Průvodka pro desky s panty, list 1 ze 2"><figcaption>Průvodka pro desky s panty, list 1 ze 2</figcaption></figure>
+
+<h2 id="g-zakazky">Zakázky</h2>
+<figure class="mid"><img src="../assets/shots/vykresy/zakazky.webp" loading="lazy" width="1140" height="393" alt="Uložené zakázky"><figcaption>Uložené zakázky</figcaption></figure>
+<h3 id="g-ulozeni-zakazky">Uložení a otevření</h3>
+<ul>
+<li><strong>Uložit zakázku</strong> (<kbd>Ctrl</kbd>+<kbd>S</kbd>) uloží celý výkres včetně údajů. Když změníš číslo zakázky a uložíš znovu, vznikne nová zakázka a původní zůstane.</li>
+<li><strong>Zakázky</strong> ukážou seznam, ze kterého zakázku otevřeš nebo smažeš.</li>
+<li><strong>Nová</strong> začne prázdný výkres. Omylem opuštěný výkres vrátíš tlačítkem zpět.</li>
+</ul>
+<p>Rozdělaná práce se průběžně ukládá sama a po dalším spuštění se vrátí.</p>
+<h3 id="g-prenos">Přenos na jiný počítač a záloha</h3>
+<ol>
+<li>Otevři zakázku a v okně <strong>Zakázky</strong> klikni na <strong>Uložit do souboru…</strong> Vznikne soubor <code>.vykres</code>.</li>
+<li>Na druhém počítači klikni na <strong>Otevřít ze souboru…</strong>, nebo soubor přetáhni do okna aplikace.</li>
+</ol>
+
+<h2 id="g-zkratky">Klávesové zkratky</h2>
+<table><thead><tr><th>Zkratka</th><th>Co udělá</th></tr></thead><tbody>
+<tr><td><kbd>Ctrl</kbd>+<kbd>Z</kbd></td><td>krok zpět</td></tr>
+<tr><td><kbd>Ctrl</kbd>+<kbd>Y</kbd> nebo <kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>Z</kbd></td><td>krok vpřed</td></tr>
+<tr><td><kbd>Ctrl</kbd>+<kbd>S</kbd></td><td>uložit zakázku</td></tr>
+<tr><td><kbd>Enter</kbd> / <kbd>Esc</kbd> v kótě</td><td>potvrdit / zrušit změnu</td></tr>
+<tr><td><kbd>Enter</kbd> v hledání</td><td>vybere položku, když zbývá jediná</td></tr>
+</tbody></table>
+
+<h2 id="g-potize">Když něco nejde</h2>
+<table><thead><tr><th>Co se děje</th><th>Co s tím</th></tr></thead><tbody>
+<tr><td>Tlačítko Uložit průvodku je šedé</td><td>Ve výkresu je chyba. Přečti červenou zprávu a oprav rozměr, nebo dej <kbd>Ctrl</kbd>+<kbd>Z</kbd>.</td></tr>
+<tr><td>Dřez se do desky nevejde</td><td>Zkontroluj šířku desky. Výřez musí ležet celý uvnitř jednoho dílu a mimo frézovaný spoj.</td></tr>
+<tr><td>Spoj nejde přepnout</td><td>V novém místě spoje leží otvor. Posuň ho a zkus to znovu.</td></tr>
+<tr><td>Hledaný dřez v seznamu není</td><td>Seznam odpovídá prodejně Brno k 1. 1. 2027. Přidej ho jako vlastní.</td></tr>
+<tr><td>Web: PDF je na výšku nebo zmenšené</td><td>V okně tisku nastav A4, na šířku a měřítko 100 %. Nejspolehlivější je Chrome nebo Edge.</td></tr>
+<tr><td>Web: zmizely zakázky</td><td>Smazala se data prohlížeče, nebo jsi v jiném prohlížeči či anonymním okně. Důležité zakázky ukládej i do souboru.</td></tr>
+<tr><td>PDF se uložilo, ale neotevřelo</td><td>V počítači chybí program pro PDF. Soubor najdeš ve složce Stažené.</td></tr>
+<tr><td>Novou verzi nejde nainstalovat přes 2.0.2</td><td>Nejdřív odinstaluj 2.0.2, má vyšší číslo než novější 1.1.x.</td></tr>
+</tbody></table>
+
+<h2 id="g-priloha-drezy">Příloha: dřezy v seznamu</h2>
+<p>Sortiment prodejny HORNBACH Brno podle hornbach.cz k 1. 1. 2027. Výřez je délka × šířka v milimetrech. Před řezáním ho ověř podle šablony výrobce.</p>
+<table class="list"><thead><tr><th>Číslo zboží</th><th>Dřez</th><th>Výřez (mm)</th></tr></thead><tbody><tr><td>–</td><td>Varná deska – běžný výřez</td><td>560 × 490</td></tr><tr><td>10140199</td><td>Sinks Linea 780 N Granblack</td><td>760 × 460</td></tr><tr><td>10140198</td><td>Sinks Linea 600 N Granblack</td><td>580 × 460</td></tr><tr><td>10259812</td><td>Sinks Linea 600 N Sahara</td><td>580 × 460</td></tr><tr><td>4675264</td><td>Sinks Viva 455 Granblack</td><td>435 × 440</td></tr><tr><td>4668797</td><td>Sinks Solo 560 Metalblack</td><td>540 × 490</td></tr><tr><td>10633714</td><td>Sinks Vario 780 Metalblack</td><td>760 × 480</td></tr><tr><td>12199673</td><td>Sinks Ultima 790 Pureblack</td><td>770 × 480</td></tr><tr><td>10460959</td><td>Sinks Classic 480 V nerez</td><td>460 × 460</td></tr><tr><td>10633721</td><td>Sinks Classic 760 V nerez</td><td>740 × 415</td></tr><tr><td>4669289</td><td>Sinks Star 580 V nerez</td><td>560 × 490</td></tr><tr><td>4669291</td><td>Sinks Star 780 V nerez</td><td>760 × 480</td></tr><tr><td>4669262</td><td>Sinks Blocker 450 V nerez</td><td>420 × 480</td></tr><tr><td>4669259</td><td>Sinks Bigger 600 V nerez 600 × 500</td><td>výřez ověř</td></tr><tr><td>4669278</td><td>Sinks CLP-D 800 M nerez 800 × 600</td><td>výřez ověř</td></tr><tr><td>10526221</td><td>CENTA Ginan 45 černý</td><td>760 × 480</td></tr><tr><td>10526236</td><td>CENTA Alcor 50 černý</td><td>470 × 490</td></tr><tr><td>10303188</td><td>CONCEPT Cubis 78 × 50 béžový</td><td>760 × 480</td></tr><tr><td>10303173</td><td>CONCEPT Cubis 78 × 50 tmavě šedý</td><td>760 × 480</td></tr><tr><td>10453599</td><td>Teka Classic 1B 650 nerez</td><td>630 × 480</td></tr><tr><td>5196461</td><td>Teka Classic 1B 1D 860 nerez</td><td>840 × 480</td></tr><tr><td>10514377</td><td>Teka Universe 790 × 500 nerez</td><td>770 × 480</td></tr><tr><td>10453627</td><td>Teka Starbright 1B 1D nerez</td><td>770 × 480</td></tr><tr><td>4681014</td><td>Teka Simpla 780 × 500 nero</td><td>760 × 480</td></tr><tr><td>10133235</td><td>Teka 45 S-TG 780 × 500 hliníkově šedá</td><td>760 × 480</td></tr><tr><td>10349186</td><td>Teka Starbright 50 E 1B nerez 500 × 510</td><td>výřez ověř</td></tr><tr><td>5196453</td><td>Teka Stylo 1B nerez 485 × 465</td><td>výřez ověř</td></tr><tr><td>5644041</td><td>Pyramis Sparta 760 × 440 černý</td><td>740 × 420</td></tr><tr><td>5644038</td><td>Pyramis CA1 860 × 435 nerez</td><td>840 × 415</td></tr><tr><td>5644039</td><td>Pyramis E 33 nerez</td><td>445 × 415</td></tr><tr><td>7043905</td><td>Pyramis Creta 755 × 480 nerez</td><td>735 × 460</td></tr><tr><td>5644037</td><td>Pyramis CR kulatý nerez 450</td><td>Ø 430</td></tr><tr><td>7189150</td><td>Pyramis Kiba square 405 × 465 nerez</td><td>výřez ověř</td></tr><tr><td>8737625</td><td>Pyramis Inset 788 × 438 nerez</td><td>výřez ověř</td></tr><tr><td>8779899</td><td>Livinox LIV-105 pravý nerez</td><td>480 × 380</td></tr><tr><td>8117548</td><td>Livinox LIV-105 levý nerez 500 × 400</td><td>výřez ověř</td></tr><tr><td>8266112</td><td>Livinox LIV-302D pravý nerez 780 × 435</td><td>výřez ověř</td></tr><tr><td>8212905</td><td>Livinox LIV-302D levý nerez 780 × 435</td><td>výřez ověř</td></tr></tbody></table>
+<h2 id="g-priloha-desky">Příloha: dekory v seznamu</h2>
+<h3 id="g-priloha-pracovni">Pracovní desky Polyform a Kronospan</h3>
+<table class="list"><thead><tr><th>Číslo zboží</th><th>Dekor</th><th>Tloušťka × šířka × délka (mm)</th></tr></thead><tbody><tr><td>10445966</td><td>Polyform Old Wood (M6156)</td><td>38 × 700 × 4100</td></tr><tr><td>10446019</td><td>Polyform Old Wood (M6156)</td><td>28 × 600 × 4100</td></tr><tr><td>10445995</td><td>Polyform Mramor štíp (S6177)</td><td>28 × 600 × 4100</td></tr><tr><td>10446015</td><td>Polyform Dřevo královské</td><td>38 × 600 × 4100</td></tr><tr><td>10446001</td><td>Polyform Dub antik</td><td>38 × 600 × 4100</td></tr><tr><td>10445992</td><td>Polyform Dub antik</td><td>28 × 600 × 4100</td></tr><tr><td>12033437</td><td>Polyform Abstrakt černý (L5029)</td><td>38 × 600 × 4100</td></tr><tr><td>10445975</td><td>Polyform Dub zlatý (M6263)</td><td>38 × 600 × 4100</td></tr><tr><td>10455276</td><td>Polyform Carrara mramor (S408)</td><td>28 × 600 × 4100</td></tr><tr><td>10445974</td><td>Polyform Future (S273)</td><td>28 × 600 × 4100</td></tr><tr><td>10445993</td><td>Polyform Myriade Black</td><td>38 × 600 × 4100</td></tr><tr><td>10445978</td><td>Polyform Dub tmavý (T3166)</td><td>38 × 600 × 4100</td></tr><tr><td>12033436</td><td>Polyform Dub Nature (L819)</td><td>38 × 600 × 4100</td></tr><tr><td>10445942</td><td>Polyform Beton</td><td>38 × 700 × 4100</td></tr><tr><td>10445987</td><td>Polyform Beton</td><td>38 × 600 × 4100</td></tr><tr><td>10446024</td><td>Polyform Cement (T5147)</td><td>28 × 600 × 4100</td></tr><tr><td>10455272</td><td>Polyform Bílá (A126)</td><td>28 × 600 × 4100</td></tr><tr><td>10474351</td><td>Polyform Baccata</td><td>28 × 600 × 4100</td></tr><tr><td>10445997</td><td>Polyform Titan (T4019)</td><td>28 × 600 × 4100</td></tr><tr><td>10474353</td><td>Polyform Mramor Athény</td><td>38 × 600 × 4100</td></tr><tr><td>10474339</td><td>Polyform Mramor Tunis</td><td>38 × 600 × 4100</td></tr><tr><td>12033428</td><td>Polyform Mramor exklusive (L6089)</td><td>38 × 635 × 4100</td></tr><tr><td>12033435</td><td>Polyform Travertin světlý</td><td>38 × 635 × 4100</td></tr><tr><td>12033423</td><td>Polyform Kámen zelený</td><td>38 × 635 × 4100</td></tr><tr><td>10666374</td><td>Kronospan K544 RW</td><td>38 × 635 × 4100</td></tr><tr><td>10716301</td><td>Kronospan K536 RW</td><td>38 × 635 × 4100</td></tr><tr><td>10716288</td><td>Kronospan K353 RT Charcoal Flow</td><td>38 × 635 × 4100</td></tr><tr><td>12625137</td><td>Kronospan K209 RS</td><td>38 × 635 × 4100</td></tr><tr><td>12712155</td><td>Kronospan 4298 UE</td><td>38 × 635 × 4100</td></tr></tbody></table>
+<h3 id="g-priloha-ldtd">LDTD Kronospan</h3>
+<table class="list"><thead><tr><th>Číslo zboží</th><th>Dekor</th><th>Tloušťka × šířka × délka (mm)</th></tr></thead><tbody><tr><td>12391882</td><td>Kronospan 8685 BS bílá</td><td>19 × 1032 × 2650</td></tr><tr><td>12391879</td><td>Kronospan 8685 BS bílá</td><td>12 × 1032 × 2650</td></tr><tr><td>5691782</td><td>Kronospan 190 černá</td><td>19 × 1032 × 2650</td></tr><tr><td>5705799</td><td>Kronospan 164 antracit</td><td>19 × 1032 × 2650</td></tr><tr><td>5691795</td><td>Kronospan K003 dub zlatý</td><td>19 × 1032 × 2650</td></tr><tr><td>5705801</td><td>Kronospan K002 grey craft oak</td><td>19 × 1032 × 2650</td></tr><tr><td>6067072</td><td>Kronospan K015 vintage marine wood</td><td>19 × 1032 × 2650</td></tr><tr><td>6067073</td><td>Kronospan K022 satin blackwood</td><td>19 × 1032 × 2650</td></tr><tr><td>5898181</td><td>Kronospan 8197 dub vintage platin</td><td>19 × 1032 × 2650</td></tr><tr><td>5691785</td><td>Kronospan 375 javor</td><td>19 × 1032 × 2650</td></tr><tr><td>5691787</td><td>Kronospan 381 buk bavaria</td><td>19 × 1032 × 2650</td></tr><tr><td>5691789</td><td>Kronospan 729 ořech</td><td>19 × 1032 × 2650</td></tr><tr><td>5691793</td><td>Kronospan 9614 ořech lyon</td><td>19 × 1032 × 2650</td></tr><tr><td>6650046</td><td>Kronospan 0344 PR cherry</td><td>19 × 1032 × 2650</td></tr><tr><td>6650047</td><td>Kronospan 1912 BS alder</td><td>19 × 1032 × 2650</td></tr><tr><td>10500742</td><td>Kronospan 5981 BS cashmere</td><td>19 × 1032 × 2650</td></tr><tr><td>10500733</td><td>Kronospan Concrete Flow</td><td>19 × 1032 × 2650</td></tr><tr><td>10500735</td><td>Kronospan Latte</td><td>19 × 1032 × 2650</td></tr><tr><td>10500738</td><td>Kronospan Mussel</td><td>19 × 1032 × 2650</td></tr></tbody></table>
+
+<h2 id="g-podpora">Podpora a další informace</h2>
+<ul>
+<li>Web se všemi aplikacemi: <a href="https://krovak1.github.io/">krovak1.github.io</a></li>
+<li>Zdrojový kód, nové verze a seznam změn: <a href="https://github.com/krovak1/vykresy">github.com/krovak1/vykresy</a></li>
+<li>Chybu nebo nápad napiš na <a href="https://github.com/krovak1/vykresy/issues">github.com/krovak1/vykresy/issues</a> přes <strong>New issue</strong>. Uveď, co jsi dělal, co se stalo a verzi programu. Snímek s údaji zákazníka tam nedávej, stránka je veřejná.</li>
+</ul>
+<p>Aplikace je zdarma a bez reklam. Pokud ti pomáhá, můžeš přispět libovolnou částkou na účet 1945649073/0800. Děkuji!</p>
+</section>
+<div class="adv-sep"><span>Pro pokročilé – technické informace z GitHubu</span></div>
+<section class="doc" id="s0"><div class="doc-head"><h1>Zdrojový kód</h1><a class="src-link" href="https://github.com/krovak1/vykresy" target="_blank" rel="noopener">krovak1/vykresy ↗</a></div><p>Celá aplikace je v jednom souboru <code>index.html</code>, desktopovou verzi kolem něj tvoří Electron. Balíčky pro Windows a Linux sestavuje GitHub Actions po automatických testech.</p><ul><li><a href="https://github.com/krovak1/vykresy/blob/HEAD/README.md">README</a> – spuštění a sestavení u sebe</li><li><a href="https://github.com/krovak1/vykresy/blob/HEAD/CHANGELOG.md">Seznam změn</a></li></ul></section>
   </main>
 </div>
 <footer class="footer"><div class="footer-inner"><div>Marek Chromý · 2027</div><a href="../index.html">Všechny aplikace</a></div></footer>
-<script src="../data/apps.js?v=20270101221058"></script>
-<script src="../assets/donate.js?v=20270101221058"></script>
+<script src="../data/apps.js?v=20270101234645"></script>
+<script src="../assets/donate.js?v=20270101234645"></script>
 <script>
 document.querySelectorAll('.doc pre').forEach(function(p){var b=document.createElement('button');b.className='cp';b.textContent='Kopírovat';b.onclick=function(){var t=p.innerText.replace(/Kopírovat$/,'').trim();(navigator.clipboard?navigator.clipboard.writeText(t):Promise.reject()).then(function(){b.textContent='Zkopírováno';setTimeout(function(){b.textContent='Kopírovat'},1500)},function(){})};p.appendChild(b)});
 var links=[].slice.call(document.querySelectorAll('#toc a'));

@@ -1274,7 +1274,7 @@ window.APPS = [
  {
   "id": "vykresy",
   "name": "Výkres pracovní desky",
-  "tagline": "Technické výkresy kuchyňských pracovních desek a LDTD desek s otvory pro panty, s tiskem do PDF.",
+  "tagline": "Výkresy kuchyňských pracovních desek s výřezy a LDTD desek s otvory pro panty. V prohlížeči i jako program, s průvodkou do PDF.",
   "category": "work",
   "platforms": [
    "linux",
@@ -1285,21 +1285,24 @@ window.APPS = [
    {
     "repo": "vykresy",
     "label": "Linux a Windows",
-    "tag": "v2.0.2",
-    "updated": "2027-01-01T20:19:08Z"
+    "tag": "v1.1.1",
+    "updated": "2027-01-01T22:39:36Z"
    }
   ],
   "features": [
-   "Rovná deska, levé a pravé L, tvar U a panty",
-   "Dřezy, baterie, šikmé řezy a zaoblení",
-   "Automatické kóty a výpočet délek dílů s frézováním",
-   "Uloží jednu stranu A4 do PDF a hned ji otevře",
-   "Funguje offline"
+   "Webová verze bez instalace, program pro Windows a Linux funguje i offline",
+   "Rovná deska, levé a pravé L, tvar U a až 8 desek s panty",
+   "Výběr dřezu a dekoru ze sortimentu HORNBACH Brno, hledání i podle čísla zboží",
+   "Automatické kóty, výpočet délek s frézováním a upozornění před výrobou",
+   "Zakázky, krok zpět a vpřed, automatické ukládání",
+   "Průvodka A4 do PDF, podle potřeby na více listech"
   ],
   "tech": [
    "Electron",
    "JavaScript"
   ],
+  "play": "/vykresy/",
+  "playLabel": "Otevřít v prohlížeči",
   "pdf": {
    "repo": "vykresy",
    "path": "docs/Vykresy-prirucka.pdf"
@@ -1310,14 +1313,18 @@ window.APPS = [
   "shots": [
    {
     "src": "assets/shots/vykresy-0.webp",
-    "caption": "Rovná deska"
+    "caption": "Levé L s dřezem, baterií a kótami"
    },
    {
     "src": "assets/shots/vykresy-1.webp",
     "caption": "Panty"
+   },
+   {
+    "src": "assets/shots/vykresy-2.webp",
+    "caption": "Průvodka v PDF"
    }
   ],
-  "updated": "2027-01-01T20:19:08Z",
+  "updated": "2027-01-01T22:39:36Z",
   "manual": "manual/vykresy.html"
  },
  {

@@ -84,7 +84,7 @@
         var app = APPS.find(function(a){return a.id === p.app;});
         var detail = '#/app/'+esc(app.id);
         var links = app.play
-          ? '<a href="'+esc(app.play)+'">Hrát online</a><a href="'+esc(app.website || detail)+'">Web hry →</a>'
+          ? '<a href="'+esc(app.play)+'">'+esc(app.playLabel || 'Hrát online')+'</a><a href="'+esc(app.website || detail)+'">'+(app.website ? 'Web hry' : 'O aplikaci')+' →</a>'
           : '<a href="'+detail+'/stahnout">Stáhnout' + (app.education ? ' pro Android' : '') + '</a><a href="'+detail+'">O aplikaci →</a>';
         var variant = p.format ? ' lesson '+esc(p.format) : '';
         return '<article class="promo'+variant+'" style="--accent-game:'+esc(p.accent)+'" '+(i?'inert':'')+'>' +
@@ -367,7 +367,7 @@
       '<div><div class="cat">' + esc(SITE.categories[a.category]) + '</div><h1>' + esc(a.name) + '</h1><p>' + esc(a.tagline) + '</p>' +
       '<div class="row"><a class="btn primary" href="#stahnout" id="go-dl">' + ICONS.down + 'Stáhnout' + (MY_OS && a.platforms.indexOf(MY_OS) >= 0 ? ' pro ' + PLAT_NAME[MY_OS] : '') + '</a>' +
       (a.related ? '<a class="btn" href="#/app/' + esc(a.related) + '">Přejít na HealthForge →</a>' : '') +
-      (a.play ? '<a class="btn" href="' + esc(a.play) + '">Hrát online</a>' : '') +
+      (a.play ? '<a class="btn" href="' + esc(a.play) + '">' + esc(a.playLabel || 'Hrát online') + '</a>' : '') +
       (a.website ? '<a class="btn" href="' + esc(a.website) + '">' + esc(a.websiteLabel || 'Web hry') + '</a>' : '') +
       (a.news ? '<a class="btn" href="' + esc(a.news) + '">' + esc(a.newsLabel || 'Novinky') + '</a>' : '') +
       (a.manual ? '<a class="btn" href="' + a.manual + '">' + ICONS.book + 'Návod</a>' : '') + (a.pdfPath ? '<a class="btn" href="' + a.pdfPath + '" target="_blank" rel="noopener">' + ICONS.book + 'Příručka PDF</a>' : '') + platsHTML(a) + '</div></div></section>' +

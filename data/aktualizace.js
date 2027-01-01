@@ -1451,34 +1451,34 @@ window.RELEASES = {
   ]
  },
  "vykresy": {
-  "tag": "v2.0.2",
-  "name": "v2.0.2",
-  "date": "2027-01-01T20:19:08Z",
-  "url": "https://github.com/krovak1/vykresy/releases/tag/v2.0.2",
+  "tag": "v1.1.1",
+  "name": "v1.1.1",
+  "date": "2027-01-01T22:39:36Z",
+  "url": "https://github.com/krovak1/vykresy/releases/tag/v1.1.1",
   "assets": [
    {
-    "name": "Vykres-desky-2.0.2-portable.exe",
-    "url": "https://github.com/krovak1/vykresy/releases/download/v2.0.2/Vykres-desky-2.0.2-portable.exe",
-    "size": 81482532,
-    "n": 1
+    "name": "Vykres-desky-1.1.1-portable.exe",
+    "url": "https://github.com/krovak1/vykresy/releases/download/v1.1.1/Vykres-desky-1.1.1-portable.exe",
+    "size": 110578675,
+    "n": 0
    },
    {
-    "name": "Vykres-desky-2.0.2-setup.exe",
-    "url": "https://github.com/krovak1/vykresy/releases/download/v2.0.2/Vykres-desky-2.0.2-setup.exe",
-    "size": 81692444,
-    "n": 1
+    "name": "Vykres-desky-1.1.1-setup.exe",
+    "url": "https://github.com/krovak1/vykresy/releases/download/v1.1.1/Vykres-desky-1.1.1-setup.exe",
+    "size": 121504417,
+    "n": 0
    },
    {
-    "name": "vykres-desky-2.0.2.deb",
-    "url": "https://github.com/krovak1/vykresy/releases/download/v2.0.2/vykres-desky-2.0.2.deb",
-    "size": 75152036,
-    "n": 1
+    "name": "vykres-desky-1.1.1.deb",
+    "url": "https://github.com/krovak1/vykresy/releases/download/v1.1.1/vykres-desky-1.1.1.deb",
+    "size": 101522240,
+    "n": 0
    },
    {
-    "name": "vykres-desky-2.0.2.rpm",
-    "url": "https://github.com/krovak1/vykresy/releases/download/v2.0.2/vykres-desky-2.0.2.rpm",
-    "size": 75607600,
-    "n": 1
+    "name": "vykres-desky-1.1.1.rpm",
+    "url": "https://github.com/krovak1/vykresy/releases/download/v1.1.1/vykres-desky-1.1.1.rpm",
+    "size": 90092608,
+    "n": 0
    }
   ]
  },
