@@ -47,17 +47,21 @@
   function premiereHTML() {
     var slides = SITE.promos || [];
     if (!slides.length) return '';
-    return '<section class="promos" aria-label="Hry v prohlížeči">' +
+    return '<section class="promos" aria-label="Hry v prohlížeči a výuka na Androidu">' +
       '<div class="promo-track">' + slides.map(function(p,i){
         var app = APPS.find(function(a){return a.id === p.app;});
-        return '<article class="promo" style="--accent-game:'+esc(p.accent)+'" '+(i?'inert':'')+'>' +
+        var detail = '#/app/'+esc(app.id);
+        var links = app.education
+          ? '<a href="'+detail+'/stahnout">Stáhnout pro Android</a><a href="'+detail+'">O aplikaci →</a>'
+          : '<a href="'+esc(app.play)+'">Hrát online</a><a href="'+esc(app.website)+'">Web hry →</a>';
+        var variant = app.education ? ' lesson '+esc(p.format) : '';
+        return '<article class="promo'+variant+'" style="--accent-game:'+esc(p.accent)+'" '+(i?'inert':'')+'>' +
           '<img alt="" src="'+esc(p.image)+'"><div><small>'+esc(p.genre)+'</small>' +
-          '<h2>'+esc(p.title)+'</h2><p>'+esc(p.text)+'</p>' +
-          '<a href="'+esc(app.play)+'">Hrát online</a><a href="'+esc(app.website)+'">Web hry →</a></div></article>';
+          '<h2>'+esc(p.title)+'</h2><p>'+esc(p.text)+'</p>'+links+'</div></article>';
       }).join('') + '</div>' +
-      '<div class="promo-controls"><button class="prev" aria-label="Předchozí hra">‹</button>' +
+      '<div class="promo-controls"><button class="prev" aria-label="Předchozí karta">‹</button>' +
       slides.map(function(p,i){return '<button class="pick" aria-label="'+esc(p.title)+'" aria-current="'+(i===0)+'"></button>';}).join('') +
-      '<button class="next" aria-label="Další hra">›</button><button class="pause"></button></div></section>';
+      '<button class="next" aria-label="Další karta">›</button><button class="pause"></button></div></section>';
   }
 
   function startPromos() {
@@ -75,13 +79,16 @@
     function playback(value){
       paused = value;
       pause.classList.toggle('paused',paused);
-      pause.title = paused ? 'Spustit střídání her' : 'Pozastavit střídání her';
+      pause.title = paused ? 'Spustit střídání karet' : 'Pozastavit střídání karet';
       pause.setAttribute('aria-label', pause.title);
       track.setAttribute('aria-live',paused?'polite':'off');
       schedule();
     }
     function show(i){
+      var previous = index;
       index = (i+cards.length)%cards.length;
+      // Při skoku přes více karet neprojíždět všechny mezilehlé snímky.
+      track.style.transitionDuration = Math.abs(index-previous)>1 ? '0s' : '';
       track.style.transform = 'translateX('+(-100*index)+'%)';
       cards.forEach(function(card,j){
         card.inert = j!==index;

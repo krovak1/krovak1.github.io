@@ -283,3 +283,34 @@ main{flex:1;width:100%;max-width:1200px;margin:0 auto;padding:0 clamp(16px,4vw,4
 @media(prefers-reduced-motion:reduce){.promo-track{transition:none}}
 .promo-controls .pause:before{content:"";width:5px;height:13px;border-inline:3px solid white;box-sizing:content-box}
 .promo-controls .paused:before{width:0;height:0;border:7px solid transparent;border-left:11px solid white;border-right:0;margin-left:3px}
+/* Výukové karty – skutečné obrazovky aplikací */
+.lesson{background:radial-gradient(ellipse at 82% 35%,color-mix(in srgb,var(--accent-game) 46%,#142544),transparent 48%),#081524;overflow:hidden}
+.lesson:before{background:linear-gradient(0deg,#081524 0%,transparent 32%),linear-gradient(90deg,#081524 18%,transparent 65%)}
+.lesson img{inset:8% auto auto 77%;transform:translateX(-50%) rotate(4deg);width:38%;height:auto;border-radius:20px;border:6px solid #111d33;box-shadow:0 0 0 1px #ffffff66,0 16px 38px #0006}
+.lesson.phone img{width:clamp(225px,25%,280px);border-radius:28px}
+.lesson>div{width:min(56%,560px)}
+.promo-controls{max-width:calc(100% - 16px)}
+.promo-controls button{flex-shrink:0}
+.promo-controls .pick{flex-shrink:1;min-width:0}
+@media(min-width:741px) and (max-width:950px){
+ .promo>div{padding-bottom:78px;width:57%}
+ .lesson img{top:15%}
+ .promo-controls{bottom:15px;right:16px}
+}
+@media(max-width:740px){
+ .lesson{background:radial-gradient(ellipse at 52% 12%,color-mix(in srgb,var(--accent-game) 60%,#142544),transparent 52%),#07141b}
+ .lesson img,.lesson.phone img{top:14px;left:50%;width:min(85%,360px);transform:translateX(-50%) rotate(2deg);border-width:4px;border-radius:16px}
+ .lesson.phone img{width:210px}
+ .lesson:before{background:linear-gradient(transparent 108px,#07141b 176px)}
+ .lesson>div{width:100%;padding-top:174px}
+ .promo-controls{width:min(316px,calc(100% - 16px))}
+ .promo h2{font-size:clamp(27px,8.2vw,32px)}
+ .lesson a{font-size:14px;padding-inline:2px}
+ .lesson a:first-of-type{padding-inline:10px}
+}
+@media(max-width:370px){
+ .promo-controls button{width:38px}
+ .promo-controls .pick{width:26px}
+ .lesson a{font-size:13px}
+ .promo>div{padding-inline:15px}
+}
