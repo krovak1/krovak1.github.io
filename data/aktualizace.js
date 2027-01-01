@@ -1323,5 +1323,69 @@ window.RELEASES = {
     "n": 2
    }
   ]
+ },
+ "onedrive-android": {
+  "tag": "v1.0.1",
+  "name": "OneDrive 1.0.1",
+  "date": "2026-12-31T09:08:19Z",
+  "url": "https://github.com/krovak1/onedrive-android/releases/tag/v1.0.1",
+  "assets": [
+   {
+    "name": "OneDrive-Klient-1.0.1-android.apk",
+    "url": "https://github.com/krovak1/onedrive-android/releases/download/v1.0.1/OneDrive-Klient-1.0.1-android.apk"
+   }
+  ]
+ },
+ "pcloud-android": {
+  "tag": "v1.0.1",
+  "name": "pCloud 1.0.1",
+  "date": "2026-12-31T09:08:31Z",
+  "url": "https://github.com/krovak1/pcloud-android/releases/tag/v1.0.1",
+  "assets": [
+   {
+    "name": "pCloud-Klient-1.0.1-android.apk",
+    "url": "https://github.com/krovak1/pcloud-android/releases/download/v1.0.1/pCloud-Klient-1.0.1-android.apk"
+   }
+  ]
+ },
+ "vedanek": {
+  "tag": "v1.0.1",
+  "name": "Vedanek 1.0.1",
+  "date": "2027-01-01T05:30:57Z",
+  "url": "https://github.com/krovak1/vedanek/releases/tag/v1.0.1",
+  "assets": [
+   {
+    "name": "Vedanek-1.0.1.apk",
+    "url": "https://github.com/krovak1/vedanek/releases/download/v1.0.1/Vedanek-1.0.1.apk"
+   },
+   {
+    "name": "Vedanek-1.0.1.html",
+    "url": "https://github.com/krovak1/vedanek/releases/download/v1.0.1/Vedanek-1.0.1.html"
+   }
+  ]
+ },
+ "healthforge": {
+  "tag": "v1.2.0",
+  "name": "HealthForge 1.2.0",
+  "date": "2026-12-31T12:46:44Z",
+  "url": "https://github.com/krovak1/healthforge/releases/tag/v1.2.0",
+  "assets": [
+   {
+    "name": "HealthForge-1.2.0-android.apk",
+    "url": "https://github.com/krovak1/healthforge/releases/download/v1.2.0/HealthForge-1.2.0-android.apk"
+   }
+  ]
+ },
+ "WidgetForge": {
+  "tag": "v2.4",
+  "name": "WidgetForge 2.4",
+  "date": "2026-12-30T13:54:32Z",
+  "url": "https://github.com/krovak1/WidgetForge/releases/tag/v2.4",
+  "assets": [
+   {
+    "name": "WidgetForge-2.4.apk",
+    "url": "https://github.com/krovak1/WidgetForge/releases/download/v2.4/WidgetForge-2.4.apk"
+   }
+  ]
  }
 };

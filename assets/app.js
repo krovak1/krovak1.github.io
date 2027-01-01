@@ -43,11 +43,79 @@
   }
   var MY_OS = visitorOS();
 
+  var stopPromos;
   function premiereHTML() {
-    var p = SITE.premiere;
-    if (!p) return '';
-    return '<section class="mloci-premiere"><div><small>' + esc(p.kicker) + (p.version ? ' &nbsp;/&nbsp; ' + esc(p.version) : '') + '</small><h2>' + esc(p.title) + '</h2><p>' + esc(p.text) + '</p>' +
-      p.links.map(function (l) { return '<a href="' + esc(l.url) + '">' + esc(l.label) + '</a>'; }).join('') + '</div></section>';
+    var slides = SITE.promos || [];
+    if (!slides.length) return '';
+    return '<section class="promos" aria-label="Hry v prohlížeči">' +
+      '<div class="promo-track">' + slides.map(function(p,i){
+        var app = APPS.find(function(a){return a.id === p.app;});
+        return '<article class="promo" style="--accent-game:'+esc(p.accent)+'" '+(i?'inert':'')+'>' +
+          '<img alt="" src="'+esc(p.image)+'"><div><small>'+esc(p.genre)+'</small>' +
+          '<h2>'+esc(p.title)+'</h2><p>'+esc(p.text)+'</p>' +
+          '<a href="'+esc(app.play)+'">Hrát online</a><a href="'+esc(app.website)+'">Web hry →</a></div></article>';
+      }).join('') + '</div>' +
+      '<div class="promo-controls"><button class="prev" aria-label="Předchozí hra">‹</button>' +
+      slides.map(function(p,i){return '<button class="pick" aria-label="'+esc(p.title)+'" aria-current="'+(i===0)+'"></button>';}).join('') +
+      '<button class="next" aria-label="Další hra">›</button><button class="pause"></button></div></section>';
+  }
+
+  function startPromos() {
+    var root = $('.promos');
+    if (!root) return;
+    var track = $('.promo-track', root), cards = Array.from(track.children);
+    var dots = $$('.pick', root), pause = $('.pause', root);
+    var index = 0, timer, start, hover = false;
+    var paused = matchMedia('(prefers-reduced-motion: reduce)').matches;
+    function schedule(){
+      clearTimeout(timer);
+      if (!paused && !hover && !document.hidden && !start)
+        timer = setTimeout(function(){show(index+1);}, 7500);
+    }
+    function playback(value){
+      paused = value;
+      pause.classList.toggle('paused',paused);
+      pause.title = paused ? 'Spustit střídání her' : 'Pozastavit střídání her';
+      pause.setAttribute('aria-label', pause.title);
+      track.setAttribute('aria-live',paused?'polite':'off');
+      schedule();
+    }
+    function show(i){
+      index = (i+cards.length)%cards.length;
+      track.style.transform = 'translateX('+(-100*index)+'%)';
+      cards.forEach(function(card,j){
+        card.inert = j!==index;
+        dots[j].setAttribute('aria-current',String(j===index));
+      });
+      schedule();
+    }
+    function select(i){ playback(true); show(i); }
+    $('.prev',root).onclick = function(){select(index-1);};
+    $('.next',root).onclick = function(){select(index+1);};
+    dots.forEach(function(dot,i){dot.onclick=function(){select(i);};});
+    pause.onclick = function(){playback(!paused);};
+    root.onpointerenter = function(e){if(e.pointerType==='mouse'){hover=true;schedule();}};
+    root.onpointerleave = function(){hover=false;schedule();};
+    root.onfocusin = function(e){if(e.target!==pause) playback(true);};
+    root.onkeydown = function(e){
+      if(e.key!=='ArrowLeft' && e.key!=='ArrowRight') return;
+      e.preventDefault();
+      var moveFocus = track.contains(e.target) || e.target.matches('.pick');
+      select(index+(e.key==='ArrowRight'?1:-1));
+      if(moveFocus) dots[index].focus({preventScroll:true});
+    };
+    track.ontouchstart = function(e){start=e.touches.length===1?e.touches[0]:null;schedule();};
+    track.ontouchcancel = function(){start=null;schedule();};
+    track.ontouchend = function(e){
+      if(!start) return;
+      var dx=e.changedTouches[0].clientX-start.clientX, dy=e.changedTouches[0].clientY-start.clientY;
+      start=null;
+      if(Math.abs(dx)>42 && Math.abs(dx)>Math.abs(dy)*1.4) select(index+(dx<0?1:-1));
+      else schedule();
+    };
+    document.addEventListener('visibilitychange',schedule);
+    stopPromos = function(){clearTimeout(timer);document.removeEventListener('visibilitychange',schedule);};
+    playback(paused);
   }
   function iconHTML(app, cls) {
     if (app.iconPath) return '<img class="app-icon ' + (cls || '') + '" src="' + esc(app.iconPath) + '" alt="" loading="lazy">';
@@ -106,6 +174,7 @@
   function classify(name) {
     var n = name.toLowerCase();
     if (/\.(sha256|sha512|md5|sig|asc|blockmap|yml|yaml|json)$/.test(n) || /checksums?/.test(n)) return null;
+    if (/^vedanek-.*[.]html$/.test(n)) return { plat: 'web', label: 'Offline verze (HTML)', rank: 1 };
     if (/^mujdoom-web-.*\.zip$/.test(n)) return { plat: 'web', label: 'Hra pro prohlížeč (ZIP)', rank: 1 };
     if (/^sha256sums/i.test(n)) return { plat: 'source', label: 'Kontrolní součty SHA-256', rank: 10 };
     if (/\.apk$/.test(n)) return { plat: 'android', label: 'APK pro Android', rank: 1 };
@@ -161,7 +230,7 @@
     return value.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase();
   }
   function matches(a) {
-    if (state.cat !== 'all' && a.category !== state.cat) return false;
+    if (state.cat !== 'all' && a.category !== state.cat && !(state.cat === 'education' && a.education)) return false;
     if (state.plat !== 'all' && a.platforms.indexOf(state.plat) < 0) return false;
     if (state.q) {
       var hay = normalizeQuery(a.name + ' ' + a.tagline + ' ' + a.features.join(' ') + ' ' + a.tech.join(' ') + ' ' + (SITE.categories[a.category] || ''));
@@ -171,12 +240,13 @@
   }
 
   function cardHTML(a, i) {
-    var ver = (a.repos[0] && a.repos[0].tag) || '';
+    var edition = state.plat === 'android' && a.repos.find(function(r){return /^Android/i.test(r.label);}) || a.repos[0];
+    var ver = edition.tag || '';
     return '<article class="card fade-in" style="--c:' + a.color + ';animation-delay:' + (i * 40) + 'ms" data-id="' + a.id + '">' +
       '<a class="stretch" href="#/app/' + a.id + '" aria-label="' + esc(a.name) + '"></a>' +
       '<div class="card-top">' + iconHTML(a) + '<div><div class="cat">' + esc(SITE.categories[a.category]) + '</div><h3>' + esc(a.name) + '</h3></div></div>' +
       '<p>' + esc(a.tagline) + '</p>' +
-      '<div class="card-meta">' + platsHTML(a) + (ver ? '<span class="ver" data-ver="' + a.repos[0].repo + '">' + esc(ver) + '</span>' : '') + '</div>' +
+      '<div class="card-meta">' + platsHTML(a) + (ver ? '<span class="ver" data-ver="' + edition.repo + '">' + esc(ver) + '</span>' : '') + '</div>' +
       '<div class="card-actions"><a class="btn sm primary" href="#/app/' + a.id + '/stahnout">' + ICONS.down + 'Stáhnout</a>' +
       (a.manual ? '<a class="btn sm" href="' + a.manual + '">' + ICONS.book + 'Návod</a>' : '') + '</div></article>';
   }
@@ -206,7 +276,7 @@
       '<section class="hero fade-in">' +
       '<span class="pill"><span class="dot"></span>Open source · zdarma · česky</span>' +
       '<h1>Aplikace pro <span class="grad">Linux, Windows a Android</span></h1>' +
-      '<p class="lead">Hudební přehrávače, IPTV, domácí kino z NASu, převodník médií, synchronizace cloudů, antivirus, nástroje pro síť a disky, aplikace do práce, výuka čtení a matematiky i vlastní hry. Všechno od jednoho autora, zdarma, bez reklam a sledování.</p>' +
+      '<p class="lead">Hudební přehrávače, IPTV, domácí kino z NASu, převodník médií, synchronizace cloudů, antivirus, nástroje pro síť a disky, aplikace do práce, zdravotní widgety, výuka čtení, matematiky, angličtiny a přírodních věd i vlastní hry. Všechno od jednoho autora, zdarma, bez reklam a sledování.</p>' +
       '<div class="hero-cta"><a class="btn primary" href="#aplikace">' + ICONS.box + 'Prohlédnout aplikace</a><a class="btn" href="https://github.com/' + OWNER + '" target="_blank" rel="noopener">' + ICONS.gh + 'GitHub</a></div>' +
       '<div class="stats">' +
       '<div class="stat"><b>' + APPS.length + '</b><span>aplikací</span></div>' +
@@ -216,7 +286,7 @@
       '</div></section>' +
       '<section class="recent"><h2>Nejnovější vydání</h2><div>' + latest.slice(0,4).map(function(a){
         var r=a.repos.find(function(r){return r.updated===a.updated;}) || a.repos[0];
-        return '<a href="#/app/'+a.id+'" style="--c:'+a.color+'">'+iconHTML(a)+'<span><b>'+esc(a.name)+'</b><small>'+esc(r.tag)+' · '+esc(fmtDate(r.updated))+'</small></span></a>';
+        return '<a href="#/app/'+a.id+'" style="--c:'+a.color+'">'+iconHTML(a)+'<span><b>'+esc(a.name)+'</b><small>'+esc(r.tag)+(r.repo.endsWith('-android')?' pro Android':'')+' · '+esc(fmtDate(r.updated))+'</small></span></a>';
       }).join('')+'</div></section>' +
       premiereHTML() +
       '<div class="toolbar" id="aplikace">' +
@@ -231,6 +301,7 @@
       '<div><i>🇨🇿</i><b>Česky</b><span>Rozhraní i manuály v češtině.</span></div>' +
       '<div><i>🔓</i><b>Open source</b><span>Zdrojové kódy na GitHubu, bez reklam a telemetrie.</span></div>' +
       '</section>';
+    startPromos();
     renderList();
     var q = $('#q');
     q.addEventListener('input', function () { state.q = q.value.trim(); renderList(); });
@@ -251,6 +322,7 @@
       '<section class="detail-hero fade-in" style="--c:' + a.color + '">' + icons +
       '<div><div class="cat">' + esc(SITE.categories[a.category]) + '</div><h1>' + esc(a.name) + '</h1><p>' + esc(a.tagline) + '</p>' +
       '<div class="row"><a class="btn primary" href="#stahnout" id="go-dl">' + ICONS.down + 'Stáhnout' + (MY_OS && a.platforms.indexOf(MY_OS) >= 0 ? ' pro ' + PLAT_NAME[MY_OS] : '') + '</a>' +
+      (a.related ? '<a class="btn" href="#/app/' + esc(a.related) + '">Přejít na HealthForge →</a>' : '') +
       (a.play ? '<a class="btn" href="' + esc(a.play) + '">Hrát online</a>' : '') +
       (a.website ? '<a class="btn" href="' + esc(a.website) + '">Web hry</a>' : '') +
       (a.news ? '<a class="btn" href="' + esc(a.news) + '">' + esc(a.newsLabel || 'Novinky') + '</a>' : '') +
@@ -313,6 +385,7 @@
 
   /* ---------- router ---------- */
   function route() {
+    if(stopPromos){stopPromos();stopPromos=null;}
     var h = location.hash.replace(/^#\/?/, '');
     if(h==='aplikace'){pageHome();$('#aplikace').scrollIntoView();return;}
     if(h==='stahnout' && $('#stahnout')) return;

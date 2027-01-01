@@ -1,4 +1,4 @@
-window.SITE = {"owner": "krovak1", "author": "Marek Chromý", "site_title": "Marek Chromý – aplikace", "contact_email": "marekchromy@seznam.cz", "categories": {"media": "Multimédia", "cloud": "Cloud a synchronizace", "system": "Linux a systém", "work": "Práce a firma", "games": "Hry"}, "donate": {"account": "1945649073/0800", "bank": "Česká spořitelna", "iban": "CZ2408000000001945649073", "bic": "GIBACZPX", "message": "Podpora aplikací", "qr": "assets/qr-platba.svg"}, "premiere": {"app": "mloci", "kicker": "Mloci", "title": "Válka po sto letech", "text": "Hlídka na Tana Mase se už tři dny neozvala. Poslechni si český nebo anglický prolog. Přátele na stejné Wi-Fi můžeš pozvat do bitvy pomocí QR kódu.", "links": [{"url": "/mloci/hrat/", "label": "Hrát online"}, {"url": "/mloci/", "label": "Web hry →"}], "version": "1.6.1"}, "generated": "2026-12-31T08:35:54Z"};
+window.SITE = {"owner":"krovak1","author":"Marek Chromý","site_title":"Marek Chromý – aplikace","contact_email":"marekchromy@seznam.cz","categories":{"media":"Multimédia","cloud":"Cloud a synchronizace","system":"Systém a zdraví","work":"Práce a firma","games":"Hry","education":"Výuka"},"donate":{"account":"1945649073/0800","bank":"Česká spořitelna","iban":"CZ2408000000001945649073","bic":"GIBACZPX","message":"Podpora aplikací","qr":"assets/qr-platba.svg"},"generated":"2027-01-01T05:50:26Z","promos":[{"app":"mloci","title":"Mloci","genre":"Strategie v reálném čase","text":"Hlídka na Tana Mase už tři dny mlčí. Vyber si jeden ze tří národů a rozhodni, komu bude patřit pobřeží.","image":"mloci/foto/priliv.webp","accent":"#f5cb91"},{"app":"lomnice","title":"Lomnice 3D","genre":"Detektivní RPG","text":"Projeď se po Lomnici u Tišnova, vyslechni svědky a poskládej stopy. Po službě si můžeš zahrát fotbal nebo vzít směnu v JZD.","image":"assets/shots/lomnice-jzd.webp","accent":"#a8edbe"},{"app":"mujdoom","title":"MujDoom: Invaze","genre":"Akční střílečka","text":"Nad parkem se vznáší mateřská loď. Odraz vlny ufounů sám nebo pozvi kamarády do hry pomocí QR kódu.","image":"assets/shots/mujdoom-2-new-desert.webp","accent":"#ffb18a"}]};
 window.APPS = [
  {
   "id": "audioforge",
@@ -646,11 +646,12 @@ window.APPS = [
  {
   "id": "onedrive-klient",
   "name": "OneDrive Klient",
-  "tagline": "Synchronizace Microsoft OneDrive pro Linux a Windows – moderní okno, ikona v liště a stav souborů v Dolphinu i Průzkumníku.",
+  "tagline": "Synchronizace s OneDrivem na Linuxu a Windows. Na Androidu můžeš spravovat soubory, prohlížet fotky a zapnout automatické zálohování.",
   "category": "cloud",
   "platforms": [
    "linux",
-   "windows"
+   "windows",
+   "android"
   ],
   "color": "#3b82f6",
   "repos": [
@@ -660,6 +661,12 @@ window.APPS = [
     "match": "^onedrive-klient",
     "tag": "v4.1.6",
     "updated": "2026-12-03T22:14:25Z"
+   },
+   {
+    "repo": "onedrive-android",
+    "label": "Android",
+    "tag": "v1.0.1",
+    "updated": "2026-12-31T09:08:19Z"
    }
   ],
   "features": [
@@ -668,7 +675,8 @@ window.APPS = [
    "Ochrana proti hromadnému mazání, selektivní synchronizace složek",
    "Paralelní přenosy, omezení rychlosti, rozpoznání přesunů",
    "Overlay ikony stavu a „Sdílený odkaz“ v Dolphinu i Průzkumníku Windows",
-   "Historie s exportem do CSV, logy, tmavý i světlý motiv"
+   "Historie s exportem do CSV, logy, tmavý i světlý motiv",
+   "Android – správce souborů, galerie a automatické zálohování"
   ],
   "tech": [
    "Python",
@@ -684,17 +692,18 @@ window.APPS = [
   "icon2Path": "",
   "pdfPath": "assets/docs/onedrive-klient-prirucka.pdf",
   "shots": [],
-  "updated": "2026-12-03T22:14:25Z",
+  "updated": "2026-12-31T09:08:19Z",
   "manual": "manual/onedrive-klient.html"
  },
  {
   "id": "pcloud-klient",
   "name": "pCloud Klient",
-  "tagline": "Synchronizace pCloudu pro Linux a Windows – soubory skutečně v počítači, ikona v liště a stav souborů v Dolphinu i Průzkumníku.",
+  "tagline": "Synchronizace s pCloudem na Linuxu a Windows. Na Androidu můžeš spravovat soubory, prohlížet fotky a zapnout automatické zálohování.",
   "category": "cloud",
   "platforms": [
    "linux",
-   "windows"
+   "windows",
+   "android"
   ],
   "color": "#f59e0b",
   "repos": [
@@ -704,6 +713,12 @@ window.APPS = [
     "match": "^pcloud-klient",
     "tag": "v4.1.6",
     "updated": "2026-12-03T22:14:25Z"
+   },
+   {
+    "repo": "pcloud-android",
+    "label": "Android",
+    "tag": "v1.0.1",
+    "updated": "2026-12-31T09:08:31Z"
    }
   ],
   "features": [
@@ -712,7 +727,8 @@ window.APPS = [
    "Ochrana proti hromadnému mazání, selektivní synchronizace složek",
    "Paralelní přenosy, omezení rychlosti, rozpoznání přesunů",
    "Overlay ikony stavu a „Sdílený odkaz“ v Dolphinu i Průzkumníku Windows",
-   "Historie s exportem do CSV, logy, tmavý i světlý motiv"
+   "Historie s exportem do CSV, logy, tmavý i světlý motiv",
+   "Android – správce souborů, galerie a automatické zálohování"
   ],
   "tech": [
    "Python",
@@ -727,7 +743,7 @@ window.APPS = [
   "icon2Path": "",
   "pdfPath": "assets/docs/pcloud-klient-prirucka.pdf",
   "shots": [],
-  "updated": "2026-12-03T22:14:25Z",
+  "updated": "2026-12-31T09:08:31Z",
   "manual": "manual/pcloud-klient.html"
  },
  {
@@ -862,6 +878,84 @@ window.APPS = [
   "shots": [],
   "updated": "2026-12-28T12:23:50Z",
   "manual": "manual/appforge.html"
+ },
+ {
+  "id": "healthforge",
+  "name": "HealthForge",
+  "tagline": "Kroky, spánek, cvičení i čas u obrazovky na jednom místě. Sestav si vlastní přehled a vyber si z 26 widgetů.",
+  "category": "system",
+  "platforms": [
+   "android"
+  ],
+  "color": "#0cbba1",
+  "repos": [
+   {
+    "repo": "healthforge",
+    "label": "Android 8 a novější",
+    "tag": "v1.2.0",
+    "updated": "2026-12-31T12:46:44Z"
+   }
+  ],
+  "features": [
+   "Propojení s Health Connect na podporovaných zařízeních",
+   "Denní kruhy pro kroky, svižný pohyb a aktivní hodiny",
+   "Vlastní pořadí karet na třech obrazovkách",
+   "Digitální rovnováha, časové limity a přestávky",
+   "Deset druhů cvičení a záznam trasy přes GPS",
+   "26 widgetů na plochu"
+  ],
+  "tech": [
+   "Android",
+   "Health Connect"
+  ],
+  "iconPath": "assets/icons/healthforge.svg",
+  "shots": [
+   {
+    "src": "https://raw.githubusercontent.com/krovak1/healthforge/main/docs/obrazovky.png",
+    "caption": "Přehledy v aplikaci"
+   },
+   {
+    "src": "https://raw.githubusercontent.com/krovak1/healthforge/main/docs/widgety-tmavy.png",
+    "caption": "Tmavý motiv widgetů"
+   },
+   {
+    "src": "https://raw.githubusercontent.com/krovak1/healthforge/main/docs/widgety-motiv.png",
+    "caption": "Motiv Mušle"
+   }
+  ],
+  "updated": "2026-12-31T12:46:44Z"
+ },
+ {
+  "id": "widgetforge",
+  "name": "WidgetForge",
+  "tagline": "WidgetForge vznikl jako testovací aplikace. Vývoj je ukončen. Poslední verze 2.4 zůstává ke stažení.",
+  "category": "system",
+  "platforms": [
+   "android"
+  ],
+  "color": "#4899ef",
+  "repos": [
+   {
+    "repo": "WidgetForge",
+    "label": "Android 14 a novější",
+    "tag": "v2.4",
+    "updated": "2026-12-30T13:54:32Z"
+   }
+  ],
+  "features": [
+   "21 sestav widgetů pro zdraví a využití telefonu",
+   "Vlastní kombinace dvou až osmi údajů",
+   "Čas u obrazovky, odemčení a přehled aplikací",
+   "Změna velikosti, obsahu a motivu přímo na ploše"
+  ],
+  "tech": [
+   "Android",
+   "Health Connect"
+  ],
+  "iconPath": "assets/icons/widgetforge.svg",
+  "shots": [],
+  "updated": "2026-12-30T13:54:32Z",
+  "related": "healthforge"
  },
  {
   "id": "netpanel",
@@ -1250,6 +1344,7 @@ window.APPS = [
  },
  {
   "id": "tiskanek",
+  "education": true,
   "name": "Tiskánek",
   "tagline": "Psaní, slabikář a 50 ilustrovaných pohádek s českým předčítáním. Pro děti na Android – bez reklam, plateb a internetu.",
   "category": "games",
@@ -1316,6 +1411,7 @@ window.APPS = [
  },
  {
   "id": "matematikanek",
+  "education": true,
   "name": "Matematikánek",
   "tagline": "Matematika pro děti jako hra – 1. až 9. třída, 116 témat, mapa s cestami, dětské profily a trénink slabších míst. Bez reklam a internetu.",
   "category": "games",
@@ -1383,6 +1479,7 @@ window.APPS = [
  },
  {
   "id": "anglictinek",
+  "education": true,
   "name": "Angličtínek",
   "tagline": "Český trenažér angličtiny pro školáky s pandou Pip – 48 témat, hry, příběhy a poslech. Bez účtu a reklam.",
   "category": "games",
@@ -1437,6 +1534,40 @@ window.APPS = [
   ],
   "updated": "2026-12-30T23:24:04Z",
   "manual": "manual/anglictinek.html"
+ },
+ {
+  "id": "vedanek",
+  "education": true,
+  "name": "Vědánek",
+  "tagline": "Fyzika, chemie, elektronika a elektrotechnika v krátkých lekcích pro ZŠ a SŠ. Uč se offline v telefonu i v prohlížeči.",
+  "category": "games",
+  "platforms": [
+   "android"
+  ],
+  "color": "#8b5cf6",
+  "repos": [
+   {
+    "repo": "vedanek",
+    "label": "Android 7+ a offline HTML",
+    "tag": "v1.0.1",
+    "updated": "2027-01-01T05:30:57Z"
+   }
+  ],
+  "features": [
+   "Čtyři předměty, každý s 52 tématy po třech lekcích",
+   "Kartičky, slovní úlohy a zkoušky",
+   "Hvězdy, diplomy a zvukové efekty",
+   "Samostatné profily a vlastní denní cíle",
+   "Předčítání pomocí hlasu zařízení",
+   "Bez účtu a bez reklam"
+  ],
+  "tech": [
+   "JavaScript",
+   "Android"
+  ],
+  "iconPath": "assets/icons/vedanek.svg",
+  "shots": [],
+  "updated": "2027-01-01T05:30:57Z"
  },
  {
   "id": "mazlicek",
@@ -1571,7 +1702,9 @@ window.APPS = [
    }
   ],
   "updated": "2026-12-31T00:32:04Z",
-  "manual": "manual/mujdoom.html"
+  "manual": "manual/mujdoom.html",
+  "play": "/mujdoom/hrat/",
+  "website": "/mujdoom/"
  },
  {
   "id": "dum-na-louce",
