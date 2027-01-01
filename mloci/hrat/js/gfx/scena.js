@@ -63,7 +63,7 @@ export class Scena {
       case 'schop': this.schop(u); break; case 'moc': this.moc(u); break; case 'vylod': E.vlna(u.x, u.z, u.r * 1.4, RAS[u.typ == 'pruval' ? 'mloci' : 'lide'], .8); for (let i = 0; i < 12; i++) E.vybuch(u.x + (Math.random() - .5) * u.r * 1.6, u.z + (Math.random() - .5) * u.r * 1.6, u.typ == 'pruval' ? 1.8 : .5, { c: u.typ == 'pruval' ? [1.4, 1.1, .6] : [1, .9, .7], kc: this.prach }); if (u.typ == 'pruval') E.trosky(u.x, this.kr.vys(u.x, u.z), u.z, 40, 13, '#4a3c2c'); this.otres(u.x, u.z, .6); Z?.hraj('vybuchV', u.x, u.z, 1); break;
       case 'presunuto': for (const [x, z] of u.od) E.papr([x, this.kr.vys(x, z), z], [x, this.kr.vys(x, z) + 40, z], .8, [2, .9, 4], .7); E.vlna(u.x, u.z, 14, [3, 1.4, 6], .9); E.papr([u.x, this.kr.vys(u.x, u.z), u.z], [u.x, 90, u.z], 3, [2.4, 1.1, 5], .9); Z?.hraj('promena', u.x, u.z, 1); break;
       case 'jaderny': this.jaderny(u); break; case 'teren': this.kr.vodaM.visible = true; this.kr.prekresli(u.x, u.z, u.r + 3); if (u.dolu) { this.potopaV = { x: u.x, z: u.z, r: u.r, t: this.cas }; for (let i = 0; i < 40; i++) { const a = Math.random() * 6.28, r = Math.sqrt(Math.random()) * u.r; E.naz(Math.random() * 1.2, () => { const x = u.x + Math.cos(a) * r, z = u.z + Math.sin(a) * r; for (let k = 0; k < 5; k++) E.kour.dej({ x, y: .4, z, vx: (Math.random() - .5) * 5, vy: 7 + Math.random() * 9, vz: (Math.random() - .5) * 5, t: 0, T: 1.1, s0: .6, s1: 2.6, c: [.75, .88, .9], d: 6, r: Math.random() * 6, g: 13, a: .75 }); }); } this.otres(u.x, u.z, 1.4); Z?.hraj('splouch', u.x, u.z, 1.4); Z?.hraj('vybuchV', u.x, u.z, 1.2); } break;
-      case 'vytezeno': break;
+      case 'vytezeno': this.kr.aktLoz(s.loz); break;
     }
   }
   hl2(e) { return this.hl(e) - (D[e.typ].kl == 'vzduch' ? D[e.typ].vys : 0) * 1; }

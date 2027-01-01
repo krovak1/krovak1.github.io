@@ -75,7 +75,7 @@ function gesture(e) {
   const target = h.pod(x,y), ground = h.S.zeme(x,y);
   if (h.mod && h.mod.typ !== 'menuStavby') h.potvrdMod(ground,e);
   else if (!h.vyber.size || (target?.vl === h.ja && performance.now()-f.start < 450))
-    h.zvol(target ? [target] : []);
+    { if (target || !h.vyberLozisko(ground)) h.zvol(target ? [target] : []); }
   else h.naZem(ground,e,target);
 }
 for (const type of ['pointerdown','pointermove','pointerup','pointercancel'])

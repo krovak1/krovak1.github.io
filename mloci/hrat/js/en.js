@@ -1,5 +1,12 @@
 // English strings keyed by the original Czech text. Simulation and save keys stay unchanged.
 export const EN = {
+  "Zásoby na nové mapě": "Deposits on new maps",
+  "Krakatit na krystal": "Krakatit per crystal",
+  "Metan na vrt": "Methane per well",
+  "Vytěženo / kapacita": "Extracted / capacity",
+  "Slabý přítok · 1 za odběr": "Low flow · 1 per trip",
+  "Krystal krakatitu": "Krakatit crystal",
+  "Vývěr metanu": "Methane vent",
   "Hostitel hru zrušil": "The host cancelled the game",
   "Hostitel tě odpojil": "The host disconnected you",
   "Hra je plná": "Game full",

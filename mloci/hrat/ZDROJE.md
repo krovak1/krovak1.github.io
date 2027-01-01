@@ -85,3 +85,6 @@ Tři obrazové atlasy ve složce assets/portrety vznikly pro Mloky pomocí gener
 
 ## Úvodní deníky misí 1.6.1
 Soubory csm1 až csm18 a enm1 až enm18 v assets/kronika jsou samostatné zápisy přehrávané před rozhovory misí. Namluveny lokálně v Piperu českým hlasem [Jiří](https://huggingface.co/rhasspy/piper-voices/tree/main/cs/cs_CZ/jirka/medium) a anglickým hlasem [Alan](https://huggingface.co/rhasspy/piper-voices/tree/main/en/en_GB/alan/medium). Původní prolog, epilog i dialogy jsou beze změny.
+
+## Aliance 1.7.0
+České hlášky posádek Žižky, Krahujce a Vítkova (13 replik) vznikly pomocí HeyGen Voice, hlas Václav. Hlas má pro každou posádku jinou úpravu výšky a barvy ve FFmpeg. Původní klíče v texty.json slouží k vyhledávání.

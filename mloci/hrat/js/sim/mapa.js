@@ -4,7 +4,14 @@ import { POLE as C } from './data.js';
 import { nahoda, sumFn, ss, sin, cos, PI2, dl } from './mat.js';
 export const VELIKOSTI = { mala: 96, stredni: 128, velka: 160, obri: 192 };
 export const VOLNO = 0, VODA = 1, SRAZ = 2, PLNO = 3;
-export function vytvorMapu({ seed, misto, hracu = 2, vel = 128, asym = false, bohate = 1 }) {
+export const LIMITY = { krystal: [5000,10000,20000,50000,100000], vrt: [15000,30000,60000,150000,300000] };
+export function zasoby(o = {}) {
+  const valid = k => LIMITY[k].includes(o?.[k]) ? o[k] : LIMITY[k][0];
+  return { krystal: valid('krystal'), vrt: valid('vrt') };
+}
+
+export function vytvorMapu({ seed, misto, hracu = 2, vel = 128, asym = false, kapacity }) {
+  const {krystal, vrt} = zasoby(kapacity);
   for (const c of misto) seed = Math.imul(seed, 31) + c.charCodeAt(0) | 0; const M = MISTA[misto], G = M.gen, N = vel, V = N + 1, R = nahoda(seed), q = 1 / C, m = N * C;
   const f1 = sumFn(seed), f2 = sumFn(seed + 101), f3 = sumFn(seed + 202), f4 = sumFn(seed + 303);
   const k = asym ? 1 : Math.max(2, hracu), ot = Array.from({ length: k }, (_, i) => [cos(PI2 * i / k), sin(PI2 * i / k)]), zes = Math.sqrt(k);
@@ -49,9 +56,9 @@ export function vytvorMapu({ seed, misto, hracu = 2, vel = 128, asym = false, bo
   for (const s of starty) { const K = kom(); if (K[pc(s.x, s.z)] != K[pc(starty[0].x, starty[0].z)]) prokopej(s, starty[0]); }
   // ložiska: oblouk krystalů za základnou a jeden až dva vývěry metanu; střed ložiska je na mřížce
   const loziska = [], vrty = [], dekor = [], obs = new Uint8Array(N * N), zab = (x, z, r) => { for (let j = Math.floor((z - r) * q); j <= (z + r) * q; j++) for (let i = Math.floor((x - r) * q); i <= (x + r) * q; i++) if (i >= 0 && j >= 0 && i < N && j < N && dl((i + .5) * C - x, (j + .5) * C - z) < r + 1) obs[j * N + i] = 1; };
-  const pole = (x, z, boh, vrtu) => { const a = sin(1) && dirKe(x, z); for (let i = 0; i < 8; i++) { const u = a + (i - 3.5) * .235, d = 14 + (i % 2) * 2.2; loziska.push({ x: (Math.floor((x + cos(u) * d) * q) + .5) * C, z: (Math.floor((z + sin(u) * d) * q) + .5) * C, k: Math.round(1500 * boh * bohate) }); } for (let v = 0; v < vrtu; v++) { const u = a + (v ? -1.5 : 1.5), d = 14.5; vrty.push({ x: (Math.floor((x + cos(u) * d) * q) + .5) * C, z: (Math.floor((z + sin(u) * d) * q) + .5) * C, k: Math.round(4500 * boh * bohate) }); } };
+  const pole = (x, z, vrtu) => { const a = sin(1) && dirKe(x, z); for (let i = 0; i < 8; i++) { const u = a + (i - 3.5) * .235, d = 14 + (i % 2) * 2.2; loziska.push({ x: (Math.floor((x + cos(u) * d) * q) + .5) * C, z: (Math.floor((z + sin(u) * d) * q) + .5) * C, k: krystal }); } for (let v = 0; v < vrtu; v++) { const u = a + (v ? -1.5 : 1.5), d = 14.5; vrty.push({ x: (Math.floor((x + cos(u) * d) * q) + .5) * C, z: (Math.floor((z + sin(u) * d) * q) + .5) * C, k: vrt }); } };
   const dirKe = (x, z) => { let dx = x - pul, dz = z - pul; const l = dl(dx, dz) || 1; dx /= l; dz /= l; let b = 0, bs = -1e9; for (let i = 0; i < 16; i++) { const a = i * PI2 / 16, X = x + cos(a) * 15, Z = z + sin(a) * 15; let s = (cos(a) * dx + sin(a) * dz) * 3; for (let j = -4; j < 5; j++) { const c = pc(x + cos(a + j * .22) * 15, z + sin(a + j * .22) * 15); if (ter[c]) s -= 2.2; if (cesta[c]) s -= .5; } if (Math.min(X, Z, m - X, m - Z) < 7) s -= 9; if (s > bs) { bs = s; b = a; } } return b; };
-  for (const s of starty) { s.a = 0; pole(s.x, s.z, 1, 2); zab(s.x, s.z, 22); } for (const e of exp) { pole(e.x, e.z, e.boh, 1); zab(e.x, e.z, 18); }
+  for (const s of starty) { s.a = 0; pole(s.x, s.z, 2); zab(s.x, s.z, 22); } for (const e of exp) { pole(e.x, e.z, 1); zab(e.x, e.z, 18); }
   for (const L of [loziska, vrty]) for (const l of L) { const r = L == vrty ? 3 : 1; zarovnej(l.x, l.z, r + 1.2, r + 4, Math.max(1.3, vysV(l.x, l.z))); } prepocti();
   for (const e of [...starty, ...exp]) { const K = kom(); if (K[pc(e.x, e.z)] != K[pc(starty[0].x, starty[0].z)]) prokopej(e, starty[0]); }
   // památka: velká na volné rovné ploše

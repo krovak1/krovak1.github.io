@@ -4,8 +4,8 @@ import { D, JED, BUD, role, TPS, POLE as C, MOC } from './data.js';
 import { dl, sin, cos, atan2, PI2 } from './mat.js';
 import { MISE } from '../kampan.js';
 export const OBT = [{ n: 'Příběh', vl: .5, ai: -1, k: 1.4 }, { n: 'Normální', vl: .85, ai: 0, k: 1 }, { n: 'Válečník', vl: 1.35, ai: 1, k: .9 }];
-export function zalozMisi(id, obt = 1, rasa = null) {
-  const d = MISE.find(m => m.id == id), O = OBT[obt], hr = d.hraci.map((h, i) => ({ ...h, rasa: i == 0 && rasa ? rasa : h.rasa, ai: i && h.ai != null ? Math.max(0, Math.min(3, h.ai + O.ai)) : null, barva: h.barva, k: i ? h.k : Math.round((h.k ?? 400) * O.k), m: h.m ?? 100 })), W = new Svet({ mapa: { hracu: 2, vel: 128, ...d.mapa }, hraci: hr, bezZakladen: true, rezim: 'mise' });
+export function zalozMisi(id, obt = 1, rasa = null, kapacity) {
+  const d = MISE.find(m => m.id == id), O = OBT[obt], hr = d.hraci.map((h, i) => ({ ...h, rasa: i == 0 && rasa ? rasa : h.rasa, ai: i && h.ai != null ? Math.max(0, Math.min(3, h.ai + O.ai)) : null, barva: h.barva, k: i ? h.k : Math.round((h.k ?? 400) * O.k), m: h.m ?? 100 })), W = new Svet({ mapa: { hracu: 2, vel: 128, ...d.mapa, kapacity }, hraci: hr, bezZakladen: true, rezim: 'mise' });
   W.s.mise = { id, obt, rasa, cile: [], hot: {}, p: {}, t0: 0 }; const M = napoj(W); d.start(M); for (let i = 0; i < 3; i++) W.krok(); M.krok(); W.videni(); return W;
 }
 export function napoj(W) { const M = new Mise(W); W.mise = M; return M; }

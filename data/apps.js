@@ -1819,7 +1819,7 @@ window.APPS = [
    "Česky i anglicky namluvený prolog, epilog a deníky všech 18 misí ve třech dějstvích se třemi obtížnostmi",
    "Aliance, Mloci a Zahradníci: 36 jednotek, 30 budov a speciální zbraně",
    "Bitvy proti počítači na 21 místech skutečného světa s generovanými mapami",
-   "Čtyři velikosti map a čtyři obtížnosti volných bitev",
+   "Čtyři velikosti map, čtyři obtížnosti a nastavitelné zásoby krakatitu a metanu",
    "LAN s QR pozvánkami v prohlížeči i na počítači, dotykové ovládání a 3D galerie",
    "36 fotorealistických portrétů reagujících na hlas a rozkazy, nové modely pěchoty a Hana Povondrová v exoskeletu"
   ],
@@ -1835,8 +1835,8 @@ window.APPS = [
    {
     "repo": "mloci",
     "label": "Linux, Windows a Android",
-    "tag": "v1.6.1",
-    "updated": "2026-12-31T08:35:54Z"
+    "tag": "v1.7.0",
+    "updated": "2027-01-01T15:46:49Z"
    }
   ],
   "iconPath": "mloci/hrat/assets/ikona.png",
@@ -1855,7 +1855,7 @@ window.APPS = [
     "caption": "Zahradníci u Gízy"
    }
   ],
-  "updated": "2026-12-31T08:35:54Z",
+  "updated": "2027-01-01T15:46:49Z",
   "manual": "manual/mloci.html"
  }
 ];
