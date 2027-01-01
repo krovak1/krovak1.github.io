@@ -911,15 +911,15 @@ window.APPS = [
   "iconPath": "assets/icons/healthforge.svg",
   "shots": [
    {
-    "src": "https://raw.githubusercontent.com/krovak1/healthforge/main/docs/obrazovky.png",
+    "src": "assets/shots/healthforge-obrazovky.png",
     "caption": "Přehledy v aplikaci"
    },
    {
-    "src": "https://raw.githubusercontent.com/krovak1/healthforge/main/docs/widgety-tmavy.png",
+    "src": "assets/shots/healthforge-widgety-tmavy.png",
     "caption": "Tmavý motiv widgetů"
    },
    {
-    "src": "https://raw.githubusercontent.com/krovak1/healthforge/main/docs/widgety-motiv.png",
+    "src": "assets/shots/healthforge-widgety-motiv.png",
     "caption": "Motiv Mušle"
    }
   ],
