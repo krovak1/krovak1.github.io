@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Manuál – Lomnice 3D · Marek Chromý – aplikace</title>
 <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
-<link rel="stylesheet" href="../assets/style.css?v=20270102085354">
+<link rel="stylesheet" href="../assets/style.css?v=20270102121322">
 <script>try{var t=localStorage.getItem('theme');if(t)document.documentElement.dataset.theme=t;else if(matchMedia('(prefers-color-scheme: light)').matches)document.documentElement.dataset.theme='light'}catch(e){}</script>
 <style>
 .m-wrap{display:grid;grid-template-columns:260px 1fr;gap:36px;max-width:1200px;margin:0 auto;padding:0 clamp(16px,4vw,40px)}
@@ -94,7 +94,7 @@ body{--c:#7c3aed}
   </nav>
 </header>
 <div class="m-wrap">
-  <nav class="m-toc" id="toc"><a class="toc-main" href="#g">Návod krok za krokem</a><a class="toc-sub" href="#g-instalace">Instalace</a><a class="toc-sub" href="#g-ovladani-pocitac">Ovládání (počítač)</a><a class="toc-sub" href="#g-pribeh-a-rpg">Příběh a RPG</a><a class="toc-sub" href="#g-smeny-v-jzd">Směny v JZD</a><a class="toc-sub" href="#g-skolni-rozhlas-a-fotbal">Školní rozhlas a fotbal</a><a class="toc-sub" href="#g-co-se-da-ve-meste-delat">Co se dá ve městě dělat</a><a class="toc-sub" href="#g-obyvatele">Obyvatelé</a><a class="toc-sub" href="#g-delka-herniho-dne">Délka herního dne</a><a class="toc-sub" href="#g-volna-prohlidka">Volná prohlídka</a><a class="toc-sub" href="#g-kvalita-obrazu">Kvalita obrazu</a><span class="toc-adv">Pro pokročilé</span><a class="toc-sub" href="#s0">README</a></nav>
+  <nav class="m-toc" id="toc"><a class="toc-main" href="#g">Návod krok za krokem</a><a class="toc-sub" href="#g-instalace">Instalace</a><a class="toc-sub" href="#g-ovladani-pocitac">Ovládání (počítač)</a><a class="toc-sub" href="#g-pribeh-a-rpg">Příběh a RPG</a><a class="toc-sub" href="#g-smeny-v-jzd">Směny v JZD</a><a class="toc-sub" href="#g-skolni-rozhlas-a-fotbal">Školní rozhlas a fotbal</a><a class="toc-sub" href="#g-motokros-na-pisecnaku">Motokros na Písečňáku</a><a class="toc-sub" href="#g-fotbal">Fotbal</a><a class="toc-sub" href="#g-co-se-da-ve-meste-delat">Co se dá ve městě dělat</a><a class="toc-sub" href="#g-obyvatele">Obyvatelé</a><a class="toc-sub" href="#g-delka-herniho-dne">Délka herního dne</a><a class="toc-sub" href="#g-volna-prohlidka">Volná prohlídka</a><a class="toc-sub" href="#g-kvalita-obrazu">Kvalita obrazu</a><span class="toc-adv">Pro pokročilé</span><a class="toc-sub" href="#s0">README</a></nav>
   <main style="padding:0;max-width:none;min-width:0">
     <div class="m-head"><img src="../assets/icons/lomnice.png" alt="" onerror="this.remove()"><div><h1>Manuál – Lomnice 3D</h1><p>Lomnice u Tišnova, Veselí a Veselský chlum ve 3D podle skutečných map – detektivní RPG, školní rozhlas, fotbal, pivovar i směny v JZD.</p></div><a class="btn primary" href="../index.html#/app/lomnice/stahnout">Stáhnout</a></div>
     <section class="doc guide" id="g"><div class="doc-head"><h1>Návod krok za krokem</h1><span class="src-link">aktualizováno 02. 01. 2027</span></div><p>Lomnice 3D je <strong>celý městys Lomnice u Tišnova, osada Veselí a Veselský chlum ve 3D</strong> podle skutečných mapových podkladů. Odehrává se v něm detektivní RPG <strong>Poslední představení</strong>: šest kapitol, 293 úkolů a 141 obyvatel, kteří mají jméno, práci a denní režim. K tomu <strong>volná prohlídka</strong> bez úkolů. Postavy i události jsou vymyšlené. Verze 1.3 přidala realistické obyvatele, kteří mluví a stárnou, Dům služeb, květinářství a deset nových úkolů.</p>
@@ -276,8 +276,12 @@ body{--c:#7c3aed}
 <h2 id="g-skolni-rozhlas-a-fotbal">Školní rozhlas a fotbal</h2>
 <ul>
 <li><strong>Rozhlas:</strong> přihlas se ve škole u nástěnky před kabinetem. V úkolech <em>Ztracená premiéra</em> a <em>Žíznivé prázdniny</em> tě provede sedm replik s titulky.</li>
-<li><strong>Fotbal:</strong> na středu fotbalového nebo školního hřiště stiskni <kbd>E</kbd> a vyber souboj s jedním místním nebo týmový zápas. <kbd>E</kbd> přihrává, <kbd>Shift</kbd>+<kbd>E</kbd> střílí.</li>
+<li><strong>Fotbal:</strong> na středu fotbalového nebo školního hřiště stiskni <kbd>E</kbd> a vyber souboj s jedním místním nebo týmový zápas. ovládání je popsané výše.</li>
 </ul>
+<h2 id="g-motokros-na-pisecnaku">Motokros na Písečňáku</h2>
+<p>Od verze 1.8 je ve staré pískovně pod šibenicí <strong>motokrosová dráha</strong> (na mapě Písečňák). U startu si půjčíš crossku, u brány spustíš klávesou <kbd>E</kbd> (na telefonu <strong>Závodit</strong>) závod na tři kola proti pěti soupeřům. V tréninku se měří čas kola.</p>
+<h2 id="g-fotbal">Fotbal</h2>
+<p><kbd>E</kbd> nebo levé tlačítko přihraje spoluhráči, na kterého se díváš; bez míče ho odebereš. Pravé tlačítko nebo <kbd>Shift</kbd>+<kbd>E</kbd> střílí, podržením přidáš sílu. Na telefonu je tlačítko <strong>Střela</strong>.</p>
 <h2 id="g-co-se-da-ve-meste-delat">Co se dá ve městě dělat</h2>
 <ul>
 <li>V hostinci se hraje <strong>oko</strong>, v sokolovně se <strong>boxuje</strong>, na hřištích jde zahrát <strong>fotbálek</strong> (postav se doprostřed a stiskni <kbd>E</kbd>). Paintball tři na tři.</li>
@@ -329,7 +333,7 @@ body{--c:#7c3aed}
 </div></section>
 <div class="adv-sep"><span>Pro pokročilé – technické informace z GitHubu</span></div>
 <section class="doc" id="s0"><div class="doc-head"><h1>README</h1><a class="src-link" href="https://github.com/krovak1/lomnice/blob/HEAD/README.md" target="_blank" rel="noopener">lomnice/README.md ↗</a></div><h1 id="s0-lomnice-3d">Lomnice 3D</h1>
-<p><a target="_blank" rel="noopener" href="https://github.com/krovak1/lomnice/blob/HEAD/DEVEL.md">Školní rozhlas a další novinky ve verzi 1.7.0</a> · <a target="_blank" rel="noopener" href="https://krovak1.github.io/lomnice/hrat/">Hrát online</a></p>
+<p><a target="_blank" rel="noopener" href="https://github.com/krovak1/lomnice/blob/HEAD/DEVEL.md">Motokros na Písečňáku a další novinky ve verzi 1.8.0</a> · <a target="_blank" rel="noopener" href="https://krovak1.github.io/lomnice/hrat/">Hrát online</a></p>
 <p>Celý městys Lomnice u Tišnova, osada Veselí a Veselský chlum ve 3D. Odehrává se v něm detektivní RPG <strong>Poslední představení</strong>: šest kapitol, 293 úkolů a 141 obyvatel, kteří mají jméno, práci a denní režim, k tomu kolemjdoucí v ulicích. K tomu volná prohlídka bez úkolů. Postavy i události jsou vymyšlené.</p>
 <p>Bez instalace v prohlížeči:</p>
 <ul>
@@ -353,6 +357,10 @@ body{--c:#7c3aed}
 <tr>
 <td>E</td>
 <td>promluvit, prohlédnout, sebrat, nastoupit, kopnout do míče, jízdní řád</td>
+</tr>
+<tr>
+<td>ve fotbale E, pravé tlačítko nebo Shift + E</td>
+<td>přihrát nebo odebrat míč; střela, podržením přidáš sílu</td>
 </tr>
 <tr>
 <td>F nebo pravé tlačítko myši</td>
@@ -414,6 +422,8 @@ body{--c:#7c3aed}
 <li>Hra se ukládá sama, k tomu jsou tři ruční pozice.</li>
 <li>Soubory <code>js/rpg/kap*.js</code> prozrazují, kdo je vrah.</li>
 </ul>
+<h2 id="s0-pisecnak">Písečňák</h2>
+<p>Motokrosová dráha ve staré pískovně pod šibenicí. Místo a prudké stěny odpovídají výškovému modelu, vedení trati je navržené, původní plán dráhy se nedochoval. Po trati jezdí pět jezdců, u startu stojí crosska k zapůjčení a stánek s lomnickým pivem a klobáskami. Závod na tři kola se spouští klávesou E u startovní brány.</p>
 <h2 id="s0-dabing">Dabing</h2>
 <p>Repliky namluví české hlasy Edge TTS. Je potřeba internet a Python 3: <code>./dabing.sh</code>, na Windows <code>dabing.bat</code>. Nahrávky se uloží do <code>assets/dabing</code> a příště se dodělají jen nové. <code>vse.sh</code> ho spouští sám, přeskočíš ho pomocí <code>BEZ_DABINGU=1 ./vse.sh</code>. Po změně textů spusť nejdřív <code>node nastroje/texty.mjs</code>.</p>
 <h2 id="s0-co-je-skutecne-a-co-ne">Co je skutečné a co ne</h2>
@@ -447,21 +457,22 @@ body{--c:#7c3aed}
 <li><code>js/rpg/motor.js</code>: úkoly, výslechy, souboje, obchod; <code>stav.js</code>: věci a schopnosti; <code>ui.js</code>: HUD a menu</li>
 <li><code>js/fyzika.js</code>: předměty a srážky, <code>js/obraz.js</code>: stíny a postprocessing</li>
 <li><code>js/hra.js</code>: ovládání, čas, místa v nabídce</li>
-<li><code>nastroje/priprav.py</code>: převod mapových dat ČÚZK do složky <code>data</code></li>
+<li><code>nastroje/priprav.py</code>: převod mapových dat ČÚZK do složky <code>data</code>, po něm <code>nastroje/chodniky.py</code>: chodníky, obrubníky a cesta z Obory, nakonec <code>nastroje/cross.py</code>: motokrosová dráha</li>
+<li><code>js/cross.js</code>: Písečňák, crossové motorky, jezdci a závody</li>
 </ul>
 <h2 id="s0-balicky">Balíčky</h2>
 <p><code>./vse.sh</code> ve větvi main nahraje změny na GitHub a vydá verzi. GitHub sestaví deb, rpm, exe a apk do Releases a nasadí web.</p>
 <p>Web hry je na https://krovak1.github.io/lomnice/, hra v prohlížeči na https://krovak1.github.io/lomnice/hrat/ (první načtení má asi 55 MB). Web je ve složce <code>stranky</code>: texty v <code>index.html</code>, novinky v <code>novinky.js</code>, fotky ve <code>foto</code>. Nová verze bez popisu v <code>novinky.js</code> se na webu ukáže taky, jen bez podrobností.</p>
 <p>Sestavení u sebe: <code>electron/sestav.sh</code> (deb, rpm), <code>electron\sestav.bat</code> (exe).</p>
 <h2 id="s0-zdroje">Zdroje</h2>
-<p>Mapové podklady © ČÚZK (RÚIAN, ZABAGED, DMR 5G, DMP, Ortofoto ČR), CC BY 4.0, upraveno. Textury a modely stromů a nábytku Poly Haven, CC0. Zvířata <a target="_blank" rel="noopener" href="https://github.com/maxliebscher/animaJS">animaJS</a>, © 2026 maxliebscher, MIT (data/zver-LICENSE.txt), pohyb vlastní. Modely aut a autobusů <a target="_blank" rel="noopener" href="https://github.com/mvb78/3dcity-assets">3dcity.live</a>, Michael van Bonn, <a target="_blank" rel="noopener" href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>, upraveno (převod <code>nastroje/auta.mjs</code>, barvy, měřítko). Postavy obyvatel <a target="_blank" rel="noopener" href="https://github.com/microsoft/Microsoft-Rocketbox">Microsoft Rocketbox</a>, © 2020 Microsoft, licence MIT (<code>data/lide/LICENSE</code>), upraveno; převod je v <code>nastroje/lide</code>; všichni jsou smyšlení. three.js, MIT.</p>
+<p>Mapové podklady © ČÚZK (RÚIAN, ZABAGED, DMR 5G, DMP, Ortofoto ČR), CC BY 4.0, upraveno. Textury a modely stromů a nábytku Poly Haven, CC0. Zvířata <a target="_blank" rel="noopener" href="https://github.com/maxliebscher/animaJS">animaJS</a>, © 2026 maxliebscher, MIT (data/zver-LICENSE.txt), pohyb vlastní. Modely aut a autobusů <a target="_blank" rel="noopener" href="https://github.com/mvb78/3dcity-assets">3dcity.live</a>, Michael van Bonn, <a target="_blank" rel="noopener" href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>, upraveno (převod <code>nastroje/auta.mjs</code>, barvy, měřítko). Postavy obyvatel <a target="_blank" rel="noopener" href="https://github.com/microsoft/Microsoft-Rocketbox">Microsoft Rocketbox</a>, © 2020 Microsoft, licence MIT (<code>data/lide/LICENSE</code>), upraveno; převod je v <code>nastroje/lide</code>; všichni jsou smyšlení. Crossová motorka <a target="_blank" rel="noopener" href="https://tevy.dev/models/dirt-bike">Dirt Bike</a>, tevy, CC0. three.js, MIT.</p>
 <h3 id="s0-materialy-ve-verzi-1-7-0">Materiály ve verzi 1.7.0</h3>
 <p>Fotografické textury <a target="_blank" rel="noopener" href="https://polyhaven.com/a/diagonal_parquet">Diagonal Parquet</a>, <a target="_blank" rel="noopener" href="https://polyhaven.com/a/painted_plaster_wall">Painted Plaster Wall</a>, <a target="_blank" rel="noopener" href="https://polyhaven.com/a/metal_plate">Metal Plate</a> a <a target="_blank" rel="noopener" href="https://polyhaven.com/a/wood_table_001">Wood Table 001</a> pocházejí z Poly Haven (CC0). Školní rozhlas používá sedm syntetických českých replik vytvořených pomocí Sound.</p></section>
   </main>
 </div>
 <footer class="footer"><div class="footer-inner"><div>Marek Chromý · 2027</div><a href="../index.html">Všechny aplikace</a></div></footer>
-<script src="../data/apps.js?v=20270102085354"></script>
-<script src="../assets/donate.js?v=20270102085354"></script>
+<script src="../data/apps.js?v=20270102121322"></script>
+<script src="../assets/donate.js?v=20270102121322"></script>
 <script>
 document.querySelectorAll('.doc pre').forEach(function(p){var b=document.createElement('button');b.className='cp';b.textContent='Kopírovat';b.onclick=function(){var t=p.innerText.replace(/Kopírovat$/,'').trim();(navigator.clipboard?navigator.clipboard.writeText(t):Promise.reject()).then(function(){b.textContent='Zkopírováno';setTimeout(function(){b.textContent='Kopírovat'},1500)},function(){})};p.appendChild(b)});
 var links=[].slice.call(document.querySelectorAll('#toc a'));

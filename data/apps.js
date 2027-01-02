@@ -1,4 +1,4 @@
-window.SITE = {"owner": "krovak1", "author": "Marek Chromý", "site_title": "Marek Chromý – aplikace", "contact_email": "marekchromy@seznam.cz", "categories": {"media": "Multimédia", "cloud": "Cloud a synchronizace", "system": "Systém a zdraví", "work": "Práce a firma", "games": "Hry", "education": "Výuka"}, "donate": {"account": "1945649073/0800", "bank": "Česká spořitelna", "iban": "CZ2408000000001945649073", "bic": "GIBACZPX", "message": "Podpora aplikací", "qr": "assets/qr-platba.svg"}, "promos": [{"app": "mloci", "title": "Mloci", "genre": "Strategie v reálném čase", "text": "Hlídka na Tana Mase už tři dny mlčí. Vyber si jeden ze tří národů a rozhodni, komu bude patřit pobřeží.", "image": "mloci/foto/priliv.webp", "accent": "#f5cb91"}, {"app": "lomnice", "title": "Lomnice 3D", "genre": "Detektivní RPG", "text": "Projeď se po Lomnici u Tišnova, vyslechni svědky a poskládej stopy. Po službě si můžeš zahrát fotbal nebo vzít směnu v JZD.", "image": "assets/shots/lomnice-jzd.webp", "accent": "#a8edbe"}, {"app": "mujdoom", "title": "MujDoom: Invaze", "genre": "Akční střílečka", "text": "Nad parkem se vznáší mateřská loď. Odraz vlny ufounů sám nebo pozvi kamarády do hry pomocí QR kódu.", "image": "assets/shots/mujdoom-2-new-desert.webp", "accent": "#ffb18a"}, {"app": "tiskanek", "title": "Tiskánek", "genre": "Android · Čtení a psaní", "text": "Vyber si jednu z 50 ilustrovaných pohádek. Poslouchej české předčítání, sleduj zvýrazněná slova a zkus si je přečíst sám.", "image": "assets/shots/tiskanek-3.webp", "accent": "#ffc09a", "format": "tablet"}, {"app": "matematikanek", "title": "Matematikánek", "genre": "Android · Matematika", "text": "Vydej se do Hor násobilky nebo si procvič zlomky. Na mapě tě čeká 116 témat od první až po devátou třídu.", "image": "assets/shots/matematikanek-1.webp", "accent": "#a4f3cd", "format": "tablet"}, {"app": "anglictinek", "title": "Angličtínek", "genre": "Android · Angličtina", "text": "S pandou Pip se naučíš první anglické pozdravy. Pak si vyzkoušej poslech, přečti si příběh nebo si zahraj jednu ze sedmi her.", "image": "assets/shots/anglictinek-0.webp", "accent": "#8adfff", "format": "phone"}, {"app": "vedanek", "title": "Vědánek", "genre": "Android · Věda a technika", "text": "Proč žárovka svítí a jak zapojit obvod? S Otou prozkoumej fyziku, chemii, elektroniku i elektrotechniku v krátkých lekcích.", "image": "assets/shots/vedanek-home.png", "accent": "#c9b5ff", "format": "phone"}], "generated": "2027-01-02T08:53"};
+window.SITE = {"owner": "krovak1", "author": "Marek Chromý", "site_title": "Marek Chromý – aplikace", "contact_email": "marekchromy@seznam.cz", "categories": {"media": "Multimédia", "cloud": "Cloud a synchronizace", "system": "Systém a zdraví", "work": "Práce a firma", "games": "Hry", "education": "Výuka"}, "donate": {"account": "1945649073/0800", "bank": "Česká spořitelna", "iban": "CZ2408000000001945649073", "bic": "GIBACZPX", "message": "Podpora aplikací", "qr": "assets/qr-platba.svg"}, "promos": [{"app": "mloci", "title": "Mloci", "genre": "Strategie v reálném čase", "text": "Hlídka na Tana Mase už tři dny mlčí. Vyber si jeden ze tří národů a rozhodni, komu bude patřit pobřeží.", "image": "mloci/foto/priliv.webp", "accent": "#f5cb91"}, {"app": "lomnice", "title": "Lomnice 3D", "genre": "Detektivní RPG", "text": "Projeď se po Lomnici u Tišnova, vyslechni svědky a poskládej stopy. Po službě si můžeš zahrát fotbal nebo vzít směnu v JZD.", "image": "assets/shots/lomnice-jzd.webp", "accent": "#a8edbe"}, {"app": "mujdoom", "title": "MujDoom: Invaze", "genre": "Akční střílečka", "text": "Nad parkem se vznáší mateřská loď. Odraz vlny ufounů sám nebo pozvi kamarády do hry pomocí QR kódu.", "image": "assets/shots/mujdoom-2-new-desert.webp", "accent": "#ffb18a"}, {"app": "tiskanek", "title": "Tiskánek", "genre": "Android · Čtení a psaní", "text": "Vyber si jednu z 50 ilustrovaných pohádek. Poslouchej české předčítání, sleduj zvýrazněná slova a zkus si je přečíst sám.", "image": "assets/shots/tiskanek-3.webp", "accent": "#ffc09a", "format": "tablet"}, {"app": "matematikanek", "title": "Matematikánek", "genre": "Android · Matematika", "text": "Vydej se do Hor násobilky nebo si procvič zlomky. Na mapě tě čeká 116 témat od první až po devátou třídu.", "image": "assets/shots/matematikanek-1.webp", "accent": "#a4f3cd", "format": "tablet"}, {"app": "anglictinek", "title": "Angličtínek", "genre": "Android · Angličtina", "text": "S pandou Pip se naučíš první anglické pozdravy. Pak si vyzkoušej poslech, přečti si příběh nebo si zahraj jednu ze sedmi her.", "image": "assets/shots/anglictinek-0.webp", "accent": "#8adfff", "format": "phone"}, {"app": "vedanek", "title": "Vědánek", "genre": "Android · Věda a technika", "text": "Proč žárovka svítí a jak zapojit obvod? S Otou prozkoumej fyziku, chemii, elektroniku i elektrotechniku v krátkých lekcích.", "image": "assets/shots/vedanek-home.png", "accent": "#c9b5ff", "format": "phone"}], "generated": "2027-01-02T12:13"};
 window.APPS = [
  {
   "id": "audioforge",
@@ -1286,14 +1286,14 @@ window.APPS = [
    {
     "repo": "mailforge",
     "label": "Linux, Windows",
-    "tag": "v1.0.0",
-    "updated": "2027-01-02T07:34:30Z"
+    "tag": "v1.2.0",
+    "updated": "2027-01-02T08:28:12Z"
    },
    {
     "repo": "mailforge-android",
     "label": "Android",
-    "tag": "v1.2.0",
-    "updated": "2027-01-02T07:52:45Z"
+    "tag": "v1.3.0",
+    "updated": "2027-01-02T08:31:13Z"
    }
   ],
   "features": [
@@ -1312,8 +1312,7 @@ window.APPS = [
   "website": "/mailforge/",
   "websiteLabel": "O aplikaci pro Android a soukromí",
   "pdf": {
-   "repo": "mailforge",
-   "path": "docs/MailForge-prirucka.pdf"
+   "static": "assets/docs/mailforge-prirucka.pdf"
   },
   "iconPath": "assets/icons/mailforge.svg",
   "icon2Path": "",
@@ -1332,8 +1331,64 @@ window.APPS = [
     "caption": "Dnes"
    }
   ],
-  "updated": "2027-01-02T07:52:45Z",
+  "updated": "2027-01-02T08:31:13Z",
   "manual": "manual/mailforge.html"
+ },
+ {
+  "id": "officeforge",
+  "name": "OfficeForge",
+  "tagline": "Dokumenty, tabulky a prezentace v jedné aplikaci pro Android. Otevírá soubory Word, Excel a PowerPoint z OneDrivu, pCloudu i telefonu.",
+  "category": "work",
+  "platforms": [
+   "android"
+  ],
+  "color": "#14b8a6",
+  "repos": [
+   {
+    "repo": "officeforge-android",
+    "label": "Android",
+    "tag": "v0.1.0",
+    "updated": "2027-01-02T11:11:09Z"
+   }
+  ],
+  "features": [
+   "Dokumenty, tabulky a prezentace v jedné aplikaci",
+   "OneDrive a pCloud: otevření, úpravy bez připojení a uložení zpět",
+   "Před první úpravou se originál odloží do záloh",
+   "České názvy funkcí v tabulkách, promítání prezentací",
+   "Export do PDF a tisk",
+   "Zkušební verze – složité prvky se po uložení můžou změnit"
+  ],
+  "tech": [
+   "Kotlin",
+   "Rust"
+  ],
+  "pdf": {
+   "static": "assets/docs/officeforge-prirucka.pdf"
+  },
+  "iconPath": "assets/icons/officeforge.svg",
+  "icon2Path": "",
+  "pdfPath": "assets/docs/officeforge-prirucka.pdf",
+  "shots": [
+   {
+    "src": "assets/shots/officeforge-0.webp",
+    "caption": "Dokumenty"
+   },
+   {
+    "src": "assets/shots/officeforge-1.webp",
+    "caption": "Tabulky"
+   },
+   {
+    "src": "assets/shots/officeforge-2.webp",
+    "caption": "Prezentace"
+   },
+   {
+    "src": "assets/shots/officeforge-3.webp",
+    "caption": "Uložení a sdílení"
+   }
+  ],
+  "updated": "2027-01-02T11:11:09Z",
+  "manual": "manual/officeforge.html"
  },
  {
   "id": "vykresy",
@@ -2006,8 +2061,8 @@ window.APPS = [
    {
     "repo": "lomnice",
     "label": "Windows, Linux a Android",
-    "tag": "v1.7.0",
-    "updated": "2026-12-29T19:07:36Z"
+    "tag": "v1.8.0",
+    "updated": "2027-01-02T09:56:31Z"
    }
   ],
   "features": [
@@ -2041,7 +2096,7 @@ window.APPS = [
     "caption": "Titulka – Nová hra, Načíst hru, Volná prohlídka, Letět dronem"
    }
   ],
-  "updated": "2026-12-29T19:07:36Z",
+  "updated": "2027-01-02T09:56:31Z",
   "manual": "manual/lomnice.html"
  },
  {

@@ -667,110 +667,110 @@ window.RELEASES = {
   ]
  },
  "lomnice": {
-  "tag": "v1.7.0",
-  "name": "Lomnice 3D 1.7.0",
-  "date": "2026-12-29T19:07:36Z",
-  "url": "https://github.com/krovak1/lomnice/releases/tag/v1.7.0",
+  "tag": "v1.8.0",
+  "name": "Lomnice 3D 1.8.0",
+  "date": "2027-01-02T09:56:31Z",
+  "url": "https://github.com/krovak1/lomnice/releases/tag/v1.8.0",
   "assets": [
    {
-    "name": "lomnice-3d-1.7.0-amd64.deb",
-    "url": "https://github.com/krovak1/lomnice/releases/download/v1.7.0/lomnice-3d-1.7.0-amd64.deb",
-    "size": 310205660,
+    "name": "lomnice-3d-1.8.0-amd64.deb",
+    "url": "https://github.com/krovak1/lomnice/releases/download/v1.8.0/lomnice-3d-1.8.0-amd64.deb",
+    "size": 311221036,
     "n": 1
    },
    {
-    "name": "lomnice-3d-1.7.0-setup.exe",
-    "url": "https://github.com/krovak1/lomnice/releases/download/v1.7.0/lomnice-3d-1.7.0-setup.exe",
-    "size": 320716782,
+    "name": "lomnice-3d-1.8.0-setup.exe",
+    "url": "https://github.com/krovak1/lomnice/releases/download/v1.8.0/lomnice-3d-1.8.0-setup.exe",
+    "size": 322265248,
     "n": 2
    },
    {
-    "name": "lomnice-3d-1.7.0-x86_64.rpm",
-    "url": "https://github.com/krovak1/lomnice/releases/download/v1.7.0/lomnice-3d-1.7.0-x86_64.rpm",
-    "size": 294900789,
+    "name": "lomnice-3d-1.8.0-x86_64.rpm",
+    "url": "https://github.com/krovak1/lomnice/releases/download/v1.8.0/lomnice-3d-1.8.0-x86_64.rpm",
+    "size": 296234629,
     "n": 2
    },
    {
-    "name": "lomnice-3d-1.7.0.apk",
-    "url": "https://github.com/krovak1/lomnice/releases/download/v1.7.0/lomnice-3d-1.7.0.apk",
-    "size": 259545527,
-    "n": 12
+    "name": "lomnice-3d-1.8.0.apk",
+    "url": "https://github.com/krovak1/lomnice/releases/download/v1.8.0/lomnice-3d-1.8.0.apk",
+    "size": 261425758,
+    "n": 2
    },
    {
     "name": "SHA256SUMS.txt",
-    "url": "https://github.com/krovak1/lomnice/releases/download/v1.7.0/SHA256SUMS.txt",
+    "url": "https://github.com/krovak1/lomnice/releases/download/v1.8.0/SHA256SUMS.txt",
     "size": 367,
     "n": 1
    }
   ]
  },
  "mailforge": {
-  "tag": "v1.0.0",
-  "name": "MailForge 1.0.0",
-  "date": "2027-01-02T07:34:30Z",
-  "url": "https://github.com/krovak1/mailforge/releases/tag/v1.0.0",
+  "tag": "v1.2.0",
+  "name": "MailForge 1.2.0",
+  "date": "2027-01-02T08:28:12Z",
+  "url": "https://github.com/krovak1/mailforge/releases/tag/v1.2.0",
   "assets": [
    {
-    "name": "mailforge-1.0.0-1-any.pkg.tar.zst",
-    "url": "https://github.com/krovak1/mailforge/releases/download/v1.0.0/mailforge-1.0.0-1-any.pkg.tar.zst",
-    "size": 116402,
+    "name": "mailforge-1.2.0-1-any.pkg.tar.zst",
+    "url": "https://github.com/krovak1/mailforge/releases/download/v1.2.0/mailforge-1.2.0-1-any.pkg.tar.zst",
+    "size": 126104,
     "n": 1
    },
    {
-    "name": "mailforge-1.0.0-1.fc44.noarch.rpm",
-    "url": "https://github.com/krovak1/mailforge/releases/download/v1.0.0/mailforge-1.0.0-1.fc44.noarch.rpm",
-    "size": 105644,
+    "name": "mailforge-1.2.0-1.fc44.noarch.rpm",
+    "url": "https://github.com/krovak1/mailforge/releases/download/v1.2.0/mailforge-1.2.0-1.fc44.noarch.rpm",
+    "size": 113948,
     "n": 2
    },
    {
-    "name": "MailForge-1.0.0-portable.exe",
-    "url": "https://github.com/krovak1/mailforge/releases/download/v1.0.0/MailForge-1.0.0-portable.exe",
-    "size": 185630939,
+    "name": "MailForge-1.2.0-portable.exe",
+    "url": "https://github.com/krovak1/mailforge/releases/download/v1.2.0/MailForge-1.2.0-portable.exe",
+    "size": 185667100,
     "n": 1
    },
    {
-    "name": "MailForge-1.0.0-portable.zip",
-    "url": "https://github.com/krovak1/mailforge/releases/download/v1.0.0/MailForge-1.0.0-portable.zip",
-    "size": 186695124,
+    "name": "MailForge-1.2.0-portable.zip",
+    "url": "https://github.com/krovak1/mailforge/releases/download/v1.2.0/MailForge-1.2.0-portable.zip",
+    "size": 186730804,
     "n": 1
    },
    {
-    "name": "MailForge-1.0.0-setup.exe",
-    "url": "https://github.com/krovak1/mailforge/releases/download/v1.0.0/MailForge-1.0.0-setup.exe",
-    "size": 130667868,
+    "name": "MailForge-1.2.0-setup.exe",
+    "url": "https://github.com/krovak1/mailforge/releases/download/v1.2.0/MailForge-1.2.0-setup.exe",
+    "size": 130732425,
     "n": 1
    },
    {
-    "name": "mailforge-1.0.0.tar.gz",
-    "url": "https://github.com/krovak1/mailforge/releases/download/v1.0.0/mailforge-1.0.0.tar.gz",
-    "size": 175077,
+    "name": "mailforge-1.2.0.tar.gz",
+    "url": "https://github.com/krovak1/mailforge/releases/download/v1.2.0/mailforge-1.2.0.tar.gz",
+    "size": 185781,
     "n": 1
    },
    {
-    "name": "mailforge_1.0.0_all.deb",
-    "url": "https://github.com/krovak1/mailforge/releases/download/v1.0.0/mailforge_1.0.0_all.deb",
-    "size": 94444,
+    "name": "mailforge_1.2.0_all.deb",
+    "url": "https://github.com/krovak1/mailforge/releases/download/v1.2.0/mailforge_1.2.0_all.deb",
+    "size": 102398,
     "n": 1
    }
   ]
  },
  "mailforge-android": {
-  "tag": "v1.2.0",
-  "name": "MailForge 1.2.0",
-  "date": "2027-01-02T07:52:45Z",
-  "url": "https://github.com/krovak1/mailforge-android/releases/tag/v1.2.0",
+  "tag": "v1.3.0",
+  "name": "MailForge 1.3.0",
+  "date": "2027-01-02T08:31:13Z",
+  "url": "https://github.com/krovak1/mailforge-android/releases/tag/v1.3.0",
   "assets": [
    {
-    "name": "MailForge-1.2.0-android.apk",
-    "url": "https://github.com/krovak1/mailforge-android/releases/download/v1.2.0/MailForge-1.2.0-android.apk",
-    "size": 13099980,
-    "n": 0
+    "name": "MailForge-1.3.0-android.apk",
+    "url": "https://github.com/krovak1/mailforge-android/releases/download/v1.3.0/MailForge-1.3.0-android.apk",
+    "size": 13116364,
+    "n": 2
    },
    {
     "name": "SHA256SUMS.txt",
-    "url": "https://github.com/krovak1/mailforge-android/releases/download/v1.2.0/SHA256SUMS.txt",
+    "url": "https://github.com/krovak1/mailforge-android/releases/download/v1.3.0/SHA256SUMS.txt",
     "size": 94,
-    "n": 0
+    "n": 1
    }
   ]
  },
@@ -874,7 +874,7 @@ window.RELEASES = {
     "name": "Mloci-1.9.2.apk",
     "url": "https://github.com/krovak1/mloci/releases/download/v1.9.2/Mloci-1.9.2.apk",
     "size": 116439911,
-    "n": 1
+    "n": 2
    }
   ]
  },
@@ -1051,6 +1051,26 @@ window.RELEASES = {
     "url": "https://github.com/krovak1/newsforge/releases/download/v1.4.0/newsforge_1.4.0_all.deb",
     "size": 189576,
     "n": 1
+   }
+  ]
+ },
+ "officeforge-android": {
+  "tag": "v0.1.0",
+  "name": "OfficeForge 0.1.0",
+  "date": "2027-01-02T11:11:09Z",
+  "url": "https://github.com/krovak1/officeforge-android/releases/tag/v0.1.0",
+  "assets": [
+   {
+    "name": "OfficeForge-0.1.0-android.apk",
+    "url": "https://github.com/krovak1/officeforge-android/releases/download/v0.1.0/OfficeForge-0.1.0-android.apk",
+    "size": 48936108,
+    "n": 0
+   },
+   {
+    "name": "SHA256SUMS.txt",
+    "url": "https://github.com/krovak1/officeforge-android/releases/download/v0.1.0/SHA256SUMS.txt",
+    "size": 96,
+    "n": 0
    }
   ]
  },
@@ -1530,7 +1550,7 @@ window.RELEASES = {
     "name": "Vykres-desky-1.1.1-portable.exe",
     "url": "https://github.com/krovak1/vykresy/releases/download/v1.1.1/Vykres-desky-1.1.1-portable.exe",
     "size": 110578675,
-    "n": 1
+    "n": 3
    },
    {
     "name": "Vykres-desky-1.1.1-setup.exe",
