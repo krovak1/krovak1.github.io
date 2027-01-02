@@ -1,4 +1,4 @@
-window.SITE = {"owner": "krovak1", "author": "Marek Chromý", "site_title": "Marek Chromý – aplikace", "contact_email": "marekchromy@seznam.cz", "categories": {"media": "Multimédia", "cloud": "Cloud a synchronizace", "system": "Systém a zdraví", "work": "Práce a firma", "games": "Hry", "education": "Výuka"}, "donate": {"account": "1945649073/0800", "bank": "Česká spořitelna", "iban": "CZ2408000000001945649073", "bic": "GIBACZPX", "message": "Podpora aplikací", "qr": "assets/qr-platba.svg"}, "promos": [{"app": "mloci", "title": "Mloci", "genre": "Strategie v reálném čase", "text": "Hlídka na Tana Mase už tři dny mlčí. Vyber si jeden ze tří národů a rozhodni, komu bude patřit pobřeží.", "image": "mloci/foto/priliv.webp", "accent": "#f5cb91"}, {"app": "lomnice", "title": "Lomnice 3D", "genre": "Detektivní RPG", "text": "Projeď se po Lomnici u Tišnova, vyslechni svědky a poskládej stopy. Po službě si můžeš zahrát fotbal nebo vzít směnu v JZD.", "image": "assets/shots/lomnice-jzd.webp", "accent": "#a8edbe"}, {"app": "mujdoom", "title": "MujDoom: Invaze", "genre": "Akční střílečka", "text": "Nad parkem se vznáší mateřská loď. Odraz vlny ufounů sám nebo pozvi kamarády do hry pomocí QR kódu.", "image": "assets/shots/mujdoom-2-new-desert.webp", "accent": "#ffb18a"}, {"app": "tiskanek", "title": "Tiskánek", "genre": "Android · Čtení a psaní", "text": "Vyber si jednu z 50 ilustrovaných pohádek. Poslouchej české předčítání, sleduj zvýrazněná slova a zkus si je přečíst sám.", "image": "assets/shots/tiskanek-3.webp", "accent": "#ffc09a", "format": "tablet"}, {"app": "matematikanek", "title": "Matematikánek", "genre": "Android · Matematika", "text": "Vydej se do Hor násobilky nebo si procvič zlomky. Na mapě tě čeká 116 témat od první až po devátou třídu.", "image": "assets/shots/matematikanek-1.webp", "accent": "#a4f3cd", "format": "tablet"}, {"app": "anglictinek", "title": "Angličtínek", "genre": "Android · Angličtina", "text": "S pandou Pip se naučíš první anglické pozdravy. Pak si vyzkoušej poslech, přečti si příběh nebo si zahraj jednu ze sedmi her.", "image": "assets/shots/anglictinek-0.webp", "accent": "#8adfff", "format": "phone"}, {"app": "vedanek", "title": "Vědánek", "genre": "Android · Věda a technika", "text": "Proč žárovka svítí a jak zapojit obvod? S Otou prozkoumej fyziku, chemii, elektroniku i elektrotechniku v krátkých lekcích.", "image": "assets/shots/vedanek-home.png", "accent": "#c9b5ff", "format": "phone"}], "generated": "2027-01-01T22:10"};
+window.SITE = {"owner": "krovak1", "author": "Marek Chromý", "site_title": "Marek Chromý – aplikace", "contact_email": "marekchromy@seznam.cz", "categories": {"media": "Multimédia", "cloud": "Cloud a synchronizace", "system": "Systém a zdraví", "work": "Práce a firma", "games": "Hry", "education": "Výuka"}, "donate": {"account": "1945649073/0800", "bank": "Česká spořitelna", "iban": "CZ2408000000001945649073", "bic": "GIBACZPX", "message": "Podpora aplikací", "qr": "assets/qr-platba.svg"}, "promos": [{"app": "mloci", "title": "Mloci", "genre": "Strategie v reálném čase", "text": "Hlídka na Tana Mase už tři dny mlčí. Vyber si jeden ze tří národů a rozhodni, komu bude patřit pobřeží.", "image": "mloci/foto/priliv.webp", "accent": "#f5cb91"}, {"app": "lomnice", "title": "Lomnice 3D", "genre": "Detektivní RPG", "text": "Projeď se po Lomnici u Tišnova, vyslechni svědky a poskládej stopy. Po službě si můžeš zahrát fotbal nebo vzít směnu v JZD.", "image": "assets/shots/lomnice-jzd.webp", "accent": "#a8edbe"}, {"app": "mujdoom", "title": "MujDoom: Invaze", "genre": "Akční střílečka", "text": "Nad parkem se vznáší mateřská loď. Odraz vlny ufounů sám nebo pozvi kamarády do hry pomocí QR kódu.", "image": "assets/shots/mujdoom-2-new-desert.webp", "accent": "#ffb18a"}, {"app": "tiskanek", "title": "Tiskánek", "genre": "Android · Čtení a psaní", "text": "Vyber si jednu z 50 ilustrovaných pohádek. Poslouchej české předčítání, sleduj zvýrazněná slova a zkus si je přečíst sám.", "image": "assets/shots/tiskanek-3.webp", "accent": "#ffc09a", "format": "tablet"}, {"app": "matematikanek", "title": "Matematikánek", "genre": "Android · Matematika", "text": "Vydej se do Hor násobilky nebo si procvič zlomky. Na mapě tě čeká 116 témat od první až po devátou třídu.", "image": "assets/shots/matematikanek-1.webp", "accent": "#a4f3cd", "format": "tablet"}, {"app": "anglictinek", "title": "Angličtínek", "genre": "Android · Angličtina", "text": "S pandou Pip se naučíš první anglické pozdravy. Pak si vyzkoušej poslech, přečti si příběh nebo si zahraj jednu ze sedmi her.", "image": "assets/shots/anglictinek-0.webp", "accent": "#8adfff", "format": "phone"}, {"app": "vedanek", "title": "Vědánek", "genre": "Android · Věda a technika", "text": "Proč žárovka svítí a jak zapojit obvod? S Otou prozkoumej fyziku, chemii, elektroniku i elektrotechniku v krátkých lekcích.", "image": "assets/shots/vedanek-home.png", "accent": "#c9b5ff", "format": "phone"}], "generated": "2027-01-02T08:53"};
 window.APPS = [
  {
   "id": "audioforge",
@@ -1272,6 +1272,70 @@ window.APPS = [
   "manual": "manual/rozpocet.html"
  },
  {
+  "id": "mailforge",
+  "name": "MailForge",
+  "tagline": "Pošta, kalendář a kontakty v jedné české aplikaci pro Linux, Windows a Android. Všechny schránky pohromadě, widgety a ochrana před spamem.",
+  "category": "work",
+  "platforms": [
+   "linux",
+   "windows",
+   "android"
+  ],
+  "color": "#14b8a6",
+  "repos": [
+   {
+    "repo": "mailforge",
+    "label": "Linux, Windows",
+    "tag": "v1.0.0",
+    "updated": "2027-01-02T07:34:30Z"
+   },
+   {
+    "repo": "mailforge-android",
+    "label": "Android",
+    "tag": "v1.2.0",
+    "updated": "2027-01-02T07:52:45Z"
+   }
+  ],
+  "features": [
+   "Outlook.com, Gmail, Seznam, Centrum a další přes IMAP nebo POP3",
+   "Společná doručená pošta, konverzace, odeslat později a vrácení odeslané zprávy",
+   "Kalendář: den, 3 dny, týden, měsíc a program",
+   "Kontakty z Googlu a Microsoftu s našeptáváním adres",
+   "Pravidla pro příchozí poštu a ochrana před spamem přímo v zařízení",
+   "Widgety na plochu, na Androidu 21 druhů"
+  ],
+  "tech": [
+   "Python",
+   "PyQt6",
+   "Kotlin/Java"
+  ],
+  "website": "/mailforge/",
+  "websiteLabel": "O aplikaci pro Android a soukromí",
+  "pdf": {
+   "repo": "mailforge",
+   "path": "docs/MailForge-prirucka.pdf"
+  },
+  "iconPath": "assets/icons/mailforge.svg",
+  "icon2Path": "",
+  "pdfPath": "assets/docs/mailforge-prirucka.pdf",
+  "shots": [
+   {
+    "src": "assets/shots/mailforge-0.webp",
+    "caption": "Pošta"
+   },
+   {
+    "src": "assets/shots/mailforge-1.webp",
+    "caption": "Kalendář"
+   },
+   {
+    "src": "assets/shots/mailforge-2.webp",
+    "caption": "Dnes"
+   }
+  ],
+  "updated": "2027-01-02T07:52:45Z",
+  "manual": "manual/mailforge.html"
+ },
+ {
   "id": "vykresy",
   "name": "Výkres pracovní desky",
   "tagline": "Výkresy kuchyňských pracovních desek s výřezy a LDTD desek s otvory pro panty. V prohlížeči i jako program, s průvodkou do PDF.",
@@ -1301,12 +1365,13 @@ window.APPS = [
    "Electron",
    "JavaScript"
   ],
-  "play": "/vykresy/",
-  "playLabel": "Otevřít v prohlížeči",
   "pdf": {
    "repo": "vykresy",
    "path": "docs/Vykresy-prirucka.pdf"
   },
+  "play": "/vykresy/",
+  "playLabel": "Otevřít v prohlížeči",
+  "manualLive": true,
   "iconPath": "assets/icons/vykresy.png",
   "icon2Path": "",
   "pdfPath": "assets/docs/vykresy-prirucka.pdf",
@@ -1993,8 +2058,8 @@ window.APPS = [
   "features": [
    "Česky i anglicky namluvený prolog, epilog a deníky všech 18 misí ve třech dějstvích se třemi obtížnostmi",
    "Aliance, Mloci a Zahradníci: 36 jednotek, 30 budov a speciální zbraně",
-   "24 bojišť, Deathmatch pro šest hráčů, Team Deathmatch až 3 na 3 a volitelný sdílený výhled",
-   "Sedm velikostí map, čtyři obtížnosti a nastavitelné zásoby krakatitu a metanu",
+   "Bitvy proti počítači na 21 místech skutečného světa s generovanými mapami",
+   "Čtyři velikosti map, čtyři obtížnosti a nastavitelné zásoby krakatitu a metanu",
    "LAN s QR pozvánkami v prohlížeči i na počítači, dotykové ovládání a 3D galerie",
    "36 fotorealistických portrétů reagujících na hlas a rozkazy, nové modely pěchoty a Hana Povondrová v exoskeletu"
   ],

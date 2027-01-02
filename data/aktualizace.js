@@ -508,7 +508,7 @@ window.RELEASES = {
     "name": "GDrive-Klient-1.0.0.apk",
     "url": "https://github.com/krovak1/gdrive/releases/download/v1.0.0/GDrive-Klient-1.0.0.apk",
     "size": 16251553,
-    "n": 3
+    "n": 4
    },
    {
     "name": "GDrive-Klient-1.0.0.deb",
@@ -704,6 +704,76 @@ window.RELEASES = {
    }
   ]
  },
+ "mailforge": {
+  "tag": "v1.0.0",
+  "name": "MailForge 1.0.0",
+  "date": "2027-01-02T07:34:30Z",
+  "url": "https://github.com/krovak1/mailforge/releases/tag/v1.0.0",
+  "assets": [
+   {
+    "name": "mailforge-1.0.0-1-any.pkg.tar.zst",
+    "url": "https://github.com/krovak1/mailforge/releases/download/v1.0.0/mailforge-1.0.0-1-any.pkg.tar.zst",
+    "size": 116402,
+    "n": 1
+   },
+   {
+    "name": "mailforge-1.0.0-1.fc44.noarch.rpm",
+    "url": "https://github.com/krovak1/mailforge/releases/download/v1.0.0/mailforge-1.0.0-1.fc44.noarch.rpm",
+    "size": 105644,
+    "n": 2
+   },
+   {
+    "name": "MailForge-1.0.0-portable.exe",
+    "url": "https://github.com/krovak1/mailforge/releases/download/v1.0.0/MailForge-1.0.0-portable.exe",
+    "size": 185630939,
+    "n": 1
+   },
+   {
+    "name": "MailForge-1.0.0-portable.zip",
+    "url": "https://github.com/krovak1/mailforge/releases/download/v1.0.0/MailForge-1.0.0-portable.zip",
+    "size": 186695124,
+    "n": 1
+   },
+   {
+    "name": "MailForge-1.0.0-setup.exe",
+    "url": "https://github.com/krovak1/mailforge/releases/download/v1.0.0/MailForge-1.0.0-setup.exe",
+    "size": 130667868,
+    "n": 1
+   },
+   {
+    "name": "mailforge-1.0.0.tar.gz",
+    "url": "https://github.com/krovak1/mailforge/releases/download/v1.0.0/mailforge-1.0.0.tar.gz",
+    "size": 175077,
+    "n": 1
+   },
+   {
+    "name": "mailforge_1.0.0_all.deb",
+    "url": "https://github.com/krovak1/mailforge/releases/download/v1.0.0/mailforge_1.0.0_all.deb",
+    "size": 94444,
+    "n": 1
+   }
+  ]
+ },
+ "mailforge-android": {
+  "tag": "v1.2.0",
+  "name": "MailForge 1.2.0",
+  "date": "2027-01-02T07:52:45Z",
+  "url": "https://github.com/krovak1/mailforge-android/releases/tag/v1.2.0",
+  "assets": [
+   {
+    "name": "MailForge-1.2.0-android.apk",
+    "url": "https://github.com/krovak1/mailforge-android/releases/download/v1.2.0/MailForge-1.2.0-android.apk",
+    "size": 13099980,
+    "n": 0
+   },
+   {
+    "name": "SHA256SUMS.txt",
+    "url": "https://github.com/krovak1/mailforge-android/releases/download/v1.2.0/SHA256SUMS.txt",
+    "size": 94,
+    "n": 0
+   }
+  ]
+ },
  "matematikanek": {
   "tag": "v4.0.1",
   "name": "Android 4.0.1",
@@ -780,31 +850,31 @@ window.RELEASES = {
     "name": "mloci-1.9.2-amd64.deb",
     "url": "https://github.com/krovak1/mloci/releases/download/v1.9.2/mloci-1.9.2-amd64.deb",
     "size": 212513560,
-    "n": 0
+    "n": 1
    },
    {
     "name": "mloci-1.9.2-portable.exe",
     "url": "https://github.com/krovak1/mloci/releases/download/v1.9.2/mloci-1.9.2-portable.exe",
     "size": 214662130,
-    "n": 0
+    "n": 1
    },
    {
     "name": "mloci-1.9.2-setup.exe",
     "url": "https://github.com/krovak1/mloci/releases/download/v1.9.2/mloci-1.9.2-setup.exe",
     "size": 224832445,
-    "n": 0
+    "n": 1
    },
    {
     "name": "mloci-1.9.2-x86_64.rpm",
     "url": "https://github.com/krovak1/mloci/releases/download/v1.9.2/mloci-1.9.2-x86_64.rpm",
     "size": 200541416,
-    "n": 0
+    "n": 2
    },
    {
     "name": "Mloci-1.9.2.apk",
     "url": "https://github.com/krovak1/mloci/releases/download/v1.9.2/Mloci-1.9.2.apk",
     "size": 116439911,
-    "n": 0
+    "n": 1
    }
   ]
  },
@@ -1460,25 +1530,25 @@ window.RELEASES = {
     "name": "Vykres-desky-1.1.1-portable.exe",
     "url": "https://github.com/krovak1/vykresy/releases/download/v1.1.1/Vykres-desky-1.1.1-portable.exe",
     "size": 110578675,
-    "n": 0
+    "n": 1
    },
    {
     "name": "Vykres-desky-1.1.1-setup.exe",
     "url": "https://github.com/krovak1/vykresy/releases/download/v1.1.1/Vykres-desky-1.1.1-setup.exe",
     "size": 121504417,
-    "n": 0
+    "n": 1
    },
    {
     "name": "vykres-desky-1.1.1.deb",
     "url": "https://github.com/krovak1/vykresy/releases/download/v1.1.1/vykres-desky-1.1.1.deb",
     "size": 101522240,
-    "n": 0
+    "n": 1
    },
    {
     "name": "vykres-desky-1.1.1.rpm",
     "url": "https://github.com/krovak1/vykresy/releases/download/v1.1.1/vykres-desky-1.1.1.rpm",
     "size": 90092608,
-    "n": 0
+    "n": 2
    }
   ]
  },

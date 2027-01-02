@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Manuál – Mloci: Válka po sto letech · Marek Chromý – aplikace</title>
 <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
-<link rel="stylesheet" href="../assets/style.css?v=20270101221058">
+<link rel="stylesheet" href="../assets/style.css?v=20270102085354">
 <script>try{var t=localStorage.getItem('theme');if(t)document.documentElement.dataset.theme=t;else if(matchMedia('(prefers-color-scheme: light)').matches)document.documentElement.dataset.theme='light'}catch(e){}</script>
 <style>
 .m-wrap{display:grid;grid-template-columns:260px 1fr;gap:36px;max-width:1200px;margin:0 auto;padding:0 clamp(16px,4vw,40px)}
@@ -97,7 +97,7 @@ body{--c:#0891b2}
   <nav class="m-toc" id="toc"><a class="toc-main" href="#g">Návod krok za krokem</a><a class="toc-sub" href="#g-instalace">Instalace</a><a class="toc-sub" href="#g-jak-se-hraje">Jak se hraje</a><a class="toc-sub" href="#g-ovladani-pocitac">Ovládání (počítač)</a><a class="toc-sub" href="#g-hra-po-siti">Hra po síti</a><span class="toc-adv">Pro pokročilé</span><a class="toc-sub" href="#s0">README</a></nav>
   <main style="padding:0;max-width:none;min-width:0">
     <div class="m-head"><img src="../mloci/hrat/assets/ikona.png" alt="" onerror="this.remove()"><div><h1>Manuál – Mloci: Válka po sto letech</h1><p>Česká realtimová strategie na motivy Čapkovy Války s mloky. V roce 2036 se moře znovu hýbe – tři národy, příběhová kampaň a síťové bitvy.</p></div><a class="btn primary" href="../index.html#/app/mloci/stahnout">Stáhnout</a></div>
-    <section class="doc guide" id="g"><div class="doc-head"><h1>Návod krok za krokem</h1><span class="src-link">aktualizováno 01. 01. 2027</span></div><p><strong>Rok 2036.</strong> Sto let po první válce se moře znovu hýbe. Mloci je <strong>česká realtimová strategie</strong> na motivy románu Karla Čapka <em>Válka s mloky</em> se třemi národy: <strong>Aliance</strong>, <strong>Mloci</strong> a <strong>Zahradníci</strong> (36 jednotek, 30 budov).</p>
+    <section class="doc guide" id="g"><div class="doc-head"><h1>Návod krok za krokem</h1><span class="src-link">aktualizováno 02. 01. 2027</span></div><p><strong>Rok 2036.</strong> Sto let po první válce se moře znovu hýbe. Mloci je <strong>česká realtimová strategie</strong> na motivy románu Karla Čapka <em>Válka s mloky</em> se třemi národy: <strong>Aliance</strong>, <strong>Mloci</strong> a <strong>Zahradníci</strong> (36 jednotek, 30 budov).</p>
 <p>Nechceš nic instalovat? <strong><a target="_blank" rel="noopener" href="https://krovak1.github.io/mloci/hrat/">Hraj online</a></strong>. Obrázky, příběh a novinky najdeš na <strong><a target="_blank" rel="noopener" href="https://krovak1.github.io/mloci/">webu hry</a></strong>.</p>
 <h2 id="g-instalace">Instalace</h2>
 <h3 id="g-kde-aplikaci-stahnout">Kde aplikaci stáhnout</h3>
@@ -202,9 +202,8 @@ body{--c:#0891b2}
 <li>V nastavení nové mapy zvolíš <strong>zásoby</strong> (výchozí 5 000 krakatitu na krystal, 15 000 metanu na vrt). Kliknutím na krystal nebo vrt uvidíš, kolik zbývá. V LAN rozhoduje hostitel.</li>
 <li>Jazyk (čeština / angličtina včetně dabingu) přepneš tlačítkem vpravo nahoře.</li>
 </ol>
-<h3>Jak hrát 3 na 3</h3>
-<p>V nabídce Bitva proti počítači zvol Team Deathmatch a vyber mapu. Klikni na Doplnit počítačem. Dostaneš dva spojence a tři soupeře. V LAN nejdřív počkej na připojení ostatních hráčů. Doplnění obsadí i volná síťová místa.</p>
-<p>Sdílený výhled ukazuje průzkum spojenců na mapě i minimapě. V režimu Deathmatch bojuje každý proti všem. Hráč po ztrátě poslední budovy vypadává. Vítězí poslední zbývající tým nebo hráč.</p>
+<h3 id="g-jak-hrat-3-na-3">Jak hrát 3 na 3</h3>
+<p>V nabídce Bitva proti počítači zvol <strong>Team Deathmatch</strong> a vyber mapu. Klikni na <strong>Doplnit počítačem</strong> – dostaneš dva spojence a tři soupeře. V LAN nejdřív počkej na připojení ostatních hráčů. Sdílený výhled ukazuje průzkum spojenců na mapě i minimapě. Hráč po ztrátě poslední budovy vypadává, vítězí poslední tým nebo hráč.</p>
 <h2 id="g-ovladani-pocitac">Ovládání (počítač)</h2>
 <table>
 <thead>
@@ -236,7 +235,19 @@ body{--c:#0891b2}
 </tr>
 <tr>
 <td>Kamera</td>
-<td><kbd>W</kbd><kbd>A</kbd><kbd>S</kbd><kbd>D</kbd> nebo kurzor u okraje, <kbd>Insert</kbd> a <kbd>Delete</kbd>, kolečko</td>
+<td><kbd>W</kbd><kbd>A</kbd><kbd>S</kbd><kbd>D</kbd> nebo šipky podle schématu, případně kurzor u okraje, <kbd>Insert</kbd> a <kbd>Delete</kbd>, kolečko</td>
+</tr>
+<tr>
+<td>Útok při přesunu</td>
+<td><kbd>H</kbd> nebo <kbd>Alt</kbd>+<kbd>A</kbd> (WASD), <kbd>A</kbd> nebo <kbd>H</kbd> (šipky), pak klik na cíl</td>
+</tr>
+<tr>
+<td>Zrušení výroby</td>
+<td>klik na ikonu ve frontě, cena se vrátí</td>
+</tr>
+<tr>
+<td>Celá obrazovka na webu</td>
+<td>tlačítko ⛶ vedle Menu</td>
 </tr>
 <tr>
 <td>Pauza, rychlost</td>
@@ -266,7 +277,7 @@ body{--c:#0891b2}
 <p>Kampaň otevírá dvouminutový prolog. Od verze 1.4.0 mají prolog i epilog českého a anglického vypravěče. Epilog následuje po vítězství na Tana Mase v poslední misi. Scény lze přeskočit klávesou Esc nebo tlačítkem na obrazovce.</p>
 <ul>
 <li><strong>Kampaň:</strong> 18 misí ve třech dějstvích, postupně za všechny tři národy, tři obtížnosti.</li>
-<li><strong>Bitva proti počítači:</strong> 24 bojišť, mapa se pokaždé vygeneruje jinak. Sedm velikostí, čtyři obtížnosti.</li>
+<li><strong>Bitva proti počítači:</strong> 24 bojišť, mapa se pokaždé vygeneruje jinak. Sedm velikostí, čtyři obtížnosti. Deathmatch pro šest hráčů, Team Deathmatch až 3 na 3, vlastní týmy a volitelný sdílený výhled. Tlačítko Doplnit počítačem obsadí všechna prázdná místa.</li>
 <li><strong>Hra po síti:</strong> hostitel založí hru, ostatní vyberou hru v seznamu nebo zadají adresu. Na telefonu lze načíst QR kód vedle adresy v předsálí hostitele a připojit se v prohlížeči.</li>
 <li><strong>Tři národy:</strong> Aliance, Mloci, Zahradníci. Dohromady 36 jednotek a 30 budov, každý národ má tři speciální zbraně.</li>
 </ul>
@@ -350,9 +361,14 @@ body{--c:#0891b2}
 <td>Posun kamery</td>
 <td>WASD nebo šipky podle schématu, případně kurzor u okraje</td>
 </tr>
-<tr><td>Útok při přesunu</td><td>H nebo Alt+A při WASD, A nebo H při šipkách, pak klik na cíl</td></tr>
-<tr><td>Zrušení výroby</td><td>Klikni na konkrétní ikonu ve frontě. Vrátí se celá cena.</td></tr>
-<tr><td>Celá obrazovka na webu</td><td>Tlačítko ⛶ vedle Menu v podporovaných prohlížečích.</td></tr>
+<tr>
+<td>Útok při přesunu</td>
+<td>H nebo Alt+A při WASD, A nebo H při šipkách, pak klik na cíl</td>
+</tr>
+<tr>
+<td>Zrušit výrobu</td>
+<td>Klik na konkrétní ikonu ve frontě</td>
+</tr>
 <tr>
 <td>Otočení a přiblížení</td>
 <td>Insert a Delete, kolečko</td>
@@ -384,8 +400,8 @@ body{--c:#0891b2}
   </main>
 </div>
 <footer class="footer"><div class="footer-inner"><div>Marek Chromý · 2027</div><a href="../index.html">Všechny aplikace</a></div></footer>
-<script src="../data/apps.js?v=20270101221058"></script>
-<script src="../assets/donate.js?v=20270101221058"></script>
+<script src="../data/apps.js?v=20270102085354"></script>
+<script src="../assets/donate.js?v=20270102085354"></script>
 <script>
 document.querySelectorAll('.doc pre').forEach(function(p){var b=document.createElement('button');b.className='cp';b.textContent='Kopírovat';b.onclick=function(){var t=p.innerText.replace(/Kopírovat$/,'').trim();(navigator.clipboard?navigator.clipboard.writeText(t):Promise.reject()).then(function(){b.textContent='Zkopírováno';setTimeout(function(){b.textContent='Kopírovat'},1500)},function(){})};p.appendChild(b)});
 var links=[].slice.call(document.querySelectorAll('#toc a'));

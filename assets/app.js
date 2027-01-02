@@ -226,6 +226,7 @@
     if (/\.zip$/.test(n) && /win|portable|x64/.test(n)) return { plat: 'windows', label: 'Portable ZIP (bez instalace)', rank: 3 };
     if (/\.src\.rpm$/.test(n)) return { plat: 'source', label: 'Zdrojový RPM', rank: 9 };
     if (/\.rpm$/.test(n)) return { plat: 'linux', label: 'RPM – Fedora, openSUSE', rank: MY_DISTRO === 'deb' ? 3 : 1, cmd: (/suse/i.test(navigator.userAgent) ? 'sudo zypper install ./' : 'sudo dnf install ./') + name };
+    if (/\.pkg\.tar\.zst$/.test(n)) return { plat: 'linux', label: 'Arch, Manjaro', rank: 3, cmd: 'sudo pacman -U ' + name };
     if (/\.deb$/.test(n)) return { plat: 'linux', label: 'DEB – Debian, Ubuntu, Mint', rank: MY_DISTRO === 'deb' ? 1 : 2, cmd: 'sudo apt install ./' + name };
     if (/\.pkg\.tar\.(zst|xz)$/.test(n)) return { plat: 'linux', label: 'Arch / Manjaro', rank: 4, cmd: 'sudo pacman -U ./' + name };
     if (/pkgbuild/.test(n)) return { plat: 'linux', label: 'PKGBUILD – Arch / Manjaro', rank: 5 };
