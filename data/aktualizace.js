@@ -771,40 +771,40 @@ window.RELEASES = {
   ]
  },
  "mloci": {
-  "tag": "v1.9.0",
-  "name": "Mloci 1.9.0",
-  "date": "2027-01-01T23:54:00Z",
-  "url": "https://github.com/krovak1/mloci/releases/tag/v1.9.0",
+  "tag": "v1.9.2",
+  "name": "Mloci 1.9.2",
+  "date": "2027-01-02T06:39:30Z",
+  "url": "https://github.com/krovak1/mloci/releases/tag/v1.9.2",
   "assets": [
    {
-    "name": "mloci-1.9.0-amd64.deb",
-    "url": "https://github.com/krovak1/mloci/releases/download/v1.9.0/mloci-1.9.0-amd64.deb",
-    "size": 212512980,
-    "n": 1
+    "name": "mloci-1.9.2-amd64.deb",
+    "url": "https://github.com/krovak1/mloci/releases/download/v1.9.2/mloci-1.9.2-amd64.deb",
+    "size": 212513560,
+    "n": 0
    },
    {
-    "name": "mloci-1.9.0-portable.exe",
-    "url": "https://github.com/krovak1/mloci/releases/download/v1.9.0/mloci-1.9.0-portable.exe",
-    "size": 214660885,
-    "n": 1
+    "name": "mloci-1.9.2-portable.exe",
+    "url": "https://github.com/krovak1/mloci/releases/download/v1.9.2/mloci-1.9.2-portable.exe",
+    "size": 214662130,
+    "n": 0
    },
    {
-    "name": "mloci-1.9.0-setup.exe",
-    "url": "https://github.com/krovak1/mloci/releases/download/v1.9.0/mloci-1.9.0-setup.exe",
-    "size": 224832134,
-    "n": 1
+    "name": "mloci-1.9.2-setup.exe",
+    "url": "https://github.com/krovak1/mloci/releases/download/v1.9.2/mloci-1.9.2-setup.exe",
+    "size": 224832445,
+    "n": 0
    },
    {
-    "name": "mloci-1.9.0-x86_64.rpm",
-    "url": "https://github.com/krovak1/mloci/releases/download/v1.9.0/mloci-1.9.0-x86_64.rpm",
-    "size": 200540696,
-    "n": 1
+    "name": "mloci-1.9.2-x86_64.rpm",
+    "url": "https://github.com/krovak1/mloci/releases/download/v1.9.2/mloci-1.9.2-x86_64.rpm",
+    "size": 200541416,
+    "n": 0
    },
    {
-    "name": "Mloci-1.9.0.apk",
-    "url": "https://github.com/krovak1/mloci/releases/download/v1.9.0/Mloci-1.9.0.apk",
+    "name": "Mloci-1.9.2.apk",
+    "url": "https://github.com/krovak1/mloci/releases/download/v1.9.2/Mloci-1.9.2.apk",
     "size": 116439911,
-    "n": 2
+    "n": 0
    }
   ]
  },

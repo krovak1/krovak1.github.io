@@ -6,10 +6,14 @@ import { network } from './network.js';
 const tools=document.createElement('div');
 tools.id='tools';
 tools.innerHTML=`<a href="../">← ${english?'Website':'Web hry'}</a>`;
-if(document.fullscreenEnabled){
+if(document.fullscreenEnabled || document.webkitFullscreenEnabled){
  const b=document.createElement('button');
  b.textContent=english?'Fullscreen':'Celá obrazovka';
- b.onclick=async()=>{if(document.fullscreenElement)await document.exitFullscreen();else await document.documentElement.requestFullscreen()};
+ b.onclick=async()=>{try {
+   const el=document.documentElement;
+   if(document.fullscreenElement || document.webkitFullscreenElement) await (document.exitFullscreen || document.webkitExitFullscreen).call(document);
+   else await (el.requestFullscreen || el.webkitRequestFullscreen).call(el);
+  } catch { Hra.hlaska(english?'Fullscreen unavailable':'Prohlížeč nepovolil celou obrazovku',1) }};
  document.addEventListener('fullscreenchange',()=>b.textContent=document.fullscreenElement?(english?'Window':'Do okna'):(english?'Fullscreen':'Celá obrazovka'));
  tools.append(b);
 }

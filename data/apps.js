@@ -2010,8 +2010,8 @@ window.APPS = [
    {
     "repo": "mloci",
     "label": "Linux, Windows a Android",
-    "tag": "v1.9.0",
-    "updated": "2027-01-01T23:54:00Z"
+    "tag": "v1.9.2",
+    "updated": "2027-01-02T06:39:30Z"
    }
   ],
   "iconPath": "mloci/hrat/assets/ikona.png",
@@ -2030,7 +2030,7 @@ window.APPS = [
     "caption": "Zahradníci u Gízy"
    }
   ],
-  "updated": "2027-01-01T23:54:00Z",
+  "updated": "2027-01-02T06:39:30Z",
   "manual": "manual/mloci.html"
  }
 ];

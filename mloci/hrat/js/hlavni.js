@@ -17,6 +17,7 @@ const $ = s => document.querySelector(s), DT = 1 / TPS;
 const GPU = (() => { try { const g = document.createElement('canvas').getContext('webgl2'), e = g.getExtension('WEBGL_debug_renderer_info'), n = g.getParameter(e ? e.UNMASKED_RENDERER_WEBGL : g.RENDERER); g.getExtension('WEBGL_lose_context')?.loseContext(); return n; } catch { return ''; } })();
 export const N = { kval: /swiftshader|llvmpipe|softpipe|basic render/i.test(GPU) ? 'nizka' : /intel|radeon\(tm\) graphics|vega \d\b/i.test(GPU) && !/arc/i.test(GPU) ? 'stredni' : 'vysoka', filmy: true, posun: 1, okraj: 1, hp: 0, jm: 'Hráč', celk: .9, hudba: .5, zvuky: .8, rec: 1, ...Uloz.cti('nastaveni', {}) };
 export const Hra = {
+  get sipky() { return N.ovladani === 'sipky'; },
   S: null, W: null, H: null, bezi: false, vyber: new Set(), skup: {}, mod: null, mys: { x: innerWidth / 2, y: innerHeight / 2, v: false }, kl: new Set(), pend: [], znacky: [],
   scena() { if (!this.S || this.S.kvN != N.kval) { if (this.S) { location.reload(); return this.S; } this.S = new Scena($('#platno'), N.kval, Zvuk); this.S.kvN = N.kval; } return this.S; },
   async spust(W, ja, o = {}) {
@@ -105,8 +106,8 @@ export const Hra = {
     const K = this.S.K, k = this.kl, m = this.mys;
     if (k.has('Insert')) K.u += dt * 1.6;
     if (k.has('Delete')) K.u -= dt * 1.6;
-    let dx = Number(k.has('KeyD')) - Number(k.has('KeyA'));
-    let dz = Number(k.has('KeyS')) - Number(k.has('KeyW'));
+    let dx = Number(k.has(this.sipky ? 'ArrowRight' : 'KeyD')) - Number(k.has(this.sipky ? 'ArrowLeft' : 'KeyA'));
+    let dz = Number(k.has(this.sipky ? 'ArrowDown' : 'KeyS')) - Number(k.has(this.sipky ? 'ArrowUp' : 'KeyW'));
     // Klávesnice má přednost, aby kurzor u kraje neměnil směr ani rychlost.
     if (!dx && !dz && N.okraj && m.v && !this.zac && !this.box && !this.tahK) {
       const pas = Math.max(14, Math.min(32, Math.round(Math.min(innerWidth, innerHeight) * .025)));
@@ -155,7 +156,13 @@ addEventListener('keydown', e => {
   }
   if (!Hra.bezi || e.target.matches?.('input, textarea, select, [contenteditable=true]')) return;
   const H = Hra;
-  if (/^Key[WASD]$/.test(e.code)) {
+  if (e.code === 'KeyA' && (H.sipky || e.altKey) && !e.ctrlKey && !e.metaKey && !Menu.otevreno()) {
+    e.preventDefault();
+    if (!e.repeat && H.vybrane().some(q => q.vl === H.ja && D[q.typ].z.length)) H.nastavMod({ typ: 'utok' });
+    return;
+  }
+  if (/^(Key[WASD]|Arrow(Up|Left|Down|Right))$/.test(e.code)) {
+    if (e.code.startsWith('Arrow') !== H.sipky) return;
     if (!Menu.otevreno() && !e.ctrlKey && !e.metaKey && !e.altKey) {
       e.preventDefault();
       H.kl.add(e.code);
