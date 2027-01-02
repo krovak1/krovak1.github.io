@@ -24,3 +24,9 @@ export const MISTA = {
   yucatan: { ll: [20.7, -88.6], n: 'Chichén Itzá, Yucatán', stat: 'Mexiko', gen: { hory: .3, voda: .25, stup: 5, les: .7 }, pov: ['dzungle', 'trava', 'skala', 'stepni'], ros: ['palma', 'prales', 'ker', 'kapradi'], ton: [.95, 1.02, .85], voda: ['#0f5a5a', '#3fb3a0'], svit: S('den', .9, .2, '#fff2d8', 3.7, '#b4cbbd', .0036), pam: 'chramy', zv: 'les' },
   noc: { ll: [35.7, 139.7], n: 'Tokio v noci', stat: 'Japonsko', gen: { hory: .25, voda: .35, stup: 4, les: .12 }, pov: ['asfalt', 'beton', 'betonZ', 'dlazba'], ros: ['sakura', 'ker', 'kamen', 'sakura'], ton: [.9, .92, 1.05], voda: ['#0a1c2c', '#1f4a63'], svit: S('noc', .6, .6, '#a9c4ff', 1.5, '#2b3547', .004, 1.9), pam: 'mrakodrapy', zv: 'noc' },
 };
+
+Object.assign(MISTA, {
+  sibir: { ...MISTA.tunguska, ll:[67,128], n:'Sibiřská fronta', stat:'Lena · 256 × 256', vel:256, gen:{hory:.8,voda:.28,stup:5,les:.78}, voda:['#4d869d','#b5edf2'] },
+  afrika: { ...MISTA.sahara, ll:[13,32], n:'Africké rozhraní', stat:'Sahel · 288 × 288', vel:288, gen:{hory:.42,voda:.14,stup:4,les:.22}, ros:MISTA.giza.ros },
+  kontinent: { ...MISTA.madagaskar, ll:[-39,72], n:'Poslední kontinent', stat:'Indický oceán · 320 × 320', vel:320, gen:{hory:.52,voda:.68,stup:4,les:.56} }
+});

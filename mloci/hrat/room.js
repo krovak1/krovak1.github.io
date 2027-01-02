@@ -67,7 +67,15 @@ export class Room {
         if(typeof a.hotov==='boolean')s.hotov=a.hotov;
         this.sync();
       }
-      if(!i&&z.t==='nast'){Object.assign(L,z.lobby);this.sync()}
+      if(!i&&z.t==='nast'){const m=z.lobby;
+        for(const key of ['misto','nazevMista','vel','seed','k','m','mod','sdilet'])
+          if(m[key]!==undefined)L[key]=m[key];
+        if(Array.isArray(m.sloty))L.sloty.forEach((s,j)=>{
+          const a=m.sloty[j];
+          if(!a)return;
+          if(Number.isInteger(a.tym))s.tym=a.tym;
+          if(s.typ!=='hrac' && a.typ==='ai')s.typ='ai';
+        });this.sync()}
       if(!i&&z.t==='start'&&L.sloty.every((s,j)=>!j||s.typ!=='hrac'||s.hotov)){
         L.bezi=true;this.all({t:'start',lobby:L});
       }

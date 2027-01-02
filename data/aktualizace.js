@@ -771,40 +771,40 @@ window.RELEASES = {
   ]
  },
  "mloci": {
-  "tag": "v1.8.0",
-  "name": "Mloci 1.8.0",
-  "date": "2027-01-01T20:59:29Z",
-  "url": "https://github.com/krovak1/mloci/releases/tag/v1.8.0",
+  "tag": "v1.9.0",
+  "name": "Mloci 1.9.0",
+  "date": "2027-01-01T23:54:00Z",
+  "url": "https://github.com/krovak1/mloci/releases/tag/v1.9.0",
   "assets": [
    {
-    "name": "mloci-1.8.0-amd64.deb",
-    "url": "https://github.com/krovak1/mloci/releases/download/v1.8.0/mloci-1.8.0-amd64.deb",
-    "size": 212511692,
+    "name": "mloci-1.9.0-amd64.deb",
+    "url": "https://github.com/krovak1/mloci/releases/download/v1.9.0/mloci-1.9.0-amd64.deb",
+    "size": 212512980,
+    "n": 1
+   },
+   {
+    "name": "mloci-1.9.0-portable.exe",
+    "url": "https://github.com/krovak1/mloci/releases/download/v1.9.0/mloci-1.9.0-portable.exe",
+    "size": 214660885,
+    "n": 1
+   },
+   {
+    "name": "mloci-1.9.0-setup.exe",
+    "url": "https://github.com/krovak1/mloci/releases/download/v1.9.0/mloci-1.9.0-setup.exe",
+    "size": 224832134,
+    "n": 1
+   },
+   {
+    "name": "mloci-1.9.0-x86_64.rpm",
+    "url": "https://github.com/krovak1/mloci/releases/download/v1.9.0/mloci-1.9.0-x86_64.rpm",
+    "size": 200540696,
+    "n": 1
+   },
+   {
+    "name": "Mloci-1.9.0.apk",
+    "url": "https://github.com/krovak1/mloci/releases/download/v1.9.0/Mloci-1.9.0.apk",
+    "size": 116439911,
     "n": 2
-   },
-   {
-    "name": "mloci-1.8.0-portable.exe",
-    "url": "https://github.com/krovak1/mloci/releases/download/v1.8.0/mloci-1.8.0-portable.exe",
-    "size": 214656199,
-    "n": 0
-   },
-   {
-    "name": "mloci-1.8.0-setup.exe",
-    "url": "https://github.com/krovak1/mloci/releases/download/v1.8.0/mloci-1.8.0-setup.exe",
-    "size": 224831163,
-    "n": 0
-   },
-   {
-    "name": "mloci-1.8.0-x86_64.rpm",
-    "url": "https://github.com/krovak1/mloci/releases/download/v1.8.0/mloci-1.8.0-x86_64.rpm",
-    "size": 200539308,
-    "n": 2
-   },
-   {
-    "name": "Mloci-1.8.0.apk",
-    "url": "https://github.com/krovak1/mloci/releases/download/v1.8.0/Mloci-1.8.0.apk",
-    "size": 116435839,
-    "n": 0
    }
   ]
  },

@@ -1,5 +1,5 @@
 // English strings keyed by the original Czech text. Simulation and save keys stay unchanged.
-export const EN = {
+export const EN = {"Vlastní týmy": "Custom teams", "Doplnit počítačem": "Fill with AI", "Sdílený výhled": "Shared vision", "Každý proti každému": "Free for all", "Dva týmy až 3 na 3": "Two teams up to 3v3", "Znič všechny nepřátelské budovy": "Destroy all enemy buildings", "Nejvýše tři hráči v týmu": "Up to three players per team", "Sibiřská fronta": "Siberian Front", "Africké rozhraní": "African Frontier", "Poslední kontinent": "The Last Continent", "Režim": "Mode", "Mapa": "Map",
   "Zásoby na nové mapě": "Deposits on new maps",
   "Krakatit na krystal": "Krakatit per crystal",
   "Metan na vrt": "Methane per well",

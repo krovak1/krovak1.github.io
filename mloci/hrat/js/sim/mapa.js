@@ -2,7 +2,7 @@
 import { MISTA } from '../mista.js';
 import { POLE as C } from './data.js';
 import { nahoda, sumFn, ss, sin, cos, PI2, dl } from './mat.js';
-export const VELIKOSTI = { mala: 96, stredni: 128, velka: 160, obri: 192 };
+export const VELIKOSTI = { mala: 96, stredni: 128, velka: 160, obri: 192, xl: 256, xxl: 288, maxi: 320 };
 export const VOLNO = 0, VODA = 1, SRAZ = 2, PLNO = 3;
 export const LIMITY = { krystal: [5000,10000,20000,50000,100000], vrt: [15000,30000,60000,150000,300000] };
 export function zasoby(o = {}) {
@@ -26,6 +26,11 @@ export function vytvorMapu({ seed, misto, hracu = 2, vel = 128, asym = false, ka
     const x = i * C - pul, z = j * C - pul, v0 = vel1(x, z), e = v0 < P[0] ? 0 : v0 >= P[L] ? L : (() => { let l = 0; while (v0 >= P[l + 1]) l++; return l + (v0 - P[l]) / (P[l + 1] - P[l] + 1e-9); })(), l = Math.min(L, Math.floor(e)), fr = e - Math.floor(e), ra = ss(.46, .62, ramp(x, z));
     let y = 1.6 + (l >= L ? L : l + ra * fr + (1 - ra) * ss(.8, 1, fr)) * G.stup * .9;
     y += (jem(x, z) - .5) * 1.15; const w = vod(x, z); if (G.voda > 0) { const t = ss(prahV, prahV + rozV, w); y = y * (1 - t) + (-2.6) * t; }
+    // Separate the two shores with a flooded ring, leaving radial crossings.
+    const radius = dl(x,z) / pul;
+    if (misto === 'kontinent' && Math.abs(radius-.49)<.05 && Math.abs(sin((Math.atan2(z,x)-a0)*hracu))>.26) y = -2.6;
+    if (misto === 'afrika' && radius < .095) y = -2;
+    if (misto === 'sibir' && Math.abs(radius-.5)<.018 && Math.abs(sin((Math.atan2(z,x)-a0)*hracu))>.18) y = -1.6;
     const okraj = Math.min(i, j, N - i, N - j); if (okraj < 5) y += (5 - okraj) * 1.5; h[j * V + i] = y;
   }
   const zarovnej = (x, z, r, r2, y) => { const i0 = Math.max(0, Math.floor((x - r2) * q)), i1 = Math.min(N, Math.ceil((x + r2) * q)), j0 = Math.max(0, Math.floor((z - r2) * q)), j1 = Math.min(N, Math.ceil((z + r2) * q)); for (let j = j0; j <= j1; j++) for (let i = i0; i <= i1; i++) { const d = dl(i * C - x, j * C - z), t = 1 - ss(r, r2, d), a = j * V + i; h[a] = h[a] * (1 - t) + y * t; } };
